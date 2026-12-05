@@ -876,21 +876,38 @@ h2 .lt{font-weight:300;color:var(--soft)}.light h2 .lt{color:#6b6f80}
 .hero.off .hero-grid,.hero.off .hero-scan,.hero.off *{animation-play-state:paused!important}
 #field{will-change:transform}
 
+/* header: glass bar once scrolled so text and animation never run into the logo (all screens) */
+.nav:before,.nav:after{display:block!important}
+.nav.scrolled:before,.nav.scrolled:after,.nav.open:before{opacity:1}
+.nav.on-light:after{opacity:.6}
+.nav:not(.on-light):before{background:rgba(8,7,16,.78)}
+/* ===== text legibility over the background animation (desktop + mobile) ===== */
+.markets h2,.aud h2,.diff h2,.plans h2,.faq h2,.cta h2,
+.center .sub,.markets .foot{position:relative;isolation:isolate}
+.markets h2:before,.aud h2:before,.diff h2:before,.plans h2:before,.faq h2:before,.cta h2:before{content:"";position:absolute;inset:-24px -60px -30px;z-index:-1;pointer-events:none;background:radial-gradient(closest-side,rgba(7,6,13,.9),rgba(7,6,13,.72) 55%,rgba(7,6,13,0))}
+.center .sub:before,.markets .foot:before{content:"";position:absolute;inset:-12px -18px;z-index:-1;background:rgba(7,6,13,.92);filter:blur(16px);border-radius:40px;pointer-events:none}
+.center .sub{color:#c6c3d6}
+.markets .eyebrow,.aud .eyebrow,.diff .eyebrow,.plans .eyebrow,.faq .eyebrow,.cta .eyebrow{position:relative;isolation:isolate;display:inline-block}
+.markets .eyebrow:before,.aud .eyebrow:before,.diff .eyebrow:before,.plans .eyebrow:before,.faq .eyebrow:before,.cta .eyebrow:before,.markets .foot:before{content:"";position:absolute;inset:-14px -28px;z-index:-1;pointer-events:none;filter:none;border-radius:0;background:radial-gradient(closest-side,rgba(7,6,13,.96),rgba(7,6,13,.85) 60%,rgba(7,6,13,0))}
+.markets .foot{color:#a9a5bd;display:table;margin-left:auto;margin-right:auto}
+.markets .eyebrow,.aud .eyebrow,.diff .eyebrow,.plans .eyebrow,.faq .eyebrow,.cta .eyebrow{color:#ddd8f7;font-size:11.5px;text-shadow:none}
+.markets h2,.aud h2,.diff h2,.plans h2,.faq h2,.cta h2{text-shadow:0 0 2px #07060dcc,0 0 18px #07060d}
+.faq details p,.faq summary{text-shadow:0 0 3px #07060d,0 0 14px #07060d}
+.hero .eyebrow,.hero .lead{position:relative;isolation:isolate}
+.hero .eyebrow{display:inline-block;color:#e2ddff;font-size:11.5px}
+.hero .eyebrow:before{content:"";position:absolute;inset:-14px -30px;z-index:-1;pointer-events:none;background:radial-gradient(closest-side,rgba(7,6,13,.96),rgba(7,6,13,.85) 60%,rgba(7,6,13,0))}
+.hero .lead:before{content:"";position:absolute;inset:-14px -22px;z-index:-1;background:rgba(7,6,13,.9);filter:blur(16px);border-radius:40px;pointer-events:none}
+.hero .lead{color:#d2cfe0}
+.hero h1{text-shadow:0 0 2px #07060dcc,0 0 22px #07060d,0 0 50px #07060dcc}
+.nav .logo{filter:drop-shadow(0 0 2px #07060d) drop-shadow(0 0 10px #07060d)}
+.nav.on-light .logo{filter:none}
+@media (max-width:760px){
+  .markets h2:before,.aud h2:before,.diff h2:before,.plans h2:before,.faq h2:before,.cta h2:before{inset:-20px -16px -24px}
+  .center .sub:before,.markets .foot:before{inset:-10px -8px}
+}
+
 /* ===== v9: mobile only ===== */
 @media (max-width:760px){
-  /* text vs. background animation: keep content above the wave canvas but let headings blend with it */
-  main#top,footer.cta{z-index:auto}
-  .markets h2,.aud h2,.diff h2,.plans h2,.faq h2,.cta h2,
-  .markets .eyebrow,.aud .eyebrow,.diff .eyebrow,.plans .eyebrow,.faq .eyebrow{mix-blend-mode:difference}
-  .center .sub,.markets .foot{position:relative;isolation:isolate}
-  .center .sub:before,.markets .foot:before{content:"";position:absolute;inset:-12px -16px;z-index:-1;background:rgba(7,6,13,.94);filter:blur(16px);border-radius:40px;pointer-events:none}
-  .center .sub{color:#c2bfd2}
-  .faq details p,.faq summary{text-shadow:0 0 12px #07060d,0 0 4px #07060d}
-  /* header: glass bar once scrolled so it never sits on top of text */
-  .nav:before,.nav:after{display:block!important}
-  .nav.scrolled:before,.nav.scrolled:after,.nav.open:before{opacity:1}
-  .nav.on-light:after{opacity:.6}
-  .nav:not(.on-light):before{background:rgba(8,7,16,.78)}
   /* Willdou demo: same layout as desktop, rendered at a compact width and scaled to fit */
   .wd-stage{--s:.5;margin-inline:-12px}
   .dash.wdx{width:680px;grid-template-columns:176px 1fr;zoom:var(--s);border-radius:16px}
