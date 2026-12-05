@@ -187,6 +187,15 @@ main,footer{position:relative;z-index:1}
 .acard ul{list-style:none;padding:0;margin:14px 0 0;display:flex;flex-wrap:wrap;gap:6px}
 .acard li{font-size:11px;padding:4px 10px;border-radius:20px;border:1px solid var(--line2);color:#cfcde0}
 .acard .ix{font-size:11px;color:#6f6c82;letter-spacing:.2em}
+.acard .ix{font:600 clamp(2.6rem,3.8vw,3.6rem)/1 var(--fh);letter-spacing:-.04em;background:linear-gradient(135deg,#c9bcff,#7f8cff 55%,#65a4ff);-webkit-background-clip:text;background-clip:text;color:transparent;opacity:.95}
+.aud .sub{max-width:640px;margin:-40px auto 56px}
+.aud .sub{position:relative;isolation:isolate;color:#cfccdd}
+.aud .sub:before{content:"";position:absolute;inset:-14px -30px;z-index:-1;background:rgba(7,6,13,.9);filter:blur(18px);border-radius:40px;pointer-events:none}
+.aud .acard{justify-content:flex-start;gap:26px}
+.acard h3{margin-bottom:6px}
+.acard ul{margin-top:18px;gap:8px}
+.acard li{font-size:12.5px;padding:6px 13px;color:#eeedf7;background:#8364ff1f;border-color:#ab96ff4d;transition:background .3s,border-color .3s}
+.acard:hover li{background:#8364ff33;border-color:#ab96ff80}
 
 /* ---------- difference (stats) ---------- */
 .diff{position:relative;padding:160px 0 140px}
@@ -905,6 +914,7 @@ h2 .lt{font-weight:300;color:var(--soft)}.light h2 .lt{color:#6b6f80}
   .aud-grid{grid-template-columns:1fr;gap:8px;padding:8px}
   .acard{min-height:0;padding:22px 20px;gap:22px}.acard>.ix,.acard>div:last-child{padding:0}
   .acard h3{font-size:1.2rem}.acard p{margin-top:6px}
+  .acard .ix{font-size:2.4rem}.aud .sub{margin:-40px auto 40px}.acard li{font-size:12px;padding:5px 11px}
   .wd-posts{grid-template-columns:repeat(3,minmax(0,1fr))}
   .wd-posts header small{display:none!important}.wd-posts footer{flex-wrap:wrap;gap:6px}.wd-posts footer .st{white-space:nowrap}
   .wd-view{overflow-y:auto!important;scrollbar-width:none}.wd-view::-webkit-scrollbar{display:none}
@@ -1177,13 +1187,14 @@ h2 .lt{font-weight:300;color:var(--soft)}.light h2 .lt{color:#6b6f80}
 <!-- ===== WHO WE HELP (dome + orb) ===== -->
 <section class="aud center" id="who" aria-labelledby="wh">
   <div class="wrap">
-    <span class="eyebrow">Who we help</span>
-    <h2 id="wh" data-split>Built for businesses without borders.</h2>
+    <span class="eyebrow">Industries we serve</span>
+    <h2 id="wh" data-split>Industry expertise that wins overseas customers.</h2>
+    <p class="sub" data-fade>For overseas Chinese businesses and Chinese companies going global — we know how buyers in your industry search, compare and decide.</p>
     <div class="aud-grid" style="text-align:left">
-      <article class="lit acard"><span class="ix">01</span><div><h3>Overseas Chinese Businesses</h3><p>Build stronger local visibility, professional websites and reliable customer acquisition channels.</p></div></article>
-      <article class="lit acard"><span class="ix">02</span><div><h3>Chinese Businesses Going Global</h3><p>Reach international customers and expand into new markets with a digital presence built for growth.</p></div></article>
-      <article class="lit acard"><span class="ix">03</span><div><h3>Professional services</h3><p>Build trust from the first search with a clear, credible presence — and make complex expertise approachable.</p><ul><li>Law firms</li><li>Healthcare</li><li>Accounting &amp; finance</li><li>Immigration</li></ul></div></article>
-      <article class="lit acard"><span class="ix">04</span><div><h3>Industry &amp; commerce</h3><p>Present your capabilities clearly and reach the people who need your services across markets.</p><ul><li>Manufacturing</li><li>Construction &amp; renovation</li><li>Education</li><li>E-commerce</li></ul></div></article>
+      <article class="lit acard"><span class="ix">01</span><div><h3>Manufacturing &amp; Export</h3><p>Get found by overseas buyers, importers and distributors. Product-led websites, multilingual catalogues and B2B SEO that turn searches into qualified RFQs.</p><ul><li>Manufacturing</li><li>OEM &amp; suppliers</li><li>Automotive export</li><li>B2B trade</li></ul></div></article>
+      <article class="lit acard"><span class="ix">02</span><div><h3>Construction &amp; Property</h3><p>Show completed projects, certifications and capacity so developers, contractors and homeowners trust you before the first call.</p><ul><li>Construction &amp; renovation</li><li>Property development</li><li>Building materials</li><li>Flooring &amp; interiors</li></ul></div></article>
+      <article class="lit acard"><span class="ix">03</span><div><h3>Professional Services</h3><p>Make complex expertise easy to find and easy to trust — clear service pages, local SEO and enquiry flows built for each market.</p><ul><li>Law firms</li><li>Accounting &amp; finance</li><li>Immigration</li><li>Consulting</li></ul></div></article>
+      <article class="lit acard"><span class="ix">04</span><div><h3>Healthcare, Education &amp; E-commerce</h3><p>Reach patients, students and shoppers across borders with fast multilingual sites, GEO-ready content and campaigns that convert.</p><ul><li>Healthcare &amp; clinics</li><li>Education</li><li>E-commerce</li><li>Consumer brands</li></ul></div></article>
     </div>
   </div>
 </section>
