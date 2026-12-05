@@ -692,15 +692,6 @@ h2 .lt{font-weight:300;color:var(--soft)}.light h2 .lt{color:#6b6f80}
   .process{padding-top:120px!important}
   .p-head{grid-template-columns:1fr;gap:20px;margin-bottom:40px}
   .ptl{padding-top:0}.ptl.mc>*{flex-basis:80%}.pnode{position:static;margin-bottom:-10px}.pcard2{min-height:300px}
-  .dash.wdx{grid-template-columns:1fr;height:620px}
-  .wd-side{flex-direction:row;align-items:center;gap:6px;padding:8px;overflow-x:auto;border-right:0;border-bottom:1px solid var(--line);scrollbar-width:none}
-  .wd-side>small,.wd-plan,.wd-new,.wd-brand{display:none}
-  .wd-nav{flex-direction:row}.wd-nav button{white-space:nowrap;padding:8px 10px}
-  .wd-tools{display:none}
-  .wd-view{padding:16px 14px 30px}
-  .wd-cards,.wd-2,.wd-posts{grid-template-columns:1fr}
-  .wd-stats{grid-template-columns:1fr 1fr}
-  .wd-hello{font-size:21px}
 }
 
 /* ===== v5 featured work ===== */
@@ -810,7 +801,7 @@ h2 .lt{font-weight:300;color:var(--soft)}.light h2 .lt{color:#6b6f80}
 .tile .flag{width:100%!important;height:auto!important;aspect-ratio:4/3;margin:0!important;border-radius:9px!important;object-fit:cover}
 .tile .globe{width:100%;aspect-ratio:4/3;border-radius:9px}.tile .globe svg{width:40%!important;height:auto!important}
 @media (max-width:1100px){.wd-float{display:none}}
-@media (max-width:760px){.dash.wdx{height:560px!important}.wd-row{grid-template-columns:1fr}.wd-row .wd-panel{display:none}.wd-cards{grid-template-columns:1fr 1fr 1fr!important}.wd-card span,.wd-card em{display:none}.wd-card b{font-size:12px}.tile{padding:7px!important}}
+@media (max-width:760px){.tile{padding:7px!important}}
 @media (prefers-reduced-motion:reduce){.wd-float{animation:none}}
 .wd-stage{position:relative}
 .wd-main{min-height:0;overflow:hidden}
@@ -841,7 +832,6 @@ h2 .lt{font-weight:300;color:var(--soft)}.light h2 .lt{color:#6b6f80}
 .wd-kw td,.wd-kw th{padding:7px 6px!important}
 .wd-float.f2{right:auto!important;left:44%!important;top:-18px!important}
 
-@media (max-width:760px){.wd-view{overflow-y:auto!important}}
 
 /* ===== v8 ===== */
 /* Willdou sign-in style glow on the product panel */
@@ -876,6 +866,37 @@ h2 .lt{font-weight:300;color:var(--soft)}.light h2 .lt{color:#6b6f80}
 .hero-scan{will-change:transform,opacity}
 .hero.off .hero-grid,.hero.off .hero-scan,.hero.off *{animation-play-state:paused!important}
 #field{will-change:transform}
+
+/* ===== v9: mobile only ===== */
+@media (max-width:760px){
+  /* Willdou demo: same layout as desktop, rendered at a compact width and scaled to fit */
+  .wd-stage{--s:.5;margin-inline:-12px}
+  .dash.wdx{width:680px;grid-template-columns:176px 1fr;zoom:var(--s);border-radius:16px}
+  .dash.wdx{height:600px!important}
+  .wd-row{grid-template-columns:minmax(0,1fr) minmax(0,1.6fr)}.wd-row .wd-stats button{min-width:0}
+  .wd-chartwrap{overflow:hidden}
+  /* small items read better as grids than as carousels */
+  .tiles{grid-template-columns:repeat(4,1fr)!important;gap:8px!important}
+  .tile{padding:10px 6px!important;gap:6px!important}.tname{font-size:10.5px}
+  .stats{grid-template-columns:1fr 1fr!important;gap:10px}
+  .stat{min-height:128px;padding:18px}.stat b{font-size:2.2rem}
+  .contact-row{grid-template-columns:1fr!important;gap:8px}
+  .contact-row .cc{min-height:0;padding:18px 20px}
+  .svc .art{height:auto;aspect-ratio:16/10}.svc-top.mc>*{flex-basis:82%}
+  /* showcase: image fills the card, no empty block under it */
+  .lightsc .scard:not(.sc-cta){min-height:380px}
+  .lightsc .scard:not(.sc-cta) .shot{position:absolute;inset:0;height:auto;aspect-ratio:auto}
+  .lightsc .scard:not(.sc-cta) .shot:after{background:linear-gradient(180deg,transparent 45%,#07060df2)}
+  .lightsc .sc-cta{min-height:380px!important;padding-top:150px!important}
+  /* who we help: compact stacked cards instead of a carousel */
+  .aud-grid{grid-template-columns:1fr;gap:8px;padding:8px}
+  .acard{min-height:0;padding:22px 20px;gap:22px}.acard>.ix,.acard>div:last-child{padding:0}
+  .acard h3{font-size:1.2rem}.acard p{margin-top:6px}
+  .wd-posts{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .wd-posts header small{display:none!important}.wd-posts footer{flex-wrap:wrap;gap:6px}.wd-posts footer .st{white-space:nowrap}
+  .wd-view{overflow-y:auto!important;scrollbar-width:none}.wd-view::-webkit-scrollbar{display:none}
+  .wd-stage:after{content:"";position:absolute;left:8%;right:8%;bottom:-26px;height:40px;background:radial-gradient(50% 50% at 50% 50%,#8364ff66,transparent 70%);filter:blur(10px);pointer-events:none;z-index:-1}
+}
 </style>
 </head>
 <body>
@@ -1060,7 +1081,7 @@ h2 .lt{font-weight:300;color:var(--soft)}.light h2 .lt{color:#6b6f80}
     <span class="eyebrow">Markets we focus on</span>
     <h2 id="mh" data-split>Local expertise. Global ambition.</h2>
     <p class="sub" data-fade>Wherever your next opportunity lies, a relevant digital presence helps you get closer to it.</p>
-    <div class="tiles mc" id="tiles">
+    <div class="tiles" id="tiles">
       <div class="tile"><img class="flag" src="media/flags/us.svg" alt="" width="64" height="48" loading="lazy"><span class="tname">United States</span></div>
       <div class="tile"><img class="flag" src="media/flags/ca.svg" alt="" width="64" height="48" loading="lazy"><span class="tname">Canada</span></div>
       <div class="tile"><img class="flag" src="media/flags/gb.svg" alt="" width="64" height="48" loading="lazy"><span class="tname">United Kingdom</span></div>
@@ -1145,7 +1166,7 @@ h2 .lt{font-weight:300;color:var(--soft)}.light h2 .lt{color:#6b6f80}
   <div class="wrap">
     <span class="eyebrow">Who we help</span>
     <h2 id="wh" data-split>Built for businesses without borders.</h2>
-    <div class="aud-grid mc" style="text-align:left">
+    <div class="aud-grid" style="text-align:left">
       <article class="lit acard"><span class="ix">01</span><div><h3>Overseas Chinese Businesses</h3><p>Build stronger local visibility, professional websites and reliable customer acquisition channels.</p></div></article>
       <article class="lit acard"><span class="ix">02</span><div><h3>Chinese Businesses Going Global</h3><p>Reach international customers and expand into new markets with a digital presence built for growth.</p></div></article>
       <article class="lit acard"><span class="ix">03</span><div><h3>Professional services</h3><p>Build trust from the first search with a clear, credible presence — and make complex expertise approachable.</p><ul><li>Law firms</li><li>Healthcare</li><li>Accounting &amp; finance</li><li>Immigration</li></ul></div></article>
@@ -1159,7 +1180,7 @@ h2 .lt{font-weight:300;color:var(--soft)}.light h2 .lt{color:#6b6f80}
   <div class="wrap">
     <span class="eyebrow">The HUXENTECH difference</span>
     <h2 id="dh" data-split>More than an agency.<br>Your growth partner.</h2>
-    <div class="stats mc" id="stats" style="text-align:left">
+    <div class="stats" id="stats" style="text-align:left">
       <div class="stat on"><b>12+</b><span>Years of experience</span></div>
       <div class="stat"><b>500+</b><span>Successful projects</span></div>
       <div class="stat"><b>24h</b><span>Response time</span></div>
@@ -1228,7 +1249,7 @@ h2 .lt{font-weight:300;color:var(--soft)}.light h2 .lt{color:#6b6f80}
     </div>
   </div>
   <div class="wrap">
-    <div class="contact-row mc" id="crow">
+    <div class="contact-row" id="crow">
       <a class="cc" href="mailto:info@huxentech.com"><small>Email us</small><b>info@huxentech.com</b><span>Projects &amp; enquiries</span></a>
       <a class="cc" href="tel:+8615867849392"><small>Call us</small><b>+86 158 6784 9392</b><span>Talk to our team</span></a>
       <a class="cc" href="https://www.huxentech.com/en/contact" target="_blank" rel="noopener"><small>WeChat</small><b>Scan our QR code</b><span>On the contact page</span></a>
@@ -1547,6 +1568,10 @@ app.querySelectorAll('[data-ask]').forEach(b=>b.addEventListener('click',()=>ask
 app.querySelectorAll('form.wd-ask').forEach(f=>f.addEventListener('submit',e=>{e.preventDefault();const i=f.querySelector('input');ask(i.value);i.value=''}));
 })();
 
+/* mobile: scale the Willdou demo to the available width */
+(()=>{const st=document.querySelector('.wd-stage');if(!st)return;
+ const fit=()=>{if(innerWidth>760){st.style.removeProperty('--s');return}st.style.setProperty('--s',Math.min(1,st.clientWidth/680).toFixed(4))};
+ fit();addEventListener('resize',fit);})();
 /* mobile carousels: pagination dots */
 const carousels=[...document.querySelectorAll('.mc')].map(el=>{
   const dots=document.createElement('div');dots.className='dots';dots.setAttribute('aria-hidden','true');el.after(dots);
