@@ -869,6 +869,19 @@ h2 .lt{font-weight:300;color:var(--soft)}.light h2 .lt{color:#6b6f80}
 
 /* ===== v9: mobile only ===== */
 @media (max-width:760px){
+  /* text vs. background animation: keep content above the wave canvas but let headings blend with it */
+  main#top,footer.cta{z-index:auto}
+  .markets h2,.aud h2,.diff h2,.plans h2,.faq h2,.cta h2,
+  .markets .eyebrow,.aud .eyebrow,.diff .eyebrow,.plans .eyebrow,.faq .eyebrow{mix-blend-mode:difference}
+  .center .sub,.markets .foot{position:relative;isolation:isolate}
+  .center .sub:before,.markets .foot:before{content:"";position:absolute;inset:-12px -16px;z-index:-1;background:rgba(7,6,13,.94);filter:blur(16px);border-radius:40px;pointer-events:none}
+  .center .sub{color:#c2bfd2}
+  .faq details p,.faq summary{text-shadow:0 0 12px #07060d,0 0 4px #07060d}
+  /* header: glass bar once scrolled so it never sits on top of text */
+  .nav:before,.nav:after{display:block!important}
+  .nav.scrolled:before,.nav.scrolled:after,.nav.open:before{opacity:1}
+  .nav.on-light:after{opacity:.6}
+  .nav:not(.on-light):before{background:rgba(8,7,16,.78)}
   /* Willdou demo: same layout as desktop, rendered at a compact width and scaled to fit */
   .wd-stage{--s:.5;margin-inline:-12px}
   .dash.wdx{width:680px;grid-template-columns:176px 1fr;zoom:var(--s);border-radius:16px}
