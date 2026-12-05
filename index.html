@@ -875,11 +875,13 @@ h2 .lt{font-weight:300;color:var(--soft)}.light h2 .lt{color:#6b6f80}
 .hero.off .hero-grid,.hero.off .hero-scan,.hero.off *{animation-play-state:paused!important}
 #field{will-change:transform}
 
-/* header: glass bar once scrolled so text and animation never run into the logo (all screens) */
-.nav:before,.nav:after{display:block!important}
-.nav.scrolled:before,.nav.scrolled:after,.nav.open:before{opacity:1}
-.nav.on-light:after{opacity:.6}
-.nav:not(.on-light):before{background:rgba(8,7,16,.78)}
+/* header: glass bar once scrolled (mobile only) */
+@media (max-width:760px){
+  .nav:before,.nav:after{display:block!important}
+  .nav.scrolled:before,.nav.scrolled:after,.nav.open:before{opacity:1}
+  .nav.on-light:after{opacity:.6}
+  .nav:not(.on-light):before{background:rgba(8,7,16,.78)}
+}
 /* ===== text legibility over the background animation (desktop + mobile) ===== */
 .markets h2,.aud h2,.diff h2,.plans h2,.faq h2,.cta h2,
 .center .sub,.markets .foot{position:relative;isolation:isolate}
