@@ -882,6 +882,14 @@ h2 .lt{font-weight:300;color:var(--soft)}.light h2 .lt{color:#6b6f80}
   .nav.on-light:after{opacity:.6}
   .nav:not(.on-light):before{background:rgba(8,7,16,.78)}
 }
+
+/* ===== one shared width for header, content and footer (desktop/tablet) ===== */
+@media (min-width:761px){
+  :root{--wrap:min(1384px,calc(100% - 56px));--gut:max(28px,calc((100% - 1384px)/2))}
+  .nav{padding-left:var(--gut);padding-right:var(--gut)}
+  .topbar .wrap{width:var(--wrap)}
+  .track{padding-left:max(28px,calc((100vw - 1384px)/2))}
+}
 /* ===== text legibility over the background animation (desktop + mobile) ===== */
 .markets h2,.aud h2,.diff h2,.plans h2,.faq h2,.cta h2,
 .center .sub,.markets .foot{position:relative;isolation:isolate}
@@ -1710,7 +1718,7 @@ gsap.from('details',{y:20,opacity:0,duration:.8,ease:'power2.out',stagger:.06,sc
 /* featured work: pinned horizontal track — cards travel right to left while scrolling */
 gsap.matchMedia().add('(min-width:761px)',()=>{
   const track=document.getElementById('track');
-  const dist=()=>track.scrollWidth-innerWidth+Math.max(24,(innerWidth-1200)/2);
+  const dist=()=>track.scrollWidth-innerWidth+Math.max(28,(innerWidth-1384)/2);
   gsap.to(track,{x:()=>-dist(),ease:'none',scrollTrigger:{trigger:'#showcase',start:'top top',end:()=>'+='+dist(),pin:true,scrub:1,invalidateOnRefresh:true,anticipatePin:1}});
   gsap.to('#scprog',{scaleX:1,ease:'none',scrollTrigger:{trigger:'#showcase',start:'top top',end:()=>'+='+dist(),scrub:true}});
   gsap.utils.toArray('.scard .shot img').forEach(img=>gsap.fromTo(img,{xPercent:-5},{xPercent:5,ease:'none',scrollTrigger:{trigger:'#showcase',start:'top top',end:()=>'+='+dist(),scrub:true}}));
