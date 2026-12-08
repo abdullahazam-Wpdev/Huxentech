@@ -54,3 +54,20 @@
 .about-method article p{font-size:14px;line-height:1.7;margin:0}
 @media(max-width:1000px){.inner-page .hero{margin-top:100px}}
 @media(max-width:760px){.inner-page .hero{min-height:490px;margin-top:90px;padding:60px 0 88px;border-radius:14px;background-position:60% center}.inner-page .hero-content{width:calc(100% - 40px)}.inner-page .hero h1{font-size:clamp(2.6rem,10vw,4rem)}.inner-page .hero .crumb{bottom:-88px;padding:10px 14px}.about-method .method-head{display:block}.about-method .method-head p{margin-top:20px}.about-method .method-grid{grid-template-columns:1fr}.about-method article{min-height:0;padding:26px}.about-method article h3{margin-top:20px}}
+
+/* Shared split banner, with a lightweight animated field of light. */
+.inner-page .hero{min-height:clamp(510px,46vw,620px);background:#080812;border:0;isolation:isolate}
+.inner-page .hero:before{display:block;content:'';position:absolute;z-index:-1;inset:-28% -15% -45%;width:auto;height:auto;right:auto;top:auto;border:0;border-radius:0;box-shadow:none;background:radial-gradient(ellipse 48% 42% at 51% 85%,#92e2e1 0%,#438ddd 24%,#252e8c 53%,transparent 78%),radial-gradient(ellipse 35% 35% at 74% 72%,#7160de70,transparent 75%);transform-origin:50% 80%;animation:inner-field-drift 18s ease-in-out infinite alternate;pointer-events:none}
+@keyframes inner-field-drift{from{transform:translate3d(-3%,0,0) scale(1)}to{transform:translate3d(3%,-2%,0) scale(1.05)}}
+.inner-page .hero-content{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.62fr);grid-template-areas:'title copy' 'title action';column-gap:8%;align-items:end;align-content:center}
+.inner-page .hero h1{grid-area:title;max-width:760px;margin:0;text-shadow:0 2px 14px #07060d80}
+.inner-page .hero p{grid-area:copy;align-self:end;max-width:420px;color:#edeaf7}
+.inner-page .hero .actions{grid-area:action;align-self:start;margin-top:24px}
+.inner-page .hero .crumb{bottom:-96px}
+@media(max-width:760px){.inner-page .hero{min-height:580px}.inner-page .hero-content{display:block}.inner-page .hero h1{margin:0 0 22px}.inner-page .hero p{max-width:520px}.inner-page .hero .crumb{bottom:-88px}.inner-page .hero:before{inset:-20% -70% -35%;background:radial-gradient(ellipse 48% 42% at 50% 80%,#92e2e1 0%,#438ddd 24%,#252e8c 53%,transparent 78%),radial-gradient(ellipse 35% 35% at 74% 72%,#7160de70,transparent 75%)}}
+@media(prefers-reduced-motion:reduce){.inner-page .hero:before{animation:none}}
+.inner-page .hero:before{inset:-28% -15% -45%;z-index:0}
+.inner-page .hero-content{position:static;z-index:auto}
+.inner-page .hero h1,.inner-page .hero p,.inner-page .hero .actions{position:relative;z-index:1}
+.inner-page .hero .crumb{right:50px;bottom:0;z-index:1}
+@media(max-width:760px){.inner-page .hero:before{inset:-20% -70% -35%}.inner-page .hero .crumb{right:20px;bottom:0}}
