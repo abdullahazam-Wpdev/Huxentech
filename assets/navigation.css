@@ -18,3 +18,4 @@
 }
 .btn:active,.results-controls button:active,.inner-menu:active,.menu-btn:active{transform:scale(.97)}
 @media(prefers-reduced-motion:reduce){.btn,.results-controls button,.inner-menu,.menu-btn,.navbar a,.mega-item,.fcol a,.inner-footer a{transition:none!important}.btn:hover,.btn:active,.results-controls button:active,.inner-menu:active,.menu-btn:active{transform:none}}
+.fbot nav{flex-wrap:wrap}
