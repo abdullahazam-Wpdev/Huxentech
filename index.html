@@ -899,6 +899,8 @@ h2 .lt{font-weight:300;color:var(--soft)}.light h2 .lt{color:#6b6f80}
 .hero .eyebrow,.hero .lead{position:relative;isolation:isolate}
 .hero .eyebrow{display:inline-block;color:#e2ddff;font-size:11.5px}
 .hero .lead{color:#d2cfe0}
+/* Keep animated backgrounds from reducing text legibility without an overlay. */
+.hero h1,.hero .eyebrow,.hero .lead,.markets h2,.aud h2,.diff h2,.plans h2,.faq h2,.cta h2,.center .sub,.markets .foot,.markets .eyebrow,.aud .eyebrow,.diff .eyebrow,.plans .eyebrow,.faq .eyebrow,.cta .eyebrow,.faq summary,.faq details p{text-shadow:0 2px 7px rgba(5,5,10,.55)}
 .hero{padding-top:350px}
 @media (max-width:760px){.hero{padding-top:230px}}
 .nav .logo{filter:drop-shadow(0 0 8px rgba(7,6,13,.7))}
