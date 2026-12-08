@@ -28,3 +28,4 @@
 @media(prefers-reduced-motion:reduce){.result-evidence img{transition:none}}
 /* The homepage results heading matches the following featured-work heading. */
 body:not(.inner-page) .results-section h2{font-size:clamp(2rem,4.2vw,3.4rem)}
+body:not(.inner-page) .results-section h2{font-family:'DM Sans',system-ui,sans-serif;font-weight:500;letter-spacing:-.035em;line-height:1.05}
