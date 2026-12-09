@@ -12,7 +12,7 @@ body.xp{background:var(--bg)}
 .xb-floor{position:absolute;left:0;right:0;bottom:0;height:42%;z-index:-1;pointer-events:none;overflow:hidden;-webkit-mask-image:linear-gradient(to top,#000 10%,transparent 90%);mask-image:linear-gradient(to top,#000 10%,transparent 90%)}
 .xb-floor i{position:absolute;left:-50%;right:-50%;bottom:-10%;height:100%;background-image:linear-gradient(rgba(171,150,255,.22) 1px,transparent 1px),linear-gradient(90deg,rgba(101,164,255,.16) 1px,transparent 1px);background-size:64px 64px;transform:perspective(520px) rotateX(72deg);transform-origin:50% 100%;animation:xfloor 3.2s linear infinite;opacity:.55}
 @keyframes xfloor{to{background-position:0 64px,0 0}}
-.xb-horizon{position:absolute;left:6%;right:6%;bottom:30%;height:1px;background:linear-gradient(90deg,transparent,#ab96ff,#65a4ff,transparent);box-shadow:0 0 30px 4px #8a7bff55;opacity:.45;z-index:-1}
+.xb-horizon{position:absolute;left:6%;right:6%;bottom:9%;height:1px;background:linear-gradient(90deg,transparent,#ab96ff,#65a4ff,transparent);box-shadow:0 0 30px 4px #8a7bff55;opacity:.45;z-index:-1}
 .xb-inner{position:relative;z-index:2;display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr);gap:clamp(36px,5vw,80px);align-items:center}
 .xb.is-center .xb-inner{grid-template-columns:1fr;text-align:center;justify-items:center}
 .xcrumb{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:12.5px;color:#a8a3bd;margin-bottom:26px}
@@ -50,7 +50,7 @@ body.xp{background:var(--bg)}
 .xico{flex:0 0 40px;height:40px;border-radius:12px;display:grid;place-items:center;background:linear-gradient(135deg,#8364ff33,#65a4ff22);border:1px solid #ab96ff40;color:#d8cfff}
 .xico svg{width:18px;height:18px}
 .xrow b{display:block;font-size:14.5px;font-weight:500;color:#fff}
-.xrow span{display:block;font-size:12.5px;color:#a9a5bd;line-height:1.45}
+.xrow div>span{display:block;font-size:12.5px;color:#a9a5bd;line-height:1.45}
 .xrow em{margin-left:auto;font-style:normal;font-size:11px;padding:4px 9px;border-radius:20px;background:#3ddc9722;color:#7fe7b8;white-space:nowrap}
 .xfloat{position:absolute;display:flex;align-items:center;gap:10px;padding:10px 14px 10px 10px;border-radius:14px;background:rgba(20,18,34,.85);border:1px solid #ffffff22;box-shadow:0 18px 40px -16px #000c;font-size:12.5px;color:#fff;animation:xbob 6s ease-in-out infinite;z-index:3}
 .xfloat i{width:28px;height:28px;border-radius:9px;display:grid;place-items:center;background:var(--grad);font-style:normal;font-size:13px}

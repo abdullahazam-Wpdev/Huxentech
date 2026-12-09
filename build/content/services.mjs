@@ -1,7 +1,7 @@
 // Service catalogue. h1/lead/pillars come from the existing pages (build/source/legacy.json); this adds the new sections.
 export const CATS = {
   build:  {name:'Build',       title:'Websites & platforms',       icon:'browser', field:'rise'},
-  search: {name:'Search',      title:'Search & AI visibility',     icon:'search',  field:'top'},
+  search: {name:'Search',      title:'Search & AI visibility',     icon:'search',  field:'flowerR'},
   ads:    {name:'Advertising', title:'Paid media',                 icon:'target',  field:'rise'},
   social: {name:'Social',      title:'Social media',               icon:'chat',    field:'flowerR'},
   ai:     {name:'Automation',  title:'AI & automation',            icon:'spark',   field:'orb'},

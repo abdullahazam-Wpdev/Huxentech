@@ -268,12 +268,18 @@ const toc=$$('.xtoc a');if(toc.length){const heads=toc.map(a=>$(a.getAttribute('
   const spy=()=>{let cur=heads[0];for(const h of heads){if(h.getBoundingClientRect().top<innerHeight*.35)cur=h}toc.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+cur.id))};addEventListener('scroll',spy,{passive:true});spy();
   const rp=$('.xread i');if(rp){const art=$('.xart-body');addEventListener('scroll',()=>{const b=art.getBoundingClientRect();const p=Math.min(1,Math.max(0,-b.top/(b.height-innerHeight*.6)));rp.style.transform=`scaleX(${p})`},{passive:true})}}
 
+/* live local clocks */
+const clocks=$$('[data-clock]');if(clocks.length){const tick=()=>clocks.forEach(el=>{try{el.textContent=new Intl.DateTimeFormat('en-GB',{hour:'2-digit',minute:'2-digit',timeZone:el.dataset.clock}).format(new Date())}catch(e){}});tick();setInterval(tick,15000)}
+
+/* manifesto words */
+const mans=$$('.xmanifesto');mans.forEach(m=>{m.innerHTML=m.textContent.trim().split(/\s+/).map(w=>`<span class="mw">${w}</span>`).join(' ')});
+
 /* count-up numbers */
 const counters=$$('[data-count]');
 const runCount=el=>{const to=parseFloat(el.dataset.count),suf=el.dataset.suffix||'',pre=el.dataset.prefix||'';if(RM||!window.gsap){el.textContent=pre+to+suf;return}
   const o={v:0};gsap.to(o,{v:to,duration:1.8,ease:'power3.out',onUpdate:()=>{el.textContent=pre+Math.round(o.v)+suf}})};
 
-if(!window.gsap){counters.forEach(el=>el.textContent=(el.dataset.prefix||'')+el.dataset.count+(el.dataset.suffix||''));return}
+if(!window.gsap){counters.forEach(el=>el.textContent=(el.dataset.prefix||'')+el.dataset.count+(el.dataset.suffix||''));mans.forEach(m=>m.querySelectorAll('.mw').forEach(w=>w.style.opacity=1));return}
 gsap.registerPlugin(ScrollTrigger);
 
 /* smooth scroll */
@@ -285,7 +291,7 @@ if(!RM&&window.Lenis){lenis=new Lenis({lerp:.085,smoothWheel:true});lenis.on('sc
 $$('[data-split]').forEach(h=>{const wrap=node=>{[...node.childNodes].forEach(n=>{if(n.nodeType===3){const f=document.createDocumentFragment();n.textContent.split(/(\s+)/).forEach(w=>{if(!w)return;if(/^\s+$/.test(w))f.appendChild(document.createTextNode(w));else{const o=document.createElement('span');o.className='w';const i=document.createElement('span');i.textContent=w;o.appendChild(i);f.appendChild(o)}});n.replaceWith(f)}else if(n.nodeType===1&&n.tagName!=='BR')wrap(n)})};wrap(h)});
 
 counters.forEach(el=>ScrollTrigger.create({trigger:el,start:'top 90%',once:true,onEnter:()=>runCount(el)}));
-if(RM){buildField(0);return}
+if(RM){mans.forEach(m=>m.querySelectorAll('.mw').forEach(w=>w.style.opacity=1));buildField(0);return}
 
 /* banner intro */
 gsap.from('.xb h1 .w>span',{yPercent:115,duration:1.25,ease:'expo.out',stagger:.06,delay:.1});
@@ -302,6 +308,9 @@ $$('[data-parallax]').forEach(el=>gsap.fromTo(el,{yPercent:-8},{yPercent:8,ease:
 $$('.xclip').forEach(el=>gsap.fromTo(el,{clipPath:'inset(12% 12% 12% 12% round 18px)'},{clipPath:'inset(0% 0% 0% 0% round 18px)',ease:'none',scrollTrigger:{trigger:el,start:'top 92%',end:'top 40%',scrub:true}}));
 $$('.light').forEach(el=>gsap.from(el,{yPercent:4,ease:'none',scrollTrigger:{trigger:el,start:'top bottom',end:'top 35%',scrub:true}}));
 $$('.xline').forEach(el=>gsap.fromTo(el,{scaleX:0},{scaleX:1,ease:'none',scrollTrigger:{trigger:el.parentElement,start:'top 75%',end:'bottom 60%',scrub:true}}));
+
+/* manifesto: words light up while scrolling */
+mans.forEach(m=>gsap.to(m.querySelectorAll('.mw'),{opacity:1,stagger:.08,ease:'none',scrollTrigger:{trigger:m,start:'top 80%',end:'bottom 45%',scrub:true}}));
 
 /* stacking cards */
 $$('[data-stack]').forEach(box=>{const cards=$$('.xstack-card',box);cards.forEach((c,i)=>{if(i===cards.length-1)return;
