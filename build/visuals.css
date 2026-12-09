@@ -397,3 +397,25 @@
 .xshotcard figcaption{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 6px 2px;font-size:12.5px;color:var(--dark-mute)}
 .xs:not(.light) .xshotcard figcaption{color:var(--mute)}
 @media (max-width:760px){.xshots{grid-template-columns:minmax(0,1fr)}}
+
+/* ===== market banner panel ===== */
+.vp-market{padding:22px}
+.vp-flag{flex:0 0 auto;width:60px;height:40px;border-radius:9px;overflow:hidden;box-shadow:0 0 0 1px #ffffff33,0 10px 24px -10px #000}
+.vp-flag img{width:100%;height:100%;object-fit:cover;display:block}
+.vp-clocks{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:10px;padding:18px 0 6px}
+.vp-clocks>div{padding:16px;border-radius:18px;background:#ffffff08;border:1px solid #ffffff14}
+.vp-clocks>div:first-child{background:linear-gradient(140deg,#8364ff2e,#65a4ff1a);border-color:#ab96ff44}
+.vp-clocks small{display:block;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#bdb5e6}
+.vp-clocks b{display:block;font-size:clamp(2rem,3vw,2.6rem);font-weight:500;letter-spacing:-.04em;line-height:1.1;margin:4px 0 2px;color:#fff;font-variant-numeric:tabular-nums}
+.vp-clocks>div>span{font-size:12px;color:#a9a5bd}
+.vp-clocks>i{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:#ffffff0d;border:1px solid #ffffff1f;color:#c9bcff}
+.vp-clocks>i svg{width:16px;height:16px}
+.vp-overlap{display:flex;align-items:center;gap:8px;font-size:12.5px;color:#a6f0c7;margin:8px 0 4px}
+.vp-overlap svg{width:15px;height:15px;flex:none}
+.vp-facts{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:12px 0 6px}
+.vp-facts>div{padding:13px 14px;border-radius:14px;background:#ffffff06;border:1px solid #ffffff12;transition:background .4s var(--ease),border-color .4s var(--ease)}
+.vp-facts>div:hover{background:#8364ff18;border-color:#ab96ff44}
+.vp-facts svg{width:16px;height:16px;color:#c9bcff;margin-bottom:8px}
+.vp-facts small{display:block;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#a9a5bd}
+.vp-facts b{display:block;font-size:13.5px;font-weight:500;color:#fff;margin-top:3px;line-height:1.4}
+@media (max-width:760px){.vp-clocks{grid-template-columns:1fr 1fr}.vp-clocks>i{display:none}.vp-clocks>div{padding:12px}.vp-facts>div{padding:11px 12px}.vp-facts svg{margin-bottom:4px}.vp-facts b{font-size:12.5px}.vp-flag{width:48px;height:32px}}

@@ -96,5 +96,13 @@ export function makeVisuals({esc, ic}){
     <div class="xmeta-extra">${c.extra.map(([l,v,d])=>`<span><small>${esc(l)}</small><b>${esc(v)}</b>${delta(d)}</span>`).join('')}</div>
     <p class="xgsc-period">${ic('clock')}${esc(period)}</p></article>`;
 
-  return {byCat, orbit, team, quote, journey, sectors, audit, gsc, socialCard, metaCard};
+  // market banner panel: flag badge, twin live clocks, fact tiles
+  const market = (m, tz) => `<div class="vp vp-market">
+    <div class="vp-head"><span class="vp-flag"><img src="/media/flags/${m.flag}.svg" alt="${esc(m.name)} flag" width="60" height="40"></span><div><b>${esc(m.name)}</b><small>Target market · ${esc(m.cities.slice(0,3).join(' · '))}</small></div><span class="vp-live"><i></i>Live</span></div>
+    <div class="vp-clocks"><div><small>${esc(m.cities[0])}</small><b class="xclock"><span data-clock="${tz}">--:--</span></b><span>Local time</span></div><i aria-hidden="true">${ic('clock')}</i><div><small>Shanghai</small><b class="xclock"><span data-clock="Asia/Shanghai">--:--</span></b><span>Our team (UTC+8)</span></div></div>
+    <p class="vp-overlap">${ic('check')}${esc(m.overlap)}</p>
+    <div class="vp-facts">${[['Language',m.lang,'globe'],['Currency',m.cur,'chart'],['Time zone',m.tz,'clock'],['Key cities',m.cities.join(', '),'pin']].map(r=>`<div>${ic(r[2])}<small>${esc(r[0])}</small><b>${esc(r[1])}</b></div>`).join('')}</div>
+    <div class="vp-foot"><span>Remote delivery, planned around your time zone</span><span class="vp-pill">${ic('globe')}${esc(m.short)}</span></div></div>`;
+
+  return {byCat, orbit, team, quote, journey, sectors, audit, gsc, socialCard, metaCard, market};
 }
