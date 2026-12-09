@@ -1,0 +1,4849 @@
+[
+ {
+  "path": "/about/",
+  "title": "Digital growth, with a global perspective. | HUXENTECH",
+  "desc": "HUXENTECH brings website development, search, marketing and AI-powered tools together for overseas Chinese businesses and companies expanding international",
+  "h1": "Digital growth, with a global perspective.",
+  "sections": [
+   {
+    "cls": "hero",
+    "items": [
+     "h1: Digital growth, with a global perspective.",
+     "p: HUXENTECH brings website development, search, marketing and AI-powered tools together for overseas Chinese businesses and companies expanding internationally."
+    ],
+    "links": [
+     "/",
+     "/free-website-audit/"
+    ]
+   },
+   {
+    "cls": "about-editorial",
+    "items": [
+     "h2: How we can help your business",
+     "p: HUXENTECH brings website development, search, marketing and AI tools together to help businesses connect with audiences across markets.",
+     "p: We start by understanding your goals, current digital presence and customers, then shape the work around agreed priorities and scope."
+    ],
+    "links": [
+     "/services/"
+    ]
+   },
+   {
+    "cls": "about-services",
+    "items": [
+     "h2: Digital services that work together",
+     "p: From the foundations of your website to sustained digital growth.",
+     "h3: Website development",
+     "p: Build a clear, responsive digital experience for your business.",
+     "h3: Google SEO",
+     "p: Make your website easier to discover in relevant searches.",
+     "h3: GEO optimization",
+     "p: Help search and AI systems understand your content.",
+     "h3: Digital marketing",
+     "p: Shape your digital channels around your audience and goals."
+    ],
+    "links": [
+     "/services/web-design/",
+     "/services/seo/",
+     "/services/geo/",
+     "/services/social-media/"
+    ]
+   },
+   {
+    "cls": "about-industries",
+    "items": [
+     "h2: Industries we work with",
+     "p: From local businesses to international brands."
+    ],
+    "links": [
+     "/industries/",
+     "/industries/",
+     "/industries/",
+     "/industries/",
+     "/industries/"
+    ]
+   },
+   {
+    "cls": "about-faq",
+    "items": [
+     "h2: Frequently asked questions",
+     "p: Have a question? We are here to help.",
+     "su: What does HUXENTECH do?",
+     "p: We provide website development, SEO, GEO and digital marketing services. The scope is agreed for each engagement.",
+     "su: How do we get started?",
+     "p: Contact us with your business and goals, and we will discuss a suitable next step.",
+     "su: Do you work across international markets?",
+     "p: Yes. We work remotely across markets and help businesses reach international audiences."
+    ],
+    "links": []
+   },
+   {
+    "cls": "results-section ",
+    "items": [
+     "h2: Search performance,",
+     "p: A selection of metrics shown in the supplied Google Search Console screenshots.",
+     "h3: Client example 01",
+     "p: Last 3 months vs preceding 3 months",
+     "h3: Client example 01",
+     "p: Last 3 months vs preceding 3 months",
+     "h3: Client example 03",
+     "p: Last 3 months vs preceding 3 months",
+     "h3: Client example 06",
+     "p: Last 3 months",
+     "h3: Client example 07",
+     "p: Last 28 days",
+     "h3: Client example 02",
+     "p: Last 28 days",
+     "h3: Client example 08",
+     "p: Last 3 months",
+     "h3: Client example 09",
+     "p: Last 28 days",
+     "h3: Client example 01",
+     "p: Last 28 days",
+     "p: Source: user-supplied Google Search Console screenshots. Periods are shown as captured; exact dates are not visible in every screenshot. Figures may be rounded as displayed. These figures do not measure sales or qualified leads and do not establish what caused a change."
+    ],
+    "links": [
+     "/media/results/evidence-14.webp",
+     "/media/results/evidence-12.webp",
+     "/media/results/evidence-01.webp",
+     "/media/results/evidence-05.webp",
+     "/media/results/evidence-07.webp",
+     "/media/results/evidence-10.webp",
+     "/media/results/evidence-11.webp",
+     "/media/results/evidence-03.webp",
+     "/media/results/evidence-13.webp",
+     "/results/"
+    ]
+   }
+  ]
+ },
+ {
+  "path": "/contact/",
+  "title": "Contact us | HUXENTECH",
+  "desc": "Contact HUXENTECH and find information about this website.",
+  "h1": "Contact Us",
+  "sections": [
+   {
+    "cls": "contact-title",
+    "items": [
+     "h1: Contact Us"
+    ],
+    "links": [
+     "/"
+    ]
+   },
+   {
+    "cls": "contact-reference",
+    "items": [
+     "h2: Contact information",
+     "p: Have a question or a project in mind? Get in touch and tell us how we can help.",
+     "h2: How we work",
+     "p: China team Global remote delivery",
+     "h2: Phone",
+     "h2: Mail",
+     "h2: WeChat",
+     "h2: Get in touch",
+     "p: Complete the details below and your email app will open a message for you to send."
+    ],
+    "links": []
+   },
+   {
+    "cls": "contact-location",
+    "items": [
+     "h2: Working together, wherever you are.",
+     "p: Our team in China provides digital services to clients across markets. Contact us to discuss the best way to connect."
+    ],
+    "links": []
+   }
+  ]
+ },
+ {
+  "path": "/cookie-policy/",
+  "title": "Cookie policy | HUXENTECH",
+  "desc": "Contact HUXENTECH and find information about this website.",
+  "h1": "Cookie policy",
+  "sections": [
+   {
+    "cls": "hero",
+    "items": [
+     "h1: Cookie policy",
+     "p: Information about this website and how to contact us."
+    ],
+    "links": [
+     "/",
+     "/contact/"
+    ]
+   },
+   {
+    "cls": "section legal-section",
+    "items": [
+     "p: HUXENTECH",
+     "h2: Cookie policy",
+     "p: This page is not a final policy. The applicable terms and the relevant business and technical details are still being confirmed.",
+     "h2: Need more information?",
+     "p: For questions about this website, your information or service terms, email info@huxentech.com .",
+     "h2: Next steps",
+     "p: Until the policy is finalized, please contact us for information relevant to your circumstances."
+    ],
+    "links": [
+     "/contact/"
+    ]
+   }
+  ]
+ },
+ {
+  "path": "/free-website-audit/",
+  "title": "Start with a clearer view of your website. | HUXENTECH",
+  "desc": "Request a free initial website audit and tell us which markets you want to reach. Our team will follow up to discuss the appropriate next steps.",
+  "h1": "Start with a clearer view of your website.",
+  "sections": [
+   {
+    "cls": "hero",
+    "items": [
+     "h1: Start with a clearer view of your website.",
+     "p: Request a free initial website audit and tell us which markets you want to reach. Our team will follow up to discuss the appropriate next steps."
+    ],
+    "links": [
+     "/",
+     "/free-website-audit/"
+    ]
+   },
+   {
+    "cls": "section light",
+    "items": [
+     "h2: Tell us what you want to improve.",
+     "p: An initial conversation can cover search visibility, website experience, content and conversion opportunities.",
+     "p: Include your website address, target market and main objective in your email."
+    ],
+    "links": []
+   },
+   {
+    "cls": "section insight-band",
+    "items": [
+     "h2: What to include in your request",
+     "p: Share your website URL, target market and the issue you would most like to improve. This helps our team understand the context before discussing next steps.",
+     "p: Your email application will open with a draft. The preview does not scan your site automatically or generate an instant audit."
+    ],
+    "links": [
+     "/free-website-audit/"
+    ]
+   },
+   {
+    "cls": "closing",
+    "items": [
+     "h2: Ready to make your next move?",
+     "p: Tell us about your business, your audience and the markets you want to reach. We’ll discuss the right next step together."
+    ],
+    "links": [
+     "/free-website-audit/"
+    ]
+   }
+  ]
+ },
+ {
+  "path": "/industries/accounting/",
+  "title": "Make specialist financial services approachable | HUXENTECH",
+  "desc": "Explain your services clearly to individuals and businesses seeking accounting or tax support.",
+  "h1": "Make specialist financial services approachable",
+  "sections": [
+   {
+    "cls": "hero",
+    "items": [
+     "h1: Make specialist financial services approachable",
+     "p: Explain your services clearly to individuals and businesses seeking accounting or tax support."
+    ],
+    "links": [
+     "/",
+     "/free-website-audit/"
+    ]
+   },
+   {
+    "cls": "section light",
+    "items": [
+     "h2: Built around the way your customers decide.",
+     "p: We start with your business, audience and market, then connect the digital channels that support your goals.",
+     "h3: Service and audience pages",
+     "p: Explain your offer in useful language and give visitors the detail they need to make an informed decision.",
+     "h3: Local and multilingual discovery",
+     "p: Develop relevant search and content priorities for the customers and markets you want to reach.",
+     "h3: Consultation journeys",
+     "p: Make it straightforward for the right customer to take the next step or start a conversation."
+    ],
+    "links": []
+   },
+   {
+    "cls": "section",
+    "items": [
+     "h2: Services to consider",
+     "p: Choose the right mix for your audience and objectives.",
+     "h3: Website Development",
+     "p: Build a credible, fast and accessible website that helps the right visitors understand your offer and take the next step.",
+     "h3: Google SEO",
+     "p: Build a sustainable search presence through technical SEO, useful content and a clear view of the opportunities that matter.",
+     "h3: Digital Advertising",
+     "p: Plan and improve Google and Meta campaigns around customer intent, measurable actions and business priorities."
+    ],
+    "links": [
+     "/services/web-design/",
+     "/services/seo/",
+     "/services/advertising/"
+    ]
+   },
+   {
+    "cls": "section insight-band",
+    "items": [
+     "p: How we approach the work",
+     "h2: How can accounting services be made easier to understand?",
+     "p: Explain the clients you serve, the scope of each service and what someone should prepare for an initial discussion.",
+     "p: Keep professional credentials, jurisdiction and regulatory statements accurate and current."
+    ],
+    "links": [
+     "/free-website-audit/"
+    ]
+   },
+   {
+    "cls": "section light inner-faq",
+    "items": [
+     "h2: Frequently asked questions",
+     "p: Questions to consider",
+     "su: What happens after an initial conversation?",
+     "p: We review your goals and available information, then discuss scope, responsibilities and next steps. Specific deliverables and timelines are agreed in a proposal or contract.",
+     "su: Can results or rankings be guaranteed?",
+     "p: No. Outcomes depend on the market, competition, website and resources. We agree meaningful ways to review progress without promising rankings or business results."
+    ],
+    "links": []
+   },
+   {
+    "cls": "closing",
+    "items": [
+     "h2: Ready to make your next move?",
+     "p: Tell us about your business, your audience and the markets you want to reach. We’ll discuss the right next step together."
+    ],
+    "links": [
+     "/free-website-audit/"
+    ]
+   }
+  ]
+ },
+ {
+  "path": "/industries/automotive/",
+  "title": "Help buyers explore with confidence | HUXENTECH",
+  "desc": "Present vehicles, services and export capabilities with useful information and clear next steps.",
+  "h1": "Help buyers explore with confidence",
+  "sections": [
+   {
+    "cls": "hero",
+    "items": [
+     "h1: Help buyers explore with confidence",
+     "p: Present vehicles, services and export capabilities with useful information and clear next steps."
+    ],
+    "links": [
+     "/",
+     "/free-website-audit/"
+    ]
+   },
+   {
+    "cls": "section light",
+    "items": [
+     "h2: Built around the way your customers decide.",
+     "p: We start with your business, audience and market, then connect the digital channels that support your goals.",
+     "h3: Inventory and service presentation",
+     "p: Explain your offer in useful language and give visitors the detail they need to make an informed decision.",
+     "h3: Market-specific discovery",
+     "p: Develop relevant search and content priorities for the customers and markets you want to reach.",
+     "h3: Buyer enquiries",
+     "p: Make it straightforward for the right customer to take the next step or start a conversation."
+    ],
+    "links": []
+   },
+   {
+    "cls": "section",
+    "items": [
+     "h2: Services to consider",
+     "p: Choose the right mix for your audience and objectives.",
+     "h3: Website Development",
+     "p: Build a credible, fast and accessible website that helps the right visitors understand your offer and take the next step.",
+     "h3: Google SEO",
+     "p: Build a sustainable search presence through technical SEO, useful content and a clear view of the opportunities that matter.",
+     "h3: Digital Advertising",
+     "p: Plan and improve Google and Meta campaigns around customer intent, measurable actions and business priorities."
+    ],
+    "links": [
+     "/services/web-design/",
+     "/services/seo/",
+     "/services/advertising/"
+    ]
+   },
+   {
+    "cls": "section insight-band",
+    "items": [
+     "p: How we approach the work",
+     "h2: What do automotive customers need to see?",
+     "p: Present accurate vehicle or service details, relevant market information and a clear way to request availability or a quote.",
+     "p: Verify specifications, pricing and export requirements before publishing."
+    ],
+    "links": [
+     "/free-website-audit/"
+    ]
+   },
+   {
+    "cls": "section light inner-faq",
+    "items": [
+     "h2: Frequently asked questions",
+     "p: Questions to consider",
+     "su: What happens after an initial conversation?",
+     "p: We review your goals and available information, then discuss scope, responsibilities and next steps. Specific deliverables and timelines are agreed in a proposal or contract.",
+     "su: Can results or rankings be guaranteed?",
+     "p: No. Outcomes depend on the market, competition, website and resources. We agree meaningful ways to review progress without promising rankings or business results."
+    ],
+    "links": []
+   },
+   {
+    "cls": "closing",
+    "items": [
+     "h2: Ready to make your next move?",
+     "p: Tell us about your business, your audience and the markets you want to reach. We’ll discuss the right next step together."
+    ],
+    "links": [
+     "/free-website-audit/"
+    ]
+   }
+  ]
+ },
+ {
+  "path": "/industries/construction/",
+  "title": "Show the work behind your reputation | HUXENTECH",
+  "desc": "Give homeowners, developers and commercial buyers clear information about your services, projects and process.",
+  "h1": "Show the work behind your reputation",
+  "sections": [
+   {
+    "cls": "hero",
+    "items": [
+     "h1: Show the work behind your reputation",
+     "p: Give homeowners, developers and commercial buyers clear information about your services, projects and process."
+    ],
+    "links": [
+     "/",
+     "/free-website-audit/"
+    ]
+   },
+   {
+    "cls": "section light",
+    "items": [
+     "h2: Built around the way your customers decide.",
+     "p: We start with your business, audience and market, then connect the digital channels that support your goals.",
+     "h3: Project and service presentation",
+     "p: Explain your offer in useful language and give visitors the detail they need to make an informed decision.",
+     "h3: Location-focused search",
+     "p: Develop relevant search and content priorities for the customers and markets you want to reach.",
+     "h3: Quote and enquiry journeys",
+     "p: Make it straightforward for the right customer to take the next step or start a conversation."
+    ],
+    "links": []
+   },
+   {
+    "cls": "section",
+    "items": [
+     "h2: Services to consider",
+     "p: Choose the right mix for your audience and objectives.",
+     "h3: Website Development",
+     "p: Build a credible, fast and accessible website that helps the right visitors understand your offer and take the next step.",
+     "h3: Google SEO",
+     "p: Build a sustainable search presence through technical SEO, useful content and a clear view of the opportunities that matter.",
+     "h3: Digital Advertising",
+     "p: Plan and improve Google and Meta campaigns around customer intent, measurable actions and business priorities."
+    ],
+    "links": [
+     "/services/web-design/",
+     "/services/seo/",
+     "/services/advertising/"
+    ]
+   },
+   {
+    "cls": "section insight-band",
+    "items": [
+     "p: How we approach the work",
+     "h2: How can a construction website support enquiries?",
+     "p: Explain services, locations served, completed work and the steps in a project. Use photographs and credentials only with the necessary permission.",
+     "p: Make quote requests clear and ensure location and licensing claims are accurate."
+    ],
+    "links": [
+     "/free-website-audit/"
+    ]
+   },
+   {
+    "cls": "section light inner-faq",
+    "items": [
+     "h2: Frequently asked questions",
+     "p: Questions to consider",
+     "su: What happens after an initial conversation?",
+     "p: We review your goals and available information, then discuss scope, responsibilities and next steps. Specific deliverables and timelines are agreed in a proposal or contract.",
+     "su: Can results or rankings be guaranteed?",
+     "p: No. Outcomes depend on the market, competition, website and resources. We agree meaningful ways to review progress without promising rankings or business results."
+    ],
+    "links": []
+   },
+   {
+    "cls": "closing",
+    "items": [
+     "h2: Ready to make your next move?",
+     "p: Tell us about your business, your audience and the markets you want to reach. We’ll discuss the right next step together."
+    ],
+    "links": [
+     "/free-website-audit/"
+    ]
+   }
+  ]
+ },
+ {
+  "path": "/industries/ecommerce/",
+  "title": "Bring products and shoppers closer together | HUXENTECH",
+  "desc": "Improve the journey from product discovery to a confident purchase across devices and channels.",
+  "h1": "Bring products and shoppers closer together",
+  "sections": [
+   {
+    "cls": "hero",
+    "items": [
+     "h1: Bring products and shoppers closer together",
+     "p: Improve the journey from product discovery to a confident purchase across devices and channels."
+    ],
+    "links": [
+     "/",
+     "/free-website-audit/"
+    ]
+   },
+   {
+    "cls": "section light",
+    "items": [
+     "h2: Built around the way your customers decide.",
+     "p: We start with your business, audience and market, then connect the digital channels that support your goals.",
+     "h3: Category and product structure",
+     "p: Explain your offer in useful language and give visitors the detail they need to make an informed decision.",
+     "h3: Organic and paid discovery",
+     "p: Develop relevant search and content priorities for the customers and markets you want to reach.",
+     "h3: Storefront experience",
+     "p: Make it straightforward for the right customer to take the next step or start a conversation."
+    ],
+    "links": []
+   },
+   {
+    "cls": "section",
+    "items": [
+     "h2: Services to consider",
+     "p: Choose the right mix for your audience and objectives.",
+     "h3: Website Development",
+     "p: Build a credible, fast and accessible website that helps the right visitors understand your offer and take the next step.",
+     "h3: Google SEO",
+     "p: Build a sustainable search presence through technical SEO, useful content and a clear view of the opportunities that matter.",
+     "h3: Digital Advertising",
+     "p: Plan and improve Google and Meta campaigns around customer intent, measurable actions and business priorities."
+    ],
+    "links": [
+     "/services/web-design/",
+     "/services/seo/",
+     "/services/advertising/"
+    ]
+   },
+   {
+    "cls": "section insight-band",
+    "items": [
+     "p: How we approach the work",
+     "h2: How can an online store help customers decide?",
+     "p: Provide accurate product details, useful category navigation and clear delivery and return information.",
+     "p: Connect product discovery to a dependable mobile shopping and checkout experience."
+    ],
+    "links": [
+     "/free-website-audit/"
+    ]
+   },
+   {
+    "cls": "section light inner-faq",
+    "items": [
+     "h2: Frequently asked questions",
+     "p: Questions to consider",
+     "su: What happens after an initial conversation?",
+     "p: We review your goals and available information, then discuss scope, responsibilities and next steps. Specific deliverables and timelines are agreed in a proposal or contract.",
+     "su: Can results or rankings be guaranteed?",
+     "p: No. Outcomes depend on the market, competition, website and resources. We agree meaningful ways to review progress without promising rankings or business results."
+    ],
+    "links": []
+   },
+   {
+    "cls": "closing",
+    "items": [
+     "h2: Ready to make your next move?",
+     "p: Tell us about your business, your audience and the markets you want to reach. We’ll discuss the right next step together."
+    ],
+    "links": [
+     "/free-website-audit/"
+    ]
+   }
+  ]
+ },
+ {
+  "path": "/industries/education/",
+  "title": "Help students and families explore their options | HUXENTECH",
+  "desc": "Organize programmes, guidance and next steps around the questions international students ask.",
+  "h1": "Help students and families explore their options",
+  "sections": [
+   {
+    "cls": "hero",
+    "items": [
+     "h1: Help students and families explore their options",
+     "p: Organize programmes, guidance and next steps around the questions international students ask."
+    ],
+    "links": [
+     "/",
+     "/free-website-audit/"
+    ]
+   },
+   {
+    "cls": "section light",
+    "items": [
+     "h2: Built around the way your customers decide.",
+     "p: We start with your business, audience and market, then connect the digital channels that support your goals.",
+     "h3: Programme information",
+     "p: Explain your offer in useful language and give visitors the detail they need to make an informed decision.",
+     "h3: International audience journeys",
+     "p: Develop relevant search and content priorities for the customers and markets you want to reach.",
+     "h3: Useful enquiry paths",
+     "p: Make it straightforward for the right customer to take the next step or start a conversation."
+    ],
+    "links": []
+   },
+   {
+    "cls": "section",
+    "items": [
+     "h2: Services to consider",
+     "p: Choose the right mix for your audience and objectives.",
+     "h3: Website Development",
+     "p: Build a credible, fast and accessible website that helps the right visitors understand your offer and take the next step.",
+     "h3: Google SEO",
+     "p: Build a sustainable search presence through technical SEO, useful content and a clear view of the opportunities that matter.",
+     "h3: Digital Advertising",
+     "p: Plan and improve Google and Meta campaigns around customer intent, measurable actions and business priorities."
+    ],
+    "links": [
+     "/services/web-design/",
+     "/services/seo/",
+     "/services/advertising/"
+    ]
+   },
+   {
+    "cls": "section insight-band",
+    "items": [
+     "p: How we approach the work",
+     "h2: What information helps international students compare options?",
+     "p: Make programmes, entry requirements, application steps and official contacts easy to find, and distinguish guidance from institution-specific requirements.",
+     "p: Verify dates, fees, eligibility and partner relationships before publication."
+    ],
+    "links": [
+     "/free-website-audit/"
+    ]
+   },
+   {
+    "cls": "section light inner-faq",
+    "items": [
+     "h2: Frequently asked questions",
+     "p: Questions to consider",
+     "su: What happens after an initial conversation?",
+     "p: We review your goals and available information, then discuss scope, responsibilities and next steps. Specific deliverables and timelines are agreed in a proposal or contract.",
+     "su: Can results or rankings be guaranteed?",
+     "p: No. Outcomes depend on the market, competition, website and resources. We agree meaningful ways to review progress without promising rankings or business results."
+    ],
+    "links": []
+   },
+   {
+    "cls": "closing",
+    "items": [
+     "h2: Ready to make your next move?",
+     "p: Tell us about your business, your audience and the markets you want to reach. We’ll discuss the right next step together."
+    ],
+    "links": [
+     "/free-website-audit/"
+    ]
+   }
+  ]
+ },
+ {
+  "path": "/industries/financial-services/",
+  "title": "Communicate financial expertise with clarity | HUXENTECH",
+  "desc": "Build a credible digital experience that explains your offer and supports compliant communications.",
+  "h1": "Communicate financial expertise with clarity",
+  "sections": [
+   {
+    "cls": "hero",
+    "items": [
+     "h1: Communicate financial expertise with clarity",
+     "p: Build a credible digital experience that explains your offer and supports compliant communications."
+    ],
+    "links": [
+     "/",
+     "/free-website-audit/"
+    ]
+   },
+   {
+    "cls": "section light",
+    "items": [
+     "h2: Built around the way your customers decide.",
+     "p: We start with your business, audience and market, then connect the digital channels that support your goals.",
+     "h3: Clear service explanations",
+     "p: Explain your offer in useful language and give visitors the detail they need to make an informed decision.",
+     "h3: Trust and disclosure content",
+     "p: Develop relevant search and content priorities for the customers and markets you want to reach.",
+     "h3: Relevant enquiry pathways",
+     "p: Make it straightforward for the right customer to take the next step or start a conversation."
+    ],
+    "links": []
+   },
+   {
+    "cls": "section",
+    "items": [
+     "h2: Services to consider",
+     "p: Choose the right mix for your audience and objectives.",
+     "h3: Website Development",
+     "p: Build a credible, fast and accessible website that helps the right visitors understand your offer and take the next step.",
+     "h3: Google SEO",
+     "p: Build a sustainable search presence through technical SEO, useful content and a clear view of the opportunities that matter.",
+     "h3: Digital Advertising",
+     "p: Plan and improve Google and Meta campaigns around customer intent, measurable actions and business priorities."
+    ],
+    "links": [
+     "/services/web-design/",
+     "/services/seo/",
+     "/services/advertising/"
+    ]
+   },
+   {
+    "cls": "section insight-band",
+    "items": [
+     "p: How we approach the work",
+     "h2: What should a financial services website communicate?",
+     "p: Present services, relevant qualifications and limitations clearly, and make required disclosures easy to find.",
+     "p: Review promotional copy, claims and data collection against applicable financial regulations."
+    ],
+    "links": [
+     "/free-website-audit/"
+    ]
+   },
+   {
+    "cls": "section light inner-faq",
+    "items": [
+     "h2: Frequently asked questions",
+     "p: Questions to consider",
+     "su: What happens after an initial conversation?",
+     "p: We review your goals and available information, then discuss scope, responsibilities and next steps. Specific deliverables and timelines are agreed in a proposal or contract.",
+     "su: Can results or rankings be guaranteed?",
+     "p: No. Outcomes depend on the market, competition, website and resources. We agree meaningful ways to review progress without promising rankings or business results."
+    ],
+    "links": []
+   },
+   {
+    "cls": "closing",
+    "items": [
+     "h2: Ready to make your next move?",
+     "p: Tell us about your business, your audience and the markets you want to reach. We’ll discuss the right next step together."
+    ],
+    "links": [
+     "/free-website-audit/"
+    ]
+   }
+  ]
+ },
+ {
+  "path": "/industries/healthcare/",
+  "title": "Make important information easier to navigate | HUXENTECH",
+  "desc": "Help people find clear, accessible information about your services while respecting applicable healthcare rules.",
+  "h1": "Make important information easier to navigate",
+  "sections": [
+   {
+    "cls": "hero",
+    "items": [
+     "h1: Make important information easier to navigate",
+     "p: Help people find clear, accessible information about your services while respecting applicable healthcare rules."
+    ],
+    "links": [
+     "/",
+     "/free-website-audit/"
+    ]
+   },
+   {
+    "cls": "section light",
+    "items": [
+     "h2: Built around the way your customers decide.",
+     "p: We start with your business, audience and market, then connect the digital channels that support your goals.",
+     "h3: Service information and accessibility",
+     "p: Explain your offer in useful language and give visitors the detail they need to make an informed decision.",
+     "h3: Local search foundations",
+     "p: Develop relevant search and content priorities for the customers and markets you want to reach.",
+     "h3: Appropriate enquiry pathways",
+     "p: Make it straightforward for the right customer to take the next step or start a conversation."
+    ],
+    "links": []
+   },
+   {
+    "cls": "section",
+    "items": [
+     "h2: Services to consider",
+     "p: Choose the right mix for your audience and objectives.",
+     "h3: Website Development",
+     "p: Build a credible, fast and accessible website that helps the right visitors understand your offer and take the next step.",
+     "h3: Google SEO",
+     "p: Build a sustainable search presence through technical SEO, useful content and a clear view of the opportunities that matter.",
+     "h3: Digital Advertising",
+     "p: Plan and improve Google and Meta campaigns around customer intent, measurable actions and business priorities."
+    ],
+    "links": [
+     "/services/web-design/",
+     "/services/seo/",
+     "/services/advertising/"
+    ]
+   },
+   {
+    "cls": "section insight-band",
+    "items": [
+     "p: How we approach the work",
+     "h2: What matters when presenting healthcare services?",
+     "p: Prioritize accessible service information, practitioner credentials and an appropriate route to contact the practice.",
+     "p: Review local healthcare advertising, privacy and accessibility rules before publication."
+    ],
+    "links": [
+     "/free-website-audit/"
+    ]
+   },
+   {
+    "cls": "section light inner-faq",
+    "items": [
+     "h2: Frequently asked questions",
+     "p: Questions to consider",
+     "su: What happens after an initial conversation?",
+     "p: We review your goals and available information, then discuss scope, responsibilities and next steps. Specific deliverables and timelines are agreed in a proposal or contract.",
+     "su: Can results or rankings be guaranteed?",
+     "p: No. Outcomes depend on the market, competition, website and resources. We agree meaningful ways to review progress without promising rankings or business results."
+    ],
+    "links": []
+   },
+   {
+    "cls": "closing",
+    "items": [
+     "h2: Ready to make your next move?",
+     "p: Tell us about your business, your audience and the markets you want to reach. We’ll discuss the right next step together."
+    ],
+    "links": [
+     "/free-website-audit/"
+    ]
+   }
+  ]
+ },
+ {
+  "path": "/industries/immigration/",
+  "title": "Bring clarity to complicated decisions | HUXENTECH",
+  "desc": "Create an accessible digital presence that helps prospective clients understand services and seek appropriate advice.",
+  "h1": "Bring clarity to complicated decisions",
+  "sections": [
+   {
+    "cls": "hero",
+    "items": [
+     "h1: Bring clarity to complicated decisions",
+     "p: Create an accessible digital presence that helps prospective clients understand services and seek appropriate advice."
+    ],
+    "links": [
+     "/",
+     "/free-website-audit/"
+    ]
+   },
+   {
+    "cls": "section light",
+    "items": [
+     "h2: Built around the way your customers decide.",
+     "p: We start with your business, audience and market, then connect the digital channels that support your goals.",
+     "h3: Service explanations",
+     "p: Explain your offer in useful language and give visitors the detail they need to make an informed decision.",
+     "h3: Multilingual search discovery",
+     "p: Develop relevant search and content priorities for the customers and markets you want to reach.",
+     "h3: Consultation pathways",
+     "p: Make it straightforward for the right customer to take the next step or start a conversation."
+    ],
+    "links": []
+   },
+   {
+    "cls": "section",
+    "items": [
+     "h2: Services to consider",
+     "p: Choose the right mix for your audience and objectives.",
+     "h3: Website Development",
+     "p: Build a credible, fast and accessible website that helps the right visitors understand your offer and take the next step.",
+     "h3: Google SEO",
+     "p: Build a sustainable search presence through technical SEO, useful content and a clear view of the opportunities that matter.",
+     "h3: Digital Advertising",
+     "p: Plan and improve Google and Meta campaigns around customer intent, measurable actions and business priorities."
+    ],
+    "links": [
+     "/services/web-design/",
+     "/services/seo/",
+     "/services/advertising/"
+    ]
+   },
+   {
+    "cls": "section insight-band",
+    "items": [
+     "p: How we approach the work",
+     "h2: How should immigration services be explained?",
+     "p: Describe the service scope, relevant jurisdictions and process without implying guaranteed outcomes.",
+     "p: Verify professional qualifications and applicable advertising rules before collecting personal information."
+    ],
+    "links": [
+     "/free-website-audit/"
+    ]
+   },
+   {
+    "cls": "section light inner-faq",
+    "items": [
+     "h2: Frequently asked questions",
+     "p: Questions to consider",
+     "su: What happens after an initial conversation?",
+     "p: We review your goals and available information, then discuss scope, responsibilities and next steps. Specific deliverables and timelines are agreed in a proposal or contract.",
+     "su: Can results or rankings be guaranteed?",
+     "p: No. Outcomes depend on the market, competition, website and resources. We agree meaningful ways to review progress without promising rankings or business results."
+    ],
+    "links": []
+   },
+   {
+    "cls": "closing",
+    "items": [
+     "h2: Ready to make your next move?",
+     "p: Tell us about your business, your audience and the markets you want to reach. We’ll discuss the right next step together."
+    ],
+    "links": [
+     "/free-website-audit/"
+    ]
+   }
+  ]
+ },
+ {
+  "path": "/industries/",
+  "title": "Industry expertise for international growth | HUXENTECH",
+  "desc": "Different customers ask different questions. We shape the digital experience around the people your business needs to reach.",
+  "h1": "Industry expertise for international growth",
+  "sections": [
+   {
+    "cls": "hero",
+    "items": [
+     "h1: Industry expertise for international growth",
+     "p: Different customers ask different questions. We shape the digital experience around the people your business needs to reach."
+    ],
+    "links": [
+     "/",
+     "/free-website-audit/"
+    ]
+   },
+   {
+    "cls": "section",
+    "items": [
+     "h2: Explore industries",
+     "p: Thoughtful digital foundations for different customer journeys.",
+     "h3: Law Firms",
+     "p: Clear practice-area content, search visibility and thoughtful enquiry paths can help a firm connect with people facing complex legal questions.",
+     "h3: Manufacturing",
+     "p: Present products, production capabilities and enquiry information in a way that supports informed B2B conversations.",
+     "h3: Construction & Renovation",
+     "p: Give homeowners, developers and commercial buyers clear information about your services, projects and process.",
+     "h3: Healthcare",
+     "p: Help people find clear, accessible information about your services while respecting applicable healthcare rules.",
+     "h3: Accounting & Tax",
+     "p: Explain your services clearly to individuals and businesses seeking accounting or tax support.",
+     "h3: Financial Services",
+     "p: Build a credible digital experience that explains your offer and supports compliant communications.",
+     "h3: International Education",
+     "p: Organize programmes, guidance and next steps around the questions international students ask.",
+     "h3: Immigration",
+     "p: Create an accessible digital presence that helps prospective clients understand services and seek appropriate advice.",
+     "h3: E-commerce",
+     "p: Improve the journey from product discovery to a confident purchase across devices and channels.",
+     "h3: Automotive",
+     "p: Present vehicles, services and export capabilities with useful information and clear next steps.",
+     "h3: Real Estate",
+     "p: Give buyers, sellers and investors a clear path through your services and property information.",
+     "h3: Local Businesses",
+     "p: Connect local search, your website and clear contact paths to help nearby customers discover your services."
+    ],
+    "links": [
+     "/industries/law-firms/",
+     "/industries/manufacturing/",
+     "/industries/construction/",
+     "/industries/healthcare/",
+     "/industries/accounting/",
+     "/industries/financial-services/",
+     "/industries/education/",
+     "/industries/immigration/",
+     "/industries/ecommerce/",
+     "/industries/automotive/",
+     "/industries/real-estate/",
+     "/industries/local-business/"
+    ]
+   },
+   {
+    "cls": "section insight-band",
+    "items": [
+     "h2: Different audiences need different answers",
+     "p: A manufacturer’s buyer may need product specifications; a prospective legal client may need a clear explanation of practice areas and jurisdictions.",
+     "p: We plan content around those decisions and encourage clients to verify professional credentials, permissions and applicable industry rules."
+    ],
+    "links": [
+     "/free-website-audit/"
+    ]
+   },
+   {
+    "cls": "closing",
+    "items": [
+     "h2: Ready to make your next move?",
+     "p: Tell us about your business, your audience and the markets you want to reach. We’ll discuss the right next step together."
+    ],
+    "links": [
+     "/free-website-audit/"
+    ]
+   }
+  ]
+ },
+ {
+  "path": "/industries/law-firms/",
+  "title": "Help prospective clients find and understand your expertise | HUXENTECH",
+  "desc": "Clear practice-area content, search visibility and thoughtful enquiry paths can help a firm connect with people facing complex legal questions.",
+  "h1": "Help prospective clients find and understand your expertise",
+  "sections": [
+   {
+    "cls": "hero",
+    "items": [
+     "h1: Help prospective clients find and understand your expertise",
+     "p: Clear practice-area content, search visibility and thoughtful enquiry paths can help a firm connect with people facing complex legal questions."
+    ],
+    "links": [
+     "/",
+     "/free-website-audit/"
+    ]
+   },
+   {
+    "cls": "section light",
+    "items": [
+     "h2: Built around the way your customers decide.",
+     "p: We start with your business, audience and market, then connect the digital channels that support your goals.",
+     "h3: Practice areas and lawyer profiles",
+     "p: Explain your offer in useful language and give visitors the detail they need to make an informed decision.",
+     "h3: Cross-border and local search intent",
+     "p: Develop relevant search and content priorities for the customers and markets you want to reach.",
+     "h3: Private, clear consultation journeys",
+     "p: Make it straightforward for the right customer to take the next step or start a conversation."
+    ],
+    "links": []
+   },
+   {
+    "cls": "section",
+    "items": [
+     "h2: Services to consider",
+     "p: Choose the right mix for your audience and objectives.",
+     "h3: Website Development",
+     "p: Build a credible, fast and accessible website that helps the right visitors understand your offer and take the next step.",
+     "h3: Google SEO",
+     "p: Build a sustainable search presence through technical SEO, useful content and a clear view of the opportunities that matter.",
+     "h3: Digital Advertising",
+     "p: Plan and improve Google and Meta campaigns around customer intent, measurable actions and business priorities."
+    ],
+    "links": [
+     "/services/web-design/",
+     "/services/seo/",
+     "/services/advertising/"
+    ]
+   },
+   {
+    "cls": "section insight-band",
+    "items": [
+     "p: How we approach the work",
+     "h2: What should a law firm explain online?",
+     "p: Describe practice areas, jurisdictions, lawyer credentials and the consultation process in clear language. Cross-border matters may require additional jurisdiction-specific information.",
+     "p: Check applicable legal advertising and privacy rules before publishing claims or collecting sensitive details."
+    ],
+    "links": [
+     "/free-website-audit/"
+    ]
+   },
+   {
+    "cls": "section light inner-faq",
+    "items": [
+     "h2: Frequently asked questions",
+     "p: Questions to consider",
+     "su: What happens after an initial conversation?",
+     "p: We review your goals and available information, then discuss scope, responsibilities and next steps. Specific deliverables and timelines are agreed in a proposal or contract.",
+     "su: Can results or rankings be guaranteed?",
+     "p: No. Outcomes depend on the market, competition, website and resources. We agree meaningful ways to review progress without promising rankings or business results."
+    ],
+    "links": []
+   },
+   {
+    "cls": "closing",
+    "items": [
+     "h2: Ready to make your next move?",
+     "p: Tell us about your business, your audience and the markets you want to reach. We’ll discuss the right next step together."
+    ],
+    "links": [
+     "/free-website-audit/"
+    ]
+   }
+  ]
+ },
+ {
+  "path": "/industries/local-business/",
+  "title": "Make your business easier to find nearby | HUXENTECH",
+  "desc": "Connect local search, your website and clear contact paths to help nearby customers discover your services.",
+  "h1": "Make your business easier to find nearby",
+  "sections": [
+   {
+    "cls": "hero",
+    "items": [
+     "h1: Make your business easier to find nearby",
+     "p: Connect local search, your website and clear contact paths to help nearby customers discover your services."
+    ],
+    "links": [
+     "/",
+     "/free-website-audit/"
+    ]
+   },
+   {
+    "cls": "section light",
+    "items": [
+     "h2: Built around the way your customers decide.",
+     "p: We start with your business, audience and market, then connect the digital channels that support your goals.",
+     "h3: Google Maps and local SEO",
+     "p: Explain your offer in useful language and give visitors the detail they need to make an informed decision.",
+     "h3: Practical service pages",
+     "p: Develop relevant search and content priorities for the customers and markets you want to reach.",
+     "h3: Mobile-first enquiries",
+     "p: Make it straightforward for the right customer to take the next step or start a conversation."
+    ],
+    "links": []
+   },
+   {
+    "cls": "section",
+    "items": [
+     "h2: Services to consider",
+     "p: Choose the right mix for your audience and objectives.",
+     "h3: Website Development",
+     "p: Build a credible, fast and accessible website that helps the right visitors understand your offer and take the next step.",
+     "h3: Google SEO",
+     "p: Build a sustainable search presence through technical SEO, useful content and a clear view of the opportunities that matter.",
+     "h3: Digital Advertising",
+     "p: Plan and improve Google and Meta campaigns around customer intent, measurable actions and business priorities."
+    ],
+    "links": [
+     "/services/web-design/",
+     "/services/seo/",
+     "/services/advertising/"
+    ]
+   },
+   {
+    "cls": "section insight-band",
+    "items": [
+     "p: How we approach the work",
+     "h2: How can a local business become easier to find?",
+     "p: Keep contact details consistent, explain services and actual service areas, and maintain an eligible Google Business Profile.",
+     "p: Match local pages to real customer needs rather than creating unsupported office locations."
+    ],
+    "links": [
+     "/free-website-audit/"
+    ]
+   },
+   {
+    "cls": "section light inner-faq",
+    "items": [
+     "h2: Frequently asked questions",
+     "p: Questions to consider",
+     "su: What happens after an initial conversation?",
+     "p: We review your goals and available information, then discuss scope, responsibilities and next steps. Specific deliverables and timelines are agreed in a proposal or contract.",
+     "su: Can results or rankings be guaranteed?",
+     "p: No. Outcomes depend on the market, competition, website and resources. We agree meaningful ways to review progress without promising rankings or business results."
+    ],
+    "links": []
+   },
+   {
+    "cls": "closing",
+    "items": [
+     "h2: Ready to make your next move?",
+     "p: Tell us about your business, your audience and the markets you want to reach. We’ll discuss the right next step together."
+    ],
+    "links": [
+     "/free-website-audit/"
+    ]
+   }
+  ]
+ },
+ {
+  "path": "/industries/manufacturing/",
+  "title": "Help international buyers understand what you make | HUXENTECH",
+  "desc": "Present products, production capabilities and enquiry information in a way that supports informed B2B conversations.",
+  "h1": "Help international buyers understand what you make",
+  "sections": [
+   {
+    "cls": "hero",
+    "items": [
+     "h1: Help international buyers understand what you make",
+     "p: Present products, production capabilities and enquiry information in a way that supports informed B2B conversations."
+    ],
+    "links": [
+     "/",
+     "/free-website-audit/"
+    ]
+   },
+   {
+    "cls": "section light",
+    "items": [
+     "h2: Built around the way your customers decide.",
+     "p: We start with your business, audience and market, then connect the digital channels that support your goals.",
+     "h3: Product and capability pages",
+     "p: Explain your offer in useful language and give visitors the detail they need to make an informed decision.",
+     "h3: International B2B search",
+     "p: Develop relevant search and content priorities for the customers and markets you want to reach.",
+     "h3: Qualified enquiry paths",
+     "p: Make it straightforward for the right customer to take the next step or start a conversation."
+    ],
+    "links": []
+   },
+   {
+    "cls": "section",
+    "items": [
+     "h2: Services to consider",
+     "p: Choose the right mix for your audience and objectives.",
+     "h3: Website Development",
+     "p: Build a credible, fast and accessible website that helps the right visitors understand your offer and take the next step.",
+     "h3: Google SEO",
+     "p: Build a sustainable search presence through technical SEO, useful content and a clear view of the opportunities that matter.",
+     "h3: Digital Advertising",
+     "p: Plan and improve Google and Meta campaigns around customer intent, measurable actions and business priorities."
+    ],
+    "links": [
+     "/services/web-design/",
+     "/services/seo/",
+     "/services/advertising/"
+    ]
+   },
+   {
+    "cls": "section insight-band",
+    "items": [
+     "p: How we approach the work",
+     "h2: What do international buyers need before an enquiry?",
+     "p: Buyers often need clear product specifications, applications, production capabilities and a practical route to request information. Publish only certifications and claims that can be verified.",
+     "p: Organize products by buyer intent and use accurate language for each market."
+    ],
+    "links": [
+     "/free-website-audit/"
+    ]
+   },
+   {
+    "cls": "section light inner-faq",
+    "items": [
+     "h2: Frequently asked questions",
+     "p: Questions to consider",
+     "su: What happens after an initial conversation?",
+     "p: We review your goals and available information, then discuss scope, responsibilities and next steps. Specific deliverables and timelines are agreed in a proposal or contract.",
+     "su: Can results or rankings be guaranteed?",
+     "p: No. Outcomes depend on the market, competition, website and resources. We agree meaningful ways to review progress without promising rankings or business results."
+    ],
+    "links": []
+   },
+   {
+    "cls": "closing",
+    "items": [
+     "h2: Ready to make your next move?",
+     "p: Tell us about your business, your audience and the markets you want to reach. We’ll discuss the right next step together."
+    ],
+    "links": [
+     "/free-website-audit/"
+    ]
+   }
+  ]
+ },
+ {
+  "path": "/industries/real-estate/",
+  "title": "Connect property expertise with the right audience | HUXENTECH",
+  "desc": "Give buyers, sellers and investors a clear path through your services and property information.",
+  "h1": "Connect property expertise with the right audience",
+  "sections": [
+   {
+    "cls": "hero",
+    "items": [
+     "h1: Connect property expertise with the right audience",
+     "p: Give buyers, sellers and investors a clear path through your services and property information."
+    ],
+    "links": [
+     "/",
+     "/free-website-audit/"
+    ]
+   },
+   {
+    "cls": "section light",
+    "items": [
+     "h2: Built around the way your customers decide.",
+     "p: We start with your business, audience and market, then connect the digital channels that support your goals.",
+     "h3: Property and service content",
+     "p: Explain your offer in useful language and give visitors the detail they need to make an informed decision.",
+     "h3: Local and international visibility",
+     "p: Develop relevant search and content priorities for the customers and markets you want to reach.",
+     "h3: Enquiry journeys",
+     "p: Make it straightforward for the right customer to take the next step or start a conversation."
+    ],
+    "links": []
+   },
+   {
+    "cls": "section",
+    "items": [
+     "h2: Services to consider",
+     "p: Choose the right mix for your audience and objectives.",
+     "h3: Website Development",
+     "p: Build a credible, fast and accessible website that helps the right visitors understand your offer and take the next step.",
+     "h3: Google SEO",
+     "p: Build a sustainable search presence through technical SEO, useful content and a clear view of the opportunities that matter.",
+     "h3: Digital Advertising",
+     "p: Plan and improve Google and Meta campaigns around customer intent, measurable actions and business priorities."
+    ],
+    "links": [
+     "/services/web-design/",
+     "/services/seo/",
+     "/services/advertising/"
+    ]
+   },
+   {
+    "cls": "section insight-band",
+    "items": [
+     "p: How we approach the work",
+     "h2: What helps people assess a property service?",
+     "p: Explain service areas, property information and the next step for buyers, sellers or investors.",
+     "p: Keep listings, licenses and market claims current and comply with local requirements."
+    ],
+    "links": [
+     "/free-website-audit/"
+    ]
+   },
+   {
+    "cls": "section light inner-faq",
+    "items": [
+     "h2: Frequently asked questions",
+     "p: Questions to consider",
+     "su: What happens after an initial conversation?",
+     "p: We review your goals and available information, then discuss scope, responsibilities and next steps. Specific deliverables and timelines are agreed in a proposal or contract.",
+     "su: Can results or rankings be guaranteed?",
+     "p: No. Outcomes depend on the market, competition, website and resources. We agree meaningful ways to review progress without promising rankings or business results."
+    ],
+    "links": []
+   },
+   {
+    "cls": "closing",
+    "items": [
+     "h2: Ready to make your next move?",
+     "p: Tell us about your business, your audience and the markets you want to reach. We’ll discuss the right next step together."
+    ],
+    "links": [
+     "/free-website-audit/"
+    ]
+   }
+  ]
+ },
+ {
+  "path": "/insights/",
+  "title": "Ideas for growing across borders. | HUXENTECH",
+  "desc": "Practical guidance for businesses navigating websites, search, AI discovery and international customer acquisition.",
+  "h1": "Ideas for growing across borders.",
+  "sections": [
+   {
+    "cls": "hero",
+    "items": [
+     "h1: Ideas for growing across borders.",
+     "p: Practical guidance for businesses navigating websites, search, AI discovery and international customer acquisition."
+    ],
+    "links": [
+     "/",
+     "/free-website-audit/"
+    ]
+   },
+   {
+    "cls": "section",
+    "items": [
+     "h2: Explore the guides",
+     "p: A starting point for the questions we hear from growing businesses.",
+     "h3: How overseas Chinese businesses can get found on Google",
+     "p: Start with the customers you want to reach, then connect your website, local information and useful content.",
+     "h3: SEO vs GEO: how do they work together?",
+     "p: Traditional search and AI-assisted discovery both benefit from clear, useful and accessible information.",
+     "h3: International customer acquisition for law firms",
+     "p: A clear practice-area website can help potential clients understand a firm’s expertise and how to begin a conversation.",
+     "h3: A practical digital foundation for manufacturer enquiries",
+     "p: International buyers need clear answers about products, capabilities and the next step before they make contact."
+    ],
+    "links": [
+     "/insights/overseas-chinese-google/",
+     "/insights/seo-vs-geo/",
+     "/insights/law-firm-international-acquisition/",
+     "/insights/manufacturer-b2b-leads/"
+    ]
+   },
+   {
+    "cls": "section insight-band",
+    "items": [
+     "h2: Use the guides as a starting point",
+     "p: Our resources introduce practical questions about search, websites and customer acquisition. The right answer depends on the business, its market and the available evidence.",
+     "p: Explore the related services or speak with our team to discuss how these ideas apply to your situation."
+    ],
+    "links": [
+     "/free-website-audit/"
+    ]
+   },
+   {
+    "cls": "closing",
+    "items": [
+     "h2: Ready to make your next move?",
+     "p: Tell us about your business, your audience and the markets you want to reach. We’ll discuss the right next step together."
+    ],
+    "links": [
+     "/free-website-audit/"
+    ]
+   }
+  ]
+ },
+ {
+  "path": "/insights/law-firm-international-acquisition/",
+  "title": "International customer acquisition for law firms | HUXENTECH",
+  "desc": "A clear practice-area website can help potential clients understand a firm’s expertise and how to begin a conversation.",
+  "h1": "International customer acquisition for law firms",
+  "sections": [
+   {
+    "cls": "hero",
+    "items": [
+     "h1: International customer acquisition for law firms",
+     "p: A clear practice-area website can help potential clients understand a firm’s expertise and how to begin a conversation."
+    ],
+    "links": [
+     "/",
+     "/free-website-audit/"
+    ]
+   },
+   {
+    "cls": "section light",
+    "items": [
+     "h2: Start with what customers need.",
+     "p: Practical guidance for planning your next digital improvement.",
+     "h3: Answer the questions clients bring",
+     "p: Explain relevant service areas, jurisdictions, process and what information the firm needs for an initial enquiry.",
+     "h3: Build trust responsibly",
+     "p: Present accurate lawyer profiles, credentials and contact details. Check professional rules governing legal marketing in each relevant jurisdiction.",
+     "h3: Make contact straightforward",
+     "p: Offer a clear route to request a consultation without asking visitors to share unnecessary sensitive information."
+    ],
+    "links": []
+   },
+   {
+    "cls": "section",
+    "items": [
+     "h2: Explore the next step.",
+     "p: Connect this thinking to a service tailored to your business and market."
+    ],
+    "links": [
+     "/industries/law-firms/"
+    ]
+   },
+   {
+    "cls": "section insight-band",
+    "items": [
+     "h2: Put the idea into practice",
+     "p: Start with your customer’s needs and review the relevant information on your website before deciding what to change.",
+     "p: Prioritize clear, accurate content and a practical way to measure whether the work supports your business goals."
+    ],
+    "links": [
+     "/free-website-audit/"
+    ]
+   },
+   {
+    "cls": "closing",
+    "items": [
+     "h2: Ready to make your next move?",
+     "p: Tell us about your business, your audience and the markets you want to reach. We’ll discuss the right next step together."
+    ],
+    "links": [
+     "/free-website-audit/"
+    ]
+   }
+  ]
+ },
+ {
+  "path": "/insights/manufacturer-b2b-leads/",
+  "title": "A practical digital foundation for manufacturer enquiries | HUXENTECH",
+  "desc": "International buyers need clear answers about products, capabilities and the next step before they make contact.",
+  "h1": "A practical digital foundation for manufacturer enquiries",
+  "sections": [
+   {
+    "cls": "hero",
+    "items": [
+     "h1: A practical digital foundation for manufacturer enquiries",
+     "p: International buyers need clear answers about products, capabilities and the next step before they make contact."
+    ],
+    "links": [
+     "/",
+     "/free-website-audit/"
+    ]
+   },
+   {
+    "cls": "section light",
+    "items": [
+     "h2: Start with what customers need.",
+     "p: Practical guidance for planning your next digital improvement.",
+     "h3: Make capabilities easy to understand",
+     "p: Organize product categories and explain materials, applications and capabilities with accurate supporting information.",
+     "h3: Match content to buyer questions",
+     "p: Consider the questions importers, distributors and other buyers ask when evaluating a supplier. Translate important pages where appropriate.",
+     "h3: Improve the enquiry journey",
+     "p: Offer a simple way to describe product requirements and identify the information your team needs to respond."
+    ],
+    "links": []
+   },
+   {
+    "cls": "section",
+    "items": [
+     "h2: Explore the next step.",
+     "p: Connect this thinking to a service tailored to your business and market."
+    ],
+    "links": [
+     "/industries/manufacturing/"
+    ]
+   },
+   {
+    "cls": "section insight-band",
+    "items": [
+     "h2: Put the idea into practice",
+     "p: Start with your customer’s needs and review the relevant information on your website before deciding what to change.",
+     "p: Prioritize clear, accurate content and a practical way to measure whether the work supports your business goals."
+    ],
+    "links": [
+     "/free-website-audit/"
+    ]
+   },
+   {
+    "cls": "closing",
+    "items": [
+     "h2: Ready to make your next move?",
+     "p: Tell us about your business, your audience and the markets you want to reach. We’ll discuss the right next step together."
+    ],
+    "links": [
+     "/free-website-audit/"
+    ]
+   }
+  ]
+ },
+ {
+  "path": "/insights/overseas-chinese-google/",
+  "title": "How overseas Chinese businesses can get found on Google | HUXENTECH",
+  "desc": "Start with the customers you want to reach, then connect your website, local information and useful content.",
+  "h1": "How overseas Chinese businesses can get found on Google",
+  "sections": [
+   {
+    "cls": "hero",
+    "items": [
+     "h1: How overseas Chinese businesses can get found on Google",
+     "p: Start with the customers you want to reach, then connect your website, local information and useful content."
+    ],
+    "links": [
+     "/",
+     "/free-website-audit/"
+    ]
+   },
+   {
+    "cls": "section light",
+    "items": [
+     "h2: Start with what customers need.",
+     "p: Practical guidance for planning your next digital improvement.",
+     "h3: Clarify your service and location",
+     "p: Describe the services you offer, who you serve and the areas you cover. Use language your customers actually use, and make contact details easy to find.",
+     "h3: Check your local presence",
+     "p: If eligible, maintain an accurate Google Business Profile. Keep business information consistent and choose appropriate categories without claiming locations where you do not operate.",
+     "h3: Build useful answers",
+     "p: Create pages that help potential customers understand services, process and common questions. Review performance over time using tools you have access to."
+    ],
+    "links": []
+   },
+   {
+    "cls": "section",
+    "items": [
+     "h2: Explore the next step.",
+     "p: Connect this thinking to a service tailored to your business and market."
+    ],
+    "links": [
+     "/services/local-seo/"
+    ]
+   },
+   {
+    "cls": "section insight-band",
+    "items": [
+     "h2: Put the idea into practice",
+     "p: Start with your customer’s needs and review the relevant information on your website before deciding what to change.",
+     "p: Prioritize clear, accurate content and a practical way to measure whether the work supports your business goals."
+    ],
+    "links": [
+     "/free-website-audit/"
+    ]
+   },
+   {
+    "cls": "closing",
+    "items": [
+     "h2: Ready to make your next move?",
+     "p: Tell us about your business, your audience and the markets you want to reach. We’ll discuss the right next step together."
+    ],
+    "links": [
+     "/free-website-audit/"
+    ]
+   }
+  ]
+ },
+ {
+  "path": "/insights/seo-vs-geo/",
+  "title": "SEO vs GEO: how do they work together? | HUXENTECH",
+  "desc": "Traditional search and AI-assisted discovery both benefit from clear, useful and accessible information.",
+  "h1": "SEO vs GEO: how do they work together?",
+  "sections": [
+   {
+    "cls": "hero",
+    "items": [
+     "h1: SEO vs GEO: how do they work together?",
+     "p: Traditional search and AI-assisted discovery both benefit from clear, useful and accessible information."
+    ],
+    "links": [
+     "/",
+     "/free-website-audit/"
+    ]
+   },
+   {
+    "cls": "section light",
+    "items": [
+     "h2: Start with what customers need.",
+     "p: Practical guidance for planning your next digital improvement.",
+     "h3: What SEO covers",
+     "p: Search engine optimization involves improving a website’s technical foundations, content and usability so search engines can discover and understand it.",
+     "h3: What GEO adds",
+     "p: Generative engine optimization considers how AI-assisted experiences find and use information. Clear entities, useful explanations and verifiable sources can support discoverability.",
+     "h3: How to approach both",
+     "p: Prioritize accurate content, a crawlable website and a trustworthy business identity. Monitor outcomes, but do not assume any provider can guarantee a citation or recommendation."
+    ],
+    "links": []
+   },
+   {
+    "cls": "section",
+    "items": [
+     "h2: Explore the next step.",
+     "p: Connect this thinking to a service tailored to your business and market."
+    ],
+    "links": [
+     "/services/geo/"
+    ]
+   },
+   {
+    "cls": "section insight-band",
+    "items": [
+     "h2: Put the idea into practice",
+     "p: Start with your customer’s needs and review the relevant information on your website before deciding what to change.",
+     "p: Prioritize clear, accurate content and a practical way to measure whether the work supports your business goals."
+    ],
+    "links": [
+     "/free-website-audit/"
+    ]
+   },
+   {
+    "cls": "closing",
+    "items": [
+     "h2: Ready to make your next move?",
+     "p: Tell us about your business, your audience and the markets you want to reach. We’ll discuss the right next step together."
+    ],
+    "links": [
+     "/free-website-audit/"
+    ]
+   }
+  ]
+ },
+ {
+  "path": "/markets/australia/",
+  "title": "Digital growth for businesses in Australia | HUXENTECH",
+  "desc": "Digital growth support for overseas Chinese businesses and companies reaching customers in Australia. We work remotely and tailor the approach to your mark",
+  "h1": "Digital growth for businesses in Australia",
+  "sections": [
+   {
+    "cls": "hero",
+    "items": [
+     "h1: Digital growth for businesses in Australia",
+     "p: Digital growth support for overseas Chinese businesses and companies reaching customers in Australia. We work remotely and tailor the approach to your market."
+    ],
+    "links": [
+     "/",
+     "/free-website-audit/"
+    ]
+   },
+   {
+    "cls": "section light",
+    "items": [
+     "h2: Global perspective. Local context.",
+     "p: Market entry starts with an understanding of your customers, competitors and the places you want to serve.",
+     "h3: Understand the market",
+     "p: Local service pages and Google Maps can help customers compare nearby options. Initial areas of interest include Sydney and Melbourne.",
+     "h3: Build the right presence",
+     "p: Bring together relevant language, website content, search and customer enquiry paths.",
+     "h3: Work together remotely",
+     "p: Agree priorities, scope and reporting with our team. This page describes a target market, not an office location."
+    ],
+    "links": []
+   },
+   {
+    "cls": "section",
+    "items": [
+     "h2: Ways we can help",
+     "p: Select services to suit your market and customer journey.",
+     "h3: Website Development",
+     "p: Build a credible, fast and accessible website that helps the right visitors understand your offer and take the next step.",
+     "h3: Google SEO",
+     "p: Build a sustainable search presence through technical SEO, useful content and a clear view of the opportunities that matter.",
+     "h3: Local SEO & Google Maps",
+     "p: Strengthen local discovery with relevant location content and a consistent Google Business Profile where eligible."
+    ],
+    "links": [
+     "/services/web-design/",
+     "/services/seo/",
+     "/services/local-seo/"
+    ]
+   },
+   {
+    "cls": "section insight-band",
+    "items": [
+     "p: How we approach the work",
+     "h2: How should a business approach digital growth in this market?",
+     "p: Start by identifying your audience, the services you can provide and the locations you actually serve. Initial areas to research include Sydney and Melbourne.",
+     "p: Consider local language, customer expectations, relevant search channels and any applicable regulatory requirements. We collaborate remotely; market references do not imply a local office."
+    ],
+    "links": [
+     "/free-website-audit/"
+    ]
+   },
+   {
+    "cls": "section light inner-faq",
+    "items": [
+     "h2: Frequently asked questions",
+     "p: Questions to consider",
+     "su: What happens after an initial conversation?",
+     "p: We review your goals and available information, then discuss scope, responsibilities and next steps. Specific deliverables and timelines are agreed in a proposal or contract.",
+     "su: Can results or rankings be guaranteed?",
+     "p: No. Outcomes depend on the market, competition, website and resources. We agree meaningful ways to review progress without promising rankings or business results."
+    ],
+    "links": []
+   },
+   {
+    "cls": "closing",
+    "items": [
+     "h2: Ready to make your next move?",
+     "p: Tell us about your business, your audience and the markets you want to reach. We’ll discuss the right next step together."
+    ],
+    "links": [
+     "/free-website-audit/"
+    ]
+   }
+  ]
+ },
+ {
+  "path": "/markets/canada/",
+  "title": "Digital growth for businesses in Canada | HUXENTECH",
+  "desc": "Digital growth support for overseas Chinese businesses and companies reaching customers in Canada. We work remotely and tailor the approach to your market.",
+  "h1": "Digital growth for businesses in Canada",
+  "sections": [
+   {
+    "cls": "hero",
+    "items": [
+     "h1: Digital growth for businesses in Canada",
+     "p: Digital growth support for overseas Chinese businesses and companies reaching customers in Canada. We work remotely and tailor the approach to your market."
+    ],
+    "links": [
+     "/",
+     "/free-website-audit/"
+    ]
+   },
+   {
+    "cls": "section light",
+    "items": [
+     "h2: Global perspective. Local context.",
+     "p: Market entry starts with an understanding of your customers, competitors and the places you want to serve.",
+     "h3: Understand the market",
+     "p: Regional search, local presence and language needs can shape how customers discover a business. Initial areas of interest include Toronto and Vancouver.",
+     "h3: Build the right presence",
+     "p: Bring together relevant language, website content, search and customer enquiry paths.",
+     "h3: Work together remotely",
+     "p: Agree priorities, scope and reporting with our team. This page describes a target market, not an office location."
+    ],
+    "links": []
+   },
+   {
+    "cls": "section",
+    "items": [
+     "h2: Ways we can help",
+     "p: Select services to suit your market and customer journey.",
+     "h3: Website Development",
+     "p: Build a credible, fast and accessible website that helps the right visitors understand your offer and take the next step.",
+     "h3: Google SEO",
+     "p: Build a sustainable search presence through technical SEO, useful content and a clear view of the opportunities that matter.",
+     "h3: Local SEO & Google Maps",
+     "p: Strengthen local discovery with relevant location content and a consistent Google Business Profile where eligible."
+    ],
+    "links": [
+     "/services/web-design/",
+     "/services/seo/",
+     "/services/local-seo/"
+    ]
+   },
+   {
+    "cls": "section insight-band",
+    "items": [
+     "p: How we approach the work",
+     "h2: How should a business approach digital growth in this market?",
+     "p: Start by identifying your audience, the services you can provide and the locations you actually serve. Initial areas to research include Toronto and Vancouver.",
+     "p: Consider local language, customer expectations, relevant search channels and any applicable regulatory requirements. We collaborate remotely; market references do not imply a local office."
+    ],
+    "links": [
+     "/free-website-audit/"
+    ]
+   },
+   {
+    "cls": "section light inner-faq",
+    "items": [
+     "h2: Frequently asked questions",
+     "p: Questions to consider",
+     "su: What happens after an initial conversation?",
+     "p: We review your goals and available information, then discuss scope, responsibilities and next steps. Specific deliverables and timelines are agreed in a proposal or contract.",
+     "su: Can results or rankings be guaranteed?",
+     "p: No. Outcomes depend on the market, competition, website and resources. We agree meaningful ways to review progress without promising rankings or business results."
+    ],
+    "links": []
+   },
+   {
+    "cls": "closing",
+    "items": [
+     "h2: Ready to make your next move?",
+     "p: Tell us about your business, your audience and the markets you want to reach. We’ll discuss the right next step together."
+    ],
+    "links": [
+     "/free-website-audit/"
+    ]
+   }
+  ]
+ },
+ {
+  "path": "/markets/france/",
+  "title": "Digital growth for businesses in France | HUXENTECH",
+  "desc": "Digital growth support for overseas Chinese businesses and companies reaching customers in France. We work remotely and tailor the approach to your market.",
+  "h1": "Digital growth for businesses in France",
+  "sections": [
+   {
+    "cls": "hero",
+    "items": [
+     "h1: Digital growth for businesses in France",
+     "p: Digital growth support for overseas Chinese businesses and companies reaching customers in France. We work remotely and tailor the approach to your market."
+    ],
+    "links": [
+     "/",
+     "/free-website-audit/"
+    ]
+   },
+   {
+    "cls": "section light",
+    "items": [
+     "h2: Global perspective. Local context.",
+     "p: Market entry starts with an understanding of your customers, competitors and the places you want to serve.",
+     "h3: Understand the market",
+     "p: French-language content and locally relevant information should be considered in the market strategy. Initial areas of interest include Paris.",
+     "h3: Build the right presence",
+     "p: Bring together relevant language, website content, search and customer enquiry paths.",
+     "h3: Work together remotely",
+     "p: Agree priorities, scope and reporting with our team. This page describes a target market, not an office location."
+    ],
+    "links": []
+   },
+   {
+    "cls": "section",
+    "items": [
+     "h2: Ways we can help",
+     "p: Select services to suit your market and customer journey.",
+     "h3: Website Development",
+     "p: Build a credible, fast and accessible website that helps the right visitors understand your offer and take the next step.",
+     "h3: Google SEO",
+     "p: Build a sustainable search presence through technical SEO, useful content and a clear view of the opportunities that matter.",
+     "h3: Local SEO & Google Maps",
+     "p: Strengthen local discovery with relevant location content and a consistent Google Business Profile where eligible."
+    ],
+    "links": [
+     "/services/web-design/",
+     "/services/seo/",
+     "/services/local-seo/"
+    ]
+   },
+   {
+    "cls": "section insight-band",
+    "items": [
+     "p: How we approach the work",
+     "h2: How should a business approach digital growth in this market?",
+     "p: Start by identifying your audience, the services you can provide and the locations you actually serve. Initial areas to research include Paris.",
+     "p: Consider local language, customer expectations, relevant search channels and any applicable regulatory requirements. We collaborate remotely; market references do not imply a local office."
+    ],
+    "links": [
+     "/free-website-audit/"
+    ]
+   },
+   {
+    "cls": "section light inner-faq",
+    "items": [
+     "h2: Frequently asked questions",
+     "p: Questions to consider",
+     "su: What happens after an initial conversation?",
+     "p: We review your goals and available information, then discuss scope, responsibilities and next steps. Specific deliverables and timelines are agreed in a proposal or contract.",
+     "su: Can results or rankings be guaranteed?",
+     "p: No. Outcomes depend on the market, competition, website and resources. We agree meaningful ways to review progress without promising rankings or business results."
+    ],
+    "links": []
+   },
+   {
+    "cls": "closing",
+    "items": [
+     "h2: Ready to make your next move?",
+     "p: Tell us about your business, your audience and the markets you want to reach. We’ll discuss the right next step together."
+    ],
+    "links": [
+     "/free-website-audit/"
+    ]
+   }
+  ]
+ },
+ {
+  "path": "/markets/germany/",
+  "title": "Digital growth for businesses in Germany | HUXENTECH",
+  "desc": "Digital growth support for overseas Chinese businesses and companies reaching customers in Germany. We work remotely and tailor the approach to your market",
+  "h1": "Digital growth for businesses in Germany",
+  "sections": [
+   {
+    "cls": "hero",
+    "items": [
+     "h1: Digital growth for businesses in Germany",
+     "p: Digital growth support for overseas Chinese businesses and companies reaching customers in Germany. We work remotely and tailor the approach to your market."
+    ],
+    "links": [
+     "/",
+     "/free-website-audit/"
+    ]
+   },
+   {
+    "cls": "section light",
+    "items": [
+     "h2: Global perspective. Local context.",
+     "p: Market entry starts with an understanding of your customers, competitors and the places you want to serve.",
+     "h3: Understand the market",
+     "p: Market-specific language, service information and local expectations deserve careful planning. Initial areas of interest include Frankfurt and Berlin.",
+     "h3: Build the right presence",
+     "p: Bring together relevant language, website content, search and customer enquiry paths.",
+     "h3: Work together remotely",
+     "p: Agree priorities, scope and reporting with our team. This page describes a target market, not an office location."
+    ],
+    "links": []
+   },
+   {
+    "cls": "section",
+    "items": [
+     "h2: Ways we can help",
+     "p: Select services to suit your market and customer journey.",
+     "h3: Website Development",
+     "p: Build a credible, fast and accessible website that helps the right visitors understand your offer and take the next step.",
+     "h3: Google SEO",
+     "p: Build a sustainable search presence through technical SEO, useful content and a clear view of the opportunities that matter.",
+     "h3: Local SEO & Google Maps",
+     "p: Strengthen local discovery with relevant location content and a consistent Google Business Profile where eligible."
+    ],
+    "links": [
+     "/services/web-design/",
+     "/services/seo/",
+     "/services/local-seo/"
+    ]
+   },
+   {
+    "cls": "section insight-band",
+    "items": [
+     "p: How we approach the work",
+     "h2: How should a business approach digital growth in this market?",
+     "p: Start by identifying your audience, the services you can provide and the locations you actually serve. Initial areas to research include Frankfurt and Berlin.",
+     "p: Consider local language, customer expectations, relevant search channels and any applicable regulatory requirements. We collaborate remotely; market references do not imply a local office."
+    ],
+    "links": [
+     "/free-website-audit/"
+    ]
+   },
+   {
+    "cls": "section light inner-faq",
+    "items": [
+     "h2: Frequently asked questions",
+     "p: Questions to consider",
+     "su: What happens after an initial conversation?",
+     "p: We review your goals and available information, then discuss scope, responsibilities and next steps. Specific deliverables and timelines are agreed in a proposal or contract.",
+     "su: Can results or rankings be guaranteed?",
+     "p: No. Outcomes depend on the market, competition, website and resources. We agree meaningful ways to review progress without promising rankings or business results."
+    ],
+    "links": []
+   },
+   {
+    "cls": "closing",
+    "items": [
+     "h2: Ready to make your next move?",
+     "p: Tell us about your business, your audience and the markets you want to reach. We’ll discuss the right next step together."
+    ],
+    "links": [
+     "/free-website-audit/"
+    ]
+   }
+  ]
+ },
+ {
+  "path": "/markets/",
+  "title": "Local expertise. Global ambition. | HUXENTECH",
+  "desc": "We work remotely with businesses reaching customers across North America, Europe, Australia and Southeast Asia. These are target markets, not office locati",
+  "h1": "Local expertise. Global ambition.",
+  "sections": [
+   {
+    "cls": "hero",
+    "items": [
+     "h1: Local expertise. Global ambition.",
+     "p: We work remotely with businesses reaching customers across North America, Europe, Australia and Southeast Asia. These are target markets, not office locations."
+    ],
+    "links": [
+     "/",
+     "/free-website-audit/"
+    ]
+   },
+   {
+    "cls": "section",
+    "items": [
+     "h2: Markets we focus on",
+     "p: Explore the regions and customers you want to reach.",
+     "h3: United States",
+     "p: Customers may compare local providers across Google Search, Maps and business websites.",
+     "h3: Canada",
+     "p: Regional search, local presence and language needs can shape how customers discover a business.",
+     "h3: United Kingdom",
+     "p: A clear local offer and trustworthy website can help customers assess service providers.",
+     "h3: Germany",
+     "p: Market-specific language, service information and local expectations deserve careful planning.",
+     "h3: France",
+     "p: French-language content and locally relevant information should be considered in the market strategy.",
+     "h3: Australia",
+     "p: Local service pages and Google Maps can help customers compare nearby options.",
+     "h3: Singapore",
+     "p: A concise, credible digital presence can support customers comparing services in a competitive market.",
+     "h3: Malaysia",
+     "p: Language, local search habits and customer preferences should shape a practical market approach."
+    ],
+    "links": [
+     "/markets/usa/",
+     "/markets/canada/",
+     "/markets/uk/",
+     "/markets/germany/",
+     "/markets/france/",
+     "/markets/australia/",
+     "/markets/singapore/",
+     "/markets/malaysia/"
+    ]
+   },
+   {
+    "cls": "section insight-band",
+    "items": [
+     "h2: Plan for local context",
+     "p: Language, search behavior and customer expectations vary by market. Start with the places you can actually serve and the customers you want to reach.",
+     "p: These are target markets for remote collaboration; the list does not imply that HUXENTECH has an office in each location."
+    ],
+    "links": [
+     "/free-website-audit/"
+    ]
+   },
+   {
+    "cls": "closing",
+    "items": [
+     "h2: Ready to make your next move?",
+     "p: Tell us about your business, your audience and the markets you want to reach. We’ll discuss the right next step together."
+    ],
+    "links": [
+     "/free-website-audit/"
+    ]
+   }
+  ]
+ },
+ {
+  "path": "/markets/malaysia/",
+  "title": "Digital growth for businesses in Malaysia | HUXENTECH",
+  "desc": "Digital growth support for overseas Chinese businesses and companies reaching customers in Malaysia. We work remotely and tailor the approach to your marke",
+  "h1": "Digital growth for businesses in Malaysia",
+  "sections": [
+   {
+    "cls": "hero",
+    "items": [
+     "h1: Digital growth for businesses in Malaysia",
+     "p: Digital growth support for overseas Chinese businesses and companies reaching customers in Malaysia. We work remotely and tailor the approach to your market."
+    ],
+    "links": [
+     "/",
+     "/free-website-audit/"
+    ]
+   },
+   {
+    "cls": "section light",
+    "items": [
+     "h2: Global perspective. Local context.",
+     "p: Market entry starts with an understanding of your customers, competitors and the places you want to serve.",
+     "h3: Understand the market",
+     "p: Language, local search habits and customer preferences should shape a practical market approach. Initial areas of interest include Kuala Lumpur.",
+     "h3: Build the right presence",
+     "p: Bring together relevant language, website content, search and customer enquiry paths.",
+     "h3: Work together remotely",
+     "p: Agree priorities, scope and reporting with our team. This page describes a target market, not an office location."
+    ],
+    "links": []
+   },
+   {
+    "cls": "section",
+    "items": [
+     "h2: Ways we can help",
+     "p: Select services to suit your market and customer journey.",
+     "h3: Website Development",
+     "p: Build a credible, fast and accessible website that helps the right visitors understand your offer and take the next step.",
+     "h3: Google SEO",
+     "p: Build a sustainable search presence through technical SEO, useful content and a clear view of the opportunities that matter.",
+     "h3: Local SEO & Google Maps",
+     "p: Strengthen local discovery with relevant location content and a consistent Google Business Profile where eligible."
+    ],
+    "links": [
+     "/services/web-design/",
+     "/services/seo/",
+     "/services/local-seo/"
+    ]
+   },
+   {
+    "cls": "section insight-band",
+    "items": [
+     "p: How we approach the work",
+     "h2: How should a business approach digital growth in this market?",
+     "p: Start by identifying your audience, the services you can provide and the locations you actually serve. Initial areas to research include Kuala Lumpur.",
+     "p: Consider local language, customer expectations, relevant search channels and any applicable regulatory requirements. We collaborate remotely; market references do not imply a local office."
+    ],
+    "links": [
+     "/free-website-audit/"
+    ]
+   },
+   {
+    "cls": "section light inner-faq",
+    "items": [
+     "h2: Frequently asked questions",
+     "p: Questions to consider",
+     "su: What happens after an initial conversation?",
+     "p: We review your goals and available information, then discuss scope, responsibilities and next steps. Specific deliverables and timelines are agreed in a proposal or contract.",
+     "su: Can results or rankings be guaranteed?",
+     "p: No. Outcomes depend on the market, competition, website and resources. We agree meaningful ways to review progress without promising rankings or business results."
+    ],
+    "links": []
+   },
+   {
+    "cls": "closing",
+    "items": [
+     "h2: Ready to make your next move?",
+     "p: Tell us about your business, your audience and the markets you want to reach. We’ll discuss the right next step together."
+    ],
+    "links": [
+     "/free-website-audit/"
+    ]
+   }
+  ]
+ },
+ {
+  "path": "/markets/singapore/",
+  "title": "Digital growth for businesses in Singapore | HUXENTECH",
+  "desc": "Digital growth support for overseas Chinese businesses and companies reaching customers in Singapore. We work remotely and tailor the approach to your mark",
+  "h1": "Digital growth for businesses in Singapore",
+  "sections": [
+   {
+    "cls": "hero",
+    "items": [
+     "h1: Digital growth for businesses in Singapore",
+     "p: Digital growth support for overseas Chinese businesses and companies reaching customers in Singapore. We work remotely and tailor the approach to your market."
+    ],
+    "links": [
+     "/",
+     "/free-website-audit/"
+    ]
+   },
+   {
+    "cls": "section light",
+    "items": [
+     "h2: Global perspective. Local context.",
+     "p: Market entry starts with an understanding of your customers, competitors and the places you want to serve.",
+     "h3: Understand the market",
+     "p: A concise, credible digital presence can support customers comparing services in a competitive market. Initial areas of interest include Singapore.",
+     "h3: Build the right presence",
+     "p: Bring together relevant language, website content, search and customer enquiry paths.",
+     "h3: Work together remotely",
+     "p: Agree priorities, scope and reporting with our team. This page describes a target market, not an office location."
+    ],
+    "links": []
+   },
+   {
+    "cls": "section",
+    "items": [
+     "h2: Ways we can help",
+     "p: Select services to suit your market and customer journey.",
+     "h3: Website Development",
+     "p: Build a credible, fast and accessible website that helps the right visitors understand your offer and take the next step.",
+     "h3: Google SEO",
+     "p: Build a sustainable search presence through technical SEO, useful content and a clear view of the opportunities that matter.",
+     "h3: Local SEO & Google Maps",
+     "p: Strengthen local discovery with relevant location content and a consistent Google Business Profile where eligible."
+    ],
+    "links": [
+     "/services/web-design/",
+     "/services/seo/",
+     "/services/local-seo/"
+    ]
+   },
+   {
+    "cls": "section insight-band",
+    "items": [
+     "p: How we approach the work",
+     "h2: How should a business approach digital growth in this market?",
+     "p: Start by identifying your audience, the services you can provide and the locations you actually serve. Initial areas to research include Singapore.",
+     "p: Consider local language, customer expectations, relevant search channels and any applicable regulatory requirements. We collaborate remotely; market references do not imply a local office."
+    ],
+    "links": [
+     "/free-website-audit/"
+    ]
+   },
+   {
+    "cls": "section light inner-faq",
+    "items": [
+     "h2: Frequently asked questions",
+     "p: Questions to consider",
+     "su: What happens after an initial conversation?",
+     "p: We review your goals and available information, then discuss scope, responsibilities and next steps. Specific deliverables and timelines are agreed in a proposal or contract.",
+     "su: Can results or rankings be guaranteed?",
+     "p: No. Outcomes depend on the market, competition, website and resources. We agree meaningful ways to review progress without promising rankings or business results."
+    ],
+    "links": []
+   },
+   {
+    "cls": "closing",
+    "items": [
+     "h2: Ready to make your next move?",
+     "p: Tell us about your business, your audience and the markets you want to reach. We’ll discuss the right next step together."
+    ],
+    "links": [
+     "/free-website-audit/"
+    ]
+   }
+  ]
+ },
+ {
+  "path": "/markets/uk/",
+  "title": "Digital growth for businesses in United Kingdom | HUXENTECH",
+  "desc": "Digital growth support for overseas Chinese businesses and companies reaching customers in United Kingdom. We work remotely and tailor the approach to your",
+  "h1": "Digital growth for businesses in United Kingdom",
+  "sections": [
+   {
+    "cls": "hero",
+    "items": [
+     "h1: Digital growth for businesses in United Kingdom",
+     "p: Digital growth support for overseas Chinese businesses and companies reaching customers in United Kingdom. We work remotely and tailor the approach to your market."
+    ],
+    "links": [
+     "/",
+     "/free-website-audit/"
+    ]
+   },
+   {
+    "cls": "section light",
+    "items": [
+     "h2: Global perspective. Local context.",
+     "p: Market entry starts with an understanding of your customers, competitors and the places you want to serve.",
+     "h3: Understand the market",
+     "p: A clear local offer and trustworthy website can help customers assess service providers. Initial areas of interest include London and Manchester.",
+     "h3: Build the right presence",
+     "p: Bring together relevant language, website content, search and customer enquiry paths.",
+     "h3: Work together remotely",
+     "p: Agree priorities, scope and reporting with our team. This page describes a target market, not an office location."
+    ],
+    "links": []
+   },
+   {
+    "cls": "section",
+    "items": [
+     "h2: Ways we can help",
+     "p: Select services to suit your market and customer journey.",
+     "h3: Website Development",
+     "p: Build a credible, fast and accessible website that helps the right visitors understand your offer and take the next step.",
+     "h3: Google SEO",
+     "p: Build a sustainable search presence through technical SEO, useful content and a clear view of the opportunities that matter.",
+     "h3: Local SEO & Google Maps",
+     "p: Strengthen local discovery with relevant location content and a consistent Google Business Profile where eligible."
+    ],
+    "links": [
+     "/services/web-design/",
+     "/services/seo/",
+     "/services/local-seo/"
+    ]
+   },
+   {
+    "cls": "section insight-band",
+    "items": [
+     "p: How we approach the work",
+     "h2: How should a business approach digital growth in this market?",
+     "p: Start by identifying your audience, the services you can provide and the locations you actually serve. Initial areas to research include London and Manchester.",
+     "p: Consider local language, customer expectations, relevant search channels and any applicable regulatory requirements. We collaborate remotely; market references do not imply a local office."
+    ],
+    "links": [
+     "/free-website-audit/"
+    ]
+   },
+   {
+    "cls": "section light inner-faq",
+    "items": [
+     "h2: Frequently asked questions",
+     "p: Questions to consider",
+     "su: What happens after an initial conversation?",
+     "p: We review your goals and available information, then discuss scope, responsibilities and next steps. Specific deliverables and timelines are agreed in a proposal or contract.",
+     "su: Can results or rankings be guaranteed?",
+     "p: No. Outcomes depend on the market, competition, website and resources. We agree meaningful ways to review progress without promising rankings or business results."
+    ],
+    "links": []
+   },
+   {
+    "cls": "closing",
+    "items": [
+     "h2: Ready to make your next move?",
+     "p: Tell us about your business, your audience and the markets you want to reach. We’ll discuss the right next step together."
+    ],
+    "links": [
+     "/free-website-audit/"
+    ]
+   }
+  ]
+ },
+ {
+  "path": "/markets/usa/",
+  "title": "Digital growth for businesses in United States | HUXENTECH",
+  "desc": "Digital growth support for overseas Chinese businesses and companies reaching customers in United States. We work remotely and tailor the approach to your ",
+  "h1": "Digital growth for businesses in United States",
+  "sections": [
+   {
+    "cls": "hero",
+    "items": [
+     "h1: Digital growth for businesses in United States",
+     "p: Digital growth support for overseas Chinese businesses and companies reaching customers in United States. We work remotely and tailor the approach to your market."
+    ],
+    "links": [
+     "/",
+     "/free-website-audit/"
+    ]
+   },
+   {
+    "cls": "section light",
+    "items": [
+     "h2: Global perspective. Local context.",
+     "p: Market entry starts with an understanding of your customers, competitors and the places you want to serve.",
+     "h3: Understand the market",
+     "p: Customers may compare local providers across Google Search, Maps and business websites. Initial areas of interest include New York, Los Angeles, San Francisco, Seattle and Houston.",
+     "h3: Build the right presence",
+     "p: Bring together relevant language, website content, search and customer enquiry paths.",
+     "h3: Work together remotely",
+     "p: Agree priorities, scope and reporting with our team. This page describes a target market, not an office location."
+    ],
+    "links": []
+   },
+   {
+    "cls": "section",
+    "items": [
+     "h2: Ways we can help",
+     "p: Select services to suit your market and customer journey.",
+     "h3: Website Development",
+     "p: Build a credible, fast and accessible website that helps the right visitors understand your offer and take the next step.",
+     "h3: Google SEO",
+     "p: Build a sustainable search presence through technical SEO, useful content and a clear view of the opportunities that matter.",
+     "h3: Local SEO & Google Maps",
+     "p: Strengthen local discovery with relevant location content and a consistent Google Business Profile where eligible."
+    ],
+    "links": [
+     "/services/web-design/",
+     "/services/seo/",
+     "/services/local-seo/"
+    ]
+   },
+   {
+    "cls": "section insight-band",
+    "items": [
+     "p: How we approach the work",
+     "h2: How should a business approach digital growth in this market?",
+     "p: Start by identifying your audience, the services you can provide and the locations you actually serve. Initial areas to research include New York, Los Angeles, San Francisco, Seattle and Houston.",
+     "p: Consider local language, customer expectations, relevant search channels and any applicable regulatory requirements. We collaborate remotely; market references do not imply a local office."
+    ],
+    "links": [
+     "/free-website-audit/"
+    ]
+   },
+   {
+    "cls": "section light inner-faq",
+    "items": [
+     "h2: Frequently asked questions",
+     "p: Questions to consider",
+     "su: What happens after an initial conversation?",
+     "p: We review your goals and available information, then discuss scope, responsibilities and next steps. Specific deliverables and timelines are agreed in a proposal or contract.",
+     "su: Can results or rankings be guaranteed?",
+     "p: No. Outcomes depend on the market, competition, website and resources. We agree meaningful ways to review progress without promising rankings or business results."
+    ],
+    "links": []
+   },
+   {
+    "cls": "closing",
+    "items": [
+     "h2: Ready to make your next move?",
+     "p: Tell us about your business, your audience and the markets you want to reach. We’ll discuss the right next step together."
+    ],
+    "links": [
+     "/free-website-audit/"
+    ]
+   }
+  ]
+ },
+ {
+  "path": "/privacy-policy/",
+  "title": "Privacy policy | HUXENTECH",
+  "desc": "Contact HUXENTECH and find information about this website.",
+  "h1": "Privacy policy",
+  "sections": [
+   {
+    "cls": "hero",
+    "items": [
+     "h1: Privacy policy",
+     "p: Information about this website and how to contact us."
+    ],
+    "links": [
+     "/",
+     "/contact/"
+    ]
+   },
+   {
+    "cls": "section legal-section",
+    "items": [
+     "p: HUXENTECH",
+     "h2: Privacy policy",
+     "p: This page is not a final policy. The applicable terms and the relevant business and technical details are still being confirmed.",
+     "h2: Need more information?",
+     "p: For questions about this website, your information or service terms, email info@huxentech.com .",
+     "h2: Next steps",
+     "p: Until the policy is finalized, please contact us for information relevant to your circumstances."
+    ],
+    "links": [
+     "/contact/"
+    ]
+   }
+  ]
+ },
+ {
+  "path": "/results/",
+  "title": "Search Performance | HUXENTECH",
+  "desc": "Search performance metrics transcribed from supplied Google Search Console screenshots.",
+  "h1": "Search performance, in context.",
+  "sections": [
+   {
+    "cls": "hero",
+    "items": [
+     "h1: Search performance, in context.",
+     "p: We present the reported values alongside their comparison periods so the scope and limitations are clear."
+    ],
+    "links": [
+     "/",
+     "/free-website-audit/"
+    ]
+   },
+   {
+    "cls": "results-section results-page",
+    "items": [
+     "h2: Search performance,",
+     "p: A selection of metrics shown in the supplied Google Search Console screenshots.",
+     "h3: Client example 01",
+     "p: Last 3 months vs preceding 3 months",
+     "h3: Client example 01",
+     "p: Last 3 months vs preceding 3 months",
+     "h3: Client example 02",
+     "p: Last 6 months vs preceding 6 months",
+     "h3: Client example 03",
+     "p: Last 3 months vs preceding 3 months",
+     "h3: Client example 04",
+     "p: Last 3 months vs preceding 3 months",
+     "h3: Client example 05",
+     "p: Last 3 months vs preceding 3 months",
+     "h3: Client example 06",
+     "p: Last 3 months vs preceding 3 months",
+     "h3: Client example 07",
+     "p: Last 3 months vs preceding 3 months",
+     "h3: Client example 06",
+     "p: Last 3 months",
+     "h3: Client example 07",
+     "p: Last 28 days",
+     "h3: Client example 02",
+     "p: Last 28 days",
+     "h3: Client example 08",
+     "p: Last 3 months",
+     "h3: Client example 09",
+     "p: Last 28 days",
+     "h3: Client example 01",
+     "p: Last 28 days",
+     "p: Source: user-supplied Google Search Console screenshots. Periods are shown as captured; exact dates are not visible in every screenshot. Figures may be rounded as displayed. These figures do not measure sales or qualified leads and do not establish what caused a change."
+    ],
+    "links": [
+     "/media/results/evidence-14.webp",
+     "/media/results/evidence-12.webp",
+     "/media/results/evidence-09.webp",
+     "/media/results/evidence-01.webp",
+     "/media/results/evidence-02.webp",
+     "/media/results/evidence-04.webp",
+     "/media/results/evidence-06.webp",
+     "/media/results/evidence-08.webp",
+     "/media/results/evidence-05.webp",
+     "/media/results/evidence-07.webp",
+     "/media/results/evidence-10.webp",
+     "/media/results/evidence-11.webp"
+    ]
+   }
+  ]
+ },
+ {
+  "path": "/services/advertising/",
+  "title": "Digital Advertising — Reach the right audience with a clearer plan | HUXENTECH",
+  "desc": "Plan and improve Google and Meta campaigns around customer intent, measurable actions and business priorities.",
+  "h1": "Digital Advertising: Reach the right audience with a clearer plan",
+  "sections": [
+   {
+    "cls": "hero",
+    "items": [
+     "h1: Digital Advertising: Reach the right audience with a clearer plan",
+     "p: Plan and improve Google and Meta campaigns around customer intent, measurable actions and business priorities."
+    ],
+    "links": [
+     "/",
+     "/free-website-audit/"
+    ]
+   },
+   {
+    "cls": "section light",
+    "items": [
+     "h2: A considered path from strategy to execution.",
+     "p: Every engagement begins with your audience, business goals and available resources. Scope, deliverables and reporting are agreed before work begins.",
+     "h3: Campaign strategy",
+     "p: Define audiences, geography, budgets and conversion goals with your team.",
+     "h3: Creative and landing pages",
+     "p: Connect relevant messages to focused pages that make the next step clear.",
+     "h3: Optimization",
+     "p: Review campaign signals and lead quality to guide ongoing improvements."
+    ],
+    "links": []
+   },
+   {
+    "cls": "section",
+    "items": [
+     "h2: Connected services",
+     "p: A stronger digital presence brings the right channels together.",
+     "h3: Website Development",
+     "p: Build a credible, fast and accessible website that helps the right visitors understand your offer and take the next step.",
+     "h3: Google SEO",
+     "p: Build a sustainable search presence through technical SEO, useful content and a clear view of the opportunities that matter.",
+     "h3: GEO Optimization",
+     "p: Improve the clarity, accessibility and evidence behind your content for AI-assisted discovery alongside traditional search."
+    ],
+    "links": [
+     "/services/web-design/",
+     "/services/seo/",
+     "/services/geo/"
+    ]
+   },
+   {
+    "cls": "section",
+    "items": [
+     "h2: Specialist services",
+     "p: Explore the specific platforms and services that can support your goals.",
+     "h3: Google Ads Management",
+     "p: Reach searchers with campaigns aligned to business objectives.",
+     "h3: Meta Ads Management",
+     "p: Plan audience-focused advertising across Meta platforms."
+    ],
+    "links": [
+     "/services/google-ads/",
+     "/services/meta-ads/"
+    ]
+   },
+   {
+    "cls": "section insight-band",
+    "items": [
+     "p: How we approach the work",
+     "h2: What should happen before a campaign launches?",
+     "p: Agree the target audience, locations, budget and desired action. Check that conversion tracking and landing pages support those objectives.",
+     "p: Review results alongside lead quality and consent requirements. A click, impression or form submission alone does not establish a qualified sale."
+    ],
+    "links": [
+     "/free-website-audit/"
+    ]
+   },
+   {
+    "cls": "section light inner-faq",
+    "items": [
+     "h2: Frequently asked questions",
+     "p: Questions to consider",
+     "su: What happens after an initial conversation?",
+     "p: We review your goals and available information, then discuss scope, responsibilities and next steps. Specific deliverables and timelines are agreed in a proposal or contract.",
+     "su: Can results or rankings be guaranteed?",
+     "p: No. Outcomes depend on the market, competition, website and resources. We agree meaningful ways to review progress without promising rankings or business results."
+    ],
+    "links": []
+   },
+   {
+    "cls": "closing",
+    "items": [
+     "h2: Ready to make your next move?",
+     "p: Tell us about your business, your audience and the markets you want to reach. We’ll discuss the right next step together."
+    ],
+    "links": [
+     "/free-website-audit/"
+    ]
+   }
+  ]
+ },
+ {
+  "path": "/services/ai-automation/",
+  "title": "AI & Automation — Give your team more room to do meaningful work | HUXENTECH",
+  "desc": "Explore practical AI and automation opportunities for research, content and repeatable digital workflows.",
+  "h1": "AI & Automation: Give your team more room to do meaningful work",
+  "sections": [
+   {
+    "cls": "hero",
+    "items": [
+     "h1: AI & Automation: Give your team more room to do meaningful work",
+     "p: Explore practical AI and automation opportunities for research, content and repeatable digital workflows."
+    ],
+    "links": [
+     "/",
+     "/free-website-audit/"
+    ]
+   },
+   {
+    "cls": "section light",
+    "items": [
+     "h2: A considered path from strategy to execution.",
+     "p: Every engagement begins with your audience, business goals and available resources. Scope, deliverables and reporting are agreed before work begins.",
+     "h3: Workflow discovery",
+     "p: Identify manual tasks, review handoffs and choose opportunities with clear business value.",
+     "h3: Responsible implementation",
+     "p: Define human review, data handling and the tools required before introducing automation.",
+     "h3: Continuous improvement",
+     "p: Evaluate usefulness and refine the workflow with your team."
+    ],
+    "links": []
+   },
+   {
+    "cls": "section",
+    "items": [
+     "h2: Connected services",
+     "p: A stronger digital presence brings the right channels together.",
+     "h3: Website Development",
+     "p: Build a credible, fast and accessible website that helps the right visitors understand your offer and take the next step.",
+     "h3: Google SEO",
+     "p: Build a sustainable search presence through technical SEO, useful content and a clear view of the opportunities that matter.",
+     "h3: GEO Optimization",
+     "p: Improve the clarity, accessibility and evidence behind your content for AI-assisted discovery alongside traditional search."
+    ],
+    "links": [
+     "/services/web-design/",
+     "/services/seo/",
+     "/services/geo/"
+    ]
+   },
+   {
+    "cls": "section",
+    "items": [
+     "h2: Specialist services",
+     "p: Explore the specific platforms and services that can support your goals.",
+     "h3: Custom Software Development",
+     "p: Explore tailored software for specific business workflows."
+    ],
+    "links": [
+     "/services/custom-software/"
+    ]
+   },
+   {
+    "cls": "section insight-band",
+    "items": [
+     "p: How we approach the work",
+     "h2: Where can AI automation help a marketing team?",
+     "p: Research preparation, content workflows and recurring handoffs can be evaluated for automation when there is a clear owner and a measurable need.",
+     "p: Define data access, human review and error handling before introducing a workflow. Confirm product capabilities and integrations before promising a specific feature."
+    ],
+    "links": [
+     "/free-website-audit/"
+    ]
+   },
+   {
+    "cls": "section light inner-faq",
+    "items": [
+     "h2: Frequently asked questions",
+     "p: Questions to consider",
+     "su: What happens after an initial conversation?",
+     "p: We review your goals and available information, then discuss scope, responsibilities and next steps. Specific deliverables and timelines are agreed in a proposal or contract.",
+     "su: Can results or rankings be guaranteed?",
+     "p: No. Outcomes depend on the market, competition, website and resources. We agree meaningful ways to review progress without promising rankings or business results."
+    ],
+    "links": []
+   },
+   {
+    "cls": "closing",
+    "items": [
+     "h2: Ready to make your next move?",
+     "p: Tell us about your business, your audience and the markets you want to reach. We’ll discuss the right next step together."
+    ],
+    "links": [
+     "/free-website-audit/"
+    ]
+   }
+  ]
+ },
+ {
+  "path": "/services/custom-software/",
+  "title": "Custom Software Development | HUXENTECH",
+  "desc": "Explore tailored software for specific business workflows.",
+  "h1": "Custom Software Development",
+  "sections": [
+   {
+    "cls": "hero",
+    "items": [
+     "h1: Custom Software Development",
+     "p: Explore tailored software for specific business workflows."
+    ],
+    "links": [
+     "/",
+     "/free-website-audit/"
+    ]
+   },
+   {
+    "cls": "section light",
+    "items": [
+     "h2: Start with the work your business needs.",
+     "p: Explore tailored software for specific business workflows. We define scope, responsibilities and success measures with you before work begins.",
+     "h3: Assess",
+     "p: Understand your current setup, audience, content and business priorities.",
+     "h3: Plan and execute",
+     "p: Agree the appropriate work, access requirements and review process with your team.",
+     "h3: Review",
+     "p: Measure the signals available to your business and use them to plan improvements."
+    ],
+    "links": []
+   },
+   {
+    "cls": "section",
+    "items": [
+     "h2: Explore the wider service.",
+     "p: See how this work connects with your broader digital strategy."
+    ],
+    "links": [
+     "/services/ai-automation/"
+    ]
+   },
+   {
+    "cls": "section insight-band",
+    "items": [
+     "p: How we approach the work",
+     "h2: When should a business consider custom software?",
+     "p: Consider a tailored solution when a defined workflow cannot be served well by existing tools. Assess requirements, security, maintenance and total ownership before building.",
+     "p: Document integrations, user roles, error handling and the team responsible for ongoing support."
+    ],
+    "links": [
+     "/free-website-audit/"
+    ]
+   },
+   {
+    "cls": "section light inner-faq",
+    "items": [
+     "h2: Frequently asked questions",
+     "p: Questions to consider",
+     "su: What happens after an initial conversation?",
+     "p: We review your goals and available information, then discuss scope, responsibilities and next steps. Specific deliverables and timelines are agreed in a proposal or contract.",
+     "su: Can results or rankings be guaranteed?",
+     "p: No. Outcomes depend on the market, competition, website and resources. We agree meaningful ways to review progress without promising rankings or business results."
+    ],
+    "links": []
+   },
+   {
+    "cls": "closing",
+    "items": [
+     "h2: Ready to make your next move?",
+     "p: Tell us about your business, your audience and the markets you want to reach. We’ll discuss the right next step together."
+    ],
+    "links": [
+     "/free-website-audit/"
+    ]
+   }
+  ]
+ },
+ {
+  "path": "/services/ecommerce/",
+  "title": "E-commerce Growth — Make it easier to discover and choose your products | HUXENTECH",
+  "desc": "Connect storefront experience, product discovery and marketing to support a more useful shopping journey.",
+  "h1": "E-commerce Growth: Make it easier to discover and choose your products",
+  "sections": [
+   {
+    "cls": "hero",
+    "items": [
+     "h1: E-commerce Growth: Make it easier to discover and choose your products",
+     "p: Connect storefront experience, product discovery and marketing to support a more useful shopping journey."
+    ],
+    "links": [
+     "/",
+     "/free-website-audit/"
+    ]
+   },
+   {
+    "cls": "section light",
+    "items": [
+     "h2: A considered path from strategy to execution.",
+     "p: Every engagement begins with your audience, business goals and available resources. Scope, deliverables and reporting are agreed before work begins.",
+     "h3: Storefront experience",
+     "p: Clarify navigation, product information and mobile purchase journeys.",
+     "h3: Product discovery",
+     "p: Improve search foundations, category content and product presentation.",
+     "h3: Growth channels",
+     "p: Plan relevant campaigns and measurement around your store and customers."
+    ],
+    "links": []
+   },
+   {
+    "cls": "section",
+    "items": [
+     "h2: Connected services",
+     "p: A stronger digital presence brings the right channels together.",
+     "h3: Website Development",
+     "p: Build a credible, fast and accessible website that helps the right visitors understand your offer and take the next step.",
+     "h3: Google SEO",
+     "p: Build a sustainable search presence through technical SEO, useful content and a clear view of the opportunities that matter.",
+     "h3: GEO Optimization",
+     "p: Improve the clarity, accessibility and evidence behind your content for AI-assisted discovery alongside traditional search."
+    ],
+    "links": [
+     "/services/web-design/",
+     "/services/seo/",
+     "/services/geo/"
+    ]
+   },
+   {
+    "cls": "section",
+    "items": [
+     "h2: Specialist services",
+     "p: Explore the specific platforms and services that can support your goals.",
+     "h3: Shopify Development",
+     "p: Build a clear storefront and shopping experience using Shopify.",
+     "h3: Google Merchant Center",
+     "p: Prepare product information for eligible Google shopping experiences."
+    ],
+    "links": [
+     "/services/shopify/",
+     "/services/google-merchant-center/"
+    ]
+   },
+   {
+    "cls": "section insight-band",
+    "items": [
+     "p: How we approach the work",
+     "h2: What should an e-commerce growth plan cover?",
+     "p: Review category structure, product information, mobile shopping and the steps from discovery to checkout. Then identify relevant search and advertising opportunities.",
+     "p: Use accurate product, delivery and return information. Measurement should reflect the store’s real data and the permissions available."
+    ],
+    "links": [
+     "/free-website-audit/"
+    ]
+   },
+   {
+    "cls": "section light inner-faq",
+    "items": [
+     "h2: Frequently asked questions",
+     "p: Questions to consider",
+     "su: What happens after an initial conversation?",
+     "p: We review your goals and available information, then discuss scope, responsibilities and next steps. Specific deliverables and timelines are agreed in a proposal or contract.",
+     "su: Can results or rankings be guaranteed?",
+     "p: No. Outcomes depend on the market, competition, website and resources. We agree meaningful ways to review progress without promising rankings or business results."
+    ],
+    "links": []
+   },
+   {
+    "cls": "closing",
+    "items": [
+     "h2: Ready to make your next move?",
+     "p: Tell us about your business, your audience and the markets you want to reach. We’ll discuss the right next step together."
+    ],
+    "links": [
+     "/free-website-audit/"
+    ]
+   }
+  ]
+ },
+ {
+  "path": "/services/facebook/",
+  "title": "Facebook Marketing | HUXENTECH",
+  "desc": "Connect with relevant audiences through Facebook content and campaigns.",
+  "h1": "Facebook Marketing",
+  "sections": [
+   {
+    "cls": "hero",
+    "items": [
+     "h1: Facebook Marketing",
+     "p: Connect with relevant audiences through Facebook content and campaigns."
+    ],
+    "links": [
+     "/",
+     "/free-website-audit/"
+    ]
+   },
+   {
+    "cls": "section light",
+    "items": [
+     "h2: Start with the work your business needs.",
+     "p: Connect with relevant audiences through Facebook content and campaigns. We define scope, responsibilities and success measures with you before work begins.",
+     "h3: Assess",
+     "p: Understand your current setup, audience, content and business priorities.",
+     "h3: Plan and execute",
+     "p: Agree the appropriate work, access requirements and review process with your team.",
+     "h3: Review",
+     "p: Measure the signals available to your business and use them to plan improvements."
+    ],
+    "links": []
+   },
+   {
+    "cls": "section",
+    "items": [
+     "h2: Explore the wider service.",
+     "p: See how this work connects with your broader digital strategy."
+    ],
+    "links": [
+     "/services/social-media/"
+    ]
+   },
+   {
+    "cls": "section insight-band",
+    "items": [
+     "p: How we approach the work",
+     "h2: What should a Facebook content plan consider?",
+     "p: Choose content themes for the customers you want to reach and make it easy to understand your services and contact options.",
+     "p: Publishing, community management and advertising are separate activities; agree the scope before work begins."
+    ],
+    "links": [
+     "/free-website-audit/"
+    ]
+   },
+   {
+    "cls": "section light inner-faq",
+    "items": [
+     "h2: Frequently asked questions",
+     "p: Questions to consider",
+     "su: What happens after an initial conversation?",
+     "p: We review your goals and available information, then discuss scope, responsibilities and next steps. Specific deliverables and timelines are agreed in a proposal or contract.",
+     "su: Can results or rankings be guaranteed?",
+     "p: No. Outcomes depend on the market, competition, website and resources. We agree meaningful ways to review progress without promising rankings or business results."
+    ],
+    "links": []
+   },
+   {
+    "cls": "closing",
+    "items": [
+     "h2: Ready to make your next move?",
+     "p: Tell us about your business, your audience and the markets you want to reach. We’ll discuss the right next step together."
+    ],
+    "links": [
+     "/free-website-audit/"
+    ]
+   }
+  ]
+ },
+ {
+  "path": "/services/geo/",
+  "title": "GEO Optimization — Make your expertise clearer to AI search | HUXENTECH",
+  "desc": "Improve the clarity, accessibility and evidence behind your content for AI-assisted discovery alongside traditional search.",
+  "h1": "GEO Optimization: Make your expertise clearer to AI search",
+  "sections": [
+   {
+    "cls": "hero",
+    "items": [
+     "h1: GEO Optimization: Make your expertise clearer to AI search",
+     "p: Improve the clarity, accessibility and evidence behind your content for AI-assisted discovery alongside traditional search."
+    ],
+    "links": [
+     "/",
+     "/free-website-audit/"
+    ]
+   },
+   {
+    "cls": "section light",
+    "items": [
+     "h2: A considered path from strategy to execution.",
+     "p: Every engagement begins with your audience, business goals and available resources. Scope, deliverables and reporting are agreed before work begins.",
+     "h3: Entity and content review",
+     "p: Make your business, services and expertise clear and consistent across relevant pages.",
+     "h3: Useful answers and evidence",
+     "p: Develop accurate, well-structured explanations supported by genuine sources and expertise.",
+     "h3: Monitoring",
+     "p: Agree a repeatable approach to review brand mentions and citations without guaranteeing placement."
+    ],
+    "links": []
+   },
+   {
+    "cls": "section",
+    "items": [
+     "h2: Connected services",
+     "p: A stronger digital presence brings the right channels together.",
+     "h3: Website Development",
+     "p: Build a credible, fast and accessible website that helps the right visitors understand your offer and take the next step.",
+     "h3: Google SEO",
+     "p: Build a sustainable search presence through technical SEO, useful content and a clear view of the opportunities that matter.",
+     "h3: Local SEO & Google Maps",
+     "p: Strengthen local discovery with relevant location content and a consistent Google Business Profile where eligible."
+    ],
+    "links": [
+     "/services/web-design/",
+     "/services/seo/",
+     "/services/local-seo/"
+    ]
+   },
+   {
+    "cls": "section insight-band",
+    "items": [
+     "p: How we approach the work",
+     "h2: How does GEO relate to SEO?",
+     "p: GEO considers how generative search experiences discover and cite information. Sound technical SEO, clear company information and useful evidence support both approaches.",
+     "p: Keep claims accurate, make key pages accessible and document how brand mentions are reviewed. No provider can guarantee that an AI system will recommend or cite a business."
+    ],
+    "links": [
+     "/free-website-audit/"
+    ]
+   },
+   {
+    "cls": "section light inner-faq",
+    "items": [
+     "h2: Frequently asked questions",
+     "p: Questions to consider",
+     "su: What happens after an initial conversation?",
+     "p: We review your goals and available information, then discuss scope, responsibilities and next steps. Specific deliverables and timelines are agreed in a proposal or contract.",
+     "su: Can results or rankings be guaranteed?",
+     "p: No. Outcomes depend on the market, competition, website and resources. We agree meaningful ways to review progress without promising rankings or business results."
+    ],
+    "links": []
+   },
+   {
+    "cls": "closing",
+    "items": [
+     "h2: Ready to make your next move?",
+     "p: Tell us about your business, your audience and the markets you want to reach. We’ll discuss the right next step together."
+    ],
+    "links": [
+     "/free-website-audit/"
+    ]
+   }
+  ]
+ },
+ {
+  "path": "/services/google-ads/",
+  "title": "Google Ads Management | HUXENTECH",
+  "desc": "Reach searchers with campaigns aligned to business objectives.",
+  "h1": "Google Ads Management",
+  "sections": [
+   {
+    "cls": "hero",
+    "items": [
+     "h1: Google Ads Management",
+     "p: Reach searchers with campaigns aligned to business objectives."
+    ],
+    "links": [
+     "/",
+     "/free-website-audit/"
+    ]
+   },
+   {
+    "cls": "section light",
+    "items": [
+     "h2: Start with the work your business needs.",
+     "p: Reach searchers with campaigns aligned to business objectives. We define scope, responsibilities and success measures with you before work begins.",
+     "h3: Assess",
+     "p: Understand your current setup, audience, content and business priorities.",
+     "h3: Plan and execute",
+     "p: Agree the appropriate work, access requirements and review process with your team.",
+     "h3: Review",
+     "p: Measure the signals available to your business and use them to plan improvements."
+    ],
+    "links": []
+   },
+   {
+    "cls": "section",
+    "items": [
+     "h2: Explore the wider service.",
+     "p: See how this work connects with your broader digital strategy."
+    ],
+    "links": [
+     "/services/advertising/"
+    ]
+   },
+   {
+    "cls": "section insight-band",
+    "items": [
+     "p: How we approach the work",
+     "h2: How are Google Ads campaigns measured?",
+     "p: Choose conversion actions connected to business objectives, and review search terms, landing pages and available lead-quality information together.",
+     "p: Budget, targeting, tracking and optimization are agreed for each engagement; performance cannot be guaranteed."
+    ],
+    "links": [
+     "/free-website-audit/"
+    ]
+   },
+   {
+    "cls": "section light inner-faq",
+    "items": [
+     "h2: Frequently asked questions",
+     "p: Questions to consider",
+     "su: What happens after an initial conversation?",
+     "p: We review your goals and available information, then discuss scope, responsibilities and next steps. Specific deliverables and timelines are agreed in a proposal or contract.",
+     "su: Can results or rankings be guaranteed?",
+     "p: No. Outcomes depend on the market, competition, website and resources. We agree meaningful ways to review progress without promising rankings or business results."
+    ],
+    "links": []
+   },
+   {
+    "cls": "closing",
+    "items": [
+     "h2: Ready to make your next move?",
+     "p: Tell us about your business, your audience and the markets you want to reach. We’ll discuss the right next step together."
+    ],
+    "links": [
+     "/free-website-audit/"
+    ]
+   }
+  ]
+ },
+ {
+  "path": "/services/google-business-profile/",
+  "title": "Google Business Profile | HUXENTECH",
+  "desc": "Build a consistent local presence with an eligible Google Business Profile.",
+  "h1": "Google Business Profile",
+  "sections": [
+   {
+    "cls": "hero",
+    "items": [
+     "h1: Google Business Profile",
+     "p: Build a consistent local presence with an eligible Google Business Profile."
+    ],
+    "links": [
+     "/",
+     "/free-website-audit/"
+    ]
+   },
+   {
+    "cls": "section light",
+    "items": [
+     "h2: Start with the work your business needs.",
+     "p: Build a consistent local presence with an eligible Google Business Profile. We define scope, responsibilities and success measures with you before work begins.",
+     "h3: Assess",
+     "p: Understand your current setup, audience, content and business priorities.",
+     "h3: Plan and execute",
+     "p: Agree the appropriate work, access requirements and review process with your team.",
+     "h3: Review",
+     "p: Measure the signals available to your business and use them to plan improvements."
+    ],
+    "links": []
+   },
+   {
+    "cls": "section",
+    "items": [
+     "h2: Explore the wider service.",
+     "p: See how this work connects with your broader digital strategy."
+    ],
+    "links": [
+     "/services/local-seo/"
+    ]
+   },
+   {
+    "cls": "section insight-band",
+    "items": [
+     "p: How we approach the work",
+     "h2: Who can use a Google Business Profile?",
+     "p: Eligibility depends on whether a business makes in-person contact with customers under Google’s current rules. Business details must accurately reflect actual operations.",
+     "p: Review address, service area, categories and website details for consistency; do not create fictitious locations."
+    ],
+    "links": [
+     "/free-website-audit/"
+    ]
+   },
+   {
+    "cls": "section light inner-faq",
+    "items": [
+     "h2: Frequently asked questions",
+     "p: Questions to consider",
+     "su: What happens after an initial conversation?",
+     "p: We review your goals and available information, then discuss scope, responsibilities and next steps. Specific deliverables and timelines are agreed in a proposal or contract.",
+     "su: Can results or rankings be guaranteed?",
+     "p: No. Outcomes depend on the market, competition, website and resources. We agree meaningful ways to review progress without promising rankings or business results."
+    ],
+    "links": []
+   },
+   {
+    "cls": "closing",
+    "items": [
+     "h2: Ready to make your next move?",
+     "p: Tell us about your business, your audience and the markets you want to reach. We’ll discuss the right next step together."
+    ],
+    "links": [
+     "/free-website-audit/"
+    ]
+   }
+  ]
+ },
+ {
+  "path": "/services/google-merchant-center/",
+  "title": "Google Merchant Center | HUXENTECH",
+  "desc": "Prepare product information for eligible Google shopping experiences.",
+  "h1": "Google Merchant Center",
+  "sections": [
+   {
+    "cls": "hero",
+    "items": [
+     "h1: Google Merchant Center",
+     "p: Prepare product information for eligible Google shopping experiences."
+    ],
+    "links": [
+     "/",
+     "/free-website-audit/"
+    ]
+   },
+   {
+    "cls": "section light",
+    "items": [
+     "h2: Start with the work your business needs.",
+     "p: Prepare product information for eligible Google shopping experiences. We define scope, responsibilities and success measures with you before work begins.",
+     "h3: Assess",
+     "p: Understand your current setup, audience, content and business priorities.",
+     "h3: Plan and execute",
+     "p: Agree the appropriate work, access requirements and review process with your team.",
+     "h3: Review",
+     "p: Measure the signals available to your business and use them to plan improvements."
+    ],
+    "links": []
+   },
+   {
+    "cls": "section",
+    "items": [
+     "h2: Explore the wider service.",
+     "p: See how this work connects with your broader digital strategy."
+    ],
+    "links": [
+     "/services/ecommerce/"
+    ]
+   },
+   {
+    "cls": "section insight-band",
+    "items": [
+     "p: How we approach the work",
+     "h2: What does product feed preparation involve?",
+     "p: Product data should accurately represent availability, price, images and landing pages. The store must meet the applicable platform requirements.",
+     "p: Confirm account access and review disapprovals using current Merchant Center guidance."
+    ],
+    "links": [
+     "/free-website-audit/"
+    ]
+   },
+   {
+    "cls": "section light inner-faq",
+    "items": [
+     "h2: Frequently asked questions",
+     "p: Questions to consider",
+     "su: What happens after an initial conversation?",
+     "p: We review your goals and available information, then discuss scope, responsibilities and next steps. Specific deliverables and timelines are agreed in a proposal or contract.",
+     "su: Can results or rankings be guaranteed?",
+     "p: No. Outcomes depend on the market, competition, website and resources. We agree meaningful ways to review progress without promising rankings or business results."
+    ],
+    "links": []
+   },
+   {
+    "cls": "closing",
+    "items": [
+     "h2: Ready to make your next move?",
+     "p: Tell us about your business, your audience and the markets you want to reach. We’ll discuss the right next step together."
+    ],
+    "links": [
+     "/free-website-audit/"
+    ]
+   }
+  ]
+ },
+ {
+  "path": "/services/",
+  "title": "Digital services for sustainable growth | HUXENTECH",
+  "desc": "Bring your website, search visibility, marketing and technology together in one practical growth strategy.",
+  "h1": "Digital services for sustainable growth",
+  "sections": [
+   {
+    "cls": "hero",
+    "items": [
+     "h1: Digital services for sustainable growth",
+     "p: Bring your website, search visibility, marketing and technology together in one practical growth strategy."
+    ],
+    "links": [
+     "/",
+     "/free-website-audit/"
+    ]
+   },
+   {
+    "cls": "section",
+    "items": [
+     "h2: Find the right support",
+     "p: Explore the services that can help your business reach its next audience.",
+     "h3: Website Development",
+     "p: Build a credible, fast and accessible website that helps the right visitors understand your offer and take the next step.",
+     "h3: Google SEO",
+     "p: Build a sustainable search presence through technical SEO, useful content and a clear view of the opportunities that matter.",
+     "h3: GEO Optimization",
+     "p: Improve the clarity, accessibility and evidence behind your content for AI-assisted discovery alongside traditional search.",
+     "h3: Local SEO & Google Maps",
+     "p: Strengthen local discovery with relevant location content and a consistent Google Business Profile where eligible.",
+     "h3: Digital Advertising",
+     "p: Plan and improve Google and Meta campaigns around customer intent, measurable actions and business priorities.",
+     "h3: Social Media Marketing",
+     "p: Build awareness and stronger relationships with social content shaped around the people you want to reach.",
+     "h3: E-commerce Growth",
+     "p: Connect storefront experience, product discovery and marketing to support a more useful shopping journey.",
+     "h3: AI & Automation",
+     "p: Explore practical AI and automation opportunities for research, content and repeatable digital workflows."
+    ],
+    "links": [
+     "/services/web-design/",
+     "/services/seo/",
+     "/services/geo/",
+     "/services/local-seo/",
+     "/services/advertising/",
+     "/services/social-media/",
+     "/services/ecommerce/",
+     "/services/ai-automation/"
+    ]
+   },
+   {
+    "cls": "section insight-band",
+    "items": [
+     "h2: Choose the right starting point",
+     "p: A website, search strategy and marketing channels work best when they support the same customer journey. Start with the business goal and the audience you need to reach.",
+     "p: The scope of each engagement depends on your existing website, markets and resources. We agree priorities and reporting before work begins."
+    ],
+    "links": [
+     "/free-website-audit/"
+    ]
+   },
+   {
+    "cls": "results-section ",
+    "items": [
+     "h2: Search performance,",
+     "p: A selection of metrics shown in the supplied Google Search Console screenshots.",
+     "h3: Client example 01",
+     "p: Last 3 months vs preceding 3 months",
+     "h3: Client example 01",
+     "p: Last 3 months vs preceding 3 months",
+     "h3: Client example 03",
+     "p: Last 3 months vs preceding 3 months",
+     "h3: Client example 06",
+     "p: Last 3 months",
+     "h3: Client example 07",
+     "p: Last 28 days",
+     "h3: Client example 02",
+     "p: Last 28 days",
+     "h3: Client example 08",
+     "p: Last 3 months",
+     "h3: Client example 09",
+     "p: Last 28 days",
+     "h3: Client example 01",
+     "p: Last 28 days",
+     "p: Source: user-supplied Google Search Console screenshots. Periods are shown as captured; exact dates are not visible in every screenshot. Figures may be rounded as displayed. These figures do not measure sales or qualified leads and do not establish what caused a change."
+    ],
+    "links": [
+     "/media/results/evidence-14.webp",
+     "/media/results/evidence-12.webp",
+     "/media/results/evidence-01.webp",
+     "/media/results/evidence-05.webp",
+     "/media/results/evidence-07.webp",
+     "/media/results/evidence-10.webp",
+     "/media/results/evidence-11.webp",
+     "/media/results/evidence-03.webp",
+     "/media/results/evidence-13.webp",
+     "/results/"
+    ]
+   },
+   {
+    "cls": "closing",
+    "items": [
+     "h2: Ready to make your next move?",
+     "p: Tell us about your business, your audience and the markets you want to reach. We’ll discuss the right next step together."
+    ],
+    "links": [
+     "/free-website-audit/"
+    ]
+   }
+  ]
+ },
+ {
+  "path": "/services/instagram/",
+  "title": "Instagram Marketing | HUXENTECH",
+  "desc": "Develop content and campaigns suited to Instagram audiences.",
+  "h1": "Instagram Marketing",
+  "sections": [
+   {
+    "cls": "hero",
+    "items": [
+     "h1: Instagram Marketing",
+     "p: Develop content and campaigns suited to Instagram audiences."
+    ],
+    "links": [
+     "/",
+     "/free-website-audit/"
+    ]
+   },
+   {
+    "cls": "section light",
+    "items": [
+     "h2: Start with the work your business needs.",
+     "p: Develop content and campaigns suited to Instagram audiences. We define scope, responsibilities and success measures with you before work begins.",
+     "h3: Assess",
+     "p: Understand your current setup, audience, content and business priorities.",
+     "h3: Plan and execute",
+     "p: Agree the appropriate work, access requirements and review process with your team.",
+     "h3: Review",
+     "p: Measure the signals available to your business and use them to plan improvements."
+    ],
+    "links": []
+   },
+   {
+    "cls": "section",
+    "items": [
+     "h2: Explore the wider service.",
+     "p: See how this work connects with your broader digital strategy."
+    ],
+    "links": [
+     "/services/social-media/"
+    ]
+   },
+   {
+    "cls": "section insight-band",
+    "items": [
+     "p: How we approach the work",
+     "h2: How can Instagram support a business?",
+     "p: A consistent mix of useful explanations, project context and brand storytelling can help people understand your offer. Choose formats and frequency that your team can sustain.",
+     "p: Define a review process and assess engagement in the context of enquiries and broader business goals."
+    ],
+    "links": [
+     "/free-website-audit/"
+    ]
+   },
+   {
+    "cls": "section light inner-faq",
+    "items": [
+     "h2: Frequently asked questions",
+     "p: Questions to consider",
+     "su: What happens after an initial conversation?",
+     "p: We review your goals and available information, then discuss scope, responsibilities and next steps. Specific deliverables and timelines are agreed in a proposal or contract.",
+     "su: Can results or rankings be guaranteed?",
+     "p: No. Outcomes depend on the market, competition, website and resources. We agree meaningful ways to review progress without promising rankings or business results."
+    ],
+    "links": []
+   },
+   {
+    "cls": "closing",
+    "items": [
+     "h2: Ready to make your next move?",
+     "p: Tell us about your business, your audience and the markets you want to reach. We’ll discuss the right next step together."
+    ],
+    "links": [
+     "/free-website-audit/"
+    ]
+   }
+  ]
+ },
+ {
+  "path": "/services/linkedin/",
+  "title": "LinkedIn Marketing | HUXENTECH",
+  "desc": "Communicate your expertise to professional audiences on LinkedIn.",
+  "h1": "LinkedIn Marketing",
+  "sections": [
+   {
+    "cls": "hero",
+    "items": [
+     "h1: LinkedIn Marketing",
+     "p: Communicate your expertise to professional audiences on LinkedIn."
+    ],
+    "links": [
+     "/",
+     "/free-website-audit/"
+    ]
+   },
+   {
+    "cls": "section light",
+    "items": [
+     "h2: Start with the work your business needs.",
+     "p: Communicate your expertise to professional audiences on LinkedIn. We define scope, responsibilities and success measures with you before work begins.",
+     "h3: Assess",
+     "p: Understand your current setup, audience, content and business priorities.",
+     "h3: Plan and execute",
+     "p: Agree the appropriate work, access requirements and review process with your team.",
+     "h3: Review",
+     "p: Measure the signals available to your business and use them to plan improvements."
+    ],
+    "links": []
+   },
+   {
+    "cls": "section",
+    "items": [
+     "h2: Explore the wider service.",
+     "p: See how this work connects with your broader digital strategy."
+    ],
+    "links": [
+     "/services/social-media/"
+    ]
+   },
+   {
+    "cls": "section insight-band",
+    "items": [
+     "p: How we approach the work",
+     "h2: What content works for professional audiences?",
+     "p: Explain the problems your team solves, the decisions behind your work and practical insights relevant to customers. Use accurate credentials and approved examples.",
+     "p: Agree owners, approval and a realistic publishing cadence before creating a plan."
+    ],
+    "links": [
+     "/free-website-audit/"
+    ]
+   },
+   {
+    "cls": "section light inner-faq",
+    "items": [
+     "h2: Frequently asked questions",
+     "p: Questions to consider",
+     "su: What happens after an initial conversation?",
+     "p: We review your goals and available information, then discuss scope, responsibilities and next steps. Specific deliverables and timelines are agreed in a proposal or contract.",
+     "su: Can results or rankings be guaranteed?",
+     "p: No. Outcomes depend on the market, competition, website and resources. We agree meaningful ways to review progress without promising rankings or business results."
+    ],
+    "links": []
+   },
+   {
+    "cls": "closing",
+    "items": [
+     "h2: Ready to make your next move?",
+     "p: Tell us about your business, your audience and the markets you want to reach. We’ll discuss the right next step together."
+    ],
+    "links": [
+     "/free-website-audit/"
+    ]
+   }
+  ]
+ },
+ {
+  "path": "/services/local-seo/",
+  "title": "Local SEO & Google Maps — Meet nearby customers at the moment of intent | HUXENTECH",
+  "desc": "Strengthen local discovery with relevant location content and a consistent Google Business Profile where eligible.",
+  "h1": "Local SEO & Google Maps: Meet nearby customers at the moment of intent",
+  "sections": [
+   {
+    "cls": "hero",
+    "items": [
+     "h1: Local SEO & Google Maps: Meet nearby customers at the moment of intent",
+     "p: Strengthen local discovery with relevant location content and a consistent Google Business Profile where eligible."
+    ],
+    "links": [
+     "/",
+     "/free-website-audit/"
+    ]
+   },
+   {
+    "cls": "section light",
+    "items": [
+     "h2: A considered path from strategy to execution.",
+     "p: Every engagement begins with your audience, business goals and available resources. Scope, deliverables and reporting are agreed before work begins.",
+     "h3: Local presence",
+     "p: Review business details, service areas and Google Business Profile eligibility.",
+     "h3: Location relevance",
+     "p: Create useful local service information and strengthen website-to-profile connections.",
+     "h3: Measurement",
+     "p: Review local search actions and enquiries with the data available to your business."
+    ],
+    "links": []
+   },
+   {
+    "cls": "section",
+    "items": [
+     "h2: Connected services",
+     "p: A stronger digital presence brings the right channels together.",
+     "h3: Website Development",
+     "p: Build a credible, fast and accessible website that helps the right visitors understand your offer and take the next step.",
+     "h3: Google SEO",
+     "p: Build a sustainable search presence through technical SEO, useful content and a clear view of the opportunities that matter.",
+     "h3: GEO Optimization",
+     "p: Improve the clarity, accessibility and evidence behind your content for AI-assisted discovery alongside traditional search."
+    ],
+    "links": [
+     "/services/web-design/",
+     "/services/seo/",
+     "/services/geo/"
+    ]
+   },
+   {
+    "cls": "section",
+    "items": [
+     "h2: Specialist services",
+     "p: Explore the specific platforms and services that can support your goals.",
+     "h3: Google Business Profile",
+     "p: Build a consistent local presence with an eligible Google Business Profile."
+    ],
+    "links": [
+     "/services/google-business-profile/"
+    ]
+   },
+   {
+    "cls": "section insight-band",
+    "items": [
+     "p: How we approach the work",
+     "h2: What information supports local discovery?",
+     "p: Accurate business details, clear service areas and relevant website information help customers understand your local offer. Google Business Profile eligibility depends on how the business serves customers.",
+     "p: Do not create office or location claims that do not reflect the actual business. Review profile activity alongside enquiries and other available measures."
+    ],
+    "links": [
+     "/free-website-audit/"
+    ]
+   },
+   {
+    "cls": "section light inner-faq",
+    "items": [
+     "h2: Frequently asked questions",
+     "p: Questions to consider",
+     "su: What happens after an initial conversation?",
+     "p: We review your goals and available information, then discuss scope, responsibilities and next steps. Specific deliverables and timelines are agreed in a proposal or contract.",
+     "su: Can results or rankings be guaranteed?",
+     "p: No. Outcomes depend on the market, competition, website and resources. We agree meaningful ways to review progress without promising rankings or business results."
+    ],
+    "links": []
+   },
+   {
+    "cls": "closing",
+    "items": [
+     "h2: Ready to make your next move?",
+     "p: Tell us about your business, your audience and the markets you want to reach. We’ll discuss the right next step together."
+    ],
+    "links": [
+     "/free-website-audit/"
+    ]
+   }
+  ]
+ },
+ {
+  "path": "/services/meta-ads/",
+  "title": "Meta Ads Management | HUXENTECH",
+  "desc": "Plan audience-focused advertising across Meta platforms.",
+  "h1": "Meta Ads Management",
+  "sections": [
+   {
+    "cls": "hero",
+    "items": [
+     "h1: Meta Ads Management",
+     "p: Plan audience-focused advertising across Meta platforms."
+    ],
+    "links": [
+     "/",
+     "/free-website-audit/"
+    ]
+   },
+   {
+    "cls": "section light",
+    "items": [
+     "h2: Start with the work your business needs.",
+     "p: Plan audience-focused advertising across Meta platforms. We define scope, responsibilities and success measures with you before work begins.",
+     "h3: Assess",
+     "p: Understand your current setup, audience, content and business priorities.",
+     "h3: Plan and execute",
+     "p: Agree the appropriate work, access requirements and review process with your team.",
+     "h3: Review",
+     "p: Measure the signals available to your business and use them to plan improvements."
+    ],
+    "links": []
+   },
+   {
+    "cls": "section",
+    "items": [
+     "h2: Explore the wider service.",
+     "p: See how this work connects with your broader digital strategy."
+    ],
+    "links": [
+     "/services/advertising/"
+    ]
+   },
+   {
+    "cls": "section insight-band",
+    "items": [
+     "p: How we approach the work",
+     "h2: What goes into a Meta advertising plan?",
+     "p: Define the audience, creative, offer and destination page, then review available results against an agreed objective.",
+     "p: Account access, budget, tracking and consent should be confirmed before campaigns run."
+    ],
+    "links": [
+     "/free-website-audit/"
+    ]
+   },
+   {
+    "cls": "section light inner-faq",
+    "items": [
+     "h2: Frequently asked questions",
+     "p: Questions to consider",
+     "su: What happens after an initial conversation?",
+     "p: We review your goals and available information, then discuss scope, responsibilities and next steps. Specific deliverables and timelines are agreed in a proposal or contract.",
+     "su: Can results or rankings be guaranteed?",
+     "p: No. Outcomes depend on the market, competition, website and resources. We agree meaningful ways to review progress without promising rankings or business results."
+    ],
+    "links": []
+   },
+   {
+    "cls": "closing",
+    "items": [
+     "h2: Ready to make your next move?",
+     "p: Tell us about your business, your audience and the markets you want to reach. We’ll discuss the right next step together."
+    ],
+    "links": [
+     "/free-website-audit/"
+    ]
+   }
+  ]
+ },
+ {
+  "path": "/services/seo/",
+  "title": "Google SEO — Be easier to find when customers are searching | HUXENTECH",
+  "desc": "Build a sustainable search presence through technical SEO, useful content and a clear view of the opportunities that matter.",
+  "h1": "Google SEO: Be easier to find when customers are searching",
+  "sections": [
+   {
+    "cls": "hero",
+    "items": [
+     "h1: Google SEO: Be easier to find when customers are searching",
+     "p: Build a sustainable search presence through technical SEO, useful content and a clear view of the opportunities that matter."
+    ],
+    "links": [
+     "/",
+     "/free-website-audit/"
+    ]
+   },
+   {
+    "cls": "section light",
+    "items": [
+     "h2: A considered path from strategy to execution.",
+     "p: Every engagement begins with your audience, business goals and available resources. Scope, deliverables and reporting are agreed before work begins.",
+     "h3: Technical foundations",
+     "p: Review crawlability, indexing, site structure, speed and search experience.",
+     "h3: Search intent and content",
+     "p: Map relevant queries to useful pages that answer real customer questions.",
+     "h3: Measurement and iteration",
+     "p: Use agreed reporting to assess visibility, site engagement and enquiries over time."
+    ],
+    "links": []
+   },
+   {
+    "cls": "section",
+    "items": [
+     "h2: Connected services",
+     "p: A stronger digital presence brings the right channels together.",
+     "h3: Website Development",
+     "p: Build a credible, fast and accessible website that helps the right visitors understand your offer and take the next step.",
+     "h3: GEO Optimization",
+     "p: Improve the clarity, accessibility and evidence behind your content for AI-assisted discovery alongside traditional search.",
+     "h3: Local SEO & Google Maps",
+     "p: Strengthen local discovery with relevant location content and a consistent Google Business Profile where eligible."
+    ],
+    "links": [
+     "/services/web-design/",
+     "/services/geo/",
+     "/services/local-seo/"
+    ]
+   },
+   {
+    "cls": "section insight-band",
+    "items": [
+     "p: How we approach the work",
+     "h2: How should a business prioritize SEO work?",
+     "p: Begin with crawlability, indexing and important pages. Then map relevant search intent to useful content and review performance with the data available.",
+     "p: Organic search is a long-term process. Competition, site history and resources affect timing, so avoid promises of specific rankings."
+    ],
+    "links": [
+     "/free-website-audit/"
+    ]
+   },
+   {
+    "cls": "section light inner-faq",
+    "items": [
+     "h2: Frequently asked questions",
+     "p: Questions to consider",
+     "su: What happens after an initial conversation?",
+     "p: We review your goals and available information, then discuss scope, responsibilities and next steps. Specific deliverables and timelines are agreed in a proposal or contract.",
+     "su: Can results or rankings be guaranteed?",
+     "p: No. Outcomes depend on the market, competition, website and resources. We agree meaningful ways to review progress without promising rankings or business results."
+    ],
+    "links": []
+   },
+   {
+    "cls": "closing",
+    "items": [
+     "h2: Ready to make your next move?",
+     "p: Tell us about your business, your audience and the markets you want to reach. We’ll discuss the right next step together."
+    ],
+    "links": [
+     "/free-website-audit/"
+    ]
+   }
+  ]
+ },
+ {
+  "path": "/services/shopify/",
+  "title": "Shopify Development | HUXENTECH",
+  "desc": "Build a clear storefront and shopping experience using Shopify.",
+  "h1": "Shopify Development",
+  "sections": [
+   {
+    "cls": "hero",
+    "items": [
+     "h1: Shopify Development",
+     "p: Build a clear storefront and shopping experience using Shopify."
+    ],
+    "links": [
+     "/",
+     "/free-website-audit/"
+    ]
+   },
+   {
+    "cls": "section light",
+    "items": [
+     "h2: Start with the work your business needs.",
+     "p: Build a clear storefront and shopping experience using Shopify. We define scope, responsibilities and success measures with you before work begins.",
+     "h3: Assess",
+     "p: Understand your current setup, audience, content and business priorities.",
+     "h3: Plan and execute",
+     "p: Agree the appropriate work, access requirements and review process with your team.",
+     "h3: Review",
+     "p: Measure the signals available to your business and use them to plan improvements."
+    ],
+    "links": []
+   },
+   {
+    "cls": "section",
+    "items": [
+     "h2: Explore the wider service.",
+     "p: See how this work connects with your broader digital strategy."
+    ],
+    "links": [
+     "/services/ecommerce/"
+    ]
+   },
+   {
+    "cls": "section insight-band",
+    "items": [
+     "p: How we approach the work",
+     "h2: What should be planned before building a Shopify store?",
+     "p: Organize products, navigation, payment and shipping requirements before choosing the storefront experience. Confirm that the platform and apps support the intended market.",
+     "p: Review product information, customer policies and the purchase journey across devices."
+    ],
+    "links": [
+     "/free-website-audit/"
+    ]
+   },
+   {
+    "cls": "section light inner-faq",
+    "items": [
+     "h2: Frequently asked questions",
+     "p: Questions to consider",
+     "su: What happens after an initial conversation?",
+     "p: We review your goals and available information, then discuss scope, responsibilities and next steps. Specific deliverables and timelines are agreed in a proposal or contract.",
+     "su: Can results or rankings be guaranteed?",
+     "p: No. Outcomes depend on the market, competition, website and resources. We agree meaningful ways to review progress without promising rankings or business results."
+    ],
+    "links": []
+   },
+   {
+    "cls": "closing",
+    "items": [
+     "h2: Ready to make your next move?",
+     "p: Tell us about your business, your audience and the markets you want to reach. We’ll discuss the right next step together."
+    ],
+    "links": [
+     "/free-website-audit/"
+    ]
+   }
+  ]
+ },
+ {
+  "path": "/services/social-media/",
+  "title": "Social Media Marketing — Turn your expertise into an engaging presence | HUXENTECH",
+  "desc": "Build awareness and stronger relationships with social content shaped around the people you want to reach.",
+  "h1": "Social Media Marketing: Turn your expertise into an engaging presence",
+  "sections": [
+   {
+    "cls": "hero",
+    "items": [
+     "h1: Social Media Marketing: Turn your expertise into an engaging presence",
+     "p: Build awareness and stronger relationships with social content shaped around the people you want to reach."
+    ],
+    "links": [
+     "/",
+     "/free-website-audit/"
+    ]
+   },
+   {
+    "cls": "section light",
+    "items": [
+     "h2: A considered path from strategy to execution.",
+     "p: Every engagement begins with your audience, business goals and available resources. Scope, deliverables and reporting are agreed before work begins.",
+     "h3: Channel and audience",
+     "p: Choose platforms and themes based on where your audience spends time.",
+     "h3: Content planning",
+     "p: Develop a practical editorial plan, creative direction and review process.",
+     "h3: Learning and reporting",
+     "p: Use engagement and enquiry signals to improve the content over time."
+    ],
+    "links": []
+   },
+   {
+    "cls": "section",
+    "items": [
+     "h2: Connected services",
+     "p: A stronger digital presence brings the right channels together.",
+     "h3: Website Development",
+     "p: Build a credible, fast and accessible website that helps the right visitors understand your offer and take the next step.",
+     "h3: Google SEO",
+     "p: Build a sustainable search presence through technical SEO, useful content and a clear view of the opportunities that matter.",
+     "h3: GEO Optimization",
+     "p: Improve the clarity, accessibility and evidence behind your content for AI-assisted discovery alongside traditional search."
+    ],
+    "links": [
+     "/services/web-design/",
+     "/services/seo/",
+     "/services/geo/"
+    ]
+   },
+   {
+    "cls": "section",
+    "items": [
+     "h2: Specialist services",
+     "p: Explore the specific platforms and services that can support your goals.",
+     "h3: Instagram Marketing",
+     "p: Develop content and campaigns suited to Instagram audiences.",
+     "h3: TikTok Marketing",
+     "p: Plan short-form content around your audience and brand.",
+     "h3: Facebook Marketing",
+     "p: Connect with relevant audiences through Facebook content and campaigns.",
+     "h3: LinkedIn Marketing",
+     "p: Communicate your expertise to professional audiences on LinkedIn."
+    ],
+    "links": [
+     "/services/instagram/",
+     "/services/tiktok/",
+     "/services/facebook/",
+     "/services/linkedin/"
+    ]
+   },
+   {
+    "cls": "section insight-band",
+    "items": [
+     "p: How we approach the work",
+     "h2: How do you choose social channels?",
+     "p: Start with your audience, the subjects they care about and the resources available to create and review content. Select platforms that fit those priorities.",
+     "p: A practical calendar should define responsibilities, approval and reporting. Engagement is useful context, but it should be evaluated alongside business goals."
+    ],
+    "links": [
+     "/free-website-audit/"
+    ]
+   },
+   {
+    "cls": "section light inner-faq",
+    "items": [
+     "h2: Frequently asked questions",
+     "p: Questions to consider",
+     "su: What happens after an initial conversation?",
+     "p: We review your goals and available information, then discuss scope, responsibilities and next steps. Specific deliverables and timelines are agreed in a proposal or contract.",
+     "su: Can results or rankings be guaranteed?",
+     "p: No. Outcomes depend on the market, competition, website and resources. We agree meaningful ways to review progress without promising rankings or business results."
+    ],
+    "links": []
+   },
+   {
+    "cls": "closing",
+    "items": [
+     "h2: Ready to make your next move?",
+     "p: Tell us about your business, your audience and the markets you want to reach. We’ll discuss the right next step together."
+    ],
+    "links": [
+     "/free-website-audit/"
+    ]
+   }
+  ]
+ },
+ {
+  "path": "/services/tiktok/",
+  "title": "TikTok Marketing | HUXENTECH",
+  "desc": "Plan short-form content around your audience and brand.",
+  "h1": "TikTok Marketing",
+  "sections": [
+   {
+    "cls": "hero",
+    "items": [
+     "h1: TikTok Marketing",
+     "p: Plan short-form content around your audience and brand."
+    ],
+    "links": [
+     "/",
+     "/free-website-audit/"
+    ]
+   },
+   {
+    "cls": "section light",
+    "items": [
+     "h2: Start with the work your business needs.",
+     "p: Plan short-form content around your audience and brand. We define scope, responsibilities and success measures with you before work begins.",
+     "h3: Assess",
+     "p: Understand your current setup, audience, content and business priorities.",
+     "h3: Plan and execute",
+     "p: Agree the appropriate work, access requirements and review process with your team.",
+     "h3: Review",
+     "p: Measure the signals available to your business and use them to plan improvements."
+    ],
+    "links": []
+   },
+   {
+    "cls": "section",
+    "items": [
+     "h2: Explore the wider service.",
+     "p: See how this work connects with your broader digital strategy."
+    ],
+    "links": [
+     "/services/social-media/"
+    ]
+   },
+   {
+    "cls": "section insight-band",
+    "items": [
+     "p: How we approach the work",
+     "h2: How should short-form content be planned?",
+     "p: Choose a relevant audience and a realistic production process, then test useful ideas and review outcomes.",
+     "p: Obtain rights and approvals for people, music and visual material."
+    ],
+    "links": [
+     "/free-website-audit/"
+    ]
+   },
+   {
+    "cls": "section light inner-faq",
+    "items": [
+     "h2: Frequently asked questions",
+     "p: Questions to consider",
+     "su: What happens after an initial conversation?",
+     "p: We review your goals and available information, then discuss scope, responsibilities and next steps. Specific deliverables and timelines are agreed in a proposal or contract.",
+     "su: Can results or rankings be guaranteed?",
+     "p: No. Outcomes depend on the market, competition, website and resources. We agree meaningful ways to review progress without promising rankings or business results."
+    ],
+    "links": []
+   },
+   {
+    "cls": "closing",
+    "items": [
+     "h2: Ready to make your next move?",
+     "p: Tell us about your business, your audience and the markets you want to reach. We’ll discuss the right next step together."
+    ],
+    "links": [
+     "/free-website-audit/"
+    ]
+   }
+  ]
+ },
+ {
+  "path": "/services/web-design/",
+  "title": "Website Development — Websites built to turn interest into action | HUXENTECH",
+  "desc": "Build a credible, fast and accessible website that helps the right visitors understand your offer and take the next step.",
+  "h1": "Website Development: Websites built to turn interest into action",
+  "sections": [
+   {
+    "cls": "hero",
+    "items": [
+     "h1: Website Development: Websites built to turn interest into action",
+     "p: Build a credible, fast and accessible website that helps the right visitors understand your offer and take the next step."
+    ],
+    "links": [
+     "/",
+     "/free-website-audit/"
+    ]
+   },
+   {
+    "cls": "section light",
+    "items": [
+     "h2: A considered path from strategy to execution.",
+     "p: Every engagement begins with your audience, business goals and available resources. Scope, deliverables and reporting are agreed before work begins.",
+     "h3: Strategy and structure",
+     "p: Clarify audiences, journeys, content priorities and conversion paths before design begins.",
+     "h3: Design and development",
+     "p: Create responsive pages, clear calls to action and an experience that works across devices.",
+     "h3: Launch and improvement",
+     "p: Review performance, search foundations and accessibility, then plan ongoing maintenance."
+    ],
+    "links": []
+   },
+   {
+    "cls": "section",
+    "items": [
+     "h2: Connected services",
+     "p: A stronger digital presence brings the right channels together.",
+     "h3: Google SEO",
+     "p: Build a sustainable search presence through technical SEO, useful content and a clear view of the opportunities that matter.",
+     "h3: GEO Optimization",
+     "p: Improve the clarity, accessibility and evidence behind your content for AI-assisted discovery alongside traditional search.",
+     "h3: Local SEO & Google Maps",
+     "p: Strengthen local discovery with relevant location content and a consistent Google Business Profile where eligible."
+    ],
+    "links": [
+     "/services/seo/",
+     "/services/geo/",
+     "/services/local-seo/"
+    ]
+   },
+   {
+    "cls": "section",
+    "items": [
+     "h2: Specialist services",
+     "p: Explore the specific platforms and services that can support your goals.",
+     "h3: WordPress Development",
+     "p: Create a manageable, responsive website on WordPress.",
+     "h3: Website Maintenance",
+     "p: Plan updates, reviews and support for an existing website."
+    ],
+    "links": [
+     "/services/wordpress/",
+     "/services/website-maintenance/"
+    ]
+   },
+   {
+    "cls": "section insight-band",
+    "items": [
+     "p: How we approach the work",
+     "h2: What makes a website effective for international customers?",
+     "p: Start with a clear offer, accessible navigation and pages written for each audience. Consider language, mobile usability, conversion paths and the way each market searches.",
+     "p: Before design begins, identify the questions visitors need answered and the action that matters most, such as an enquiry or product request."
+    ],
+    "links": [
+     "/free-website-audit/"
+    ]
+   },
+   {
+    "cls": "section light inner-faq",
+    "items": [
+     "h2: Frequently asked questions",
+     "p: Questions to consider",
+     "su: What happens after an initial conversation?",
+     "p: We review your goals and available information, then discuss scope, responsibilities and next steps. Specific deliverables and timelines are agreed in a proposal or contract.",
+     "su: Can results or rankings be guaranteed?",
+     "p: No. Outcomes depend on the market, competition, website and resources. We agree meaningful ways to review progress without promising rankings or business results."
+    ],
+    "links": []
+   },
+   {
+    "cls": "closing",
+    "items": [
+     "h2: Ready to make your next move?",
+     "p: Tell us about your business, your audience and the markets you want to reach. We’ll discuss the right next step together."
+    ],
+    "links": [
+     "/free-website-audit/"
+    ]
+   }
+  ]
+ },
+ {
+  "path": "/services/website-maintenance/",
+  "title": "Website Maintenance | HUXENTECH",
+  "desc": "Plan updates, reviews and support for an existing website.",
+  "h1": "Website Maintenance",
+  "sections": [
+   {
+    "cls": "hero",
+    "items": [
+     "h1: Website Maintenance",
+     "p: Plan updates, reviews and support for an existing website."
+    ],
+    "links": [
+     "/",
+     "/free-website-audit/"
+    ]
+   },
+   {
+    "cls": "section light",
+    "items": [
+     "h2: Start with the work your business needs.",
+     "p: Plan updates, reviews and support for an existing website. We define scope, responsibilities and success measures with you before work begins.",
+     "h3: Assess",
+     "p: Understand your current setup, audience, content and business priorities.",
+     "h3: Plan and execute",
+     "p: Agree the appropriate work, access requirements and review process with your team.",
+     "h3: Review",
+     "p: Measure the signals available to your business and use them to plan improvements."
+    ],
+    "links": []
+   },
+   {
+    "cls": "section",
+    "items": [
+     "h2: Explore the wider service.",
+     "p: See how this work connects with your broader digital strategy."
+    ],
+    "links": [
+     "/services/web-design/"
+    ]
+   },
+   {
+    "cls": "section insight-band",
+    "items": [
+     "p: How we approach the work",
+     "h2: What should a maintenance agreement define?",
+     "p: Define responsibility for updates, backups, access, monitoring and support. The appropriate work depends on the website’s platform and risk.",
+     "p: Agree the schedule, scope and response expectations in the contract."
+    ],
+    "links": [
+     "/free-website-audit/"
+    ]
+   },
+   {
+    "cls": "section light inner-faq",
+    "items": [
+     "h2: Frequently asked questions",
+     "p: Questions to consider",
+     "su: What happens after an initial conversation?",
+     "p: We review your goals and available information, then discuss scope, responsibilities and next steps. Specific deliverables and timelines are agreed in a proposal or contract.",
+     "su: Can results or rankings be guaranteed?",
+     "p: No. Outcomes depend on the market, competition, website and resources. We agree meaningful ways to review progress without promising rankings or business results."
+    ],
+    "links": []
+   },
+   {
+    "cls": "closing",
+    "items": [
+     "h2: Ready to make your next move?",
+     "p: Tell us about your business, your audience and the markets you want to reach. We’ll discuss the right next step together."
+    ],
+    "links": [
+     "/free-website-audit/"
+    ]
+   }
+  ]
+ },
+ {
+  "path": "/services/wordpress/",
+  "title": "WordPress Development | HUXENTECH",
+  "desc": "Create a manageable, responsive website on WordPress.",
+  "h1": "WordPress Development",
+  "sections": [
+   {
+    "cls": "hero",
+    "items": [
+     "h1: WordPress Development",
+     "p: Create a manageable, responsive website on WordPress."
+    ],
+    "links": [
+     "/",
+     "/free-website-audit/"
+    ]
+   },
+   {
+    "cls": "section light",
+    "items": [
+     "h2: Start with the work your business needs.",
+     "p: Create a manageable, responsive website on WordPress. We define scope, responsibilities and success measures with you before work begins.",
+     "h3: Assess",
+     "p: Understand your current setup, audience, content and business priorities.",
+     "h3: Plan and execute",
+     "p: Agree the appropriate work, access requirements and review process with your team.",
+     "h3: Review",
+     "p: Measure the signals available to your business and use them to plan improvements."
+    ],
+    "links": []
+   },
+   {
+    "cls": "section",
+    "items": [
+     "h2: Explore the wider service.",
+     "p: See how this work connects with your broader digital strategy."
+    ],
+    "links": [
+     "/services/web-design/"
+    ]
+   },
+   {
+    "cls": "section insight-band",
+    "items": [
+     "p: How we approach the work",
+     "h2: When is WordPress a useful option?",
+     "p: WordPress can suit content-led websites when the team needs an established publishing workflow. The right choice depends on functionality, maintenance and security needs.",
+     "p: Define who owns updates, backups, access and content review before launch."
+    ],
+    "links": [
+     "/free-website-audit/"
+    ]
+   },
+   {
+    "cls": "section light inner-faq",
+    "items": [
+     "h2: Frequently asked questions",
+     "p: Questions to consider",
+     "su: What happens after an initial conversation?",
+     "p: We review your goals and available information, then discuss scope, responsibilities and next steps. Specific deliverables and timelines are agreed in a proposal or contract.",
+     "su: Can results or rankings be guaranteed?",
+     "p: No. Outcomes depend on the market, competition, website and resources. We agree meaningful ways to review progress without promising rankings or business results."
+    ],
+    "links": []
+   },
+   {
+    "cls": "closing",
+    "items": [
+     "h2: Ready to make your next move?",
+     "p: Tell us about your business, your audience and the markets you want to reach. We’ll discuss the right next step together."
+    ],
+    "links": [
+     "/free-website-audit/"
+    ]
+   }
+  ]
+ },
+ {
+  "path": "/solutions/chinese-business-global-expansion/",
+  "title": "Bring your business to a wider world. | HUXENTECH",
+  "desc": "We help Chinese manufacturers, professional service firms and brands present their expertise to international customers.",
+  "h1": "Bring your business to a wider world.",
+  "sections": [
+   {
+    "cls": "hero",
+    "items": [
+     "h1: Bring your business to a wider world.",
+     "p: We help Chinese manufacturers, professional service firms and brands present their expertise to international customers."
+    ],
+    "links": [
+     "/",
+     "/free-website-audit/"
+    ]
+   },
+   {
+    "cls": "section light",
+    "items": [
+     "h2: Start with the customers you want to reach.",
+     "p: We bring strategy, useful content and technology together around your business goals.",
+     "h3: Find the right audience",
+     "p: Understand the markets, search questions and customer needs that matter to your business.",
+     "h3: Build trust online",
+     "p: Create a clear website and a consistent digital presence that helps customers understand your offer.",
+     "h3: Improve over time",
+     "p: Agree practical reporting and use the available data to guide the next steps."
+    ],
+    "links": []
+   },
+   {
+    "cls": "section",
+    "items": [
+     "h2: Explore our services",
+     "p: A connected approach to international growth.",
+     "h3: Website Development",
+     "p: Build a credible, fast and accessible website that helps the right visitors understand your offer and take the next step.",
+     "h3: Google SEO",
+     "p: Build a sustainable search presence through technical SEO, useful content and a clear view of the opportunities that matter.",
+     "h3: Digital Advertising",
+     "p: Plan and improve Google and Meta campaigns around customer intent, measurable actions and business priorities."
+    ],
+    "links": [
+     "/services/web-design/",
+     "/services/seo/",
+     "/services/advertising/"
+    ]
+   },
+   {
+    "cls": "section insight-band",
+    "items": [
+     "h2: Make international enquiries easier",
+     "p: Give overseas buyers clear information about your services, products, capabilities and the next step. Consider language and market context when deciding what to publish.",
+     "p: Start with a focused group of target markets and review the quality of enquiries, not just traffic or impressions."
+    ],
+    "links": [
+     "/free-website-audit/"
+    ]
+   },
+   {
+    "cls": "closing",
+    "items": [
+     "h2: Ready to make your next move?",
+     "p: Tell us about your business, your audience and the markets you want to reach. We’ll discuss the right next step together."
+    ],
+    "links": [
+     "/free-website-audit/"
+    ]
+   }
+  ]
+ },
+ {
+  "path": "/solutions/overseas-chinese-business/",
+  "title": "Build a stronger local presence, wherever you call home. | HUXENTECH",
+  "desc": "We help overseas Chinese businesses connect with local customers through clear websites, search visibility and relevant marketing.",
+  "h1": "Build a stronger local presence, wherever you call home.",
+  "sections": [
+   {
+    "cls": "hero",
+    "items": [
+     "h1: Build a stronger local presence, wherever you call home.",
+     "p: We help overseas Chinese businesses connect with local customers through clear websites, search visibility and relevant marketing."
+    ],
+    "links": [
+     "/",
+     "/free-website-audit/"
+    ]
+   },
+   {
+    "cls": "section light",
+    "items": [
+     "h2: Start with the customers you want to reach.",
+     "p: We bring strategy, useful content and technology together around your business goals.",
+     "h3: Find the right audience",
+     "p: Understand the markets, search questions and customer needs that matter to your business.",
+     "h3: Build trust online",
+     "p: Create a clear website and a consistent digital presence that helps customers understand your offer.",
+     "h3: Improve over time",
+     "p: Agree practical reporting and use the available data to guide the next steps."
+    ],
+    "links": []
+   },
+   {
+    "cls": "section",
+    "items": [
+     "h2: Explore our services",
+     "p: A connected approach to international growth.",
+     "h3: Website Development",
+     "p: Build a credible, fast and accessible website that helps the right visitors understand your offer and take the next step.",
+     "h3: Google SEO",
+     "p: Build a sustainable search presence through technical SEO, useful content and a clear view of the opportunities that matter.",
+     "h3: Digital Advertising",
+     "p: Plan and improve Google and Meta campaigns around customer intent, measurable actions and business priorities."
+    ],
+    "links": [
+     "/services/web-design/",
+     "/services/seo/",
+     "/services/advertising/"
+    ]
+   },
+   {
+    "cls": "section insight-band",
+    "items": [
+     "h2: Connect local visibility with a clear website",
+     "p: Customers need to understand what you offer, where you work and how to get in touch. Build accurate business information and useful service content around those questions.",
+     "p: Where eligible, local search and Google Business Profile work can complement your website. We can discuss Chinese and English requirements when defining the scope."
+    ],
+    "links": [
+     "/free-website-audit/"
+    ]
+   },
+   {
+    "cls": "closing",
+    "items": [
+     "h2: Ready to make your next move?",
+     "p: Tell us about your business, your audience and the markets you want to reach. We’ll discuss the right next step together."
+    ],
+    "links": [
+     "/free-website-audit/"
+    ]
+   }
+  ]
+ },
+ {
+  "path": "/terms-of-service/",
+  "title": "Terms of service | HUXENTECH",
+  "desc": "Contact HUXENTECH and find information about this website.",
+  "h1": "Terms of service",
+  "sections": [
+   {
+    "cls": "hero",
+    "items": [
+     "h1: Terms of service",
+     "p: Information about this website and how to contact us."
+    ],
+    "links": [
+     "/",
+     "/contact/"
+    ]
+   },
+   {
+    "cls": "section legal-section",
+    "items": [
+     "p: HUXENTECH",
+     "h2: Terms of service",
+     "p: This page is not a final policy. The applicable terms and the relevant business and technical details are still being confirmed.",
+     "h2: Need more information?",
+     "p: For questions about this website, your information or service terms, email info@huxentech.com .",
+     "h2: Next steps",
+     "p: Until the policy is finalized, please contact us for information relevant to your circumstances."
+    ],
+    "links": [
+     "/contact/"
+    ]
+   }
+  ]
+ },
+ {
+  "path": "/testimonials/",
+  "title": "Real experiences, shared with permission. | HUXENTECH",
+  "desc": "Client perspectives help explain what collaboration looks like. We publish testimonials only when they are authentic and approved for use.",
+  "h1": "Real experiences, shared with permission.",
+  "sections": [
+   {
+    "cls": "hero",
+    "items": [
+     "h1: Real experiences, shared with permission.",
+     "p: Client perspectives help explain what collaboration looks like. We publish testimonials only when they are authentic and approved for use."
+    ],
+    "links": [
+     "/",
+     "/free-website-audit/"
+    ]
+   },
+   {
+    "cls": "section light",
+    "items": [
+     "h2: Client stories are being prepared.",
+     "p: Authorized testimonials will appear here once the relevant clients have approved their words and attribution."
+    ],
+    "links": [
+     "/work/"
+    ]
+   },
+   {
+    "cls": "closing",
+    "items": [
+     "h2: Ready to make your next move?",
+     "p: Tell us about your business, your audience and the markets you want to reach. We’ll discuss the right next step together."
+    ],
+    "links": [
+     "/free-website-audit/"
+    ]
+   }
+  ]
+ },
+ {
+  "path": "/work/fujian-jinkaili/",
+  "title": "Fujian Jinkaili | HUXENTECH website project",
+  "desc": "Fujian Jinkaili is featured in the HUXENTECH website portfolio. Industry: Hygiene products manufacturing.",
+  "h1": "Fujian Jinkaili",
+  "sections": [
+   {
+    "cls": "hero",
+    "items": [
+     "h1: Fujian Jinkaili",
+     "p: Fujian Jinkaili is featured in the HUXENTECH website portfolio. Industry: Hygiene products manufacturing."
+    ],
+    "links": [
+     "/work/",
+     "/free-website-audit/"
+    ]
+   },
+   {
+    "cls": "section light",
+    "items": [
+     "h2: Project overview",
+     "p: This project is presented in the HUXENTECH website portfolio as a digital experience for the hygiene products manufacturing sector.",
+     "p: The preview below shows the website presentation. For the project background, service scope and available details, visit the original project page."
+    ],
+    "links": []
+   },
+   {
+    "cls": "section insight-band",
+    "items": [
+     "h2: About project results",
+     "p: No authorized, verified performance figures are published on this page. Growth results, reporting periods and sources can be added after the relevant evidence has been reviewed.",
+     "p: Explore related services"
+    ],
+    "links": [
+     "/services/web-design/",
+     "/industries/manufacturing/"
+    ]
+   }
+  ]
+ },
+ {
+  "path": "/work/",
+  "title": "Selected work, built for a wider world. | HUXENTECH",
+  "desc": "Explore website projects across construction, manufacturing, digital platforms, e-commerce and automotive.",
+  "h1": "Selected work, built for a wider world.",
+  "sections": [
+   {
+    "cls": "hero",
+    "items": [
+     "h1: Selected work, built for a wider world.",
+     "p: Explore website projects across construction, manufacturing, digital platforms, e-commerce and automotive."
+    ],
+    "links": [
+     "/",
+     "/free-website-audit/"
+    ]
+   },
+   {
+    "cls": "section",
+    "items": [
+     "h2: Featured projects",
+     "p: Visit the existing project pages for available details. Growth results will be added when the evidence is ready for publication.",
+     "h3: KK Global Constructions",
+     "p: Property development · View project details",
+     "h3: KK TimberMax",
+     "p: Timber flooring · View project details",
+     "h3: Fujian Jinkaili",
+     "p: Hygiene manufacturing · View project details",
+     "h3: StateHive",
+     "p: Digital platform · View project details",
+     "h3: Lumina Blooms",
+     "p: Floral gifts and e-commerce · View project details",
+     "h3: VoltBridge Auto",
+     "p: Automotive and EV export · View project details"
+    ],
+    "links": [
+     "/work/kk-global-constructions/",
+     "/work/kk-timbermax/",
+     "/work/fujian-jinkaili/",
+     "/work/statehive/",
+     "/work/lumina-blooms/",
+     "/work/voltbridge-auto/"
+    ]
+   },
+   {
+    "cls": "section insight-band",
+    "items": [
+     "h2: About these projects",
+     "p: The featured websites show a range of industries and digital experiences. Follow a project link for the details currently available on the existing HUXENTECH website.",
+     "p: Verified growth results, reporting periods and source data will only be added when they have been reviewed and approved for publication."
+    ],
+    "links": [
+     "/free-website-audit/"
+    ]
+   },
+   {
+    "cls": "closing",
+    "items": [
+     "h2: Ready to make your next move?",
+     "p: Tell us about your business, your audience and the markets you want to reach. We’ll discuss the right next step together."
+    ],
+    "links": [
+     "/free-website-audit/"
+    ]
+   }
+  ]
+ },
+ {
+  "path": "/work/kk-global-constructions/",
+  "title": "KK Global Constructions | HUXENTECH website project",
+  "desc": "KK Global Constructions is featured in the HUXENTECH website portfolio. Industry: Construction and property development.",
+  "h1": "KK Global Constructions",
+  "sections": [
+   {
+    "cls": "hero",
+    "items": [
+     "h1: KK Global Constructions",
+     "p: KK Global Constructions is featured in the HUXENTECH website portfolio. Industry: Construction and property development."
+    ],
+    "links": [
+     "/work/",
+     "/free-website-audit/"
+    ]
+   },
+   {
+    "cls": "section light",
+    "items": [
+     "h2: Project overview",
+     "p: This project is presented in the HUXENTECH website portfolio as a digital experience for the construction and property development sector.",
+     "p: The preview below shows the website presentation. For the project background, service scope and available details, visit the original project page."
+    ],
+    "links": []
+   },
+   {
+    "cls": "section insight-band",
+    "items": [
+     "h2: About project results",
+     "p: No authorized, verified performance figures are published on this page. Growth results, reporting periods and sources can be added after the relevant evidence has been reviewed.",
+     "p: Explore related services"
+    ],
+    "links": [
+     "/services/web-design/",
+     "/industries/construction/"
+    ]
+   }
+  ]
+ },
+ {
+  "path": "/work/kk-timbermax/",
+  "title": "KK TimberMax | HUXENTECH website project",
+  "desc": "KK TimberMax is featured in the HUXENTECH website portfolio. Industry: Timber flooring.",
+  "h1": "KK TimberMax",
+  "sections": [
+   {
+    "cls": "hero",
+    "items": [
+     "h1: KK TimberMax",
+     "p: KK TimberMax is featured in the HUXENTECH website portfolio. Industry: Timber flooring."
+    ],
+    "links": [
+     "/work/",
+     "/free-website-audit/"
+    ]
+   },
+   {
+    "cls": "section light",
+    "items": [
+     "h2: Project overview",
+     "p: This project is presented in the HUXENTECH website portfolio as a digital experience for the timber flooring sector.",
+     "p: The preview below shows the website presentation. For the project background, service scope and available details, visit the original project page."
+    ],
+    "links": []
+   },
+   {
+    "cls": "section insight-band",
+    "items": [
+     "h2: About project results",
+     "p: No authorized, verified performance figures are published on this page. Growth results, reporting periods and sources can be added after the relevant evidence has been reviewed.",
+     "p: Explore related services"
+    ],
+    "links": [
+     "/services/web-design/",
+     "/industries/construction/"
+    ]
+   }
+  ]
+ },
+ {
+  "path": "/work/lumina-blooms/",
+  "title": "Lumina Blooms | HUXENTECH website project",
+  "desc": "Lumina Blooms is featured in the HUXENTECH website portfolio. Industry: Floral gifts and e-commerce.",
+  "h1": "Lumina Blooms",
+  "sections": [
+   {
+    "cls": "hero",
+    "items": [
+     "h1: Lumina Blooms",
+     "p: Lumina Blooms is featured in the HUXENTECH website portfolio. Industry: Floral gifts and e-commerce."
+    ],
+    "links": [
+     "/work/",
+     "/free-website-audit/"
+    ]
+   },
+   {
+    "cls": "section light",
+    "items": [
+     "h2: Project overview",
+     "p: This project is presented in the HUXENTECH website portfolio as a digital experience for the floral gifts and e-commerce sector.",
+     "p: The preview below shows the website presentation. For the project background, service scope and available details, visit the original project page."
+    ],
+    "links": []
+   },
+   {
+    "cls": "section insight-band",
+    "items": [
+     "h2: About project results",
+     "p: No authorized, verified performance figures are published on this page. Growth results, reporting periods and sources can be added after the relevant evidence has been reviewed.",
+     "p: Explore related services"
+    ],
+    "links": [
+     "/services/web-design/",
+     "/industries/ecommerce/"
+    ]
+   }
+  ]
+ },
+ {
+  "path": "/work/statehive/",
+  "title": "StateHive | HUXENTECH website project",
+  "desc": "StateHive is featured in the HUXENTECH website portfolio. Industry: Digital platform.",
+  "h1": "StateHive",
+  "sections": [
+   {
+    "cls": "hero",
+    "items": [
+     "h1: StateHive",
+     "p: StateHive is featured in the HUXENTECH website portfolio. Industry: Digital platform."
+    ],
+    "links": [
+     "/work/",
+     "/free-website-audit/"
+    ]
+   },
+   {
+    "cls": "section light",
+    "items": [
+     "h2: Project overview",
+     "p: This project is presented in the HUXENTECH website portfolio as a digital experience for the digital platform sector.",
+     "p: The preview below shows the website presentation. For the project background, service scope and available details, visit the original project page."
+    ],
+    "links": []
+   },
+   {
+    "cls": "section insight-band",
+    "items": [
+     "h2: About project results",
+     "p: No authorized, verified performance figures are published on this page. Growth results, reporting periods and sources can be added after the relevant evidence has been reviewed.",
+     "p: Explore related services"
+    ],
+    "links": [
+     "/services/web-design/",
+     "/industries/local-business/"
+    ]
+   }
+  ]
+ },
+ {
+  "path": "/work/voltbridge-auto/",
+  "title": "VoltBridge Auto | HUXENTECH website project",
+  "desc": "VoltBridge Auto is featured in the HUXENTECH website portfolio. Industry: Automotive and EV export.",
+  "h1": "VoltBridge Auto",
+  "sections": [
+   {
+    "cls": "hero",
+    "items": [
+     "h1: VoltBridge Auto",
+     "p: VoltBridge Auto is featured in the HUXENTECH website portfolio. Industry: Automotive and EV export."
+    ],
+    "links": [
+     "/work/",
+     "/free-website-audit/"
+    ]
+   },
+   {
+    "cls": "section light",
+    "items": [
+     "h2: Project overview",
+     "p: This project is presented in the HUXENTECH website portfolio as a digital experience for the automotive and ev export sector.",
+     "p: The preview below shows the website presentation. For the project background, service scope and available details, visit the original project page."
+    ],
+    "links": []
+   },
+   {
+    "cls": "section insight-band",
+    "items": [
+     "h2: About project results",
+     "p: No authorized, verified performance figures are published on this page. Growth results, reporting periods and sources can be added after the relevant evidence has been reviewed.",
+     "p: Explore related services"
+    ],
+    "links": [
+     "/services/web-design/",
+     "/industries/automotive/"
+    ]
+   }
+  ]
+ }
+]

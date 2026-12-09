@@ -1,0 +1,443 @@
+// Build all English inner pages from shared templates.
+// Usage: node build/build.mjs   (no dependencies)
+// Header, footer, SVG symbols, base styles and the WebGL field are taken from index.html so every page matches the homepage.
+import fs from 'node:fs';
+import path from 'node:path';
+import {fileURLToPath} from 'node:url';
+import {S as SV, CATS, PROCESS, WHY} from './content/services.mjs';
+import {I as IND} from './content/industries.mjs';
+import {M as MK, LOCAL} from './content/markets.mjs';
+import {WORK, ARTICLES} from './content/misc.mjs';
+
+const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const rd = f => fs.readFileSync(path.join(ROOT, f), 'utf8');
+const wr = (f, s) => { fs.mkdirSync(path.dirname(path.join(ROOT, f)), {recursive:true}); fs.writeFileSync(path.join(ROOT, f), s); };
+const HOME = rd('index.html');
+const cut = (s, a, b, from=0) => { const i = s.indexOf(a, from); if (i < 0) throw new Error('marker not found: '+a); const j = s.indexOf(b, i + a.length); if (j < 0) throw new Error('end not found: '+b); return s.slice(i, j); };
+
+/* ---------- shared pieces extracted from the homepage ---------- */
+const baseCss = cut(HOME, '<style>', '</style>').slice(7);
+wr('assets/v2/base.css', '/* Extracted from index.html by build/build.mjs — do not edit by hand */\n' + baseCss);
+wr('assets/v2/pages.css', rd('build/pages.css'));
+const fieldJs = cut(HOME, 'const cv = document.getElementById(\'field\');', '/* ===================== hero dust particles');
+wr('assets/v2/pages.js', rd('build/runtime.js').replace('/*@@FIELD@@*/', fieldJs));
+const headLinks = [...HOME.slice(0, HOME.indexOf('<style>')).matchAll(/<link rel="(?:icon|preconnect|preload)"[^>]*>(?:<noscript>.*?<\/noscript>)?/g)].map(m => m[0]).join('\n');
+const SVGDEFS = cut(HOME, '<svg width="0" height="0"', '</svg>') + '</svg>';
+const fixLinks = s => s.replace(/href="#top"/g, 'href="/"').replace(/href="#process"/g, 'href="/#process"');
+const TOPBAR = fixLinks(cut(HOME, '<div class="progress-top"', '<header class="nav"'));
+const HEADER = fixLinks(cut(HOME, '<header class="nav" id="nav">', '</header>') + '</header>');
+const FOOTER = fixLinks(cut(HOME, '<footer class="cta" id="contact"', '</footer>') + '</footer>');
+const LEG = Object.fromEntries(JSON.parse(rd('build/source/legacy.json')).map(p => [p.path, p]));
+const RESULTS = rd('build/source/results-section.html');
+
+/* ---------- helpers ---------- */
+const esc = s => String(s ?? '').replace(/&(?!(?:[a-z]+|#\d+);)/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+const NE = '<svg viewBox="0 0 14 14" aria-hidden="true"><use href="#ne"/></svg>';
+const AR = '<svg viewBox="0 0 14 14" aria-hidden="true"><use href="#arr"/></svg>';
+const BI = '<i><svg viewBox="0 0 10 10" fill="none" stroke-width="1.6"><path d="M2 8 8 2M3.5 2H8v4.5"/></svg></i>';
+const P = {
+  browser:'<rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M7 6.5h.01M10 6.5h.01"/>',
+  search:'<circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5 5"/>',
+  spark:'<path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/><path d="M19 16l.7 1.8 1.8.7-1.8.7L19 21l-.7-1.8-1.8-.7 1.8-.7z"/>',
+  pin:'<path d="M12 21s-6-5.4-6-10a6 6 0 0 1 12 0c0 4.6-6 10-6 10z"/><circle cx="12" cy="11" r="2.2"/>',
+  target:'<circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="4"/><circle cx="12" cy="12" r=".8"/>',
+  chat:'<path d="M5 5h14v10H9l-4 4z"/><path d="M9 10h6"/>',
+  bag:'<path d="M5 8h14l-1 12H6z"/><path d="M9 8a3 3 0 0 1 6 0"/>',
+  code:'<path d="m8 8-4 4 4 4M16 8l4 4-4 4M13 5l-2 14"/>',
+  camera:'<rect x="3" y="7" width="18" height="13" rx="3"/><circle cx="12" cy="13.5" r="3.5"/><path d="M8 7l1.5-2.5h5L16 7"/>',
+  briefcase:'<rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5h6v2M3 12h18"/>',
+  play:'<rect x="3" y="4" width="18" height="16" rx="3"/><path d="m10 9 5 3-5 3z"/>',
+  shield:'<path d="M12 3 5 6v6c0 4.5 3 7.5 7 9 4-1.5 7-4.5 7-9V6z"/><path d="m9 12 2 2 4-4"/>',
+  factory:'<path d="M3 20V10l6 3V9l6 3V5h6v15z"/><path d="M7 16h2M12 16h2M17 16h2"/>',
+  crane:'<path d="M5 20V5l14 3M5 5l6 3M19 8v5M17 13h4v3h-4z"/><path d="M3 20h8"/>',
+  car:'<path d="M4 16v-3l2-5h12l2 5v3z"/><circle cx="8" cy="16.5" r="1.8"/><circle cx="16" cy="16.5" r="1.8"/>',
+  cap:'<path d="m2 9 10-5 10 5-10 5z"/><path d="M6 11v5c3 2 9 2 12 0v-5M22 9v6"/>',
+  heart:'<path d="M12 20s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.5-7 10-7 10z"/>',
+  scale:'<path d="M12 4v16M6 20h12M5 7h14M7 7l-3 6a3 3 0 0 0 6 0zM17 7l-3 6a3 3 0 0 0 6 0z"/>',
+  chart:'<path d="M4 20V4M4 20h16"/><path d="m8 15 4-4 3 3 5-6"/>',
+  globe:'<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.5 3.9 5.5 3.9 9s-1.3 6.5-3.9 9c-2.6-2.5-3.9-5.5-3.9-9S9.4 5.5 12 3z"/>',
+  home:'<path d="m3 11 9-7 9 7"/><path d="M5 10v10h14V10M10 20v-6h4v6"/>',
+  users:'<circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0M16 4.5a3.5 3.5 0 0 1 0 7M18 14a6 6 0 0 1 4 6"/>',
+  clock:'<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
+  layers:'<path d="m12 3 9 5-9 5-9-5z"/><path d="m3 13 9 5 9-5"/>',
+  mail:'<rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/>',
+  phone:'<path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a1 1 0 0 1-1 1A16 16 0 0 1 4 5a1 1 0 0 1 1-1z"/>',
+  doc:'<path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5M10 13h6M10 17h6"/>',
+  check:'<circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/>',
+  compass:'<circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2 5-5 2 2-5z"/>',
+};
+const ic = n => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${P[n]||P.spark}</svg>`;
+const icb = n => `<span class="xico">${ic(n)}</span>`;
+const btn = (label, href, kind='grad') => kind==='grad' ? `<a class="btn btn-grad" href="${href}">${esc(label)} ${BI}</a>` : `<a class="btn btn-${kind}" href="${href}">${esc(label)}</a>`;
+const ul = items => `<ul class="xlist">${items.map(i => `<li>${esc(i)}</li>`).join('')}</ul>`;
+const pad2 = n => String(n).padStart(2, '0');
+const svcName = slug => SV[slug]?.name || slug;
+const indName = slug => IND[slug]?.name || slug;
+
+/* legacy content accessor */
+function L(p){
+  const d = LEG[p] || {sections:[]}; const out = {h1:d.h1, desc:d.desc, title:d.title, pillars:[], head:null, insight:null};
+  for (const s of d.sections){
+    const it = s.items.map(x => { const k = x.indexOf(': '); return [x.slice(0,k).trim(), x.slice(k+2)]; });
+    if (/section light$/.test(s.cls) || s.cls === 'section light'){ out.head = {h2:(it.find(x=>x[0]==='h2')||[])[1], p:(it.find(x=>x[0]==='p')||[])[1]};
+      for (let k=0;k<it.length;k++) if (it[k][0]==='h3') out.pillars.push([it[k][1], (it[k+1]||[])[1]||'']); }
+    if (/insight-band/.test(s.cls)){ const ps = it.filter(x=>x[0]==='p').map(x=>x[1]); out.insight = {h2:(it.find(x=>x[0]==='h2')||[])[1], ps:ps.filter(p=>p!=='How we approach the work')}; }
+  }
+  return out;
+}
+
+/* ---------- components ---------- */
+const COMPANY = [['12+','Years of digital delivery'],['500+','Projects delivered'],['7','Target markets'],['2','China offices · remote delivery']];
+function banner(o){
+  const crumbs = o.crumbs ? `<nav class="xcrumb" aria-label="Breadcrumb" data-fade>${o.crumbs.map(([t,h],i)=> (i?'<span>/</span>':'') + (h?`<a href="${h}">${esc(t)}</a>`:`<b>${esc(t)}</b>`)).join('')}</nav>` : '';
+  const stats = o.stats===false ? '' : `<div class="wrap xb-stats" data-fade>${(o.stats||COMPANY).map(([v,l])=>`<div><b>${esc(v)}</b><span>${esc(l)}</span></div>`).join('')}</div>`;
+  return `<section class="xb${o.center?' is-center':''}" data-field="${o.field||'rise'}" aria-labelledby="h1">
+  <canvas id="dust" aria-hidden="true"></canvas><div class="xb-floor" aria-hidden="true"><i></i></div><div class="xb-horizon" aria-hidden="true"></div>
+  <div class="wrap xb-inner">
+    <div>${crumbs}<span class="eyebrow" data-fade>${esc(o.eyebrow)}</span><h1 id="h1" data-split>${esc(o.h1)}</h1><p class="xlead" data-fade>${esc(o.lead)}</p>
+      <div class="xb-ctas" data-fade>${(o.ctas||[['Get a free website audit','/free-website-audit/'],['Talk to our team','#contact','ghost']]).map(c=>btn(c[0],c[1],c[2])).join('')}</div>
+      ${o.chips?`<div class="xchips" data-fade>${o.chips.map(c=>`<span class="xchip">${esc(c)}</span>`).join('')}</div>`:''}</div>
+    ${o.visual?`<div class="xb-visual">${o.visual}</div>`:''}
+  </div>${stats}
+  <div class="xscroll" aria-hidden="true"><i></i>Scroll</div>
+</section>`;
+}
+const panel = (title, tag, rows, floats=[]) => `<div class="xpanel"><div class="xpanel-h"><b>${esc(title)}</b><span class="xpanel-dots"><i></i><i></i><i></i></span></div>${rows.map(r=>`<div class="xrow">${icb(r[2]||'check')}<div><b>${esc(r[0])}</b><span>${esc(r[1])}</span></div>${tag?`<em>${esc(tag)}</em>`:''}</div>`).join('')}</div>${floats.map((f,i)=>`<div class="xfloat f${i+1}"><i>${f[0]}</i>${esc(f[1])}</div>`).join('')}`;
+function sec(o){
+  const head = o.head ? `<div class="xh${o.head.center?' center':''}"><div><span class="eyebrow" data-fade>${esc(o.head.eyebrow||'')}</span><h2 data-split>${esc(o.head.h2)}</h2></div>${o.head.p?`<p data-fade>${esc(o.head.p)}</p>`:''}</div>` : '';
+  return `<section class="xs${o.light?' light':''}${o.tight?' tight':''}${o.cls?' '+o.cls:''}"${o.id?` id="${o.id}"`:''}${o.field&&!o.light?` data-field="${o.field}"`:''}><div class="wrap">${head}${o.html||''}</div></section>`;
+}
+const marquee = items => `<section class="xs tight" style="padding:24px 0" aria-hidden="true"><div class="xmq"><div class="xmq-t">${[...items,...items].map(i=>`<span>${esc(i)}</span>`).join('')}</div></div></section>`;
+const cards = (items, cols=3, numbered=true) => `<div class="xg c${cols}" data-stagger>${items.map((c,i)=>`<article class="xcard xspot">${numbered?`<div class="xnum">${pad2(i+1)}</div>`:icb(c[2]||'spark')}<h3 style="margin-top:28px">${esc(c[0])}</h3><p>${esc(c[1])}</p>${c[3]?`<a class="xlink" href="${c[3]}">${esc(c[4]||'Learn more')} ${NE}</a>`:''}</article>`).join('')}</div>`;
+const bento = items => `<div class="xbento" data-stagger>${items.map(c=>`<article class="xcard xspot xglow ${c.cls||''}">${icb(c.icon||'spark')}<h3>${esc(c.t)}</h3><p>${esc(c.p)}</p>${c.href?`<a class="xlink" href="${c.href}">${esc(c.link||'Learn more')} ${NE}</a>`:''}</article>`).join('')}</div>`;
+function tabs(list){
+  return `<div data-tabs><div class="xt-list" role="tablist"><span class="xt-ink" aria-hidden="true"></span>${list.map((t,i)=>`<button type="button" role="tab" data-tab="${i}"${i?'':' class="on"'} aria-selected="${!i}">${esc(t.label)}</button>`).join('')}</div>
+  ${list.map((t,i)=>`<div class="xt-panel" role="tabpanel" data-panel="${i}"${i?' hidden':''}><div><span class="xtag">${pad2(i+1)} / ${pad2(list.length)}</span><h3>${esc(t.h)}</h3>${t.p?`<p class="xmute" style="margin-top:12px;line-height:1.7">${esc(t.p)}</p>`:''}${t.items?ul(t.items):''}${t.href?`<a class="xlink" href="${t.href}">${esc(t.link||'Explore')} ${NE}</a>`:''}</div>
+    <div class="xt-art" aria-hidden="true"><div class="xmock"><small>${esc(t.mockSub||'Workstream')}</small><b>${esc(t.mock||t.label)}</b><div class="xbars" style="margin-top:14px">${(t.items||[1,2,3,4]).slice(0,4).map((_,k)=>`<i style="--w:${[86,64,72,48][k]}%"></i>`).join('')}</div></div></div></div>`).join('')}</div>`;
+}
+const stack = list => `<div class="xstack" data-stack>${list.map((c,i)=>`<article class="xstack-card" style="--i:${i}"><div class="xnum">${pad2(i+1)}</div><div><h3>${esc(c[0])}</h3><p>${esc(c[1])}</p></div>${c[2]?ul(c[2]):`<div class="xstage"><small>Stage ${pad2(i+1)} of ${pad2(list.length)}</small><div class="xstage-bar">${list.map((_,k)=>`<i${k<=i?' class="on"':''}></i>`).join('')}</div><p>${esc(c[3]||'')}</p></div>`}</article>`).join('')}</div>`;
+function carousel(head, items, light){
+  return `<div data-carousel><div class="xcar-head"><div><span class="eyebrow" data-fade>${esc(head.eyebrow||'')}</span><h2 data-split>${esc(head.h2)}</h2>${head.p?`<p class="${light?'':'xmute'}" style="margin-top:14px;max-width:520px;${light?'color:var(--dark-mute)':''}" data-fade>${esc(head.p)}</p>`:''}</div>
+  <div class="xcar-nav"><button type="button" class="xcar-prev" aria-label="Previous">${AR}</button><button type="button" class="xcar-next" aria-label="Next">${AR}</button></div></div>
+  <div class="xcar-track">${items.join('')}</div><div class="xcar-bar"><i></i></div></div>`;
+}
+const ccard = (t, p, href, icon, tag) => `<article class="xcard xspot">${icb(icon||'spark')}${tag?`<span class="xtag" style="margin:22px 0 0">${esc(tag)}</span>`:''}<h3 style="margin-top:${tag?'8':'26'}px">${esc(t)}</h3><p>${esc(p)}</p>${href?`<a class="xlink" href="${href}">Learn more ${NE}</a>`:''}</article>`;
+const hscroll = (head, steps) => `<section class="xs" data-hscroll data-field="tunnel"><div class="wrap"><div class="xh"><div><span class="eyebrow" data-fade>${esc(head.eyebrow)}</span><h2 data-split>${esc(head.h2)}</h2></div>${head.p?`<p data-fade>${esc(head.p)}</p>`:''}</div>
+  <div class="xh-wrap"><div class="xh-track">${steps.map((s,i)=>`<article class="xh-step xglow"><div class="xnum">${pad2(i+1)}</div><h3>${esc(s[0])}</h3><p>${esc(s[1])}</p></article>`).join('')}</div></div><div class="xh-prog"><i></i></div></div></section>`;
+const SHARED_FAQ = [['What happens after an initial conversation?','We review your goals and the information available, then discuss scope, responsibilities and next steps. Specific deliverables and timelines are agreed before work begins.'],['Can results or rankings be guaranteed?','No. Outcomes depend on the market, competition, website and resources. We agree meaningful ways to review progress without promising rankings or business results.'],['Do you work with clients outside China?','Yes. Our team is based in China and works remotely with clients across international markets, with communication planned around time zones.']];
+const faq = (list, light=true, title='Questions, answered.') => `<div class="xfaq"><div class="xfaq-side"><span class="eyebrow" data-fade>Frequently asked questions</span><h2 data-split>${esc(title)}</h2><p class="${light?'':'xmute'}" style="${light?'color:var(--dark-mute)':''}" data-fade>Still unsure? Email <a href="mailto:info@huxentech.com" style="text-decoration:underline">info@huxentech.com</a> and we’ll help you find the right next step.</p></div>
+  <div>${list.map((q,i)=>`<details${i?'':' open'}><summary>${esc(q[0])}<i aria-hidden="true"></i></summary><p>${esc(q[1])}</p></details>`).join('')}</div></div>`;
+const compare = (a, b) => `<div class="xcomp" data-fade><div><span class="xtag">${esc(a[0])}</span><h3>${esc(a[1])}</h3>${ul(a[2])}</div><div><span class="xtag" style="color:#d8cfff">${esc(b[0])}</span><h3>${esc(b[1])}</h3>${ul(b[2])}</div></div>`;
+const statement = (h, ps, extra='') => `<div class="xstate-wrap"><div><span class="eyebrow" data-fade>How we approach the work</span><p class="xstate" data-split>${esc(h)}</p></div><div data-fade>${ps.map(p=>`<p style="margin-bottom:14px">${esc(p)}</p>`).join('')}${extra}</div></div>`;
+const stats = list => `<div class="xstats" data-stagger>${list.map(s=>`<div class="xstat xglow"><b><span data-count="${s[0]}" data-suffix="${s[1]||''}">0</span></b><span>${esc(s[2])}</span></div>`).join('')}</div>`;
+const rel = list => `<div class="xrel" data-stagger>${list.map(r=>`<a href="${r[2]}"><span><b>${esc(r[0])}</b>${r[1]?`<small>${esc(r[1])}</small>`:''}</span><i>${NE}</i></a>`).join('')}</div>`;
+const check = list => `<div class="xcheck" data-stagger>${list.map(c=>`<div><b>${esc(c[0])}</b><p>${esc(c[1])}</p></div>`).join('')}</div>`;
+const flagTile = (slug, extra='') => { const m = MK[slug]; return `<a class="xflag${extra}" href="/markets/${slug}/"><img src="/media/flags/${m.flag}.svg" alt="" width="64" height="43" loading="lazy"><span>${esc(m.name)}</span><small>${esc(m.cities.slice(0,2).join(' · '))}</small></a>`; };
+const workCard = (w, i) => `<a href="/work/${w.slug}/" data-cat="${w.cat}"><span class="n">${pad2(i+1)}</span><img src="/media/${w.img}.webp" alt="${esc(w.name)} website" loading="lazy" width="880" height="587"><div class="cap"><div><h3>${esc(w.name)}</h3><div class="cat">${esc(w.sector)} · ${esc(w.focus.join(' · '))}</div></div><span class="go">${NE}</span></div></a>`;
+
+/* ---------- page shell ---------- */
+function page(o){
+  const zh = fs.existsSync(path.join(ROOT, 'zh', o.path, 'index.html')) ? `/zh${o.path}` : '/zh/';
+  const top = TOPBAR.replace('href="/zh/"', `href="${zh}"`);
+  const url = 'https://huxentech1122.vercel.app' + o.path;
+  const html = `<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>${esc(o.title)}</title>
+<meta name="description" content="${esc(o.desc)}">
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:title" content="${esc(o.title)}">
+<meta property="og:description" content="${esc(o.desc)}">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#050509">
+<link rel="canonical" href="${url}">
+${headLinks}
+<link rel="stylesheet" href="/assets/v2/base.css">
+<link rel="stylesheet" href="/assets/home-extra.css"><link rel="stylesheet" href="/assets/navigation.css">
+${(o.css||[]).map(c=>`<link rel="stylesheet" href="${c}">`).join('')}
+<link rel="stylesheet" href="/assets/v2/pages.css">
+<link rel="alternate" hreflang="en" href="${url}"><link rel="alternate" hreflang="zh-Hans" href="https://huxentech1122.vercel.app${zh}"><link rel="alternate" hreflang="x-default" href="${url}">
+<script defer src="/assets/navigation.js"></script>
+</head>
+<body class="xp ${o.body||''}">
+${SVGDEFS}
+<canvas id="field" aria-hidden="true"></canvas>
+${o.read?'<div class="xread" aria-hidden="true"><i></i></div>':''}
+${top}
+${HEADER}
+
+<main id="top">
+${o.main}
+</main>
+
+${FOOTER}
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+${(o.js||[]).map(j=>`<script defer src="${j}"></script>`).join('')}
+<script defer src="/assets/v2/pages.js"></script>
+</body>
+</html>
+`;
+  wr(o.path.replace(/^\//, '') + 'index.html', html);
+  BUILT.push(o.path);
+}
+const BUILT = [];
+const T = s => `${s} | HUXENTECH`;
+const svcCard = slug => { const s = SV[slug]; return ccard(s.name, L(`/services/${slug}/`).desc, `/services/${slug}/`, s.icon, CATS[s.cat].title); };
+const indCard = slug => { const d = IND[slug]; return ccard(d.name, L(`/industries/${slug}/`).desc, `/industries/${slug}/`, d.icon, 'Industry'); };
+
+/* ================= SERVICE DETAIL ================= */
+for (const [slug, s] of Object.entries(SV)){
+  const p = `/services/${slug}/`, l = L(p), cat = CATS[s.cat];
+  const h1 = l.h1.includes(':') ? l.h1.split(':').slice(1).join(':').trim() : (l.desc.length < 90 ? l.desc : s.name);
+  const lead = l.h1.includes(':') ? l.desc : `${s.name} — ${l.desc}`;
+  const main = [
+    banner({crumbs:[['Home','/'],['Services','/services/'],[s.name]], eyebrow:s.name, h1, lead, field:cat.field, chips:s.tabs.map(t=>t[0]),
+      visual:panel(`${s.name} · scope`, 'Included', s.out.map((o,i)=>[o[0],o[1],[s.icon,'layers','chart','shield'][i]]), [['✦','Scope agreed upfront'],['↗','Reporting you can read']])}),
+    marquee(s.tabs.flatMap(t=>t[2])),
+    sec({light:true, head:{eyebrow:'Our approach', h2:l.head?.h2||'A considered path from strategy to execution.', p:l.head?.p}, html:cards(l.pillars.length?l.pillars:s.out, 3)}),
+    sec({field:'flowerL', head:{eyebrow:'What’s included', h2:`Everything ${s.name.toLowerCase().includes('marketing')?'your channel':'the work'} needs, in one plan.`, p:'Choose the workstreams that fit your goals. Deliverables, responsibilities and reporting are agreed before we begin.'},
+      html:tabs(s.tabs.map(t=>({label:t[0], h:t[1], items:t[2], mock:t[0], mockSub:s.name})))}),
+    sec({light:true, head:{eyebrow:'How we work', h2:'Four clear stages. No surprises.', p:'A repeatable process keeps scope, ownership and progress visible at every step.'}, html:stack(PROCESS[s.cat].map(x=>[x[0],x[1],null,'Agreed with you before we move on.']))}),
+    sec({field:'orb', head:{eyebrow:'Why HUXENTECH', h2:`${cat.title} with a global perspective.`, p:l.insight?.ps?.[0]}, html:bento([
+      {t:WHY[s.cat][0][0], p:WHY[s.cat][0][1], icon:'globe', cls:'w4 feature'}, {t:WHY[s.cat][1][0], p:WHY[s.cat][1][1], icon:'clock'},
+      {t:WHY[s.cat][2][0], p:WHY[s.cat][2][1], icon:'search'}, {t:WHY[s.cat][3][0], p:WHY[s.cat][3][1], icon:'shield'},
+      {t:'Built by one connected team', p:'Strategy, design, development and marketing work from the same plan — so channels support each other.', icon:'users'}])}),
+    sec({light:true, html:carousel({eyebrow:'Where it fits', h2:'Industries we often support.', p:'Every sector has its own buyer journey. Explore how this service adapts.'}, s.ind.map(indCard), true)}),
+    sec({field:'halo', head:{eyebrow:'Connected services', h2:'Works better together.', p:'A stronger digital presence brings the right channels together.'}, html:rel(s.rel.map(r=>[svcName(r), CATS[SV[r].cat].title, `/services/${r}/`]))}),
+    sec({light:true, html:faq([...s.faq, ...SHARED_FAQ.slice(0,2)])}),
+  ].join('\n');
+  page({path:p, title:T(s.name), desc:l.desc, main});
+}
+
+/* ================= INDUSTRY DETAIL ================= */
+for (const [slug, d] of Object.entries(IND)){
+  const p = `/industries/${slug}/`, l = L(p);
+  const w = WORK.find(x=>x.ind===slug);
+  const main = [
+    banner({crumbs:[['Home','/'],['Industries','/industries/'],[d.name]], eyebrow:`${d.name} · Industry`, h1:l.h1, lead:l.desc, field:'flowerR', chips:d.chips,
+      visual:panel('How buyers decide', null, d.journey.map((j,i)=>[`${pad2(i+1)} · ${j[0]}`, j[1], ['search','layers','shield','mail','check'][i]]), [['✦',`${d.name} focus`]])}),
+    marquee(d.chips.concat(d.help.map(h=>h.split(' ').slice(0,4).join(' ')))),
+    sec({light:true, head:{eyebrow:'The challenge', h2:'Where good businesses lose buyers.', p:'Most lost enquiries are not about price — they come from missing information, unclear paths and low trust.'},
+      html:compare(['Common challenges','What gets in the way',d.chal], ['How we help','What we build instead',d.help])}),
+    hscroll({eyebrow:'Buyer journey', h2:`How ${d.name.toLowerCase()} customers decide.`, p:'We map every stage, then make sure your website and channels answer the questions that come up along the way.'}, d.journey),
+    sec({light:true, head:{eyebrow:'Our approach', h2:l.head?.h2||'Built around the way your customers decide.', p:l.head?.p}, html:cards(l.pillars, 3)}),
+    sec({field:'orb', html:statement(l.insight?.h2||'Clarity wins enquiries.', l.insight?.ps||[], w?`<a class="xlink" href="/work/${w.slug}/">See related work: ${esc(w.name)} ${NE}</a>`:'')}),
+    sec({light:true, html:carousel({eyebrow:'Recommended services', h2:'The right mix for your sector.', p:'Choose the channels that fit your audience, then connect them into one plan.'}, d.svc.map(svcCard), true)}),
+    sec({field:'halo', head:{eyebrow:'Target markets', h2:'Reach buyers across borders.', p:'Market-specific language, search and contact paths for the regions you serve.', center:true}, html:`<div class="xflags" data-stagger>${Object.keys(MK).map(k=>flagTile(k)).join('')}</div>`}),
+    sec({light:true, html:faq([...d.faq, ...SHARED_FAQ.slice(0,2)])}),
+  ].join('\n');
+  page({path:p, title:T(`${d.name} digital marketing & websites`), desc:l.desc, main});
+}
+
+/* ================= MARKET DETAIL ================= */
+for (const [slug, m] of Object.entries(MK)){
+  const p = `/markets/${slug}/`, l = L(p);
+  const main = [
+    banner({crumbs:[['Home','/'],['Markets','/markets/'],[m.name]], eyebrow:`Target market · ${m.name}`, h1:l.h1, lead:l.desc, field:'rise', chips:m.cities,
+      stats:[[m.short,'Target market'],[m.cur.split(' (')[1]?.replace(')','')||m.cur,'Currency'],[m.tz.split(' (')[0],'Time zone'],['Remote','Delivery from China']],
+      visual:`<div class="xpanel"><div class="xpanel-h"><b>${esc(m.name)} · at a glance</b><span class="xpanel-dots"><i></i><i></i><i></i></span></div><div class="xflag-big"><img src="/media/flags/${m.flag}.svg" alt="${esc(m.name)} flag" width="600" height="400"></div>${[['Language',m.lang,'globe'],['Currency',m.cur,'chart'],['Time zone',m.tz,'clock']].map(r=>`<div class="xrow">${icb(r[2])}<div><b>${esc(r[0])}</b><span>${esc(r[1])}</span></div></div>`).join('')}</div><div class="xfloat f2"><i>◷</i>${esc(m.overlap)}</div>`}),
+    sec({tight:true, head:{eyebrow:'Market at a glance', h2:`${m.name}, in context.`, p:'General context to plan language, timing and channels. This page describes a target market, not an office location.'},
+      html:cards([['Language',m.lang,'globe'],['Currency',m.cur,'chart'],['Time zone',m.tz,'clock'],['Key cities',m.cities.join(', '),'pin']], 4, false)}),
+    sec({light:true, head:{eyebrow:'What buyers expect', h2:'Meet local expectations first.', p:'Small details signal that you understand the market — and they shape whether visitors trust you enough to enquire.'}, html:cards(m.expect, 2)}),
+    sec({field:'flowerL', head:{eyebrow:'Channel mix', h2:'Where your customers spend attention.', p:'A starting point for planning; the right mix depends on your audience and offer.'},
+      html:tabs(m.channels.map(c=>({label:c[0], h:`${c[0]} in ${m.name}`, p:c[1], items:null, mock:c[0], mockSub:m.name})))}),
+    sec({light:true, head:{eyebrow:'Localisation checklist', h2:'Six things to get right.', p:'Translation is only the start. These are the details we review before launch.'}, html:check(LOCAL)}),
+    sec({field:'orb', html:statement(l.insight?.h2||'Global perspective. Local context.', l.insight?.ps||[])}),
+    sec({light:true, head:{eyebrow:'Our approach', h2:l.head?.h2||'Global perspective. Local context.', p:l.head?.p}, html:cards(l.pillars, 3)}),
+    sec({field:'halo', html:carousel({eyebrow:'Ways we can help', h2:`Services for ${m.name}.`, p:'Select services to suit your market and customer journey.'}, ['web-design','seo','local-seo','advertising','social-media','geo'].map(svcCard))}),
+    sec({light:true, html:faq([[`Do you have an office in ${m.name}?`,'No. This page describes a target market. Our team is based in China and works with clients remotely, planning communication around time zones.'],[`Can you create content in ${m.lang.split(' (')[0].split(',')[0]}?`,'Yes. We plan native-quality content for each market and agree review steps with your team before publishing.'], ...SHARED_FAQ.slice(0,2)])}),
+    sec({field:'flowerR', head:{eyebrow:'Other markets', h2:'Explore more markets.', center:true}, html:`<div class="xflags" data-stagger>${Object.keys(MK).map(k=>flagTile(k, k===slug?' on':'')).join('')}</div>`}),
+  ].join('\n');
+  page({path:p, title:T(`Digital growth in ${m.name}`), desc:l.desc, main});
+}
+
+/* ================= WORK DETAIL ================= */
+WORK.forEach((w, i) => {
+  const p = `/work/${w.slug}/`, l = L(p), next = WORK[(i+1)%WORK.length];
+  const main = [
+    banner({crumbs:[['Home','/'],['Work','/work/'],[w.name]], eyebrow:`Case study · ${w.sector}`, h1:w.name, lead:`A ${w.type.toLowerCase()} for the ${w.sector.toLowerCase()} sector, featured in the HUXENTECH portfolio.`, field:'flowerR', chips:w.focus,
+      ctas:[['Start a similar project','/free-website-audit/'],['View original project page',w.url,'ghost']],
+      stats:[[w.type,'Project'],[w.focus.join(' + '),'Focus'],[w.sector,'Sector'],['On request','Verified results']],
+      visual:`<div class="xshot"><img src="/media/${w.img}.webp" alt="${esc(w.name)} website preview" width="880" height="587" data-parallax></div><div class="xfloat f1"><i>✦</i>${esc(w.type)}</div>`}),
+    sec({light:true, html:`<div class="xsplit"><figure class="xframe xclip" style="margin:0"><img src="/media/${w.img}.webp" alt="${esc(w.name)} website" loading="lazy" data-parallax><figcaption>${esc(w.name)}</figcaption></figure>
+      <div><span class="eyebrow" data-fade>Project overview</span><h2 data-split>A digital presence for ${esc(w.sector.toLowerCase())}.</h2><p class="xmute" style="margin-top:18px;line-height:1.75" data-fade>${esc((l.head?.p)||'This project is presented in the HUXENTECH website portfolio.')}</p>
+      <div class="xchips" data-fade>${[w.sector, w.type, ...w.focus].map(c=>`<span class="xchip" style="color:#4a3fb0;background:#8364ff12;border-color:#8364ff33">${esc(c)}</span>`).join('')}</div>
+      <a class="xlink" href="${w.url}" target="_blank" rel="noopener">View the original project page ${NE}</a></div></div>`}),
+    sec({field:'flowerL', head:{eyebrow:'Design priorities', h2:`What a ${w.sector.toLowerCase()} website has to do.`, p:'The priorities that typically shape projects in this sector — the considerations behind the work.'}, html:stack(w.pri.map(x=>[x[0],x[1],null,'A priority for buyers in this sector.']))}),
+    sec({light:true, head:{eyebrow:'Gallery', h2:'Inside the experience.', center:true}, html:`<figure class="xframe xclip" style="aspect-ratio:16/8;margin:0"><img src="/media/${w.img}.webp" alt="${esc(w.name)} website" loading="lazy" data-parallax></figure>
+      <div class="xg c2" style="margin-top:16px"><figure class="xframe" style="margin:0"><img src="/media/${w.img}.webp" alt="" loading="lazy" style="transform:scale(1.6);transform-origin:20% 30%"></figure><figure class="xframe" style="margin:0"><img src="/media/${w.img}.webp" alt="" loading="lazy" style="transform:scale(1.6);transform-origin:80% 60%"></figure></div>`}),
+    sec({field:'orb', html:statement('Results are shared only when they are verified and approved.', ['No authorised, verified performance figures are published on this page. Growth results, reporting periods and sources can be added after the relevant approvals are in place.', 'Want to see how similar work could support your goals? We’re happy to walk you through our approach.'], `<a class="xlink" href="/results/">See anonymised search results ${NE}</a>`)}),
+    sec({field:'halo', head:{eyebrow:'Services involved', h2:'The capabilities behind it.'}, html:rel([['Website Development','Build','/services/web-design/'],['Google SEO','Search','/services/seo/'],[indName(w.ind)+' industry','Industry','/industries/'+w.ind+'/']])}),
+    sec({light:true, html:carousel({eyebrow:'More work', h2:'Explore other projects.', p:'Selected websites built for a wider world.'}, WORK.filter(x=>x!==w).map(x=>`<a class="xcard xspot" href="/work/${x.slug}/" style="padding:0;display:block"><div class="xframe" style="border-radius:0;aspect-ratio:16/10;box-shadow:none"><img src="/media/${x.img}.webp" alt="" loading="lazy"></div><div style="padding:22px"><span class="xtag">${esc(x.sector)}</span><h3>${esc(x.name)}</h3></div></a>`), true)}),
+    sec({tight:true, field:'flowerR', html:`<a class="xrel" style="display:block" href="/work/${next.slug}/"><span style="display:flex;justify-content:space-between;align-items:center;gap:20px;padding:30px;border-radius:24px;border:1px solid var(--line);background:#111119aa"><span><span class="eyebrow">Next project</span><b style="font-size:clamp(1.8rem,4vw,3rem);font-weight:500;letter-spacing:-.04em">${esc(next.name)}</b></span><span class="btn btn-grad">View ${BI}</span></span></a>`}),
+  ].join('\n');
+  page({path:p, title:T(`${w.name} — case study`), desc:`${w.name}: a ${w.type.toLowerCase()} for ${w.sector.toLowerCase()}, featured in the HUXENTECH portfolio.`, main});
+});
+
+/* ================= ARTICLES ================= */
+for (const [slug, a] of Object.entries(ARTICLES)){
+  const p = `/insights/${slug}/`;
+  const id = t => t.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+  const body = a.body.map(([h, ps, list, note]) => `<h2 id="${id(h)}">${esc(h)}</h2>${ps.map(x=>`<p>${esc(x)}</p>`).join('')}${list?ul(list):''}${note?`<div class="xnote"><b>Worth knowing</b><p>${esc(note)}</p></div>`:''}`).join('');
+  const others = Object.entries(ARTICLES).filter(([k])=>k!==slug);
+  const main = [
+    banner({crumbs:[['Home','/'],['Insights','/insights/'],[a.cat]], eyebrow:`${a.cat} · ${a.read} min read`, h1:a.title, lead:a.lead, center:true, field:'top', stats:false,
+      ctas:[['Get a free website audit','/free-website-audit/'],['Explore the service',`/services/${a.svc}/`,'ghost']]}),
+    sec({light:true, html:`<div class="xart"><nav class="xtoc" aria-label="On this page"><small>On this page</small>${a.body.map(b=>`<a href="#${id(b[0])}">${esc(b[0])}</a>`).join('')}</nav><article class="xart-body">${body}
+      <div class="xnote" style="background:linear-gradient(150deg,#241f5c,#121032);color:#fff;border:0"><b>Put the idea into practice</b><p style="color:#dcd6f2!important">Start with your customer’s needs and review the relevant information on your website before deciding what to change.</p><a class="btn btn-light" style="margin-top:18px" href="/free-website-audit/">Discuss your goals ${BI}</a></div></article></div>`}),
+    sec({field:'halo', html:carousel({eyebrow:'Keep reading', h2:'More insights.', p:'Practical guidance for growing across borders.'}, others.map(([k,o])=>ccard(o.title, o.lead, `/insights/${k}/`, 'doc', `${o.cat} · ${o.read} min`)))}),
+  ].join('\n');
+  page({path:p, title:T(a.title), desc:a.lead, main, read:true});
+}
+
+/* ================= HUBS ================= */
+const allSvc = Object.keys(SV);
+// services hub
+page({path:'/services/', title:T('Digital services for sustainable growth'), desc:L('/services/').desc, css:['/assets/results.css'], js:['/assets/results.js'], main:[
+  banner({crumbs:[['Home','/'],['Services']], eyebrow:'Services', h1:'Digital services for sustainable growth', lead:L('/services/').desc||'Websites, search, advertising, social and AI — planned together around your markets.', center:true, field:'top', chips:Object.values(CATS).map(c=>c.title)}),
+  marquee(allSvc.map(svcName)),
+  sec({light:true, head:{eyebrow:'Find the right support', h2:'Five capabilities. One connected plan.', p:'Browse by capability — every service can stand alone or work as part of a wider growth plan.'},
+    html:tabs(Object.entries(CATS).map(([k,c])=>({label:c.title, h:c.title, p:`${allSvc.filter(x=>SV[x].cat===k).length} services in this area.`, items:allSvc.filter(x=>SV[x].cat===k).map(svcName), href:`/services/${allSvc.find(x=>SV[x].cat===k)}/`, link:'Start here', mock:c.title, mockSub:'Capability'})))}),
+  sec({field:'flowerL', head:{eyebrow:'All services', h2:'Every service, at a glance.'}, html:`<div class="xg c3" data-stagger>${allSvc.map(svcCard).join('')}</div>`}),
+  sec({light:true, head:{eyebrow:'How we engage', h2:'From first call to measurable progress.', p:'The same disciplined process applies whether you start with one service or several.'}, html:stack([['Understand','We learn about your business, customers, markets and current digital presence.'],['Recommend','You receive a practical recommendation with priorities, scope and responsibilities.'],['Deliver','Work is delivered in agreed stages with regular check-ins and visible progress.'],['Review','Agreed reporting shows what is working and what to improve next.']].map(x=>[x[0],x[1],null,'Agreed together at each stage.']))}),
+  `<div class="xp-results light">${RESULTS}</div>`,
+  sec({light:true, html:faq([['Where should we start?','Most clients start with a website review or SEO audit, because the website supports every other channel. We’ll recommend a starting point after a short conversation.'],...SHARED_FAQ])}),
+].join('\n')});
+
+// industries hub
+page({path:'/industries/', title:T('Industries'), desc:L('/industries/').desc, main:[
+  banner({crumbs:[['Home','/'],['Industries']], eyebrow:'Industries', h1:L('/industries/').h1||'Industry expertise for international growth', lead:L('/industries/').desc, field:'flowerR', chips:Object.values(IND).slice(0,6).map(d=>d.name),
+    visual:panel('Sectors we support', null, Object.entries(IND).slice(0,5).map(([k,d])=>[d.name, d.chips.slice(0,2).join(' · '), d.icon]), [['✦','12 sectors']])}),
+  marquee(Object.values(IND).map(d=>d.name)),
+  sec({light:true, head:{eyebrow:'Sectors', h2:'Find your industry.', p:'Every sector has its own buyers, questions and decision path. Choose yours to see how we approach it.'}, html:`<div class="xg c3" data-stagger>${Object.keys(IND).map(indCard).join('')}</div>`}),
+  hscroll({eyebrow:'Our method', h2:'The same discipline, tailored to your sector.', p:'Whatever the industry, we follow the buyer — then build the experience around them.'}, [['Learn the buyer','Who decides, what they compare and what they need to see.'],['Map the questions','Every stage of the journey has questions your site should answer.'],['Build the proof','Credentials, case studies and specifics that build trust.'],['Open the path','Clear calls to action and enquiry forms for each audience.'],['Measure & refine','Track enquiries and improve what matters most.']]),
+  sec({light:true, head:{eyebrow:'Audiences', h2:'Who we help.', p:'We work with overseas Chinese businesses and Chinese companies expanding internationally.'}, html:cards([['Overseas Chinese businesses','Build local visibility, a professional website and reliable customer acquisition where you operate.','home','/solutions/overseas-chinese-business/','See the solution'],['Chinese brands going global','Reach international buyers with a digital presence designed for each market.','globe','/solutions/chinese-business-global-expansion/','See the solution']], 2, false)}),
+  sec({field:'orb', html:statement('Industry knowledge turns visitors into conversations.', ['Buyers trust suppliers who speak their language — literally and professionally. We combine sector understanding with search, content and design.'])}),
+  sec({light:true, html:faq([['Do you only work with these industries?','No. These are sectors we often support; the same approach adapts to most B2B and consumer businesses.'],...SHARED_FAQ])}),
+].join('\n')});
+
+// markets hub
+page({path:'/markets/', title:T('Markets'), desc:L('/markets/').desc, main:[
+  banner({crumbs:[['Home','/'],['Markets']], eyebrow:'Markets we focus on', h1:'Local expertise. Global ambition.', lead:L('/markets/').desc, center:true, field:'tunnel', chips:Object.values(MK).map(m=>m.name)}),
+  sec({head:{eyebrow:'Target markets', h2:'Choose a market.', p:'Target markets, not office locations. We work remotely and tailor the approach to each audience.'}, html:`<div class="xflags" data-stagger>${Object.keys(MK).map(k=>flagTile(k)).join('')}</div>`}),
+  sec({light:true, head:{eyebrow:'At a glance', h2:'Plan for language, timing and currency.', p:'General context for each market — a useful starting point for planning.'}, html:`<div style="overflow-x:auto;border-radius:24px;border:1px solid #0d121814;background:#fff" data-fade><table style="width:100%;border-collapse:collapse;min-width:720px;font-size:14.5px"><thead><tr style="text-align:left;background:#f1eff8">${['Market','Language','Currency','Time zone'].map(h=>`<th style="padding:16px 20px;font-weight:600">${h}</th>`).join('')}</tr></thead><tbody>${Object.entries(MK).map(([k,m])=>`<tr style="border-top:1px solid #0d121812"><td style="padding:16px 20px"><a href="/markets/${k}/" style="display:flex;gap:10px;align-items:center;font-weight:500"><img src="/media/flags/${m.flag}.svg" alt="" width="28" height="19" style="border-radius:3px">${esc(m.name)}</a></td><td style="padding:16px 20px;color:#49505a">${esc(m.lang)}</td><td style="padding:16px 20px;color:#49505a">${esc(m.cur)}</td><td style="padding:16px 20px;color:#49505a">${esc(m.tz)}</td></tr>`).join('')}</tbody></table></div>`}),
+  sec({field:'flowerL', head:{eyebrow:'Localisation', h2:'What changes from market to market.'}, html:cards(LOCAL, 3)}),
+  sec({light:true, head:{eyebrow:'How we work remotely', h2:'Distance is a planning problem, not a barrier.'}, html:stack([['Agree the rhythm','Meeting times, channels and response expectations are set around both time zones.'],['Share one plan','A shared roadmap keeps priorities, owners and deadlines visible.'],['Report clearly','Progress and results are reviewed in plain language on an agreed cadence.']].map(x=>[x[0],x[1],null,'Agreed at kick-off.']))}),
+  sec({light:true, html:faq([['Do you have offices in these markets?','No. Our team is based in China and works remotely; these pages describe target markets.'],['Can you support a market not listed?','Often, yes. Get in touch and we’ll discuss the language, channels and context involved.'],...SHARED_FAQ.slice(0,2)])}),
+].join('\n')});
+
+// work hub
+const cats = [['all','All'],['construction','Construction'],['manufacturing','Manufacturing'],['ecommerce','E-commerce'],['automotive','Automotive'],['platform','Platforms']];
+page({path:'/work/', title:T('Selected work'), desc:L('/work/').desc, main:[
+  banner({crumbs:[['Home','/'],['Work']], eyebrow:'Featured work', h1:'Selected work, built for a wider world.', lead:L('/work/').desc, center:true, field:'top', chips:['Construction','Manufacturing','E-commerce','Automotive','Platforms']}),
+  sec({head:{eyebrow:'Projects', h2:'Real businesses. Global websites.', p:'Filter by sector. Each case study shows the priorities behind the work.'}, html:`<div data-filter><div class="xfilter">${cats.map((c,i)=>`<button type="button" data-f="${c[0]}"${i?'':' class="on"'}>${c[1]}</button>`).join('')}</div><div class="xwork">${WORK.map(workCard).join('')}</div></div>`}),
+  sec({light:true, head:{eyebrow:'What we focus on', h2:'What every project gets right.', center:true}, html:bento([{t:'Clear positioning',p:'Visitors understand what you do and who it is for within seconds.',icon:'compass',cls:'w3 feature'},{t:'Fast, accessible builds',p:'Performance and accessibility treated as requirements.',icon:'clock',cls:'w3'},{t:'Search-ready',p:'Technical SEO foundations are part of every build.',icon:'search'},{t:'Multilingual',p:'Content and URLs planned for each market.',icon:'globe'},{t:'Easy to manage',p:'A CMS and handover that keep you in control.',icon:'layers'}])}),
+  sec({field:'orb', head:{eyebrow:'Track record', h2:'Experience you can build on.', center:true}, html:stats([[12,'+','Years of digital delivery'],[500,'+','Projects delivered'],[7,'','Target markets'],[2,'','China offices']])}),
+  sec({light:true, html:statement('Results are published only when verified and approved.', ['Project pages describe the work and its priorities. Performance figures appear only with client approval and verifiable sources.'], `<a class="xlink" href="/results/">See anonymised search results ${NE}</a>`)}),
+].join('\n')});
+
+// insights hub
+const arts = Object.entries(ARTICLES);
+page({path:'/insights/', title:T('Insights'), desc:L('/insights/').desc, main:[
+  banner({crumbs:[['Home','/'],['Insights']], eyebrow:'Insights', h1:'Ideas for growing across borders.', lead:L('/insights/').desc, center:true, field:'orb', stats:false, chips:['Search','GEO','Industries','Websites']}),
+  sec({light:true, html:`<a class="xsplit" href="/insights/${arts[0][0]}/" style="align-items:stretch"><div class="xt-art" style="aspect-ratio:auto;min-height:340px"><div class="xmock"><small>Featured guide</small><b>${esc(arts[0][1].title)}</b><div class="xbars" style="margin-top:14px"><i style="--w:86%"></i><i style="--w:64%"></i><i style="--w:72%"></i></div></div></div>
+    <div style="align-self:center"><span class="xtag">${esc(arts[0][1].cat)} · ${arts[0][1].read} min read</span><h2 data-split>${esc(arts[0][1].title)}</h2><p style="color:var(--dark-mute);margin-top:16px;line-height:1.75" data-fade>${esc(arts[0][1].lead)}</p><span class="xlink">Read the guide ${NE}</span></div></a>`}),
+  sec({field:'flowerL', head:{eyebrow:'All guides', h2:'Explore the guides.', p:'Practical guidance for planning your next digital improvement.'}, html:`<div class="xg c3" data-stagger>${arts.map(([k,o])=>ccard(o.title,o.lead,`/insights/${k}/`,'doc',`${o.cat} · ${o.read} min`)).join('')}</div>`}),
+  sec({light:true, head:{eyebrow:'Topics', h2:'Browse by topic.'}, html:rel([['Google SEO','Search visibility','/services/seo/'],['GEO','AI-assisted discovery','/services/geo/'],['Websites','Build & UX','/services/web-design/'],['Manufacturing','Industry','/industries/manufacturing/'],['Law firms','Industry','/industries/law-firms/'],['Markets','Global reach','/markets/']])}),
+].join('\n')});
+
+// about
+const la = L('/about/');
+page({path:'/about/', title:T('About us'), desc:la.desc, css:['/assets/results.css'], js:['/assets/results.js'], main:[
+  banner({crumbs:[['Home','/'],['About']], eyebrow:'About HUXENTECH', h1:la.h1||'Digital growth, with a global perspective.', lead:la.desc, field:'top',
+    visual:panel('HUXENTECH at a glance', null, [['Websites & platforms','Design, development and maintenance','browser'],['Search & GEO','Visibility on Google and AI assistants','search'],['Marketing','Advertising and social media','target'],['Willdou AI','Our own AI workspace','spark']], [['✦','China team · global delivery']])}),
+  marquee(['Websites','Google SEO','GEO','Advertising','Social media','AI automation','Multilingual content']),
+  sec({light:true, html:`<div class="xsplit"><div><span class="eyebrow" data-fade>Our story</span><h2 data-split>Helping businesses be found — wherever their customers are.</h2></div><div data-fade><p style="color:var(--dark-mute);font-size:17px;line-height:1.8">HUXENTECH works with overseas Chinese businesses and Chinese companies expanding into international markets. We combine website development, search, GEO, advertising and social media into one connected growth plan.</p><p style="color:var(--dark-mute);font-size:17px;line-height:1.8;margin-top:16px">Our team in China delivers remotely for clients across markets, with communication planned around time zones and reporting in plain language.</p></div></div>`}),
+  sec({field:'orb', head:{eyebrow:'In numbers', h2:'Experience you can build on.', center:true}, html:stats([[12,'+','Years of digital delivery'],[500,'+','Projects delivered'],[7,'','Target markets'],[2,'','China offices']])}),
+  sec({light:true, head:{eyebrow:'What we value', h2:'How we work with clients.'}, html:stack([['Clarity over hype','We explain what we will do, why, and how progress will be reviewed — without promising rankings or results.'],['Quality you can maintain','Websites and campaigns are built to be understood and managed by your team.'],['One connected team','Strategy, design, development and marketing share one plan.'],['Long-term partnership','We improve continuously instead of handing over and walking away.']].map(x=>[x[0],x[1],null,'A principle in every project.']))}),
+  hscroll({eyebrow:'How we work', h2:'A simple, repeatable process.', p:'From first conversation to ongoing improvement.'}, [['Conversation','We learn about your business, customers and markets.'],['Recommendation','You receive priorities, scope and responsibilities.'],['Delivery','Work is delivered in agreed stages.'],['Launch','Quality checks, tracking and a clean handover.'],['Improve','Reporting guides the next priorities.']]),
+  sec({light:true, head:{eyebrow:'Services', h2:'Digital services that work together.'}, html:bento([{t:'Website development',p:'Fast, accessible, multilingual websites.',icon:'browser',cls:'w4 feature',href:'/services/web-design/'},{t:'Google SEO',p:'Sustainable search visibility.',icon:'search',href:'/services/seo/'},{t:'GEO optimization',p:'Clarity for AI-assisted search.',icon:'spark',href:'/services/geo/'},{t:'Advertising',p:'Google and Meta campaigns.',icon:'target',href:'/services/advertising/'},{t:'Social media',p:'Content and community.',icon:'chat',href:'/services/social-media/'}])}),
+  `<div class="xp-results light">${RESULTS}</div>`,
+  sec({light:true, html:faq([['Where is your team based?','Our team is based in China and delivers remotely for clients across international markets.'],['What is Willdou AI?','Willdou AI is our AI workspace for SEO research, website auditing, social content and AI assistance.'],...SHARED_FAQ.slice(0,2)])}),
+].join('\n')});
+
+// contact
+page({path:'/contact/', title:T('Contact us'), desc:'Contact HUXENTECH — share your goals and markets and we’ll discuss the right next step.', main:[
+  banner({crumbs:[['Home','/'],['Contact']], eyebrow:'Contact', h1:'Let’s talk about your next market.', lead:'Have a question or a project in mind? Tell us about your business, your audience and the markets you want to reach.', center:true, field:'top', stats:false, ctas:[['Email info@huxentech.com','mailto:info@huxentech.com'],['Call +86 158 6784 9392','tel:+8615867849392','ghost']]}),
+  sec({tight:true, html:`<div class="xcontact" data-stagger><a href="mailto:info@huxentech.com"><small>Email</small><b>info@huxentech.com</b><span>Projects & enquiries</span></a><a href="tel:+8615867849392"><small>Phone</small><b>+86 158 6784 9392</b><span>Talk to our team</span></a><a href="https://www.huxentech.com/en/contact" target="_blank" rel="noopener"><small>WeChat</small><b>View WeChat contact</b><span>On our main website</span></a></div>`}),
+  sec({light:true, html:`<div class="xsplit" style="align-items:start"><div><span class="eyebrow" data-fade>Get in touch</span><h2 data-split>Tell us what you’re working on.</h2><p style="color:var(--dark-mute);margin-top:18px;line-height:1.75" data-fade>Complete the details and your email app will open a message for you to send. We usually reply within one working day (China Standard Time, UTC+8).</p>${ul(['Your website address','Target markets','What you would most like to improve'])}</div>
+    <form class="xform" data-mailto data-subject="Website enquiry"><label>Name<input name="name" required autocomplete="name"></label><label>Email address<input name="email" type="email" required autocomplete="email"></label><label>Phone (optional)<input name="phone" type="tel" autocomplete="tel"></label><label>Service<select name="service"><option value="">Select a service</option>${allSvc.map(s=>`<option>${esc(svcName(s))}</option>`).join('')}<option>Other</option></select></label><label class="wide">Subject<input name="subject" required></label><label class="wide">Project details<textarea name="message" rows="5" required></textarea></label><button class="btn btn-grad" type="submit">Open email app ${BI}</button><p class="xform-note">This form opens your email app with a draft. Nothing is sent until you press send.</p></form></div>`}),
+  sec({field:'flowerL', head:{eyebrow:'What happens next', h2:'A simple start.', center:true}, html:cards([['We reply','A member of our team replies with any questions.','mail'],['We talk','A short call to understand your goals and markets.','phone'],['We recommend','A practical recommendation with scope and next steps.','doc']], 3, false)}),
+  sec({light:true, html:faq([['How quickly will you reply?','We aim to reply within one working day, China Standard Time (UTC+8).'],...SHARED_FAQ])}),
+].join('\n')});
+
+// free website audit
+page({path:'/free-website-audit/', title:T('Free website audit'), desc:L('/free-website-audit/').desc, main:[
+  banner({crumbs:[['Home','/'],['Free website audit']], eyebrow:'Free initial audit', h1:'Start with a clearer view of your website.', lead:'Request a free initial website audit and tell us which markets you want to reach. Our team will follow up to discuss the appropriate next steps.', field:'rise', ctas:[['Request your audit','#audit-form'],['Talk to our team','#contact','ghost']],
+    visual:panel('What we review', 'Reviewed', [['Search visibility','Indexing, structure and key pages','search'],['Website experience','Speed, mobile and accessibility','browser'],['Content clarity','Messaging and buyer questions','doc'],['Conversion paths','Forms, calls to action and contact','target']], [['✦','Human review, not an automated scan']])}),
+  sec({light:true, head:{eyebrow:'What the conversation covers', h2:'Four areas, one clear picture.', p:'An initial conversation can cover search visibility, website experience, content and conversion opportunities.'}, html:bento([{t:'Search visibility',p:'Are your important pages discoverable and indexed?',icon:'search',cls:'w3 feature'},{t:'Website experience',p:'Speed, mobile usability and accessibility.',icon:'browser',cls:'w3'},{t:'Content clarity',p:'Does your site answer buyers’ questions?',icon:'doc'},{t:'Conversion paths',p:'Is the next step obvious?',icon:'target'},{t:'Market fit',p:'Language and context for each market.',icon:'globe'}])}),
+  sec({id:'audit-form', field:'flowerL', html:`<div class="xsplit" style="align-items:start"><div><span class="eyebrow" data-fade>Request</span><h2 data-split>Tell us about your website.</h2><p class="xmute" style="margin-top:18px;line-height:1.75" data-fade>This request opens your email application with a draft. No automated scan or instant results are provided — our team reviews each request personally.</p></div>
+    <div class="xcard" style="background:#fff;color:var(--dark-ink)"><form class="xform" data-mailto data-subject="Free website audit request"><label>Name<input name="name" required autocomplete="name"></label><label>Email<input name="email" type="email" required autocomplete="email"></label><label class="wide">Website URL<input name="website" type="url" required placeholder="https://"></label><label>Target markets<input name="markets" placeholder="e.g. USA, Germany"></label><label>Main goal<select name="goal"><option>More enquiries</option><option>Better search visibility</option><option>A website redesign</option><option>Entering a new market</option><option>Other</option></select></label><label class="wide">Anything else?<textarea name="message" rows="4"></textarea></label><button class="btn btn-grad" type="submit">Email my request ${BI}</button></form></div></div>`}),
+  sec({light:true, head:{eyebrow:'Process', h2:'From request to recommendation.'}, html:stack([['Send your request','Share your URL, target market and main objective.'],['We review','Our team looks at the areas most relevant to your goals.'],['We discuss','A conversation about findings and appropriate next steps.']].map(x=>[x[0],x[1],null,'No obligation.']))}),
+  sec({light:true, html:faq([['Is the audit really free?','Yes, the initial review and conversation are free and without obligation.'],['Is this an automated report?','No. The preview does not scan your site automatically; our team reviews requests personally.'],...SHARED_FAQ.slice(0,2)])}),
+].join('\n')});
+
+// results
+page({path:'/results/', title:T('Search results'), desc:L('/results/').desc, css:['/assets/results.css'], js:['/assets/results.js'], main:[
+  banner({crumbs:[['Home','/'],['Results']], eyebrow:'Growth results', h1:'Search performance, in context.', lead:L('/results/').desc||'Anonymised search performance examples, shared with context.', center:true, field:'top', stats:false}),
+  `<div class="xp-results light">${RESULTS.replace('results-section','results-section results-page')}</div>`,
+  sec({field:'orb', html:statement('Context matters as much as the chart.', ['Every example is anonymised and shown with its context. Results vary by market, competition, website and resources, and past performance does not guarantee future outcomes.'])}),
+].join('\n')});
+
+// testimonials
+page({path:'/testimonials/', title:T('Testimonials'), desc:L('/testimonials/').desc, main:[
+  banner({crumbs:[['Home','/'],['Testimonials']], eyebrow:'Client voices', h1:'Real experiences, shared with permission.', lead:L('/testimonials/').desc, center:true, field:'halo', stats:false}),
+  sec({light:true, head:{eyebrow:'Coming soon', h2:'Client stories are being prepared.', p:'Authorised testimonials will appear here once the relevant clients have approved their words and attribution.', center:true}, html:cards([['Authentic','Every testimonial comes from a real client relationship.','check'],['Approved','Words and attribution are approved by the client before publishing.','shield'],['In context','We describe the project so the feedback is meaningful.','doc']], 3, false)}),
+  sec({field:'flowerL', head:{eyebrow:'In the meantime', h2:'See the work for yourself.', center:true}, html:`<div class="xwork">${WORK.slice(0,4).map(workCard).join('')}</div>`}),
+].join('\n')});
+
+// solutions
+const SOL = {
+  'overseas-chinese-business':{eyebrow:'Solution · Overseas Chinese businesses', chips:['Local SEO','Google Maps','Bilingual websites','Reviews'],
+    chal:['Customers nearby cannot find you in English searches','Listings and hours are inconsistent','The website does not explain services clearly','Reviews are not requested consistently'],
+    help:['Bilingual service pages that match how people search','An optimised Google Business Profile','A clear, mobile-first website','A simple, respectful review process'],
+    svc:['local-seo','google-business-profile','web-design','facebook'], ind:['local-business','accounting','law-firms','healthcare']},
+  'chinese-business-global-expansion':{eyebrow:'Solution · Global expansion', chips:['Export websites','B2B SEO','LinkedIn','Google Ads'],
+    chal:['The website was built for the domestic market','Products are translated, not localised','International buyers cannot verify capability','Enquiries are slow to route and answer'],
+    help:['A website structured for international buyers','Market-specific content and search priorities','Proof pages: certifications, capacity, process','RFQ paths and fast routing'],
+    svc:['web-design','seo','linkedin','google-ads'], ind:['manufacturing','automotive','ecommerce','construction']},
+};
+for (const [slug, s] of Object.entries(SOL)){
+  const p = `/solutions/${slug}/`, l = L(p);
+  page({path:p, title:T(l.h1), desc:l.desc, main:[
+    banner({crumbs:[['Home','/'],['Solutions'],[s.eyebrow.split('· ')[1]]], eyebrow:s.eyebrow, h1:l.h1, lead:l.desc, field:'flowerR', chips:s.chips,
+      visual:panel('Your growth plan', 'Planned', s.help.map((h,i)=>[h.split(' ').slice(0,4).join(' '), h, ['browser','search','shield','target'][i]]), [['✦','One connected plan']])}),
+    marquee(s.chips.concat(s.svc.map(svcName))),
+    sec({light:true, head:{eyebrow:'The challenge', h2:'What holds growth back.'}, html:compare(['Common challenges','What gets in the way',s.chal], ['How we help','What we build instead',s.help])}),
+    sec({field:'flowerL', head:{eyebrow:'Recommended services', h2:'The right mix to start.', p:l.head?.p}, html:tabs(s.svc.map(k=>({label:svcName(k), h:svcName(k), p:L(`/services/${k}/`).desc, items:SV[k].tabs[0][2], href:`/services/${k}/`, link:'Explore the service', mock:svcName(k), mockSub:'Service'})))}),
+    sec({light:true, head:{eyebrow:'Our approach', h2:l.head?.h2||'Built around your customers.'}, html:cards(l.pillars.length?l.pillars:PROCESS.build.slice(0,3), 3)}),
+    hscroll({eyebrow:'Roadmap', h2:'A practical first 90 days.', p:'An example sequence — the real plan is agreed with you.'}, [['Weeks 1–2','Discovery, audit and priorities.'],['Weeks 3–6','Website and profile improvements.'],['Weeks 7–10','Content and search work in planned sprints.'],['Weeks 11–12','Review, reporting and next priorities.']]),
+    sec({light:true, html:carousel({eyebrow:'Industries', h2:'Sectors we often support.'}, s.ind.map(indCard), true)}),
+    sec({field:'halo', head:{eyebrow:'Markets', h2:'Where we help you grow.', center:true}, html:`<div class="xflags" data-stagger>${Object.keys(MK).map(k=>flagTile(k)).join('')}</div>`}),
+    sec({light:true, html:faq(SHARED_FAQ)}),
+  ].join('\n')});
+}
+
+// legal
+for (const [slug, name, topics] of [['privacy-policy','Privacy policy',['What information may be collected through this website','How information is used and stored','Cookies and analytics','Your choices and rights','How to contact us']],['terms-of-service','Terms of service',['Use of this website','Intellectual property','Service enquiries and agreements','Limitations','Contact']],['cookie-policy','Cookie policy',['What cookies are','Which cookies this website may use','Analytics and preferences','How to manage cookies','Contact']]]){
+  page({path:`/${slug}/`, title:T(name), desc:`${name} for the HUXENTECH website.`, main:[
+    banner({crumbs:[['Home','/'],[name]], eyebrow:'Legal', h1:name, lead:'Information about this website and how to contact us.', center:true, field:'halo', stats:false, ctas:[['Contact our team','mailto:info@huxentech.com']]}),
+    sec({light:true, html:`<div class="xdoc"><div class="xdoc-flag">${ic('doc')}<div><b>Draft pending review</b>This page is not a final policy. The applicable terms and the relevant business and technical details are still being confirmed.</div></div>
+      <h2>What this page will cover</h2><p>Once finalised, this ${name.toLowerCase()} is expected to address the following topics:</p>${ul(topics)}
+      <h2>Need more information?</h2><p>For questions about this website, your information or service terms, email <a href="mailto:info@huxentech.com" style="text-decoration:underline">info@huxentech.com</a>. Until the policy is finalised, please contact us for information relevant to your circumstances.</p></div>`}),
+  ].join('\n')});
+}
+
+console.log(`Built ${BUILT.length} pages`);
+const legacyEn = Object.keys(LEG);
+const missing = legacyEn.filter(p => !BUILT.includes(p));
+if (missing.length) console.log('Not rebuilt (kept as-is):', missing.join(', '));
