@@ -58,3 +58,24 @@ export const ARTICLES = {
       ['Support visibility',['Technical SEO, product content and LinkedIn presence help buyers find you; Google Ads can test demand in new markets while organic visibility grows.']],
     ]},
 };
+
+// Short, share-ready insights in a social-post format. Replace or extend with your real posts (add url:'https://…' to link one).
+export const SOCIAL = [
+  {fmt:'LinkedIn post', tag:'SEO vs GEO', title:'Ranked by Google. Cited by AI.', text:'SEO helps search engines find and rank your pages. GEO helps AI assistants understand and quote them. Both reward the same thing: clear, accurate, well-structured content.', link:'/insights/seo-vs-geo/'},
+  {fmt:'Carousel', tag:'Manufacturers', title:'5 things buyers check before an RFQ', text:'Specifications, applications, capacity, certifications and a clear way to ask for a quote. If any one is missing, buyers move to the next supplier.', link:'/insights/manufacturer-b2b-leads/'},
+  {fmt:'Short video', tag:'Local search', title:'Your Google Business Profile is your new shop window', text:'Accurate categories, hours, photos and services — and a habit of replying to every review. Small details, big difference on Maps.', link:'/insights/overseas-chinese-google/'},
+  {fmt:'LinkedIn post', tag:'Law firms', title:'Plain language wins clients', text:'People facing legal questions search in everyday words. Practice-area pages that answer those words earn more trust than legal jargon.', link:'/insights/law-firm-international-acquisition/'},
+  {fmt:'Carousel', tag:'Multilingual', title:'Translate less. Localise more.', text:'Local spelling, currency, units and contact options tell visitors you understand their market — before they read a single claim.', link:'/markets/'},
+  {fmt:'Short video', tag:'Websites', title:'Speed is a feature', text:'A fast, accessible website helps every channel perform better — search, ads and social all land on the same pages.', link:'/services/web-design/'},
+];
+
+// Meta Business Suite insights — figures transcribed from client-supplied Facebook screenshots
+// (last 30 days: Nov 8 – Dec 7, 2026). Anonymised. Drop matching screenshots in /media/social/social-<id>.webp to show them.
+export const META = [
+  {id:'a', name:'Client example A', views:'532.2K', viewsD:'+607.4%', m:[['Viewers','401,619','+549.6%'],['Follows','2K','+522.3%'],['Interactions','8.2K','+882.6%'],['3-second views','297K','+605.6%']], extra:[['Watch time','252d 3h','+724.8%'],['Page visits','4.5K','+360.4%']]},
+  {id:'b', name:'Client example B', views:'465.4K', viewsD:'+350.8%', m:[['Viewers','340,485','+464.8%'],['Follows','41','+141.2%'],['Interactions','2.3K','+1.1K%'],['3-second views','95.6K','+10.8K%']], extra:[['Watch time','19d 21h','+13.9K%'],['Page visits','655','+32.1%']]},
+  {id:'c', name:'Client example C', views:'292.3K', viewsD:'+719.1%', m:[['Viewers','215,641','+705.3%'],['Follows','172','+1.2K%'],['Interactions','2K','+882.9%'],['Conversations','211','+330.6%']], extra:[['New contacts','204','+334%'],['Watch time','9d 4h','+906.9%']]},
+  {id:'d', name:'Client example D', views:'93.7K', viewsD:'+496.5%', m:[['Viewers','58,213','+371.4%'],['Follows','73','+170.4%'],['Page visits','10.6K','+355.9%'],['Interactions','136','+216.3%']], extra:[['3-second views','1K','+347.3%'],['Watch time','3h 44m','+365.6%']]},
+  {id:'e', name:'Client example E', views:'24.5K', viewsD:'+242.9%', m:[['Viewers','16,589','+198.3%'],['Follows','111','+91.4%'],['Page visits','747','+133.4%'],['Interactions','495','+112.4%']], extra:[['Conversations','4','+300%'],['Net follows','110','+103.7%']]},
+];
+export const META_PERIOD = 'Last 30 days · Nov 8 – Dec 7, 2026';

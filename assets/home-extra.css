@@ -3,3 +3,16 @@
 
 .navbar details.nav-dropdown{padding:0;border:0}.navbar .nav-dropdown summary{display:block;line-height:1.4}.navbar .nav-dropdown summary:after{content:" +";font-size:13px;display:inline;color:#bba7ff}.navbar .nav-dropdown[open] summary:after{transform:none}
 @media(min-width:761px) and (max-width:1000px){.navbar{display:none}.menu-btn{display:grid}.nav.open .navbar{display:flex;position:fixed;top:86px;left:24px;right:24px;max-height:calc(100vh - 100px);overflow-y:auto;flex-direction:column;align-items:stretch;padding:16px;background:#100e18}.navbar .nav-direct{display:block;font-size:16px;padding:12px}.navbar .nav-dropdown summary{font-size:16px;padding:12px}.navbar .nav-mega{position:static;transform:none;width:100%;box-shadow:none}.nav.open .navbar .btn{margin:8px 0 0;justify-content:center}}
+.wd .wd-ico{width:36px;height:36px;border-radius:10px;object-fit:contain;flex:none;background:#ffffff10;padding:1px}
+/* smooth mega menu + mobile menu (shared with inner pages) */
+.mega-drop[open]>.mega-panel{animation:megaIn .55s cubic-bezier(.16,1,.3,1)}
+@keyframes megaIn{from{opacity:0;transform:translateY(-10px)}to{opacity:1;transform:none}}
+.mega-drop[open] .mega-item{animation:megaItem .55s cubic-bezier(.16,1,.3,1) both}
+.mega-drop[open] .mega-item:nth-child(2){animation-delay:.03s}.mega-drop[open] .mega-item:nth-child(3){animation-delay:.06s}.mega-drop[open] .mega-item:nth-child(4){animation-delay:.09s}.mega-drop[open] .mega-item:nth-child(5){animation-delay:.12s}.mega-drop[open] .mega-item:nth-child(6){animation-delay:.15s}.mega-drop[open] .mega-item:nth-child(7){animation-delay:.18s}.mega-drop[open] .mega-item:nth-child(8){animation-delay:.21s}.mega-drop[open] .mega-item:nth-child(n+9){animation-delay:.24s}
+@keyframes megaItem{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.mega-item{transition:background .35s cubic-bezier(.16,1,.3,1),color .35s,transform .35s cubic-bezier(.16,1,.3,1)}
+.mega-item:hover{transform:translateX(4px)}
+.mega-chevron{transition:transform .45s cubic-bezier(.16,1,.3,1)!important}
+.nav.open .navbar{animation:menuIn .5s cubic-bezier(.16,1,.3,1)}
+@keyframes menuIn{from{opacity:0;transform:translateY(-12px) scale(.98)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.mega-drop[open]>.mega-panel,.mega-drop[open] .mega-item,.nav.open .navbar{animation:none}}

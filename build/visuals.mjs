@@ -71,5 +71,30 @@ export function makeVisuals({esc, ic}){
     <div class="vp-scan"><i class="beam"></i>${rows.map((r,i)=>`<div class="vp-row" style="--i:${i}">${ic(r[2])}<div><b>${esc(r[0])}</b><span>${esc(r[1])}</span></div><em>Covered</em></div>`).join('')}</div>
     <div class="vp-foot"><span>Findings discussed in a short call</span><span class="vp-pill">${ic('clock')}Personal reply</span></div></div>`;
 
-  return {byCat, orbit, team, quote, journey, sectors, audit};
+  // Search Console evidence card (data parsed from the supplied screenshots section)
+  const num = v => { const m = String(v).replace(/,/g,'').match(/^(~?)(\d+(?:\.\d+)?)([kKmM]?)$/); if (!m) return null; return {pre:m[1], n:+m[2], suf:m[3], val:+m[2]*(m[3].toLowerCase()==='k'?1e3:m[3].toLowerCase()==='m'?1e6:1)}; };
+  const counter = v => { const p = num(v); if (!p) return esc(v); const dec = (String(p.n).split('.')[1]||'').length; return `<span data-count="${p.n}" data-prefix="${p.pre}" data-suffix="${p.suf}" data-dec="${dec}"${!p.suf&&p.n>=1000?' data-comma="1"':''}>${esc(v)}</span>`; };
+  const gsc = (r, i) => `<article class="xgsc">
+    <header><span class="xgsc-src">${ic('chart')}Search Console</span><span class="xgsc-type">${esc(r.type)}</span></header>
+    <a class="xgsc-shot" href="${r.img}" data-lightbox aria-label="${esc(r.title)} — open screenshot"><img src="${r.img}" alt="${esc(r.title)} — ${esc(r.type)} screenshot" loading="lazy" decoding="async" width="1600" height="800"><span class="xgsc-zoom">${ic('search')}View</span></a>
+    <div class="xgsc-body"><h3>${esc(r.title)}</h3><div class="xgsc-m">${r.metrics.map(m=>{const c=num(m.v), p=num(m.prev); const d = c&&p&&p.val ? Math.round((c.val/p.val-1)*100) : null;
+      return `<div><b>${counter(m.v)}</b><span>${esc(m.label)}</span>${d!==null?`<em class="${d>=0?'up':'down'}">${d>=0?'▲':'▼'} ${d>=0?'+':''}${d.toLocaleString('en-US')}%</em>`:''}<small>${esc(m.prev?`${m.prev} previous`:'')}</small></div>`}).join('')}</div>
+    <p class="xgsc-period">${ic('clock')}${esc(r.period)}</p></div></article>`;
+
+  // social insight card (no engagement metrics — content only)
+  const socialCard = s => `<article class="xsoc"><header><span class="xsoc-av"><svg viewBox="0 0 106 128" aria-hidden="true"><use href="#hx"/></svg></span><span><b>HUXENTECH</b><small>${esc(s.fmt)}</small></span><em>${esc(s.tag)}</em></header>
+    <div class="xsoc-art"><span>${esc(s.title)}</span></div><p>${esc(s.text)}</p>
+    <a class="xlink xsoc-link" href="${s.url||s.link}">${s.url?'View post':'Read the full guide'}<span class="vh"> — ${esc(s.title)}</span></a></article>`;
+
+  // Meta Business Suite insight card (figures from client screenshots)
+  const delta = d => `<em class="${d.startsWith('-')?'down':'up'}">${d.startsWith('-')?'▼':'▲'} ${esc(d.replace(/^[+-]/,''))}</em>`;
+  const metaCard = (c, period, shot) => `<article class="xmeta">
+    <header><span class="xmeta-src"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M24 12.07C24 5.41 18.63 0 12 0S0 5.4 0 12.07C0 18.1 4.39 23.1 10.13 24v-8.44H7.08v-3.49h3.04V9.41c0-3.02 1.8-4.7 4.54-4.7 1.31 0 2.68.24 2.68.24v2.97h-1.5c-1.5 0-1.96.93-1.96 1.89v2.26h3.32l-.53 3.5h-2.8V24C19.62 23.1 24 18.1 24 12.07"/></svg>Facebook insights</span><span class="xmeta-name">${esc(c.name)}</span></header>
+    ${shot?`<a class="xgsc-shot" href="${shot}" data-lightbox aria-label="${esc(c.name)} — open screenshot"><img src="${shot}" alt="${esc(c.name)} — Facebook insights screenshot" loading="lazy" decoding="async"><span class="xgsc-zoom">${ic('search')}View</span></a>`:''}
+    <div class="xmeta-hero"><span>Views</span><b>${counter(c.views)}</b>${delta(c.viewsD)}<svg class="xmeta-spark" viewBox="0 0 120 36" preserveAspectRatio="none" aria-hidden="true"><path d="M0 34 L18 33 L30 30 L42 12 L50 26 L62 31 L80 32 L96 28 L108 18 L120 22" fill="none" stroke="currentColor" stroke-width="2"/></svg></div>
+    <div class="xmeta-grid">${c.m.map(([l,v,d])=>`<div><span>${esc(l)}</span><b>${counter(v)}</b>${delta(d)}</div>`).join('')}</div>
+    <div class="xmeta-extra">${c.extra.map(([l,v,d])=>`<span><small>${esc(l)}</small><b>${esc(v)}</b>${delta(d)}</span>`).join('')}</div>
+    <p class="xgsc-period">${ic('clock')}${esc(period)}</p></article>`;
+
+  return {byCat, orbit, team, quote, journey, sectors, audit, gsc, socialCard, metaCard};
 }
