@@ -55,5 +55,21 @@ export function makeVisuals({esc, ic}){
     <blockquote>${esc(q.quote)}</blockquote>
     <figcaption><span class="xquote-av">${esc(q.org.split(' ').map(w=>w[0]).join('').slice(0,2).toUpperCase())}</span><span><b>${esc(q.who)}</b><small>${esc(q.org)}</small></span>${q.sample?'<em class="xsample">Sample</em>':''}</figcaption></figure>`;
 
-  return {byCat, orbit, team, quote};
+  // journey timeline panel: steps light up one after another
+  const journey = (title, sub, steps, icon='compass') => `<div class="vp vp-journey" style="--n:${steps.length}">
+    <div class="vp-head"><span class="vp-badge">${ic(icon)}</span><div><b>${esc(title)}</b><small>${esc(sub)}</small></div><span class="vp-live"><i></i>Live path</span></div>
+    <ol class="vp-steps">${steps.map((s,i)=>`<li style="--i:${i}"><span class="vp-dot">${String(i+1).padStart(2,'0')}</span><div><b>${esc(s[0])}</b><span>${esc(s[1])}</span></div></li>`).join('')}</ol>
+    <div class="vp-foot"><span>Every stage answered on your site</span><span class="vp-pill">${ic('check')}Mapped</span></div></div>`;
+
+  // sector grid panel
+  const sectors = (list, total) => `<div class="vp vp-sectors"><div class="vp-head"><span class="vp-badge">${ic('layers')}</span><div><b>Sectors we support</b><small>${total} industries · one method</small></div></div>
+    <div class="vp-grid">${list.map(([name,icon,href])=>`<a href="${href}">${ic(icon)}<span>${esc(name)}</span></a>`).join('')}</div>
+    <div class="vp-foot"><span>Buyer-first content for every sector</span><a class="vp-pill" href="#sectors">${ic('compass')}Browse all</a></div></div>`;
+
+  // audit scope panel with a scanning beam
+  const audit = rows => `<div class="vp vp-audit"><div class="vp-head"><span class="vp-badge">${ic('search')}</span><div><b>Initial website review</b><small>Human review · no automated scan</small></div></div>
+    <div class="vp-scan"><i class="beam"></i>${rows.map((r,i)=>`<div class="vp-row" style="--i:${i}">${ic(r[2])}<div><b>${esc(r[0])}</b><span>${esc(r[1])}</span></div><em>Covered</em></div>`).join('')}</div>
+    <div class="vp-foot"><span>Findings discussed in a short call</span><span class="vp-pill">${ic('clock')}Personal reply</span></div></div>`;
+
+  return {byCat, orbit, team, quote, journey, sectors, audit};
 }

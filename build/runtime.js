@@ -127,7 +127,6 @@ $$('main [data-fade], footer [data-fade]').forEach(el=>{if(el.closest('.xb'))ret
 $$('[data-stagger]').forEach(g=>gsap.from(g.children,{y:56,opacity:0,duration:1.05,ease:'power3.out',stagger:.08,scrollTrigger:{trigger:g,start:'top 86%'}}));
 $$('[data-parallax]').forEach(el=>gsap.fromTo(el,{yPercent:-8},{yPercent:8,ease:'none',scrollTrigger:{trigger:el.parentElement,start:'top bottom',end:'bottom top',scrub:true}}));
 $$('.xclip').forEach(el=>gsap.fromTo(el,{clipPath:'inset(12% 12% 12% 12% round 18px)'},{clipPath:'inset(0% 0% 0% 0% round 18px)',ease:'none',scrollTrigger:{trigger:el,start:'top 92%',end:'top 40%',scrub:true}}));
-$$('.light').forEach(el=>gsap.from(el,{yPercent:4,ease:'none',scrollTrigger:{trigger:el,start:'top bottom',end:'top 35%',scrub:true}}));
 $$('.xline').forEach(el=>gsap.fromTo(el,{scaleX:0},{scaleX:1,ease:'none',scrollTrigger:{trigger:el.parentElement,start:'top 75%',end:'bottom 60%',scrub:true}}));
 
 /* manifesto: words light up while scrolling */

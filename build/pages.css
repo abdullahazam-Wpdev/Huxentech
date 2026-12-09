@@ -427,3 +427,42 @@ a.xsplit{color:inherit}
   .xbento .xcard h3{margin-top:22px}
 }
 @media (max-width:760px){.xform input,.xform select,.xform textarea{font-size:16px}}
+
+/* footer headings (h3 on inner pages for correct heading order) + contrast */
+.fcol h3.fh{font:600 12px/1 var(--fh);letter-spacing:.18em;text-transform:uppercase;color:var(--mute2);margin:0 0 18px}
+.xp .fbot{color:#9590ab}
+.vh{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* ===== quick answer (AEO) ===== */
+.xans{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(24px,4vw,64px);padding:clamp(26px,3.4vw,44px);margin-bottom:clamp(64px,8vw,104px);border-radius:28px;background:linear-gradient(135deg,#ffffff,#f7f5ff);border:1px solid #8364ff26;box-shadow:0 30px 80px -60px #4a3fa088;position:relative;overflow:hidden}
+.xans:before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--grad)}
+.xans-tag{display:inline-flex;align-items:center;gap:8px;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#5546d6;padding:7px 12px;border-radius:20px;background:#8364ff12;margin-bottom:16px}
+.xans-tag svg{width:14px;height:14px}
+.xans h2{font-size:clamp(1.5rem,2.4vw,2.2rem);line-height:1.12;text-wrap:balance}
+.xans-a p{font-size:17px;line-height:1.75;color:#2f2d3d}
+.xans-a ul{list-style:none;padding:0;margin:20px 0 0;display:grid;grid-template-columns:1fr 1fr;gap:10px 18px}
+.xans-a li{display:flex;gap:10px;align-items:flex-start;font-size:14.5px;line-height:1.5;color:#3a3848}
+.xans-a li svg{flex:0 0 18px;width:18px;height:18px;color:#6a5fd0;margin-top:1px}
+
+/* ===== legibility backdrops over the animated field ===== */
+.xs:not(.light) .xh,.xs:not(.light) .xcar-head,.xs:not(.light) .xstate-wrap,.xs:not(.light) .xsplit>div:not(.vz-orbit):not(.xframe),.xb-inner>div:first-child{position:relative;isolation:isolate}
+.xs:not(.light) .xh:before,.xs:not(.light) .xcar-head:before,.xs:not(.light) .xstate-wrap:before,.xs:not(.light) .xsplit>div:not(.vz-orbit):not(.xframe):before,.xb-inner>div:first-child:before{content:"";position:absolute;inset:-40px -60px;z-index:-1;pointer-events:none;background:radial-gradient(closest-side,rgba(5,5,9,.62),rgba(5,5,9,.38) 60%,rgba(5,5,9,0))}
+.xb.is-center .xb-inner>div:first-child:before{inset:-60px -12%}
+
+/* ===== rhythm & spacing ===== */
+:root{--xpad:clamp(88px,10vw,140px)}
+.xh{margin-bottom:clamp(36px,4.5vw,58px)}
+.xs.light{margin-top:2px}
+.xs.tight+.xs.light,.xb+.xs.light{margin-top:0}
+.xcar-bar{margin-top:10px}
+@media (max-width:900px){.xans{grid-template-columns:minmax(0,1fr)}.xans-a ul{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:760px){:root{--xpad:76px}.xs:not(.light) .xh:before,.xs:not(.light) .xcar-head:before,.xb-inner>div:first-child:before{inset:-24px -16px}}
+.xb-stats b span{font-size:inherit;color:inherit;text-shadow:inherit}
+.xt-art{aspect-ratio:auto;min-height:clamp(320px,30vw,420px)}
+.xt-art .xmock{width:min(80%,420px)}
+.xmock-l{list-style:none;margin:16px 0 0;padding:0;display:grid;gap:9px}
+.xmock-l li{display:flex;align-items:center;gap:10px;padding:10px 12px;border-radius:12px;background:#ffffff14;border:1px solid #ffffff1f;font-size:13px;animation:xtick .6s cubic-bezier(.2,.8,.2,1) both;animation-delay:calc(.25s + var(--k) * .12s)}
+.xmock-l li svg{flex:0 0 18px;width:18px;height:18px;color:#c4f5dc}
+@keyframes xtick{from{opacity:0;transform:translateX(14px)}}
+.xt-panel{align-items:center}
+.xb.is-short{min-height:min(760px,82svh);padding-bottom:110px}
