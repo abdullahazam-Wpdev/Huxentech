@@ -104,5 +104,12 @@ export function makeVisuals({esc, ic}){
     <div class="vp-facts">${[['Language',m.lang,'globe'],['Currency',m.cur,'chart'],['Time zone',m.tz,'clock'],['Key cities',m.cities.join(', '),'pin']].map(r=>`<div>${ic(r[2])}<small>${esc(r[0])}</small><b>${esc(r[1])}</b></div>`).join('')}</div>
     <div class="vp-foot"><span>Remote delivery, planned around your time zone</span><span class="vp-pill">${ic('globe')}${esc(m.short)}</span></div></div>`;
 
-  return {byCat, orbit, team, quote, journey, sectors, audit, gsc, socialCard, metaCard, market};
+  // real Facebook screenshot card
+  const fbIcon = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M24 12.07C24 5.41 18.63 0 12 0S0 5.4 0 12.07C0 18.1 4.39 23.1 10.13 24v-8.44H7.08v-3.49h3.04V9.41c0-3.02 1.8-4.7 4.54-4.7 1.31 0 2.68.24 2.68.24v2.97h-1.5c-1.5 0-1.96.93-1.96 1.89v2.26h3.32l-.53 3.5h-2.8V24C19.62 23.1 24 18.1 24 12.07"/></svg>';
+  const shotCard = (s, period) => `<article class="xfb">
+    <header><span class="xmeta-src">${fbIcon}Facebook insights</span><span class="xmeta-name">${esc(s.client)}</span></header>
+    <a class="xfb-shot" href="${s.src}" data-lightbox aria-label="${esc(s.client)} — ${esc(s.label)}: open full-size screenshot"><img src="${s.src}" alt="${esc(s.client)} — Facebook ${esc(s.label.toLowerCase())} screenshot, ${esc(period)}" loading="lazy" decoding="async"><span class="xgsc-zoom">${ic('search')}View full size</span></a>
+    <div class="xfb-foot"><div><b>${esc(s.label)}</b><small>${esc(period)}</small></div><span class="xfb-kpi"><b>${counter(s.views)}</b> views <em class="up">▲ ${esc(s.delta)}</em></span></div></article>`;
+
+  return {byCat, orbit, team, quote, journey, sectors, audit, gsc, socialCard, metaCard, market, shotCard};
 }
