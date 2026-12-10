@@ -199,7 +199,6 @@ function page(o){
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="${esc(o.title)}"><meta name="twitter:description" content="${esc(o.desc)}">
 <meta name="theme-color" content="#050509">
 ${headLinks}
-<link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
 <link rel="stylesheet" href="/assets/v2/site.css?v=@@CSSV@@">
 ${o.preload?`<link rel="preload" as="image" href="${o.preload}" fetchpriority="high">`:''}
 <link rel="alternate" hreflang="en" href="${url}"><link rel="alternate" hreflang="zh-Hans" href="${SITE}${zh}"><link rel="alternate" hreflang="x-default" href="${url}">
