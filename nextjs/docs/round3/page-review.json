@@ -1,0 +1,2468 @@
+[
+ {
+  "route": "/about/",
+  "lang": "en",
+  "group": "about",
+  "title": "About us | HUXENTECH",
+  "desc": "HUXENTECH brings website development, search, marketing and AI-powered tools together for overseas Chinese businesses and companies expanding international",
+  "h1": "We help businesses be found across borders.",
+  "chars": 8238,
+  "numbers": [
+   "154%",
+   "808%",
+   "958%",
+   "1,505%",
+   "976%",
+   "1,018%",
+   "2,425%",
+   "2,085%",
+   "161%",
+   "222%",
+   "164%",
+   "129%",
+   "33%",
+   "4%",
+   "607.4%",
+   "350.8%",
+   "719.1%",
+   "607%",
+   "496.5%",
+   "607%",
+   "242.9%"
+  ],
+  "ld": 1,
+  "flags": [
+   "guarantee?: \"s. Can results or rankings be guaranteed? No. Outcomes depend on the m\""
+  ],
+  "closest": null
+ },
+ {
+  "route": "/contact/",
+  "lang": "en",
+  "group": "contact",
+  "title": "Contact us | HUXENTECH",
+  "desc": "Contact HUXENTECH — share your goals and markets and we’ll discuss the right next step.",
+  "h1": "Talk to our team.",
+  "chars": 3768,
+  "numbers": [],
+  "ld": 1,
+  "flags": [
+   "guarantee?: \"s. Can results or rankings be guaranteed? No. Outcomes depend on the m\""
+  ],
+  "closest": null
+ },
+ {
+  "route": "/cookie-policy/",
+  "lang": "en",
+  "group": "cookie-policy",
+  "title": "Cookie policy | HUXENTECH",
+  "desc": "Cookie policy for the HUXENTECH website.",
+  "h1": "Cookie policy",
+  "chars": 698,
+  "numbers": [],
+  "ld": 1,
+  "flags": [],
+  "closest": null
+ },
+ {
+  "route": "/free-website-audit/",
+  "lang": "en",
+  "group": "free-website-audit",
+  "title": "Free website audit — a human review of your site | HUXENTECH",
+  "desc": "Request a free, no-obligation website audit. A HUXENTECH specialist reviews your search visibility, AI readiness, user experience and conversion paths, then walks you through practical next steps.",
+  "h1": "Find out what’s holding your website back.",
+  "chars": 6995,
+  "numbers": [
+   "154%",
+   "808%",
+   "958%",
+   "1,505%",
+   "976%",
+   "1,018%",
+   "2,425%",
+   "2,085%",
+   "161%",
+   "222%",
+   "164%",
+   "129%",
+   "33%",
+   "4%",
+   "607.4%",
+   "350.8%",
+   "719.1%",
+   "607%",
+   "496.5%",
+   "607%",
+   "242.9%"
+  ],
+  "ld": 1,
+  "flags": [
+   "guarantee?: \"s. Can results or rankings be guaranteed? No. Outcomes depend on the m\""
+  ],
+  "closest": null
+ },
+ {
+  "route": "/",
+  "lang": "en",
+  "group": "home",
+  "title": "HUXENTECH | Global SEO, Websites &amp; Digital Marketing",
+  "desc": "HUXENTECH helps overseas Chinese businesses and Chinese brands grow globally with website development, Google SEO, GEO and digital marketing.",
+  "h1": "Be Found Globally. Grow Beyond Borders.",
+  "chars": 10250,
+  "numbers": [],
+  "ld": 1,
+  "flags": [],
+  "closest": null
+ },
+ {
+  "route": "/industries/accounting/",
+  "lang": "en",
+  "group": "industries",
+  "title": "Accounting websites &amp; digital marketing | HUXENTECH",
+  "desc": "Explain your services clearly to individuals and businesses seeking accounting or tax support.",
+  "h1": "Make specialist financial services approachable",
+  "chars": 5537,
+  "numbers": [],
+  "ld": 1,
+  "flags": [
+   "guarantee?: \"s. Can results or rankings be guaranteed? No. Outcomes depend on the m\"",
+   "very similar to /industries/healthcare/ (66%)"
+  ],
+  "closest": {
+   "route": "/industries/healthcare/",
+   "similarity": 0.66
+  }
+ },
+ {
+  "route": "/industries/automotive/",
+  "lang": "en",
+  "group": "industries",
+  "title": "Automotive websites &amp; digital marketing | HUXENTECH",
+  "desc": "Present vehicles, services and export capabilities with useful information and clear next steps.",
+  "h1": "Help buyers explore with confidence",
+  "chars": 5526,
+  "numbers": [],
+  "ld": 1,
+  "flags": [
+   "guarantee?: \"s. Can results or rankings be guaranteed? No. Outcomes depend on the m\"",
+   "very similar to /industries/real-estate/ (66%)"
+  ],
+  "closest": {
+   "route": "/industries/real-estate/",
+   "similarity": 0.66
+  }
+ },
+ {
+  "route": "/industries/construction/",
+  "lang": "en",
+  "group": "industries",
+  "title": "Construction websites &amp; digital marketing | HUXENTECH",
+  "desc": "Give homeowners, developers and commercial buyers clear information about your services, projects and process.",
+  "h1": "Show the work behind your reputation",
+  "chars": 5850,
+  "numbers": [
+   "01 Project"
+  ],
+  "ld": 1,
+  "flags": [
+   "guarantee?: \"s. Can results or rankings be guaranteed? No. Outcomes depend on the m\"",
+   "very similar to /industries/accounting/ (65%)"
+  ],
+  "closest": {
+   "route": "/industries/accounting/",
+   "similarity": 0.65
+  }
+ },
+ {
+  "route": "/industries/ecommerce/",
+  "lang": "en",
+  "group": "industries",
+  "title": "E-commerce websites &amp; digital marketing | HUXENTECH",
+  "desc": "Improve the journey from product discovery to a confident purchase across devices and channels.",
+  "h1": "Bring products and shoppers closer together",
+  "chars": 5458,
+  "numbers": [],
+  "ld": 1,
+  "flags": [
+   "guarantee?: \"s. Can results or rankings be guaranteed? No. Outcomes depend on the m\"",
+   "very similar to /industries/automotive/ (60%)"
+  ],
+  "closest": {
+   "route": "/industries/automotive/",
+   "similarity": 0.6
+  }
+ },
+ {
+  "route": "/industries/education/",
+  "lang": "en",
+  "group": "industries",
+  "title": "Education websites &amp; digital marketing | HUXENTECH",
+  "desc": "Organize programmes, guidance and next steps around the questions international students ask.",
+  "h1": "Help students and families explore their options",
+  "chars": 5436,
+  "numbers": [],
+  "ld": 1,
+  "flags": [
+   "guarantee?: \"s. Can results or rankings be guaranteed? No. Outcomes depend on the m\"",
+   "very similar to /industries/immigration/ (68%)"
+  ],
+  "closest": {
+   "route": "/industries/immigration/",
+   "similarity": 0.68
+  }
+ },
+ {
+  "route": "/industries/financial-services/",
+  "lang": "en",
+  "group": "industries",
+  "title": "Financial services websites &amp; digital marketing | HUXENTECH",
+  "desc": "Build a credible digital experience that explains your offer and supports compliant communications.",
+  "h1": "Communicate financial expertise with clarity",
+  "chars": 5523,
+  "numbers": [],
+  "ld": 1,
+  "flags": [
+   "guarantee?: \"s. Can results or rankings be guaranteed? No. Outcomes depend on the m\"",
+   "very similar to /industries/law-firms/ (66%)"
+  ],
+  "closest": {
+   "route": "/industries/law-firms/",
+   "similarity": 0.66
+  }
+ },
+ {
+  "route": "/industries/healthcare/",
+  "lang": "en",
+  "group": "industries",
+  "title": "Healthcare websites &amp; digital marketing | HUXENTECH",
+  "desc": "Help people find clear, accessible information about your services while respecting applicable healthcare rules.",
+  "h1": "Make important information easier to navigate",
+  "chars": 5650,
+  "numbers": [],
+  "ld": 1,
+  "flags": [
+   "guarantee?: \"s. Can results or rankings be guaranteed? No. Outcomes depend on the m\"",
+   "very similar to /industries/law-firms/ (67%)"
+  ],
+  "closest": {
+   "route": "/industries/law-firms/",
+   "similarity": 0.67
+  }
+ },
+ {
+  "route": "/industries/immigration/",
+  "lang": "en",
+  "group": "industries",
+  "title": "Immigration websites &amp; digital marketing | HUXENTECH",
+  "desc": "Create an accessible digital presence that helps prospective clients understand services and seek appropriate advice.",
+  "h1": "Bring clarity to complicated decisions",
+  "chars": 5480,
+  "numbers": [],
+  "ld": 1,
+  "flags": [
+   "guarantee?: \"s. Can results or rankings be guaranteed? No. Outcomes depend on the m\"",
+   "very similar to /industries/education/ (68%)"
+  ],
+  "closest": {
+   "route": "/industries/education/",
+   "similarity": 0.68
+  }
+ },
+ {
+  "route": "/industries/",
+  "lang": "en",
+  "group": "industries",
+  "title": "Industries | HUXENTECH",
+  "desc": "Different customers ask different questions. We shape the digital experience around the people your business needs to reach.",
+  "h1": "Industry expertise for international growth",
+  "chars": 4904,
+  "numbers": [],
+  "ld": 1,
+  "flags": [
+   "guarantee?: \"s. Can results or rankings be guaranteed? No. Outcomes depend on the m\""
+  ],
+  "closest": {
+   "route": "/industries/law-firms/",
+   "similarity": 0.41
+  }
+ },
+ {
+  "route": "/industries/law-firms/",
+  "lang": "en",
+  "group": "industries",
+  "title": "Law firms websites &amp; digital marketing | HUXENTECH",
+  "desc": "Clear practice-area content, search visibility and thoughtful enquiry paths can help a firm connect with people facing complex legal questions.",
+  "h1": "Help prospective clients find and understand your expertise",
+  "chars": 5675,
+  "numbers": [],
+  "ld": 1,
+  "flags": [
+   "guarantee?: \"s. Can results or rankings be guaranteed? No. Outcomes depend on the m\"",
+   "very similar to /industries/healthcare/ (67%)"
+  ],
+  "closest": {
+   "route": "/industries/healthcare/",
+   "similarity": 0.67
+  }
+ },
+ {
+  "route": "/industries/local-business/",
+  "lang": "en",
+  "group": "industries",
+  "title": "Local business websites &amp; digital marketing | HUXENTECH",
+  "desc": "Connect local search, your website and clear contact paths to help nearby customers discover your services.",
+  "h1": "Make your business easier to find nearby",
+  "chars": 5313,
+  "numbers": [],
+  "ld": 1,
+  "flags": [
+   "guarantee?: \"s. Can results or rankings be guaranteed? No. Outcomes depend on the m\"",
+   "very similar to /industries/accounting/ (64%)"
+  ],
+  "closest": {
+   "route": "/industries/accounting/",
+   "similarity": 0.64
+  }
+ },
+ {
+  "route": "/industries/manufacturing/",
+  "lang": "en",
+  "group": "industries",
+  "title": "Manufacturing websites &amp; digital marketing | HUXENTECH",
+  "desc": "Present products, production capabilities and enquiry information in a way that supports informed B2B conversations.",
+  "h1": "Help international buyers understand what you make",
+  "chars": 5993,
+  "numbers": [],
+  "ld": 1,
+  "flags": [
+   "guarantee?: \"s. Can results or rankings be guaranteed? No. Outcomes depend on the m\"",
+   "very similar to /industries/education/ (64%)"
+  ],
+  "closest": {
+   "route": "/industries/education/",
+   "similarity": 0.64
+  }
+ },
+ {
+  "route": "/industries/real-estate/",
+  "lang": "en",
+  "group": "industries",
+  "title": "Real estate websites &amp; digital marketing | HUXENTECH",
+  "desc": "Give buyers, sellers and investors a clear path through your services and property information.",
+  "h1": "Connect property expertise with the right audience",
+  "chars": 5358,
+  "numbers": [],
+  "ld": 1,
+  "flags": [
+   "guarantee?: \"s. Can results or rankings be guaranteed? No. Outcomes depend on the m\"",
+   "very similar to /industries/education/ (67%)"
+  ],
+  "closest": {
+   "route": "/industries/education/",
+   "similarity": 0.67
+  }
+ },
+ {
+  "route": "/insights/",
+  "lang": "en",
+  "group": "insights",
+  "title": "Insights | HUXENTECH",
+  "desc": "Practical guidance for businesses navigating websites, search, AI discovery and international customer acquisition.",
+  "h1": "Ideas for growing across borders.",
+  "chars": 6285,
+  "numbers": [
+   "154%",
+   "808%",
+   "958%",
+   "1,505%",
+   "976%",
+   "1,018%",
+   "2,425%",
+   "2,085%",
+   "161%",
+   "222%",
+   "164%",
+   "129%",
+   "33%",
+   "4%",
+   "607.4%",
+   "350.8%",
+   "719.1%",
+   "607%",
+   "496.5%",
+   "607%",
+   "242.9%"
+  ],
+  "ld": 1,
+  "flags": [],
+  "closest": {
+   "route": "/insights/law-firm-international-acquisition/",
+   "similarity": 0.33
+  }
+ },
+ {
+  "route": "/insights/law-firm-international-acquisition/",
+  "lang": "en",
+  "group": "insights",
+  "title": "International customer acquisition for law firms | HUXENTECH",
+  "desc": "How law firms can help prospective clients across borders find, understand and trust their expertise.",
+  "h1": "International customer acquisition for law firms",
+  "chars": 2947,
+  "numbers": [],
+  "ld": 1,
+  "flags": [],
+  "closest": {
+   "route": "/insights/manufacturer-b2b-leads/",
+   "similarity": 0.52
+  }
+ },
+ {
+  "route": "/insights/manufacturer-b2b-leads/",
+  "lang": "en",
+  "group": "insights",
+  "title": "A practical digital foundation for manufacturer enquiries | HUXENTECH",
+  "desc": "What international buyers look for before they send an RFQ — and how to give it to them.",
+  "h1": "A practical digital foundation for manufacturer enquiries",
+  "chars": 2877,
+  "numbers": [],
+  "ld": 1,
+  "flags": [],
+  "closest": {
+   "route": "/insights/law-firm-international-acquisition/",
+   "similarity": 0.52
+  }
+ },
+ {
+  "route": "/insights/overseas-chinese-google/",
+  "lang": "en",
+  "group": "insights",
+  "title": "How overseas Chinese businesses can get found on Google | HUXENTECH",
+  "desc": "Practical steps to make a local business easier to find for customers searching in English, Chinese or both.",
+  "h1": "How overseas Chinese businesses can get found on Google",
+  "chars": 3235,
+  "numbers": [],
+  "ld": 1,
+  "flags": [],
+  "closest": {
+   "route": "/insights/law-firm-international-acquisition/",
+   "similarity": 0.49
+  }
+ },
+ {
+  "route": "/insights/seo-vs-geo/",
+  "lang": "en",
+  "group": "insights",
+  "title": "SEO vs GEO: how do they work together? | HUXENTECH",
+  "desc": "Traditional search and AI-assisted discovery both reward clear, useful and accessible information. Here is how to plan for both without doubling your workload.",
+  "h1": "SEO vs GEO: how do they work together?",
+  "chars": 3795,
+  "numbers": [],
+  "ld": 1,
+  "flags": [],
+  "closest": {
+   "route": "/insights/overseas-chinese-google/",
+   "similarity": 0.46
+  }
+ },
+ {
+  "route": "/markets/australia/",
+  "lang": "en",
+  "group": "markets",
+  "title": "Websites &amp; digital marketing for Australia | HUXENTECH",
+  "desc": "Digital growth support for overseas Chinese businesses and companies reaching customers in Australia. We work remotely and tailor the approach to your mark",
+  "h1": "Digital growth for businesses in Australia",
+  "chars": 6379,
+  "numbers": [],
+  "ld": 1,
+  "flags": [
+   "guarantee?: \"s. Can results or rankings be guaranteed? No. Outcomes depend on the m\"",
+   "very similar to /markets/canada/ (82%)"
+  ],
+  "closest": {
+   "route": "/markets/canada/",
+   "similarity": 0.82
+  }
+ },
+ {
+  "route": "/markets/canada/",
+  "lang": "en",
+  "group": "markets",
+  "title": "Websites &amp; digital marketing for Canada | HUXENTECH",
+  "desc": "Digital growth support for overseas Chinese businesses and companies reaching customers in Canada. We work remotely and tailor the approach to your market.",
+  "h1": "Digital growth for businesses in Canada",
+  "chars": 6463,
+  "numbers": [],
+  "ld": 1,
+  "flags": [
+   "guarantee?: \"s. Can results or rankings be guaranteed? No. Outcomes depend on the m\"",
+   "very similar to /markets/australia/ (82%)"
+  ],
+  "closest": {
+   "route": "/markets/australia/",
+   "similarity": 0.82
+  }
+ },
+ {
+  "route": "/markets/france/",
+  "lang": "en",
+  "group": "markets",
+  "title": "Websites &amp; digital marketing for France | HUXENTECH",
+  "desc": "Digital growth support for overseas Chinese businesses and companies reaching customers in France. We work remotely and tailor the approach to your market.",
+  "h1": "Digital growth for businesses in France",
+  "chars": 6239,
+  "numbers": [],
+  "ld": 1,
+  "flags": [
+   "guarantee?: \"s. Can results or rankings be guaranteed? No. Outcomes depend on the m\"",
+   "very similar to /markets/germany/ (84%)"
+  ],
+  "closest": {
+   "route": "/markets/germany/",
+   "similarity": 0.84
+  }
+ },
+ {
+  "route": "/markets/germany/",
+  "lang": "en",
+  "group": "markets",
+  "title": "Websites &amp; digital marketing for Germany | HUXENTECH",
+  "desc": "Digital growth support for overseas Chinese businesses and companies reaching customers in Germany. We work remotely and tailor the approach to your market",
+  "h1": "Digital growth for businesses in Germany",
+  "chars": 6383,
+  "numbers": [],
+  "ld": 1,
+  "flags": [
+   "guarantee?: \"s. Can results or rankings be guaranteed? No. Outcomes depend on the m\"",
+   "very similar to /markets/france/ (84%)"
+  ],
+  "closest": {
+   "route": "/markets/france/",
+   "similarity": 0.84
+  }
+ },
+ {
+  "route": "/markets/",
+  "lang": "en",
+  "group": "markets",
+  "title": "Markets | HUXENTECH",
+  "desc": "We work remotely with businesses reaching customers across North America, Europe, Australia and Southeast Asia. These are target markets, not office locati",
+  "h1": "Local expertise. Global ambition.",
+  "chars": 3313,
+  "numbers": [],
+  "ld": 1,
+  "flags": [
+   "guarantee?: \"s. Can results or rankings be guaranteed? No. Outcomes depend on the m\""
+  ],
+  "closest": {
+   "route": "/markets/singapore/",
+   "similarity": 0.44
+  }
+ },
+ {
+  "route": "/markets/malaysia/",
+  "lang": "en",
+  "group": "markets",
+  "title": "Websites &amp; digital marketing for Malaysia | HUXENTECH",
+  "desc": "Digital growth support for overseas Chinese businesses and companies reaching customers in Malaysia. We work remotely and tailor the approach to your marke",
+  "h1": "Digital growth for businesses in Malaysia",
+  "chars": 6291,
+  "numbers": [],
+  "ld": 1,
+  "flags": [
+   "guarantee?: \"s. Can results or rankings be guaranteed? No. Outcomes depend on the m\"",
+   "very similar to /markets/canada/ (81%)"
+  ],
+  "closest": {
+   "route": "/markets/canada/",
+   "similarity": 0.81
+  }
+ },
+ {
+  "route": "/markets/singapore/",
+  "lang": "en",
+  "group": "markets",
+  "title": "Websites &amp; digital marketing for Singapore | HUXENTECH",
+  "desc": "Digital growth support for overseas Chinese businesses and companies reaching customers in Singapore. We work remotely and tailor the approach to your mark",
+  "h1": "Digital growth for businesses in Singapore",
+  "chars": 6315,
+  "numbers": [],
+  "ld": 1,
+  "flags": [
+   "guarantee?: \"s. Can results or rankings be guaranteed? No. Outcomes depend on the m\"",
+   "very similar to /markets/uk/ (82%)"
+  ],
+  "closest": {
+   "route": "/markets/uk/",
+   "similarity": 0.82
+  }
+ },
+ {
+  "route": "/markets/uk/",
+  "lang": "en",
+  "group": "markets",
+  "title": "Websites &amp; digital marketing for United Kingdom | HUXENTECH",
+  "desc": "Digital growth support for overseas Chinese businesses and companies reaching customers in United Kingdom. We work remotely and tailor the approach to your",
+  "h1": "Digital growth for businesses in United Kingdom",
+  "chars": 6458,
+  "numbers": [],
+  "ld": 1,
+  "flags": [
+   "guarantee?: \"s. Can results or rankings be guaranteed? No. Outcomes depend on the m\"",
+   "very similar to /markets/france/ (82%)"
+  ],
+  "closest": {
+   "route": "/markets/france/",
+   "similarity": 0.82
+  }
+ },
+ {
+  "route": "/markets/usa/",
+  "lang": "en",
+  "group": "markets",
+  "title": "Websites &amp; digital marketing for United States | HUXENTECH",
+  "desc": "Digital growth support for overseas Chinese businesses and companies reaching customers in United States. We work remotely and tailor the approach to your ",
+  "h1": "Digital growth for businesses in United States",
+  "chars": 6767,
+  "numbers": [],
+  "ld": 1,
+  "flags": [
+   "guarantee?: \"s. Can results or rankings be guaranteed? No. Outcomes depend on the m\"",
+   "very similar to /markets/uk/ (80%)"
+  ],
+  "closest": {
+   "route": "/markets/uk/",
+   "similarity": 0.8
+  }
+ },
+ {
+  "route": "/privacy-policy/",
+  "lang": "en",
+  "group": "privacy-policy",
+  "title": "Privacy policy | HUXENTECH",
+  "desc": "Privacy policy for the HUXENTECH website.",
+  "h1": "Privacy policy",
+  "chars": 747,
+  "numbers": [],
+  "ld": 1,
+  "flags": [],
+  "closest": null
+ },
+ {
+  "route": "/results/",
+  "lang": "en",
+  "group": "results",
+  "title": "Search results | HUXENTECH",
+  "desc": "Search performance metrics transcribed from supplied Google Search Console screenshots.",
+  "h1": "Search performance, in context.",
+  "chars": 3520,
+  "numbers": [
+   "154%",
+   "808%",
+   "958%",
+   "1,505%",
+   "976%",
+   "1,018%",
+   "2,425%",
+   "2,085%",
+   "161%",
+   "222%",
+   "164%",
+   "129%",
+   "33%",
+   "4%",
+   "607.4%",
+   "350.8%",
+   "719.1%",
+   "607%",
+   "496.5%",
+   "607%",
+   "242.9%"
+  ],
+  "ld": 1,
+  "flags": [],
+  "closest": null
+ },
+ {
+  "route": "/services/advertising/",
+  "lang": "en",
+  "group": "services",
+  "title": "Digital Advertising for international growth | HUXENTECH",
+  "desc": "Plan and improve Google and Meta campaigns around customer intent, measurable actions and business priorities.",
+  "h1": "Reach the right audience with a clearer plan",
+  "chars": 7856,
+  "numbers": [
+   "607.4%",
+   "350.8%",
+   "719.1%",
+   "607%",
+   "496.5%",
+   "607%",
+   "242.9%"
+  ],
+  "ld": 1,
+  "flags": [
+   "guarantee?: \"s. Can results or rankings be guaranteed? No. Outcomes depend on the m\"",
+   "very similar to /services/meta-ads/ (70%)"
+  ],
+  "closest": {
+   "route": "/services/meta-ads/",
+   "similarity": 0.7
+  }
+ },
+ {
+  "route": "/services/ai-automation/",
+  "lang": "en",
+  "group": "services",
+  "title": "AI &amp; Automation for international growth | HUXENTECH",
+  "desc": "Explore practical AI and automation opportunities for research, content and repeatable digital workflows.",
+  "h1": "Give your team more room to do meaningful work",
+  "chars": 6671,
+  "numbers": [],
+  "ld": 1,
+  "flags": [
+   "guarantee?: \"s. Can results or rankings be guaranteed? No. Outcomes depend on the m\""
+  ],
+  "closest": {
+   "route": "/services/linkedin/",
+   "similarity": 0.53
+  }
+ },
+ {
+  "route": "/services/custom-software/",
+  "lang": "en",
+  "group": "services",
+  "title": "Custom Software Development for international growth | HUXENTECH",
+  "desc": "Explore tailored software for specific business workflows.",
+  "h1": "Explore tailored software for specific business workflows.",
+  "chars": 6775,
+  "numbers": [],
+  "ld": 1,
+  "flags": [
+   "guarantee?: \"s. Can results or rankings be guaranteed? No. Outcomes depend on the m\"",
+   "very similar to /services/shopify/ (67%)"
+  ],
+  "closest": {
+   "route": "/services/shopify/",
+   "similarity": 0.67
+  }
+ },
+ {
+  "route": "/services/ecommerce/",
+  "lang": "en",
+  "group": "services",
+  "title": "E-commerce Growth for international growth | HUXENTECH",
+  "desc": "Connect storefront experience, product discovery and marketing to support a more useful shopping journey.",
+  "h1": "Make it easier to discover and choose your products",
+  "chars": 6720,
+  "numbers": [],
+  "ld": 1,
+  "flags": [
+   "guarantee?: \"s. Can results or rankings be guaranteed? No. Outcomes depend on the m\"",
+   "very similar to /services/shopify/ (71%)"
+  ],
+  "closest": {
+   "route": "/services/shopify/",
+   "similarity": 0.71
+  }
+ },
+ {
+  "route": "/services/facebook/",
+  "lang": "en",
+  "group": "services",
+  "title": "Facebook Marketing for international growth | HUXENTECH",
+  "desc": "Connect with relevant audiences through Facebook content and campaigns.",
+  "h1": "Connect with relevant audiences through Facebook content and campaigns.",
+  "chars": 7597,
+  "numbers": [
+   "607.4%",
+   "350.8%",
+   "719.1%",
+   "607%",
+   "496.5%",
+   "607%",
+   "242.9%"
+  ],
+  "ld": 1,
+  "flags": [
+   "guarantee?: \"s. Can results or rankings be guaranteed? No. Outcomes depend on the m\"",
+   "very similar to /services/social-media/ (71%)"
+  ],
+  "closest": {
+   "route": "/services/social-media/",
+   "similarity": 0.71
+  }
+ },
+ {
+  "route": "/services/geo/",
+  "lang": "en",
+  "group": "services",
+  "title": "GEO Optimization for international growth | HUXENTECH",
+  "desc": "Improve the clarity, accessibility and evidence behind your content for AI-assisted discovery alongside traditional search.",
+  "h1": "Make your expertise clearer to AI search",
+  "chars": 8855,
+  "numbers": [
+   "154%",
+   "808%",
+   "958%",
+   "1,505%",
+   "976%",
+   "1,018%",
+   "2,425%",
+   "2,085%",
+   "161%",
+   "222%",
+   "164%",
+   "129%",
+   "33%",
+   "4%"
+  ],
+  "ld": 1,
+  "flags": [
+   "guarantee?: \"ummarise information. Can you guarantee AI assistants will cite us? N\"",
+   "guarantee?: \"s. Can results or rankings be guaranteed? No. Outcomes depend on the m\"",
+   "very similar to /services/seo/ (69%)"
+  ],
+  "closest": {
+   "route": "/services/seo/",
+   "similarity": 0.69
+  }
+ },
+ {
+  "route": "/services/google-ads/",
+  "lang": "en",
+  "group": "services",
+  "title": "Google Ads Management for international growth | HUXENTECH",
+  "desc": "Reach searchers with campaigns aligned to business objectives.",
+  "h1": "Reach searchers with campaigns aligned to business objectives.",
+  "chars": 6327,
+  "numbers": [],
+  "ld": 1,
+  "flags": [
+   "guarantee?: \"s. Can results or rankings be guaranteed? No. Outcomes depend on the m\"",
+   "very similar to /services/meta-ads/ (63%)"
+  ],
+  "closest": {
+   "route": "/services/meta-ads/",
+   "similarity": 0.63
+  }
+ },
+ {
+  "route": "/services/google-business-profile/",
+  "lang": "en",
+  "group": "services",
+  "title": "Google Business Profile for international growth | HUXENTECH",
+  "desc": "Build a consistent local presence with an eligible Google Business Profile.",
+  "h1": "Build a consistent local presence with an eligible Google Business Profile.",
+  "chars": 6587,
+  "numbers": [],
+  "ld": 1,
+  "flags": [
+   "guarantee?: \"s. Can results or rankings be guaranteed? No. Outcomes depend on the m\"",
+   "very similar to /services/google-merchant-center/ (67%)"
+  ],
+  "closest": {
+   "route": "/services/google-merchant-center/",
+   "similarity": 0.67
+  }
+ },
+ {
+  "route": "/services/google-merchant-center/",
+  "lang": "en",
+  "group": "services",
+  "title": "Google Merchant Center for international growth | HUXENTECH",
+  "desc": "Prepare product information for eligible Google shopping experiences.",
+  "h1": "Prepare product information for eligible Google shopping experiences.",
+  "chars": 6560,
+  "numbers": [],
+  "ld": 1,
+  "flags": [
+   "guarantee?: \"s. Can results or rankings be guaranteed? No. Outcomes depend on the m\"",
+   "very similar to /services/google-business-profile/ (67%)"
+  ],
+  "closest": {
+   "route": "/services/google-business-profile/",
+   "similarity": 0.67
+  }
+ },
+ {
+  "route": "/services/",
+  "lang": "en",
+  "group": "services",
+  "title": "Digital services for sustainable growth | HUXENTECH",
+  "desc": "Bring your website, search visibility, marketing and technology together in one practical growth strategy.",
+  "h1": "Digital services for sustainable growth",
+  "chars": 9563,
+  "numbers": [
+   "154%",
+   "808%",
+   "958%",
+   "1,505%",
+   "976%",
+   "1,018%",
+   "2,425%",
+   "2,085%",
+   "161%",
+   "222%",
+   "164%",
+   "129%",
+   "33%",
+   "4%"
+  ],
+  "ld": 1,
+  "flags": [
+   "guarantee?: \"s. Can results or rankings be guaranteed? No. Outcomes depend on the m\""
+  ],
+  "closest": {
+   "route": "/services/seo/",
+   "similarity": 0.48
+  }
+ },
+ {
+  "route": "/services/instagram/",
+  "lang": "en",
+  "group": "services",
+  "title": "Instagram Marketing for international growth | HUXENTECH",
+  "desc": "Develop content and campaigns suited to Instagram audiences.",
+  "h1": "Develop content and campaigns suited to Instagram audiences.",
+  "chars": 6293,
+  "numbers": [],
+  "ld": 1,
+  "flags": [
+   "guarantee?: \"s. Can results or rankings be guaranteed? No. Outcomes depend on the m\"",
+   "very similar to /services/tiktok/ (70%)"
+  ],
+  "closest": {
+   "route": "/services/tiktok/",
+   "similarity": 0.7
+  }
+ },
+ {
+  "route": "/services/linkedin/",
+  "lang": "en",
+  "group": "services",
+  "title": "LinkedIn Marketing for international growth | HUXENTECH",
+  "desc": "Communicate your expertise to professional audiences on LinkedIn.",
+  "h1": "Communicate your expertise to professional audiences on LinkedIn.",
+  "chars": 6596,
+  "numbers": [],
+  "ld": 1,
+  "flags": [
+   "guarantee?: \"s. Can results or rankings be guaranteed? No. Outcomes depend on the m\"",
+   "very similar to /services/tiktok/ (65%)"
+  ],
+  "closest": {
+   "route": "/services/tiktok/",
+   "similarity": 0.65
+  }
+ },
+ {
+  "route": "/services/local-seo/",
+  "lang": "en",
+  "group": "services",
+  "title": "Local SEO &amp; Google Maps for international growth | HUXENTECH",
+  "desc": "Strengthen local discovery with relevant location content and a consistent Google Business Profile where eligible.",
+  "h1": "Meet nearby customers at the moment of intent",
+  "chars": 8504,
+  "numbers": [
+   "154%",
+   "808%",
+   "958%",
+   "1,505%",
+   "976%",
+   "1,018%",
+   "2,425%",
+   "2,085%",
+   "161%",
+   "222%",
+   "164%",
+   "129%",
+   "33%",
+   "4%"
+  ],
+  "ld": 1,
+  "flags": [
+   "guarantee?: \"s. Can results or rankings be guaranteed? No. Outcomes depend on the m\"",
+   "very similar to /services/geo/ (69%)"
+  ],
+  "closest": {
+   "route": "/services/geo/",
+   "similarity": 0.69
+  }
+ },
+ {
+  "route": "/services/meta-ads/",
+  "lang": "en",
+  "group": "services",
+  "title": "Meta Ads Management for international growth | HUXENTECH",
+  "desc": "Plan audience-focused advertising across Meta platforms.",
+  "h1": "Plan audience-focused advertising across Meta platforms.",
+  "chars": 7584,
+  "numbers": [
+   "607.4%",
+   "350.8%",
+   "719.1%",
+   "607%",
+   "496.5%",
+   "607%",
+   "242.9%"
+  ],
+  "ld": 1,
+  "flags": [
+   "guarantee?: \"s. Can results or rankings be guaranteed? No. Outcomes depend on the m\"",
+   "very similar to /services/advertising/ (70%)"
+  ],
+  "closest": {
+   "route": "/services/advertising/",
+   "similarity": 0.7
+  }
+ },
+ {
+  "route": "/services/seo/",
+  "lang": "en",
+  "group": "services",
+  "title": "Google SEO for international growth | HUXENTECH",
+  "desc": "Build a sustainable search presence through technical SEO, useful content and a clear view of the opportunities that matter.",
+  "h1": "Be easier to find when customers are searching",
+  "chars": 8747,
+  "numbers": [
+   "154%",
+   "808%",
+   "958%",
+   "1,505%",
+   "976%",
+   "1,018%",
+   "2,425%",
+   "2,085%",
+   "161%",
+   "222%",
+   "164%",
+   "129%",
+   "33%",
+   "4%"
+  ],
+  "ld": 1,
+  "flags": [
+   "guarantee?: \"s. Can results or rankings be guaranteed? No. Outcomes depend on the m\"",
+   "very similar to /services/geo/ (69%)"
+  ],
+  "closest": {
+   "route": "/services/geo/",
+   "similarity": 0.69
+  }
+ },
+ {
+  "route": "/services/shopify/",
+  "lang": "en",
+  "group": "services",
+  "title": "Shopify Development for international growth | HUXENTECH",
+  "desc": "Build a clear storefront and shopping experience using Shopify.",
+  "h1": "Build a clear storefront and shopping experience using Shopify.",
+  "chars": 6513,
+  "numbers": [],
+  "ld": 1,
+  "flags": [
+   "guarantee?: \"s. Can results or rankings be guaranteed? No. Outcomes depend on the m\"",
+   "very similar to /services/ecommerce/ (71%)"
+  ],
+  "closest": {
+   "route": "/services/ecommerce/",
+   "similarity": 0.71
+  }
+ },
+ {
+  "route": "/services/social-media/",
+  "lang": "en",
+  "group": "services",
+  "title": "Social Media Marketing for international growth | HUXENTECH",
+  "desc": "Build awareness and stronger relationships with social content shaped around the people you want to reach.",
+  "h1": "Turn your expertise into an engaging presence",
+  "chars": 7733,
+  "numbers": [
+   "607.4%",
+   "350.8%",
+   "719.1%",
+   "607%",
+   "496.5%",
+   "607%",
+   "242.9%"
+  ],
+  "ld": 1,
+  "flags": [
+   "guarantee?: \"s. Can results or rankings be guaranteed? No. Outcomes depend on the m\"",
+   "very similar to /services/facebook/ (71%)"
+  ],
+  "closest": {
+   "route": "/services/facebook/",
+   "similarity": 0.71
+  }
+ },
+ {
+  "route": "/services/tiktok/",
+  "lang": "en",
+  "group": "services",
+  "title": "TikTok Marketing for international growth | HUXENTECH",
+  "desc": "Plan short-form content around your audience and brand.",
+  "h1": "Plan short-form content around your audience and brand.",
+  "chars": 6192,
+  "numbers": [],
+  "ld": 1,
+  "flags": [
+   "guarantee?: \"s. Can results or rankings be guaranteed? No. Outcomes depend on the m\"",
+   "very similar to /services/instagram/ (70%)"
+  ],
+  "closest": {
+   "route": "/services/instagram/",
+   "similarity": 0.7
+  }
+ },
+ {
+  "route": "/services/web-design/",
+  "lang": "en",
+  "group": "services",
+  "title": "Website Development for international growth | HUXENTECH",
+  "desc": "Build a credible, fast and accessible website that helps the right visitors understand your offer and take the next step.",
+  "h1": "Websites built to turn interest into action",
+  "chars": 8806,
+  "numbers": [
+   "154%",
+   "808%",
+   "958%",
+   "1,505%",
+   "976%",
+   "1,018%",
+   "2,425%",
+   "2,085%",
+   "161%",
+   "222%",
+   "164%",
+   "129%",
+   "33%",
+   "4%"
+  ],
+  "ld": 1,
+  "flags": [
+   "guarantee?: \"s. Can results or rankings be guaranteed? No. Outcomes depend on the m\"",
+   "very similar to /services/seo/ (61%)"
+  ],
+  "closest": {
+   "route": "/services/seo/",
+   "similarity": 0.61
+  }
+ },
+ {
+  "route": "/services/website-maintenance/",
+  "lang": "en",
+  "group": "services",
+  "title": "Website Maintenance for international growth | HUXENTECH",
+  "desc": "Plan updates, reviews and support for an existing website.",
+  "h1": "Plan updates, reviews and support for an existing website.",
+  "chars": 6354,
+  "numbers": [],
+  "ld": 1,
+  "flags": [
+   "guarantee?: \"s. Can results or rankings be guaranteed? No. Outcomes depend on the m\"",
+   "very similar to /services/wordpress/ (73%)"
+  ],
+  "closest": {
+   "route": "/services/wordpress/",
+   "similarity": 0.73
+  }
+ },
+ {
+  "route": "/services/wordpress/",
+  "lang": "en",
+  "group": "services",
+  "title": "WordPress Development for international growth | HUXENTECH",
+  "desc": "Create a manageable, responsive website on WordPress.",
+  "h1": "Create a manageable, responsive website on WordPress.",
+  "chars": 6498,
+  "numbers": [],
+  "ld": 1,
+  "flags": [
+   "guarantee?: \"s. Can results or rankings be guaranteed? No. Outcomes depend on the m\"",
+   "very similar to /services/website-maintenance/ (73%)"
+  ],
+  "closest": {
+   "route": "/services/website-maintenance/",
+   "similarity": 0.73
+  }
+ },
+ {
+  "route": "/solutions/chinese-business-global-expansion/",
+  "lang": "en",
+  "group": "solutions",
+  "title": "Bring your business to a wider world. | HUXENTECH",
+  "desc": "We help Chinese manufacturers, professional service firms and brands present their expertise to international customers.",
+  "h1": "Bring your business to a wider world.",
+  "chars": 5588,
+  "numbers": [],
+  "ld": 1,
+  "flags": [
+   "guarantee?: \"s. Can results or rankings be guaranteed? No. Outcomes depend on the m\"",
+   "very similar to /solutions/overseas-chinese-business/ (65%)"
+  ],
+  "closest": {
+   "route": "/solutions/overseas-chinese-business/",
+   "similarity": 0.65
+  }
+ },
+ {
+  "route": "/solutions/overseas-chinese-business/",
+  "lang": "en",
+  "group": "solutions",
+  "title": "Build a stronger local presence, wherever you call home. | HUXENTECH",
+  "desc": "We help overseas Chinese businesses connect with local customers through clear websites, search visibility and relevant marketing.",
+  "h1": "Build a stronger local presence, wherever you call home.",
+  "chars": 5741,
+  "numbers": [],
+  "ld": 1,
+  "flags": [
+   "guarantee?: \"s. Can results or rankings be guaranteed? No. Outcomes depend on the m\"",
+   "very similar to /solutions/chinese-business-global-expansion/ (65%)"
+  ],
+  "closest": {
+   "route": "/solutions/chinese-business-global-expansion/",
+   "similarity": 0.65
+  }
+ },
+ {
+  "route": "/terms-of-service/",
+  "lang": "en",
+  "group": "terms-of-service",
+  "title": "Terms of service | HUXENTECH",
+  "desc": "Terms of service for the HUXENTECH website.",
+  "h1": "Terms of service",
+  "chars": 694,
+  "numbers": [],
+  "ld": 1,
+  "flags": [],
+  "closest": null
+ },
+ {
+  "route": "/testimonials/",
+  "lang": "en",
+  "group": "testimonials",
+  "title": "Testimonials | HUXENTECH",
+  "desc": "Client perspectives help explain what collaboration looks like. We publish testimonials only when they are authentic and approved for use.",
+  "h1": "Real experiences, shared with permission.",
+  "chars": 911,
+  "numbers": [],
+  "ld": 1,
+  "flags": [],
+  "closest": null
+ },
+ {
+  "route": "/work/fujian-jinkaili/",
+  "lang": "en",
+  "group": "work",
+  "title": "Fujian Jinkaili — case study | HUXENTECH",
+  "desc": "Fujian Jinkaili: a b2b manufacturer website for hygiene products manufacturing, featured in the HUXENTECH portfolio.",
+  "h1": "Fujian Jinkaili",
+  "chars": 2530,
+  "numbers": [],
+  "ld": 1,
+  "flags": [
+   "very similar to /work/statehive/ (68%)"
+  ],
+  "closest": {
+   "route": "/work/statehive/",
+   "similarity": 0.68
+  }
+ },
+ {
+  "route": "/work/",
+  "lang": "en",
+  "group": "work",
+  "title": "Selected work | HUXENTECH",
+  "desc": "Explore website projects across construction, manufacturing, digital platforms, e-commerce and automotive.",
+  "h1": "Selected work, built for a wider world.",
+  "chars": 4455,
+  "numbers": [
+   "154%",
+   "808%",
+   "958%",
+   "1,505%",
+   "976%",
+   "1,018%",
+   "2,425%",
+   "2,085%",
+   "161%",
+   "222%",
+   "164%",
+   "129%",
+   "33%",
+   "4%",
+   "607.4%",
+   "350.8%",
+   "719.1%",
+   "607%",
+   "496.5%",
+   "607%",
+   "242.9%"
+  ],
+  "ld": 1,
+  "flags": [],
+  "closest": {
+   "route": "/work/kk-global-constructions/",
+   "similarity": 0.27
+  }
+ },
+ {
+  "route": "/work/kk-global-constructions/",
+  "lang": "en",
+  "group": "work",
+  "title": "KK Global Constructions — case study | HUXENTECH",
+  "desc": "KK Global Constructions: a corporate website for construction &amp; property development, featured in the HUXENTECH portfolio.",
+  "h1": "KK Global Constructions",
+  "chars": 2588,
+  "numbers": [],
+  "ld": 1,
+  "flags": [
+   "very similar to /work/voltbridge-auto/ (71%)"
+  ],
+  "closest": {
+   "route": "/work/voltbridge-auto/",
+   "similarity": 0.71
+  }
+ },
+ {
+  "route": "/work/kk-timbermax/",
+  "lang": "en",
+  "group": "work",
+  "title": "KK TimberMax — case study | HUXENTECH",
+  "desc": "KK TimberMax: a product &amp; brand website for timber flooring, featured in the HUXENTECH portfolio.",
+  "h1": "KK TimberMax",
+  "chars": 2477,
+  "numbers": [],
+  "ld": 1,
+  "flags": [
+   "very similar to /work/kk-global-constructions/ (70%)"
+  ],
+  "closest": {
+   "route": "/work/kk-global-constructions/",
+   "similarity": 0.7
+  }
+ },
+ {
+  "route": "/work/lumina-blooms/",
+  "lang": "en",
+  "group": "work",
+  "title": "Lumina Blooms — case study | HUXENTECH",
+  "desc": "Lumina Blooms: a e-commerce store for preserved flowers &amp; floral gifts, featured in the HUXENTECH portfolio.",
+  "h1": "Lumina Blooms",
+  "chars": 2477,
+  "numbers": [],
+  "ld": 1,
+  "flags": [
+   "very similar to /work/voltbridge-auto/ (69%)"
+  ],
+  "closest": {
+   "route": "/work/voltbridge-auto/",
+   "similarity": 0.69
+  }
+ },
+ {
+  "route": "/work/statehive/",
+  "lang": "en",
+  "group": "work",
+  "title": "StateHive — case study | HUXENTECH",
+  "desc": "StateHive: a platform website for digital platform, featured in the HUXENTECH portfolio.",
+  "h1": "StateHive",
+  "chars": 2376,
+  "numbers": [],
+  "ld": 1,
+  "flags": [
+   "very similar to /work/voltbridge-auto/ (68%)"
+  ],
+  "closest": {
+   "route": "/work/voltbridge-auto/",
+   "similarity": 0.68
+  }
+ },
+ {
+  "route": "/work/voltbridge-auto/",
+  "lang": "en",
+  "group": "work",
+  "title": "VoltBridge Auto — case study | HUXENTECH",
+  "desc": "VoltBridge Auto: a export platform website for automotive &amp; ev export, featured in the HUXENTECH portfolio.",
+  "h1": "VoltBridge Auto",
+  "chars": 2442,
+  "numbers": [],
+  "ld": 1,
+  "flags": [
+   "very similar to /work/kk-global-constructions/ (71%)"
+  ],
+  "closest": {
+   "route": "/work/kk-global-constructions/",
+   "similarity": 0.71
+  }
+ },
+ {
+  "route": "/zh/about/",
+  "lang": "zh",
+  "group": "about",
+  "title": "具有全球视野的数字化增长 | HUXENTECH",
+  "desc": "HUXENTECH 为海外中国企业和拓展国际业务的公司提供网站开发、搜索、营销和人工智能工具",
+  "h1": "以全球视野，助力企业数字化增长。",
+  "chars": 1331,
+  "numbers": [],
+  "ld": 0,
+  "flags": [],
+  "closest": null
+ },
+ {
+  "route": "/zh/contact/",
+  "lang": "zh",
+  "group": "contact",
+  "title": "联系我们 | HUXENTECH",
+  "desc": "联系HUXENTECH团队：通过表单、邮件或电话咨询海外营销型网站建设、Google SEO、GEO与数字营销服务，我们会尽快与您沟通下一步安排。",
+  "h1": "联系我们",
+  "chars": 417,
+  "numbers": [],
+  "ld": 0,
+  "flags": [],
+  "closest": null
+ },
+ {
+  "route": "/zh/cookie-policy/",
+  "lang": "zh",
+  "group": "cookie-policy",
+  "title": "Cookie 政策 | HUXENTECH",
+  "desc": "了解HUXENTECH网站如何使用Cookie及类似技术、各类Cookie的用途，以及您如何管理Cookie偏好。",
+  "h1": "Cookie 政策",
+  "chars": 203,
+  "numbers": [],
+  "ld": 0,
+  "flags": [],
+  "closest": null
+ },
+ {
+  "route": "/zh/free-website-audit/",
+  "lang": "zh",
+  "group": "free-website-audit",
+  "title": "从更清晰地了解您的网站开始 | HUXENTECH",
+  "desc": "请求免费的初始网站审核并告诉我们您想要进入哪些市场。我们的团队将跟进讨论适当的后续步骤。",
+  "h1": "免费获取网站诊断报告",
+  "chars": 533,
+  "numbers": [],
+  "ld": 0,
+  "flags": [],
+  "closest": null
+ },
+ {
+  "route": "/zh/",
+  "lang": "zh",
+  "group": "home",
+  "title": "HUXENTECH | 海外营销型网站建设、Google SEO与GEO",
+  "desc": "HUXENTECH为海外华人企业及出海中国品牌提供海外营销型网站建设、Google SEO、AI搜索优化（GEO）与数字营销服务，助力企业获取高质量询盘。",
+  "h1": "让企业在全球市场持续增长",
+  "chars": 3997,
+  "numbers": [
+   "1年"
+  ],
+  "ld": 1,
+  "flags": [],
+  "closest": null
+ },
+ {
+  "route": "/zh/industries/accounting/",
+  "lang": "zh",
+  "group": "industries",
+  "title": "会计税务事务所网站与本地SEO | HUXENTECH",
+  "desc": "为会计与税务事务所清晰呈现服务类型、目标客户、服务地区与专业团队，配合本地搜索与预约咨询，获取更多个人与企业客户。",
+  "h1": "把专业的会计与税务服务，讲得清楚易懂",
+  "chars": 909,
+  "numbers": [],
+  "ld": 0,
+  "flags": [],
+  "closest": {
+   "route": "/zh/industries/immigration/",
+   "similarity": 0.23
+  }
+ },
+ {
+  "route": "/zh/industries/automotive/",
+  "lang": "zh",
+  "group": "industries",
+  "title": "汽车出口与零部件企业网站 | HUXENTECH",
+  "desc": "为汽车整车出口与零部件企业呈现车型、零部件资料与出口流程，获取海外经销商线索，并按地区建立内容页面。",
+  "h1": "让海外买家与经销商，更快找到您的车辆与零部件",
+  "chars": 840,
+  "numbers": [],
+  "ld": 0,
+  "flags": [
+   "English in Chinese copy: export, supplier"
+  ],
+  "closest": {
+   "route": "/zh/industries/real-estate/",
+   "similarity": 0.21
+  }
+ },
+ {
+  "route": "/zh/industries/construction/",
+  "lang": "zh",
+  "group": "industries",
+  "title": "建筑装修公司网站与本地SEO | HUXENTECH",
+  "desc": "为建筑与装修企业展示项目案例、服务区域与资质，配合Google地图、本地评价和报价咨询流程，获取更多本地项目询价。",
+  "h1": "用真实项目，赢得业主与开发商的信任",
+  "chars": 947,
+  "numbers": [],
+  "ld": 0,
+  "flags": [],
+  "closest": {
+   "route": "/zh/industries/real-estate/",
+   "similarity": 0.21
+  }
+ },
+ {
+  "route": "/zh/industries/ecommerce/",
+  "lang": "zh",
+  "group": "industries",
+  "title": "跨境电商独立站与购物广告 | HUXENTECH",
+  "desc": "为跨境电商品牌优化产品分类、商品详情、购物体验与支付物流说明，配合Google购物广告与转化优化，提升独立站销售。",
+  "h1": "从被搜索到被购买，打通跨境电商的每一步",
+  "chars": 863,
+  "numbers": [],
+  "ld": 0,
+  "flags": [],
+  "closest": {
+   "route": "/zh/industries/automotive/",
+   "similarity": 0.17
+  }
+ },
+ {
+  "route": "/zh/industries/education/",
+  "lang": "zh",
+  "group": "industries",
+  "title": "国际教育机构网站与招生营销 | HUXENTECH",
+  "desc": "为国际教育与留学机构展示课程、机构信息与申请流程，面向学生与家长开展多语言内容与招生咨询转化。",
+  "h1": "让学生和家长更快找到合适的课程，并放心咨询",
+  "chars": 826,
+  "numbers": [],
+  "ld": 0,
+  "flags": [],
+  "closest": {
+   "route": "/zh/industries/real-estate/",
+   "similarity": 0.2
+  }
+ },
+ {
+  "route": "/zh/industries/financial-services/",
+  "lang": "zh",
+  "group": "industries",
+  "title": "金融服务机构网站与合规营销 | HUXENTECH",
+  "desc": "为金融服务机构建设合规、专业的网站：服务范围、资质披露、风险提示与专业内容，配合受监管行业的广告要求开展数字营销。",
+  "h1": "在合规前提下，让客户理解并信任您的金融服务",
+  "chars": 855,
+  "numbers": [],
+  "ld": 0,
+  "flags": [],
+  "closest": {
+   "route": "/zh/industries/healthcare/",
+   "similarity": 0.2
+  }
+ },
+ {
+  "route": "/zh/industries/healthcare/",
+  "lang": "zh",
+  "group": "industries",
+  "title": "医疗健康机构网站与本地搜索 | HUXENTECH",
+  "desc": "为诊所与医疗健康机构建设可信的网站：服务项目、医生介绍、预约路径与本地搜索优化，内容符合当地医疗广告与隐私要求。",
+  "h1": "让患者更容易了解、信任并预约您的诊所",
+  "chars": 877,
+  "numbers": [],
+  "ld": 0,
+  "flags": [],
+  "closest": {
+   "route": "/zh/industries/local-business/",
+   "similarity": 0.23
+  }
+ },
+ {
+  "route": "/zh/industries/immigration/",
+  "lang": "zh",
+  "group": "industries",
+  "title": "移民服务机构网站与本地SEO | HUXENTECH",
+  "desc": "为移民服务机构清晰说明服务类别、适用地区、顾问资质与办理流程，附必要免责声明，并通过本地搜索获取咨询。",
+  "h1": "把复杂的移民流程，讲清楚、讲准确",
+  "chars": 862,
+  "numbers": [],
+  "ld": 0,
+  "flags": [],
+  "closest": {
+   "route": "/zh/industries/accounting/",
+   "similarity": 0.23
+  }
+ },
+ {
+  "route": "/zh/industries/",
+  "lang": "zh",
+  "group": "industries",
+  "title": "促进国际发展的行业专业知识 | HUXENTECH",
+  "desc": "不同行业的客户关心的问题不同。我们围绕您的目标客户规划网站、内容与营销。",
+  "h1": "深耕行业需求，助力国际增长",
+  "chars": 783,
+  "numbers": [],
+  "ld": 0,
+  "flags": [],
+  "closest": {
+   "route": "/zh/industries/education/",
+   "similarity": 0.05
+  }
+ },
+ {
+  "route": "/zh/industries/law-firms/",
+  "lang": "zh",
+  "group": "industries",
+  "title": "律师事务所网站建设与SEO | HUXENTECH",
+  "desc": "面向海外华人律师事务所的网站建设、本地SEO与合规广告方案：清晰的法律服务页、律师介绍与咨询流程，帮助潜在客户找到并信任您。",
+  "h1": "让需要法律帮助的客户，在第一时间找到您的律所",
+  "chars": 1056,
+  "numbers": [],
+  "ld": 0,
+  "flags": [
+   "guarantee?: \"内容须准确并符合当地执业规则：标注执业地区与资质，避免使用“保证胜诉”等承诺性表述，并附必要免责声明。 申请免费网站诊断 ↗\""
+  ],
+  "closest": {
+   "route": "/zh/industries/accounting/",
+   "similarity": 0.21
+  }
+ },
+ {
+  "route": "/zh/industries/local-business/",
+  "lang": "zh",
+  "group": "industries",
+  "title": "本地商家网站与Google地图优化 | HUXENTECH",
+  "desc": "为海外华人本地商家优化服务项目页面、营业区域、Google商家资料与评价，提升地图曝光，带来更多电话与预约。",
+  "h1": "让附近的顾客，在Google地图上找到您",
+  "chars": 840,
+  "numbers": [],
+  "ld": 0,
+  "flags": [
+   "English in Chinese copy: near, me"
+  ],
+  "closest": {
+   "route": "/zh/industries/healthcare/",
+   "similarity": 0.23
+  }
+ },
+ {
+  "route": "/zh/industries/manufacturing/",
+  "lang": "zh",
+  "group": "industries",
+  "title": "制造业外贸网站与B2B SEO | HUXENTECH",
+  "desc": "为制造企业建设外贸独立站：产品目录、技术参数、OEM/ODM与认证展示，配合B2B SEO与RFQ询盘表单，帮助海外进口商和经销商找到您。",
+  "h1": "让海外进口商与经销商主动找到您的工厂",
+  "chars": 1072,
+  "numbers": [],
+  "ld": 0,
+  "flags": [
+   "English in Chinese copy: manufacturer, supplier"
+  ],
+  "closest": {
+   "route": "/zh/industries/automotive/",
+   "similarity": 0.2
+  }
+ },
+ {
+  "route": "/zh/industries/real-estate/",
+  "lang": "zh",
+  "group": "industries",
+  "title": "房地产网站与本地搜索营销 | HUXENTECH",
+  "desc": "为房地产开发商与经纪机构展示项目、服务地区、房产类型与经纪人信息，配合本地搜索和预约看房咨询获取客户。",
+  "h1": "让买家与投资者，在搜索时就看到您的项目",
+  "chars": 813,
+  "numbers": [],
+  "ld": 0,
+  "flags": [],
+  "closest": {
+   "route": "/zh/industries/automotive/",
+   "similarity": 0.21
+  }
+ },
+ {
+  "route": "/zh/insights/",
+  "lang": "zh",
+  "group": "insights",
+  "title": "跨境发展的想法 | HUXENTECH",
+  "desc": "关于网站建设、搜索优化、AI搜索与海外获客的实用指南。",
+  "h1": "出海增长知识库",
+  "chars": 491,
+  "numbers": [],
+  "ld": 0,
+  "flags": [],
+  "closest": {
+   "route": "/zh/insights/law-firm-international-acquisition/",
+   "similarity": 0.2
+  }
+ },
+ {
+  "route": "/zh/insights/law-firm-international-acquisition/",
+  "lang": "zh",
+  "group": "insights",
+  "title": "律师事务所的国际客户获取 | HUXENTECH",
+  "desc": "清晰的法律服务页面，帮助潜在客户了解律所专长与咨询方式。",
+  "h1": "律师事务所的国际客户获取",
+  "chars": 404,
+  "numbers": [],
+  "ld": 0,
+  "flags": [],
+  "closest": {
+   "route": "/zh/insights/manufacturer-b2b-leads/",
+   "similarity": 0.4
+  }
+ },
+ {
+  "route": "/zh/insights/manufacturer-b2b-leads/",
+  "lang": "zh",
+  "group": "insights",
+  "title": "制造企业获取询盘的数字化基础 | HUXENTECH",
+  "desc": "海外买家在联系前，需要清楚了解产品、能力与合作流程。",
+  "h1": "制造企业获取询盘的数字化基础",
+  "chars": 402,
+  "numbers": [],
+  "ld": 0,
+  "flags": [],
+  "closest": {
+   "route": "/zh/insights/law-firm-international-acquisition/",
+   "similarity": 0.4
+  }
+ },
+ {
+  "route": "/zh/insights/overseas-chinese-google/",
+  "lang": "zh",
+  "group": "insights",
+  "title": "海外华人企业如何在Google上被找到？HUXENTECH",
+  "desc": "先明确目标客户，再打通网站、本地信息与实用内容。",
+  "h1": "海外华人企业如何在Google上被找到",
+  "chars": 456,
+  "numbers": [],
+  "ld": 0,
+  "flags": [],
+  "closest": {
+   "route": "/zh/insights/law-firm-international-acquisition/",
+   "similarity": 0.38
+  }
+ },
+ {
+  "route": "/zh/insights/seo-vs-geo/",
+  "lang": "zh",
+  "group": "insights",
+  "title": "SEO 与 GEO：它们如何协同工作？ | HUXENTECH",
+  "desc": "传统搜索与AI搜索都青睐清晰、实用、结构良好的信息。",
+  "h1": "SEO 与 GEO：它们如何协同工作？",
+  "chars": 455,
+  "numbers": [],
+  "ld": 0,
+  "flags": [],
+  "closest": {
+   "route": "/zh/insights/law-firm-international-acquisition/",
+   "similarity": 0.36
+  }
+ },
+ {
+  "route": "/zh/markets/australia/",
+  "lang": "zh",
+  "group": "markets",
+  "title": "澳大利亚市场数字营销与本地SEO | HUXENTECH",
+  "desc": "进入澳大利亚市场的数字营销方案：直接友好的表达、本地案例与评价、移动端与Google地图优化。目标市场不代表在当地设有办公室。",
+  "h1": "进入澳大利亚市场：直接、友好、移动优先",
+  "chars": 886,
+  "numbers": [],
+  "ld": 0,
+  "flags": [],
+  "closest": {
+   "route": "/zh/markets/malaysia/",
+   "similarity": 0.26
+  }
+ },
+ {
+  "route": "/zh/markets/canada/",
+  "lang": "zh",
+  "group": "markets",
+  "title": "加拿大市场数字营销与双语网站 | HUXENTECH",
+  "desc": "进入加拿大市场的数字营销方案：英法双语考量、隐私合规、本地搜索与华人社区营销。目标市场不代表在当地设有办公室。",
+  "h1": "进入加拿大市场：兼顾双语与多元社区",
+  "chars": 875,
+  "numbers": [],
+  "ld": 0,
+  "flags": [],
+  "closest": {
+   "route": "/zh/markets/malaysia/",
+   "similarity": 0.28
+  }
+ },
+ {
+  "route": "/zh/markets/france/",
+  "lang": "zh",
+  "group": "markets",
+  "title": "法国市场数字营销与法语网站 | HUXENTECH",
+  "desc": "进入法国市场的数字营销方案：法语优先的内容、品牌与设计表达、Mentions légales与Cookie合规。目标市场不代表在当地设有办公室。",
+  "h1": "进入法国市场：法语优先，兼顾品牌质感",
+  "chars": 889,
+  "numbers": [],
+  "ld": 0,
+  "flags": [
+   "English in Chinese copy: gales"
+  ],
+  "closest": {
+   "route": "/zh/markets/germany/",
+   "similarity": 0.27
+  }
+ },
+ {
+  "route": "/zh/markets/germany/",
+  "lang": "zh",
+  "group": "markets",
+  "title": "德国市场数字营销与德语网站 | HUXENTECH",
+  "desc": "进入德国市场的数字营销方案：母语级德语内容、详细技术资料、Impressum与GDPR合规。目标市场不代表在当地设有办公室。",
+  "h1": "进入德国市场：用细节与专业赢得客户",
+  "chars": 896,
+  "numbers": [],
+  "ld": 0,
+  "flags": [],
+  "closest": {
+   "route": "/zh/markets/france/",
+   "similarity": 0.27
+  }
+ },
+ {
+  "route": "/zh/markets/",
+  "lang": "zh",
+  "group": "markets",
+  "title": "当地的专业知识。全球野心 | HUXENTECH",
+  "desc": "我们与覆盖北美、欧洲、澳大利亚和东南亚客户的企业进行远程合作。这些是目标市场，而不是办公地点",
+  "h1": "面向全球市场，制定本地化增长策略。",
+  "chars": 649,
+  "numbers": [],
+  "ld": 0,
+  "flags": [],
+  "closest": {
+   "route": "/zh/markets/malaysia/",
+   "similarity": 0.09
+  }
+ },
+ {
+  "route": "/zh/markets/malaysia/",
+  "lang": "zh",
+  "group": "markets",
+  "title": "马来西亚市场数字营销与多语言网站 | HUXENTECH",
+  "desc": "进入马来西亚市场的数字营销方案：马来语、英语与中文多语言内容，WhatsApp沟通、移动端体验与本地信任建设。目标市场不代表在当地设有办公室。",
+  "h1": "进入马来西亚市场：多语言触达，移动端优先",
+  "chars": 856,
+  "numbers": [],
+  "ld": 0,
+  "flags": [],
+  "closest": {
+   "route": "/zh/markets/canada/",
+   "similarity": 0.28
+  }
+ },
+ {
+  "route": "/zh/markets/singapore/",
+  "lang": "zh",
+  "group": "markets",
+  "title": "新加坡市场数字营销与中英双语网站 | HUXENTECH",
+  "desc": "进入新加坡市场的数字营销方案：专业的网站表现、中英双语内容、移动端速度与面向东南亚的区域布局。目标市场不代表在当地设有办公室。",
+  "h1": "进入新加坡市场：专业表现，辐射东南亚",
+  "chars": 849,
+  "numbers": [],
+  "ld": 0,
+  "flags": [],
+  "closest": {
+   "route": "/zh/markets/malaysia/",
+   "similarity": 0.27
+  }
+ },
+ {
+  "route": "/zh/markets/uk/",
+  "lang": "zh",
+  "group": "markets",
+  "title": "英国市场数字营销与SEO | HUXENTECH",
+  "desc": "进入英国市场的数字营销方案：英式英语内容、低调可信的品牌表达、UK GDPR合规与Google搜索策略。目标市场不代表在当地设有办公室。",
+  "h1": "进入英国市场：以事实与专业建立信任",
+  "chars": 894,
+  "numbers": [],
+  "ld": 0,
+  "flags": [],
+  "closest": {
+   "route": "/zh/markets/france/",
+   "similarity": 0.27
+  }
+ },
+ {
+  "route": "/zh/markets/usa/",
+  "lang": "zh",
+  "group": "markets",
+  "title": "美国市场数字营销与SEO | HUXENTECH",
+  "desc": "进入美国市场的数字营销方案：英文营销型网站、Google SEO与广告、社会证明与无障碍设计建议。目标市场不代表在当地设有办公室。",
+  "h1": "进入美国市场：用清晰与可信赢得客户",
+  "chars": 948,
+  "numbers": [],
+  "ld": 0,
+  "flags": [],
+  "closest": {
+   "route": "/zh/markets/uk/",
+   "similarity": 0.24
+  }
+ },
+ {
+  "route": "/zh/privacy-policy/",
+  "lang": "zh",
+  "group": "privacy-policy",
+  "title": "隐私政策 | HUXENTECH",
+  "desc": "了解HUXENTECH如何收集、使用、存储和保护您通过网站表单及邮件提交的个人信息，以及您享有的相关权利。",
+  "h1": "隐私政策",
+  "chars": 188,
+  "numbers": [],
+  "ld": 0,
+  "flags": [],
+  "closest": null
+ },
+ {
+  "route": "/zh/results/",
+  "lang": "zh",
+  "group": "results",
+  "title": "搜索表现 | HUXENTECH",
+  "desc": "用户提供的 Google Search Console 截图中的搜索表现指标。",
+  "h1": "数据背后的搜索表现。",
+  "chars": 1199,
+  "numbers": [],
+  "ld": 0,
+  "flags": [],
+  "closest": null
+ },
+ {
+  "route": "/zh/services/advertising/",
+  "lang": "zh",
+  "group": "services",
+  "title": "Google Ads与Meta广告投放 | HUXENTECH",
+  "desc": "面向海外市场的数字广告服务：Google Ads与Meta广告策略、账户搭建、落地页与转化追踪，按数据持续优化投放。",
+  "h1": "数字广告：把预算花在真正有需求的客户身上",
+  "chars": 811,
+  "numbers": [],
+  "ld": 0,
+  "flags": [
+   "English in Chinese copy: GA"
+  ],
+  "closest": {
+   "route": "/zh/services/google-ads/",
+   "similarity": 0.17
+  }
+ },
+ {
+  "route": "/zh/services/ai-automation/",
+  "lang": "zh",
+  "group": "services",
+  "title": "AI与营销自动化服务 | HUXENTECH",
+  "desc": "利用Willdou AI及自动化工作流提升营销团队效率：明确已上线功能、演示功能与规划功能，说明工作流、权限、数据安全与集成边界。",
+  "h1": "AI与营销自动化：让团队把时间花在更重要的事情上",
+  "chars": 872,
+  "numbers": [],
+  "ld": 0,
+  "flags": [],
+  "closest": {
+   "route": "/zh/services/custom-software/",
+   "similarity": 0.14
+  }
+ },
+ {
+  "route": "/zh/services/custom-software/",
+  "lang": "zh",
+  "group": "services",
+  "title": "定制软件与系统开发 | HUXENTECH",
+  "desc": "定制软件开发：围绕业务流程打造门户与管理后台，对接 API、CRM 与 ERP，权限控制与审计记录安全设计，代码有文档、可测试、易维护。",
+  "h1": "定制软件开发：围绕您的业务流程构建工具",
+  "chars": 736,
+  "numbers": [],
+  "ld": 0,
+  "flags": [
+   "guarantee?: \"所有？ 所有权在合同中约定，通常交付的代码归客户所有。 如何保证数据安全？ 方案中会明确权限、数据存储与备份方式，敏感数据处\"",
+   "English in Chinese copy: ERP"
+  ],
+  "closest": {
+   "route": "/zh/services/website-maintenance/",
+   "similarity": 0.17
+  }
+ },
+ {
+  "route": "/zh/services/ecommerce/",
+  "lang": "zh",
+  "group": "services",
+  "title": "跨境电商独立站增长服务 | HUXENTECH",
+  "desc": "跨境电商增长服务：独立站搭建与优化、商品数据、Google购物广告与转化率优化，帮助品牌提升海外销售。",
+  "h1": "跨境电商增长：提升独立站的流量与转化",
+  "chars": 819,
+  "numbers": [],
+  "ld": 0,
+  "flags": [
+   "English in Chinese copy: PayPal"
+  ],
+  "closest": {
+   "route": "/zh/services/shopify/",
+   "similarity": 0.14
+  }
+ },
+ {
+  "route": "/zh/services/facebook/",
+  "lang": "zh",
+  "group": "services",
+  "title": "Facebook 营销与主页运营 | HUXENTECH",
+  "desc": "Facebook 营销服务：主页优化与内容运营、活动与社群、Meta 广告与再营销、Messenger 咨询回复，并通过 Pixel 与转化 API 衡量效果。",
+  "h1": "Facebook 营销：建立社群，回应每一条咨询",
+  "chars": 810,
+  "numbers": [],
+  "ld": 0,
+  "flags": [
+   "English in Chinese copy: Messenger, Pixel"
+  ],
+  "closest": {
+   "route": "/zh/services/instagram/",
+   "similarity": 0.27
+  }
+ },
+ {
+  "route": "/zh/services/geo/",
+  "lang": "zh",
+  "group": "services",
+  "title": "AI搜索优化（GEO）服务 | HUXENTECH",
+  "desc": "GEO（生成式引擎优化）服务：通过清晰的实体信息、结构化内容与可验证的证据，提升品牌在AI搜索中被理解、发现和引用的机会。",
+  "h1": "AI搜索优化（GEO）：让AI准确理解并引用您的业务",
+  "chars": 920,
+  "numbers": [],
+  "ld": 0,
+  "flags": [],
+  "closest": {
+   "route": "/zh/services/social-media/",
+   "similarity": 0.12
+  }
+ },
+ {
+  "route": "/zh/services/google-ads/",
+  "lang": "zh",
+  "group": "services",
+  "title": "Google Ads 广告投放与管理 | HUXENTECH",
+  "desc": "专业的 Google Ads 广告管理：搜索广告、效果最大化广告与购物广告，配合 GA4 转化追踪、搜索词审查与预算控制，按市场和语言持续优化。",
+  "h1": "Google Ads：在客户主动搜索时出现",
+  "chars": 878,
+  "numbers": [],
+  "ld": 0,
+  "flags": [
+   "English in Chinese copy: GA"
+  ],
+  "closest": {
+   "route": "/zh/services/meta-ads/",
+   "similarity": 0.26
+  }
+ },
+ {
+  "route": "/zh/services/google-business-profile/",
+  "lang": "zh",
+  "group": "services",
+  "title": "Google 商家资料优化与管理 | HUXENTECH",
+  "desc": "Google 商家资料（Google Business Profile）设置、验证与日常管理：类别与服务、帖子与照片、评价请求与回复，提升地图与本地搜索曝光。",
+  "h1": "Google 商家资料：让附近客户在地图上看到准确的信息",
+  "chars": 808,
+  "numbers": [],
+  "ld": 0,
+  "flags": [],
+  "closest": {
+   "route": "/zh/services/local-seo/",
+   "similarity": 0.19
+  }
+ },
+ {
+  "route": "/zh/services/google-merchant-center/",
+  "lang": "zh",
+  "group": "services",
+  "title": "Google Merchant Center 商品数据与购物广告 | HUXENTECH",
+  "desc": "Google Merchant Center 设置与优化：规范的商品数据源、免费商品展示、政策合规与购物广告准备，帮助商品在 Google 购物中被匹配和展示。",
+  "h1": "Google Merchant Center：让商品在 Google 购物中被看见",
+  "chars": 937,
+  "numbers": [],
+  "ld": 0,
+  "flags": [
+   "English in Chinese copy: GTIN, WooCommerce"
+  ],
+  "closest": {
+   "route": "/zh/services/shopify/",
+   "similarity": 0.24
+  }
+ },
+ {
+  "route": "/zh/services/",
+  "lang": "zh",
+  "group": "services",
+  "title": "助力可持续增长的数字服务 | HUXENTECH",
+  "desc": "将网站、搜索、营销与技术整合为一套切实可行的增长策略。",
+  "h1": "助力可持续增长的数字服务",
+  "chars": 1404,
+  "numbers": [],
+  "ld": 0,
+  "flags": [],
+  "closest": {
+   "route": "/zh/services/seo/",
+   "similarity": 0.05
+  }
+ },
+ {
+  "route": "/zh/services/instagram/",
+  "lang": "zh",
+  "group": "services",
+  "title": "Instagram 营销与内容运营 | HUXENTECH",
+  "desc": "Instagram 营销服务：视觉风格与主页、Reels 短视频、快拍与精选、Instagram 购物，配合社群互动与付费推广，按月提供数据洞察。",
+  "h1": "Instagram 营销：让品牌在视觉中被记住",
+  "chars": 812,
+  "numbers": [],
+  "ld": 0,
+  "flags": [
+   "English in Chinese copy: Reels"
+  ],
+  "closest": {
+   "route": "/zh/services/tiktok/",
+   "similarity": 0.27
+  }
+ },
+ {
+  "route": "/zh/services/linkedin/",
+  "lang": "zh",
+  "group": "services",
+  "title": "LinkedIn 营销与 B2B 获客 | HUXENTECH",
+  "desc": "LinkedIn 营销服务：公司主页优化、专家观点内容、按职位与行业定向的 LinkedIn 广告与线索表单，帮助 B2B 企业触达采购与决策者。",
+  "h1": "LinkedIn 营销：触达海外采购与决策者",
+  "chars": 854,
+  "numbers": [],
+  "ld": 0,
+  "flags": [],
+  "closest": {
+   "route": "/zh/services/facebook/",
+   "similarity": 0.26
+  }
+ },
+ {
+  "route": "/zh/services/local-seo/",
+  "lang": "zh",
+  "group": "services",
+  "title": "Google地图与本地SEO优化 | HUXENTECH",
+  "desc": "面向海外华人本地商家的Google地图与本地搜索优化：商家资料、区域页面、评价管理与本地引用，提升附近客户的曝光与到店咨询。",
+  "h1": "Google地图与本地搜索：让附近的客户找到您",
+  "chars": 852,
+  "numbers": [],
+  "ld": 0,
+  "flags": [],
+  "closest": {
+   "route": "/zh/services/google-business-profile/",
+   "similarity": 0.19
+  }
+ },
+ {
+  "route": "/zh/services/meta-ads/",
+  "lang": "zh",
+  "group": "services",
+  "title": "Meta 广告投放与管理（Facebook 与 Instagram）| HUXENTECH",
+  "desc": "Meta 广告管理：统一规划 Facebook 与 Instagram 广告版位，配置 Pixel 与转化 API，开展素材测试与再营销，关注线索质量而不只是数量。",
+  "h1": "Meta 广告：在 Facebook 与 Instagram 上触达合适的人",
+  "chars": 886,
+  "numbers": [],
+  "ld": 0,
+  "flags": [
+   "English in Chinese copy: Pixel"
+  ],
+  "closest": {
+   "route": "/zh/services/google-ads/",
+   "similarity": 0.26
+  }
+ },
+ {
+  "route": "/zh/services/seo/",
+  "lang": "zh",
+  "group": "services",
+  "title": "Google SEO优化服务 | HUXENTECH",
+  "desc": "面向海外市场的Google SEO服务：技术SEO诊断、关键词研究、内容规划与站内优化，按阶段复盘，不承诺固定排名。",
+  "h1": "Google SEO：在客户搜索时被找到",
+  "chars": 947,
+  "numbers": [],
+  "ld": 0,
+  "flags": [],
+  "closest": {
+   "route": "/zh/services/advertising/",
+   "similarity": 0.13
+  }
+ },
+ {
+  "route": "/zh/services/shopify/",
+  "lang": "zh",
+  "group": "services",
+  "title": "Shopify 独立站开发与国际化 | HUXENTECH",
+  "desc": "Shopify 独立站开发：品牌主题定制、应用与系统集成、Shopify Markets 多语言多币种设置与速度优化，帮助品牌面向国际市场销售。",
+  "h1": "Shopify 开发：搭建面向国际市场的独立站",
+  "chars": 833,
+  "numbers": [],
+  "ld": 0,
+  "flags": [
+   "English in Chinese copy: Markets, ERP"
+  ],
+  "closest": {
+   "route": "/zh/services/wordpress/",
+   "similarity": 0.25
+  }
+ },
+ {
+  "route": "/zh/services/social-media/",
+  "lang": "zh",
+  "group": "services",
+  "title": "海外社交媒体运营 | HUXENTECH",
+  "desc": "面向海外市场的社交媒体运营：平台选择、内容策划、发布与社群互动，覆盖LinkedIn、Facebook、Instagram与TikTok。",
+  "h1": "社交媒体运营：用持续的内容建立品牌信任",
+  "chars": 810,
+  "numbers": [],
+  "ld": 0,
+  "flags": [],
+  "closest": {
+   "route": "/zh/services/facebook/",
+   "similarity": 0.18
+  }
+ },
+ {
+  "route": "/zh/services/tiktok/",
+  "lang": "zh",
+  "group": "services",
+  "title": "TikTok 营销与短视频运营 | HUXENTECH",
+  "desc": "TikTok 营销服务：受众与趋势研究、原生短视频策划与剪辑、达人合作、Spark Ads 与信息流广告，以及 TikTok Shop 建议与效果报告。",
+  "h1": "TikTok 营销：用原生短视频触达新受众",
+  "chars": 839,
+  "numbers": [],
+  "ld": 0,
+  "flags": [
+   "English in Chinese copy: Spark, Reels, Shorts, Shop"
+  ],
+  "closest": {
+   "route": "/zh/services/instagram/",
+   "similarity": 0.27
+  }
+ },
+ {
+  "route": "/zh/services/web-design/",
+  "lang": "zh",
+  "group": "services",
+  "title": "海外营销型网站建设 | HUXENTECH",
+  "desc": "为出海企业建设以转化为导向的海外营销型网站：多语言结构、移动端体验、技术SEO基础与询盘表单，帮助海外客户理解并联系您。",
+  "h1": "海外营销型网站：让海外客户看懂您、信任您、联系您",
+  "chars": 965,
+  "numbers": [],
+  "ld": 0,
+  "flags": [
+   "English in Chinese copy: hreflang"
+  ],
+  "closest": {
+   "route": "/zh/services/wordpress/",
+   "similarity": 0.14
+  }
+ },
+ {
+  "route": "/zh/services/website-maintenance/",
+  "lang": "zh",
+  "group": "services",
+  "title": "网站维护与安全监控 | HUXENTECH",
+  "desc": "网站维护服务：核心、主题与插件更新，安全监控与加固，经测试的备份恢复，以及每月的小改动与健康报告，支持 WordPress、Shopify 与定制网站。",
+  "h1": "网站维护：让网站持续安全、稳定、及时更新",
+  "chars": 711,
+  "numbers": [],
+  "ld": 0,
+  "flags": [
+   "English in Chinese copy: SSL"
+  ],
+  "closest": {
+   "route": "/zh/services/wordpress/",
+   "similarity": 0.17
+  }
+ },
+ {
+  "route": "/zh/services/wordpress/",
+  "lang": "zh",
+  "group": "services",
+  "title": "WordPress 网站开发与多语言 | HUXENTECH",
+  "desc": "WordPress 网站开发：轻量定制主题、Gutenberg 区块编辑、WPML/Polylang 多语言、缓存与安全加固，网站快速、安全且易于维护。",
+  "h1": "WordPress 开发：快速、安全、易于编辑的企业网站",
+  "chars": 855,
+  "numbers": [],
+  "ld": 0,
+  "flags": [
+   "English in Chinese copy: Gutenberg, WPML, Polylang, hreflang, WooCommerce"
+  ],
+  "closest": {
+   "route": "/zh/services/shopify/",
+   "similarity": 0.25
+  }
+ },
+ {
+  "route": "/zh/solutions/chinese-business-global-expansion/",
+  "lang": "zh",
+  "group": "solutions",
+  "title": "将您的业务推向更广阔的世界 | HUXENTECH",
+  "desc": "我们帮助中国制造企业、专业服务机构与品牌，向海外客户清楚展示自身实力。",
+  "h1": "助力中国企业走向国际市场。",
+  "chars": 542,
+  "numbers": [],
+  "ld": 0,
+  "flags": [],
+  "closest": {
+   "route": "/zh/solutions/overseas-chinese-business/",
+   "similarity": 0.55
+  }
+ },
+ {
+  "route": "/zh/solutions/overseas-chinese-business/",
+  "lang": "zh",
+  "group": "solutions",
+  "title": "无论您身在何处，都可以在当地建立更强大的影响力 | HUXENTECH",
+  "desc": "我们通过清晰的网站、本地搜索与精准营销，帮助海外华人企业连接当地客户。",
+  "h1": "无论身在何处，都能赢得当地客户。",
+  "chars": 556,
+  "numbers": [],
+  "ld": 0,
+  "flags": [],
+  "closest": {
+   "route": "/zh/solutions/chinese-business-global-expansion/",
+   "similarity": 0.55
+  }
+ },
+ {
+  "route": "/zh/terms-of-service/",
+  "lang": "zh",
+  "group": "terms-of-service",
+  "title": "服务条款 | HUXENTECH",
+  "desc": "HUXENTECH网站的服务条款：网站内容的使用规则、知识产权、免责声明及适用条款说明。",
+  "h1": "服务条款",
+  "chars": 188,
+  "numbers": [],
+  "ld": 0,
+  "flags": [],
+  "closest": null
+ },
+ {
+  "route": "/zh/testimonials/",
+  "lang": "zh",
+  "group": "testimonials",
+  "title": "真实经历，经许可分享 | HUXENTECH",
+  "desc": "客户评价帮助您了解与我们合作的方式。我们只发布真实且经客户授权的评价。",
+  "h1": "真实经历，经许可分享。",
+  "chars": 165,
+  "numbers": [],
+  "ld": 0,
+  "flags": [],
+  "closest": null
+ },
+ {
+  "route": "/zh/work/fujian-jinkaili/",
+  "lang": "zh",
+  "group": "work",
+  "title": "Fujian Jinkaili 卫生用品制造企业B2B网站案例 | HUXENTECH",
+  "desc": "案例：为卫生用品制造企业 Fujian Jinkaili 建设B2B外贸网站，重点呈现产能、产品规格与OEM询盘路径。",
+  "h1": "Fujian Jinkaili：卫生用品制造企业B2B网站",
+  "chars": 692,
+  "numbers": [],
+  "ld": 0,
+  "flags": [],
+  "closest": {
+   "route": "/zh/work/voltbridge-auto/",
+   "similarity": 0.42
+  }
+ },
+ {
+  "route": "/zh/work/",
+  "lang": "zh",
+  "group": "work",
+  "title": "精选作品，为更广阔的世界而打造 | HUXENTECH",
+  "desc": "涵盖建筑、制造、数字平台、电商与汽车等行业的网站项目。",
+  "h1": "真实项目，持续增长。",
+  "chars": 442,
+  "numbers": [],
+  "ld": 0,
+  "flags": [],
+  "closest": {
+   "route": "/zh/work/kk-global-constructions/",
+   "similarity": 0.08
+  }
+ },
+ {
+  "route": "/zh/work/kk-global-constructions/",
+  "lang": "zh",
+  "group": "work",
+  "title": "KK Global Constructions 房地产开发企业网站案例 | HUXENTECH",
+  "desc": "案例：为房地产开发与建筑企业 KK Global Constructions 建设企业官网与SEO基础，重点呈现项目、资质与咨询路径。",
+  "h1": "KK Global Constructions：房地产开发与建筑企业官网",
+  "chars": 704,
+  "numbers": [],
+  "ld": 0,
+  "flags": [],
+  "closest": {
+   "route": "/zh/work/kk-timbermax/",
+   "similarity": 0.41
+  }
+ },
+ {
+  "route": "/zh/work/kk-timbermax/",
+  "lang": "zh",
+  "group": "work",
+  "title": "KK TimberMax 木地板品牌网站案例 | HUXENTECH",
+  "desc": "案例：为木地板品牌 KK TimberMax 建设产品与品牌网站，突出产品视觉、实用信息与面向不同客户的选购路径。",
+  "h1": "KK TimberMax：木地板产品与品牌网站",
+  "chars": 690,
+  "numbers": [],
+  "ld": 0,
+  "flags": [],
+  "closest": {
+   "route": "/zh/work/kk-global-constructions/",
+   "similarity": 0.41
+  }
+ },
+ {
+  "route": "/zh/work/lumina-blooms/",
+  "lang": "zh",
+  "group": "work",
+  "title": "Lumina Blooms 永生花礼品电商网站案例 | HUXENTECH",
+  "desc": "案例：为永生花礼品品牌 Lumina Blooms 建设电商网站，优化按场合选购、产品细节展示与结账体验。",
+  "h1": "Lumina Blooms：永生花与花礼电商网站",
+  "chars": 648,
+  "numbers": [],
+  "ld": 0,
+  "flags": [],
+  "closest": {
+   "route": "/zh/work/voltbridge-auto/",
+   "similarity": 0.36
+  }
+ },
+ {
+  "route": "/zh/work/statehive/",
+  "lang": "zh",
+  "group": "work",
+  "title": "StateHive 数字平台网站案例 | HUXENTECH",
+  "desc": "案例：为数字平台 StateHive 建设平台官网，简洁说明平台价值、使用方式与注册或演示路径。",
+  "h1": "StateHive：数字平台官网",
+  "chars": 639,
+  "numbers": [],
+  "ld": 0,
+  "flags": [],
+  "closest": {
+   "route": "/zh/work/voltbridge-auto/",
+   "similarity": 0.39
+  }
+ },
+ {
+  "route": "/zh/work/voltbridge-auto/",
+  "lang": "zh",
+  "group": "work",
+  "title": "VoltBridge Auto 新能源汽车出口网站案例 | HUXENTECH",
+  "desc": "案例：为新能源及二手车出口企业 VoltBridge Auto 建设出口平台网站，重点在于车辆检索、出口流程说明与快速联系。",
+  "h1": "VoltBridge Auto：新能源与二手车出口平台网站",
+  "chars": 667,
+  "numbers": [],
+  "ld": 0,
+  "flags": [],
+  "closest": {
+   "route": "/zh/work/fujian-jinkaili/",
+   "similarity": 0.42
+  }
+ }
+]

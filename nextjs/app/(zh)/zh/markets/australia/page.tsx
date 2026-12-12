@@ -34,7 +34,7 @@ export default function Page() {
             <p>澳大利亚用户偏好直白友好的沟通方式，大量访问来自手机和Google地图。我们帮助您建立本地化的网站与搜索表现。</p>
             <div className="actions">
               <a className="btn btn-primary" href="/zh/free-website-audit/">免费网站诊断</a>
-              <a className="btn btn-secondary" href="/zh/contact/">预约咨询</a>
+              <a className="btn btn-secondary" href="/zh/contact/">预约免费咨询</a>
             </div>
           </div>
         </section>

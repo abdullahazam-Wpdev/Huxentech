@@ -23,7 +23,7 @@ export default function EnFooter() {
             </i>
           </a>
           {"\n      "}
-          <a className="btn btn-ghost" href="mailto:info@huxentech.com?subject=Consultation%20request">Request a Consultation</a>
+          <a className="btn btn-ghost" href="/contact/">Request a Consultation</a>
           {"\n    "}
         </div>
         {"\n  "}

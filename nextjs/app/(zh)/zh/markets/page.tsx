@@ -32,7 +32,7 @@ export default function Page() {
             <p>我们通过远程协作，为计划进入北美、欧洲、澳大利亚及东南亚市场的企业提供数字营销支持。页面所列国家和地区为目标服务市场，不代表HUXENTECH在当地设有办公室。</p>
             <div className="actions">
               <a className="btn btn-primary" href="/zh/free-website-audit/">免费网站诊断</a>
-              <a className="btn btn-secondary" href="mailto:info@huxentech.com?subject=Consultation%20request">预约咨询</a>
+              <a className="btn btn-secondary" href="/zh/contact/">预约免费咨询</a>
             </div>
           </div>
         </section>

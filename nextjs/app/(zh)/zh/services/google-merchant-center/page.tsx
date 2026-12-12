@@ -5,8 +5,8 @@ import JsonLd from "@/components/seo/JsonLd";
 import ZhHeader from "@/components/chrome/ZhHeader";
 
 export const metadata: Metadata = {
-  title: { absolute: "谷歌商业中心 | HUXENTECH" },
-  description: "为符合条件的 Google 购物体验准备产品信息。",
+  title: { absolute: "Google Merchant Center 商品数据与购物广告 | HUXENTECH" },
+  description: "Google Merchant Center 设置与优化：规范的商品数据源、免费商品展示、政策合规与购物广告准备，帮助商品在 Google 购物中被匹配和展示。",
   robots: robots("noindex,nofollow"),
   alternates: {
     canonical: "/zh/services/google-merchant-center/",
@@ -19,66 +19,94 @@ export const metadata: Metadata = {
 export default function Page() {
   return (
     <>
-      <JsonLd data={{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"@@SITE@@/#org","name":"HUXENTECH","url":"@@SITE@@/","email":"info@huxentech.com","telephone":"+86 158 6784 9392","description":"Website development, Google SEO, GEO, digital advertising, social media marketing and AI solutions for businesses growing internationally.","areaServed":["United States","Canada","United Kingdom","Germany","France","Australia","Singapore","Malaysia"],"knowsAbout":["Website development","Search engine optimisation","Generative engine optimisation","Digital advertising","Social media marketing","AI automation"]},{"@type":"WebSite","@id":"@@SITE@@/#site","url":"@@SITE@@/","name":"HUXENTECH","publisher":{"@id":"@@SITE@@/#org"}},{"@type":"WebPage","@id":"@@SITE@@/zh/services/google-merchant-center/#page","url":"@@SITE@@/zh/services/google-merchant-center/","name":"谷歌商业中心 | HUXENTECH","description":"为符合条件的 Google 购物体验准备产品信息。","isPartOf":{"@id":"@@SITE@@/#site"},"inLanguage":"zh-Hans"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"@@SITE@@/zh/"},{"@type":"ListItem","position":2,"name":"服务","item":"@@SITE@@/zh/services/"},{"@type":"ListItem","position":3,"name":"Google Merchant Center","item":"@@SITE@@/zh/services/google-merchant-center/"}]}]}} />
+      <JsonLd data={{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"@@SITE@@/#org","name":"HUXENTECH","url":"@@SITE@@/","email":"info@huxentech.com","telephone":"+86 158 6784 9392","description":"Website development, Google SEO, GEO, digital advertising, social media marketing and AI solutions for businesses growing internationally.","areaServed":["United States","Canada","United Kingdom","Germany","France","Australia","Singapore","Malaysia"],"knowsAbout":["Website development","Search engine optimisation","Generative engine optimisation","Digital advertising","Social media marketing","AI automation"]},{"@type":"WebSite","@id":"@@SITE@@/#site","url":"@@SITE@@/","name":"HUXENTECH","publisher":{"@id":"@@SITE@@/#org"}},{"@type":"WebPage","@id":"@@SITE@@/zh/services/google-merchant-center/#page","url":"@@SITE@@/zh/services/google-merchant-center/","name":"Google Merchant Center 商品数据与购物广告 | HUXENTECH","description":"Google Merchant Center 设置与优化：规范的商品数据源、免费商品展示、政策合规与购物广告准备，帮助商品在 Google 购物中被匹配和展示。","isPartOf":{"@id":"@@SITE@@/#site"},"inLanguage":"zh-Hans"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"@@SITE@@/zh/"},{"@type":"ListItem","position":2,"name":"服务","item":"@@SITE@@/zh/services/"},{"@type":"ListItem","position":3,"name":"Google Merchant Center","item":"@@SITE@@/zh/services/google-merchant-center/"}]}]}} />
       <ZhHeader enHref="/services/google-merchant-center/" zhHref="/zh/services/google-merchant-center/" />
       <main>
         <section className="hero">
           <div className="shell hero-content">
             <div className="crumb">
               <a href="/zh/">首页</a>
-              {" / 服务 / Google Merchant Center"}
+              {" / "}
+              <a href="/zh/services/">服务</a>
+              {" / Google Merchant Center"}
             </div>
-            <h1>谷歌商户中心</h1>
-            <p>为符合条件的 Google 购物体验准备产品信息。</p>
+            <h1>Google Merchant Center：让商品在 Google 购物中被看见</h1>
+            <p>规范商品标题、属性与 GTIN，保持数据源健康与政策合规，为免费展示和付费购物广告打好基础。</p>
             <div className="actions">
               <a className="btn btn-primary" href="/zh/free-website-audit/">免费网站诊断</a>
-              <a className="btn btn-secondary" href="mailto:info@huxentech.com?subject=Consultation%20request">预约咨询</a>
+              <a className="btn btn-secondary" href="/zh/contact/">预约免费咨询</a>
             </div>
           </div>
         </section>
         <section className="section light">
           <div className="shell split">
             <div>
-              <h2>从您的业务需要的工作开始。</h2>
-              <p>为符合条件的 Google 购物体验准备产品信息。在工作开始之前，我们会与您一起确定范围、责任和成功衡量标准。</p>
+              <h2>服务重点</h2>
+              <p>Google Merchant Center的核心交付内容，具体范围以方案和合同为准。</p>
             </div>
             <div className="rows">
               <div className="row">
-                <h3>评估</h3>
-                <p>了解您当前的设置、受众、内容和业务优先级。</p>
+                <h3>规范的数据源</h3>
+                <p>标题、属性与 GTIN 完整准确。</p>
               </div>
               <div className="row">
-                <h3>计划和执行</h3>
-                <p>与您的团队就适当的工作、访问要求和审核流程达成一致。</p>
+                <h3>免费商品展示</h3>
+                <p>符合条件的商品可在 Google 购物中免费展示。</p>
               </div>
               <div className="row">
-                <h3>评论</h3>
-                <p>衡量您的企业可用的信号并使用它们来计划改进。</p>
+                <h3>政策合规</h3>
+                <p>及时处理商品拒登问题。</p>
+              </div>
+              <div className="row">
+                <h3>购物广告就绪</h3>
+                <p>为付费购物广告准备好数据源。</p>
               </div>
             </div>
           </div>
         </section>
         <section className="section">
           <div className="shell">
-            <h2>更多相关服务</h2>
-            <p>了解这项工作如何与您更广泛的数字战略联系起来。</p>
-            <a className="inline-link" href="/zh/services/ecommerce/">查看相关服务</a>
+            <h2>分阶段开展</h2>
+            <p>每个阶段的工作内容如下，可按需求组合。</p>
+            <div className="service-grid">
+              <article className="service-card">
+                <div>
+                  <h3>数据源搭建</h3>
+                  <p>开通 Merchant Center 账户，创建并定时更新数据源，映射属性与类别，设置运费与税费。</p>
+                </div>
+                <a href="/zh/services/ecommerce/">了解跨境电商增长 →</a>
+              </article>
+              <article className="service-card">
+                <div>
+                  <h3>数据优化</h3>
+                  <p>改进标题与描述、检查图片质量、设置自定义标签，确保促销与价格准确。</p>
+                </div>
+                <a href="/zh/services/google-ads/">了解Google Ads →</a>
+              </article>
+              <article className="service-card">
+                <div>
+                  <h3>健康维护</h3>
+                  <p>监控诊断信息、处理政策问题、规划多国家数据源，并按月提供健康报告。</p>
+                </div>
+                <a href="/zh/services/shopify/">了解Shopify 开发 →</a>
+              </article>
+            </div>
           </div>
         </section>
         <section className="section insight-band">
           <div className="shell insight-layout">
             <div>
-              <p className="insight-kicker">我们如何开展工作</p>
-              <h2>产品饲料的制备涉及哪些内容？</h2>
-              <p>产品数据应准确反映可用性、价格、图像和登陆页面。商店必须满足适用的平台要求。</p>
+              <p className="insight-kicker">执行流程与交付内容</p>
+              <h2>服务流程</h2>
+              <p>需求沟通（商品与目标市场）→ 策略规划（数据源与类别方案）→ 项目执行（账户、数据源与设置）→ 数据复盘（诊断与展示数据）→ 持续优化（标题、属性与合规问题处理）。</p>
             </div>
             <div className="insight-aside">
               <svg className="insight-mark" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true">
                 <path d="M12 2v20M2 12h20M5 5l14 14M19 5 5 19" />
               </svg>
-              <p>使用当前的 Merchant Center 指南确认帐户访问权限并审核是否被拒绝。</p>
+              <p>商品数据须与网站价格、库存及运费信息一致，否则可能导致拒登或账户受限。</p>
               <a href="/zh/free-website-audit/">
-                {"讨论你的目标 "}
+                {"申请免费网站诊断 "}
                 <span aria-hidden="true">↗</span>
               </a>
             </div>
@@ -88,25 +116,29 @@ export default function Page() {
           <div className="shell split">
             <div>
               <h2>常见问题</h2>
-              <p>需要考虑的问题</p>
+              <p>关于Google Merchant Center的常见问题</p>
             </div>
             <div>
               <details>
-                <summary>初步沟通后会做什么？</summary>
-                <p>我们会根据您的目标和现有资料，与您确认合作范围、双方分工和下一步安排。具体交付内容和时间表以方案和合同为准。</p>
+                <summary>必须使用 Shopify 才能用 Merchant Center 吗？</summary>
+                <p>不需要。WooCommerce、定制商城等大多数平台都可以生成数据源。</p>
               </details>
               <details>
-                <summary>能保证排名或效果吗？</summary>
-                <p>不能。效果取决于市场竞争、网站基础和投入资源。我们会约定评估进展的方式和周期，但不承诺固定排名或业务结果。</p>
+                <summary>不投广告商品也能展示吗？</summary>
+                <p>可以。符合条件的商品可出现在免费展示中，付费购物广告可进一步扩大覆盖。</p>
+              </details>
+              <details>
+                <summary>能保证排名或询盘数量吗？</summary>
+                <p>不能。效果取决于市场竞争、网站基础和投入资源。我们会根据基准数据设定阶段目标，并按约定周期复盘，但不承诺固定排名或业务结果。</p>
               </details>
             </div>
           </div>
         </section>
         <section className="closing">
           <div className="shell">
-            <h2>准备好开始下一步了吗？</h2>
-            <p>告诉我们您的业务、目标客户与计划进入的市场，我们会与您一起确定下一步。</p>
-            <a className="btn btn-primary" href="/zh/free-website-audit/">开始对话</a>
+            <h2>从一次Google Merchant Center诊断开始</h2>
+            <p>提交网站地址与目标市场，我们会评估现状并给出优先事项，具体范围以方案和合同为准。</p>
+            <a className="btn btn-primary" href="/zh/free-website-audit/">免费网站诊断</a>
           </div>
         </section>
       </main>

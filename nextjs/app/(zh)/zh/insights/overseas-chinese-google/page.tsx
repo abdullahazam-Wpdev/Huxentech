@@ -32,7 +32,7 @@ export default function Page() {
             <p>先明确目标客户，再打通网站、本地信息与实用内容。</p>
             <div className="actions">
               <a className="btn btn-primary" href="/zh/free-website-audit/">免费网站诊断</a>
-              <a className="btn btn-secondary" href="mailto:info@huxentech.com?subject=Consultation%20request">预约咨询</a>
+              <a className="btn btn-secondary" href="/zh/contact/">预约免费咨询</a>
             </div>
           </div>
         </section>

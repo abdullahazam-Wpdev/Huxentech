@@ -34,7 +34,7 @@ export default function Page() {
             <p>根据目标市场与客户选择合适的平台，策划有价值的内容并持续运营，提升品牌认知与客户关系。</p>
             <div className="actions">
               <a className="btn btn-primary" href="/zh/free-website-audit/">免费网站诊断</a>
-              <a className="btn btn-secondary" href="/zh/contact/">预约咨询</a>
+              <a className="btn btn-secondary" href="/zh/contact/">预约免费咨询</a>
             </div>
           </div>
         </section>

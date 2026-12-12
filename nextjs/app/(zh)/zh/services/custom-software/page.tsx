@@ -5,8 +5,8 @@ import JsonLd from "@/components/seo/JsonLd";
 import ZhHeader from "@/components/chrome/ZhHeader";
 
 export const metadata: Metadata = {
-  title: { absolute: "定制软件开发 | HUXENTECH" },
-  description: "为特定业务流程开发定制软件。",
+  title: { absolute: "定制软件与系统开发 | HUXENTECH" },
+  description: "定制软件开发：围绕业务流程打造门户与管理后台，对接 API、CRM 与 ERP，权限控制与审计记录安全设计，代码有文档、可测试、易维护。",
   robots: robots("noindex,nofollow"),
   alternates: {
     canonical: "/zh/services/custom-software/",
@@ -19,66 +19,94 @@ export const metadata: Metadata = {
 export default function Page() {
   return (
     <>
-      <JsonLd data={{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"@@SITE@@/#org","name":"HUXENTECH","url":"@@SITE@@/","email":"info@huxentech.com","telephone":"+86 158 6784 9392","description":"Website development, Google SEO, GEO, digital advertising, social media marketing and AI solutions for businesses growing internationally.","areaServed":["United States","Canada","United Kingdom","Germany","France","Australia","Singapore","Malaysia"],"knowsAbout":["Website development","Search engine optimisation","Generative engine optimisation","Digital advertising","Social media marketing","AI automation"]},{"@type":"WebSite","@id":"@@SITE@@/#site","url":"@@SITE@@/","name":"HUXENTECH","publisher":{"@id":"@@SITE@@/#org"}},{"@type":"WebPage","@id":"@@SITE@@/zh/services/custom-software/#page","url":"@@SITE@@/zh/services/custom-software/","name":"定制软件开发 | HUXENTECH","description":"为特定业务流程开发定制软件。","isPartOf":{"@id":"@@SITE@@/#site"},"inLanguage":"zh-Hans"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"@@SITE@@/zh/"},{"@type":"ListItem","position":2,"name":"服务","item":"@@SITE@@/zh/services/"},{"@type":"ListItem","position":3,"name":"定制软件开发","item":"@@SITE@@/zh/services/custom-software/"}]}]}} />
+      <JsonLd data={{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"@@SITE@@/#org","name":"HUXENTECH","url":"@@SITE@@/","email":"info@huxentech.com","telephone":"+86 158 6784 9392","description":"Website development, Google SEO, GEO, digital advertising, social media marketing and AI solutions for businesses growing internationally.","areaServed":["United States","Canada","United Kingdom","Germany","France","Australia","Singapore","Malaysia"],"knowsAbout":["Website development","Search engine optimisation","Generative engine optimisation","Digital advertising","Social media marketing","AI automation"]},{"@type":"WebSite","@id":"@@SITE@@/#site","url":"@@SITE@@/","name":"HUXENTECH","publisher":{"@id":"@@SITE@@/#org"}},{"@type":"WebPage","@id":"@@SITE@@/zh/services/custom-software/#page","url":"@@SITE@@/zh/services/custom-software/","name":"定制软件与系统开发 | HUXENTECH","description":"定制软件开发：围绕业务流程打造门户与管理后台，对接 API、CRM 与 ERP，权限控制与审计记录安全设计，代码有文档、可测试、易维护。","isPartOf":{"@id":"@@SITE@@/#site"},"inLanguage":"zh-Hans"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"@@SITE@@/zh/"},{"@type":"ListItem","position":2,"name":"服务","item":"@@SITE@@/zh/services/"},{"@type":"ListItem","position":3,"name":"定制软件开发","item":"@@SITE@@/zh/services/custom-software/"}]}]}} />
       <ZhHeader enHref="/services/custom-software/" zhHref="/zh/services/custom-software/" />
       <main>
         <section className="hero">
           <div className="shell hero-content">
             <div className="crumb">
               <a href="/zh/">首页</a>
-              {" / 服务 / 定制软件开发"}
+              {" / "}
+              <a href="/zh/services/">服务</a>
+              {" / 定制软件开发"}
             </div>
-            <h1>定制软件开发</h1>
-            <p>为特定业务流程开发定制软件。</p>
+            <h1>定制软件开发：围绕您的业务流程构建工具</h1>
+            <p>先把问题定义清楚，再分阶段交付可用的软件，并在上线后持续保障稳定运行。</p>
             <div className="actions">
               <a className="btn btn-primary" href="/zh/free-website-audit/">免费网站诊断</a>
-              <a className="btn btn-secondary" href="mailto:info@huxentech.com?subject=Consultation%20request">预约咨询</a>
+              <a className="btn btn-secondary" href="/zh/contact/">预约免费咨询</a>
             </div>
           </div>
         </section>
         <section className="section light">
           <div className="shell split">
             <div>
-              <h2>从您的业务需要的工作开始。</h2>
-              <p>为特定业务流程开发定制软件。在工作开始之前，我们会与您一起确定范围、责任和成功衡量标准。</p>
+              <h2>服务重点</h2>
+              <p>定制软件开发的核心交付内容，具体范围以方案和合同为准。</p>
             </div>
             <div className="rows">
               <div className="row">
-                <h3>评估</h3>
-                <p>了解您当前的设置、受众、内容和业务优先级。</p>
+                <h3>门户与管理后台</h3>
+                <p>围绕您的流程打造的工具。</p>
               </div>
               <div className="row">
-                <h3>计划和执行</h3>
-                <p>与您的团队就适当的工作、访问要求和审核流程达成一致。</p>
+                <h3>系统集成</h3>
+                <p>对接 API、CRM 与 ERP。</p>
               </div>
               <div className="row">
-                <h3>评论</h3>
-                <p>衡量您的企业可用的信号并使用它们来计划改进。</p>
+                <h3>安全设计</h3>
+                <p>权限控制与审计记录。</p>
+              </div>
+              <div className="row">
+                <h3>易维护的代码</h3>
+                <p>有文档、经过测试。</p>
               </div>
             </div>
           </div>
         </section>
         <section className="section">
           <div className="shell">
-            <h2>更多相关服务</h2>
-            <p>了解这项工作如何与您更广泛的数字战略联系起来。</p>
-            <a className="inline-link" href="/zh/services/ai-automation/">查看相关服务</a>
+            <h2>分阶段开展</h2>
+            <p>每个阶段的工作内容如下，可按需求组合。</p>
+            <div className="service-grid">
+              <article className="service-card">
+                <div>
+                  <h3>需求梳理</h3>
+                  <p>流程与需求研讨、用户角色与权限、数据模型与集成规划、分阶段范围与优先级。</p>
+                </div>
+                <a href="/zh/services/ai-automation/">了解AI与营销自动化 →</a>
+              </article>
+              <article className="service-card">
+                <div>
+                  <h3>开发交付</h3>
+                  <p>交互流程与界面设计、前后端开发、API 与第三方集成、自动化测试与代码审查。</p>
+                </div>
+                <a href="/zh/services/web-design/">了解海外营销型网站建设 →</a>
+              </article>
+              <article className="service-card">
+                <div>
+                  <h3>运行维护</h3>
+                  <p>部署与托管设置、监控与备份、文档与交接、持续改进服务。</p>
+                </div>
+                <a href="/zh/services/website-maintenance/">了解网站维护 →</a>
+              </article>
+            </div>
           </div>
         </section>
         <section className="section insight-band">
           <div className="shell insight-layout">
             <div>
-              <p className="insight-kicker">我们如何开展工作</p>
-              <h2>企业何时应考虑定制软件？</h2>
-              <p>当现有工具无法很好地满足定义的工作流程时，请考虑定制解决方案。在建造之前评估需求、安全性、维护和总体所有权。</p>
+              <p className="insight-kicker">执行流程与交付内容</p>
+              <h2>服务流程</h2>
+              <p>需求沟通（流程、用户与现有系统）→ 策略规划（范围、数据模型与技术方案）→ 项目执行（分阶段开发、测试与部署）→ 数据复盘（使用情况与问题反馈）→ 持续优化（迭代与维护）。</p>
             </div>
             <div className="insight-aside">
               <svg className="insight-mark" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true">
                 <path d="M12 2v20M2 12h20M5 5l14 14M19 5 5 19" />
               </svg>
-              <p>记录集成、用户角色、错误处理和负责持续支持的团队。</p>
+              <p>项目范围、里程碑与验收标准以合同为准；第三方服务费用由您直接支付。</p>
               <a href="/zh/free-website-audit/">
-                {"讨论你的目标 "}
+                {"申请免费网站诊断 "}
                 <span aria-hidden="true">↗</span>
               </a>
             </div>
@@ -88,25 +116,29 @@ export default function Page() {
           <div className="shell split">
             <div>
               <h2>常见问题</h2>
-              <p>需要考虑的问题</p>
+              <p>关于定制软件开发的常见问题</p>
             </div>
             <div>
               <details>
-                <summary>初步沟通后会做什么？</summary>
-                <p>我们会根据您的目标和现有资料，与您确认合作范围、双方分工和下一步安排。具体交付内容和时间表以方案和合同为准。</p>
+                <summary>可以开发手机 App 吗？</summary>
+                <p>我们专注于网页应用和适配移动端的门户系统；如需原生 App，可协助评估范围与合作方。</p>
               </details>
               <details>
-                <summary>能保证排名或效果吗？</summary>
-                <p>不能。效果取决于市场竞争、网站基础和投入资源。我们会约定评估进展的方式和周期，但不承诺固定排名或业务结果。</p>
+                <summary>代码归谁所有？</summary>
+                <p>所有权在合同中约定，通常交付的代码归客户所有。</p>
+              </details>
+              <details>
+                <summary>如何保证数据安全？</summary>
+                <p>方案中会明确权限、数据存储与备份方式，敏感数据处理需经您确认。</p>
               </details>
             </div>
           </div>
         </section>
         <section className="closing">
           <div className="shell">
-            <h2>准备好开始下一步了吗？</h2>
-            <p>告诉我们您的业务、目标客户与计划进入的市场，我们会与您一起确定下一步。</p>
-            <a className="btn btn-primary" href="/zh/free-website-audit/">开始对话</a>
+            <h2>从一次定制软件开发诊断开始</h2>
+            <p>提交网站地址与目标市场，我们会评估现状并给出优先事项，具体范围以方案和合同为准。</p>
+            <a className="btn btn-primary" href="/zh/free-website-audit/">免费网站诊断</a>
           </div>
         </section>
       </main>

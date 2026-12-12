@@ -34,7 +34,7 @@ export default function Page() {
             <p>通过技术SEO、基于海外搜索习惯的关键词研究与持续的内容优化，建立长期、可持续的自然搜索流量。</p>
             <div className="actions">
               <a className="btn btn-primary" href="/zh/free-website-audit/">免费网站诊断</a>
-              <a className="btn btn-secondary" href="/zh/contact/">预约咨询</a>
+              <a className="btn btn-secondary" href="/zh/contact/">预约免费咨询</a>
             </div>
           </div>
         </section>

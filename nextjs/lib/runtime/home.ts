@@ -19,7 +19,7 @@ const STRINGS = {
   },
   zh: {
     names: { ov: "您的工作台", chat: "AI对话", seo: "SEO工作台", social: "社媒工作台" } as Record<string, string>,
-    visibility: "可见度 ",
+    visibility: "搜索可见度 ",
     auditDemo: "此界面仅供演示，未扫描任何网站。",
     approved: "已批准",
     demoOnly: "仅供演示",

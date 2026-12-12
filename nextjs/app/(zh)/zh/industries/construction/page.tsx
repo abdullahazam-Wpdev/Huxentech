@@ -34,7 +34,7 @@ export default function Page() {
             <p>通过项目案例、服务区域、资质与施工流程展示，配合Google地图与本地搜索优化，让需要施工或装修的客户主动联系您。</p>
             <div className="actions">
               <a className="btn btn-primary" href="/zh/free-website-audit/">免费网站诊断</a>
-              <a className="btn btn-secondary" href="/zh/contact/">预约咨询</a>
+              <a className="btn btn-secondary" href="/zh/contact/">预约免费咨询</a>
             </div>
           </div>
         </section>

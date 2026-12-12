@@ -32,7 +32,7 @@ export default function Page() {
             <p>提交网站地址、目标市场与主营业务，我们的团队会初步评估网站现状，并与您沟通优化方向和下一步安排。</p>
             <div className="actions">
               <a className="btn btn-primary" href="#audit-form">填写诊断申请</a>
-              <a className="btn btn-secondary" href="mailto:info@huxentech.com?subject=Consultation%20request">预约咨询</a>
+              <a className="btn btn-secondary" href="/zh/contact/">预约免费咨询</a>
             </div>
           </div>
         </section>

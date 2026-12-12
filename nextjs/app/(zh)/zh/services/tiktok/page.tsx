@@ -5,8 +5,8 @@ import JsonLd from "@/components/seo/JsonLd";
 import ZhHeader from "@/components/chrome/ZhHeader";
 
 export const metadata: Metadata = {
-  title: { absolute: "TikTok 营销 | HUXENTECH" },
-  description: "围绕您的受众和品牌规划简短的内容。",
+  title: { absolute: "TikTok 营销与短视频运营 | HUXENTECH" },
+  description: "TikTok 营销服务：受众与趋势研究、原生短视频策划与剪辑、达人合作、Spark Ads 与信息流广告，以及 TikTok Shop 建议与效果报告。",
   robots: robots("noindex,nofollow"),
   alternates: {
     canonical: "/zh/services/tiktok/",
@@ -19,66 +19,94 @@ export const metadata: Metadata = {
 export default function Page() {
   return (
     <>
-      <JsonLd data={{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"@@SITE@@/#org","name":"HUXENTECH","url":"@@SITE@@/","email":"info@huxentech.com","telephone":"+86 158 6784 9392","description":"Website development, Google SEO, GEO, digital advertising, social media marketing and AI solutions for businesses growing internationally.","areaServed":["United States","Canada","United Kingdom","Germany","France","Australia","Singapore","Malaysia"],"knowsAbout":["Website development","Search engine optimisation","Generative engine optimisation","Digital advertising","Social media marketing","AI automation"]},{"@type":"WebSite","@id":"@@SITE@@/#site","url":"@@SITE@@/","name":"HUXENTECH","publisher":{"@id":"@@SITE@@/#org"}},{"@type":"WebPage","@id":"@@SITE@@/zh/services/tiktok/#page","url":"@@SITE@@/zh/services/tiktok/","name":"TikTok 营销 | HUXENTECH","description":"围绕您的受众和品牌规划简短的内容。","isPartOf":{"@id":"@@SITE@@/#site"},"inLanguage":"zh-Hans"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"@@SITE@@/zh/"},{"@type":"ListItem","position":2,"name":"服务","item":"@@SITE@@/zh/services/"},{"@type":"ListItem","position":3,"name":"TikTok 营销","item":"@@SITE@@/zh/services/tiktok/"}]}]}} />
+      <JsonLd data={{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"@@SITE@@/#org","name":"HUXENTECH","url":"@@SITE@@/","email":"info@huxentech.com","telephone":"+86 158 6784 9392","description":"Website development, Google SEO, GEO, digital advertising, social media marketing and AI solutions for businesses growing internationally.","areaServed":["United States","Canada","United Kingdom","Germany","France","Australia","Singapore","Malaysia"],"knowsAbout":["Website development","Search engine optimisation","Generative engine optimisation","Digital advertising","Social media marketing","AI automation"]},{"@type":"WebSite","@id":"@@SITE@@/#site","url":"@@SITE@@/","name":"HUXENTECH","publisher":{"@id":"@@SITE@@/#org"}},{"@type":"WebPage","@id":"@@SITE@@/zh/services/tiktok/#page","url":"@@SITE@@/zh/services/tiktok/","name":"TikTok 营销与短视频运营 | HUXENTECH","description":"TikTok 营销服务：受众与趋势研究、原生短视频策划与剪辑、达人合作、Spark Ads 与信息流广告，以及 TikTok Shop 建议与效果报告。","isPartOf":{"@id":"@@SITE@@/#site"},"inLanguage":"zh-Hans"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"@@SITE@@/zh/"},{"@type":"ListItem","position":2,"name":"服务","item":"@@SITE@@/zh/services/"},{"@type":"ListItem","position":3,"name":"TikTok 营销","item":"@@SITE@@/zh/services/tiktok/"}]}]}} />
       <ZhHeader enHref="/services/tiktok/" zhHref="/zh/services/tiktok/" />
       <main>
         <section className="hero">
           <div className="shell hero-content">
             <div className="crumb">
               <a href="/zh/">首页</a>
-              {" / 服务 / TikTok 营销"}
+              {" / "}
+              <a href="/zh/services/">服务</a>
+              {" / TikTok 营销"}
             </div>
-            <h1>抖音营销</h1>
-            <p>围绕您的受众和品牌规划简短的内容。</p>
+            <h1>TikTok 营销：用原生短视频触达新受众</h1>
+            <p>先判断您的客户是否活跃在 TikTok，再用符合平台习惯的短视频与适度的广告推广扩大品牌影响。</p>
             <div className="actions">
               <a className="btn btn-primary" href="/zh/free-website-audit/">免费网站诊断</a>
-              <a className="btn btn-secondary" href="mailto:info@huxentech.com?subject=Consultation%20request">预约咨询</a>
+              <a className="btn btn-secondary" href="/zh/contact/">预约免费咨询</a>
             </div>
           </div>
         </section>
         <section className="section light">
           <div className="shell split">
             <div>
-              <h2>从您的业务需要的工作开始。</h2>
-              <p>围绕您的受众和品牌规划简短的内容。在工作开始之前，我们会与您一起确定范围、责任和成功衡量标准。</p>
+              <h2>服务重点</h2>
+              <p>TikTok 营销的核心交付内容，具体范围以方案和合同为准。</p>
             </div>
             <div className="rows">
               <div className="row">
-                <h3>评估</h3>
-                <p>了解您当前的设置、受众、内容和业务优先级。</p>
+                <h3>原生视频</h3>
+                <p>为信息流而做的内容。</p>
               </div>
               <div className="row">
-                <h3>计划和执行</h3>
-                <p>与您的团队就适当的工作、访问要求和审核流程达成一致。</p>
+                <h3>有判断的跟进趋势</h3>
+                <p>贴合品牌的热门形式。</p>
               </div>
               <div className="row">
-                <h3>评论</h3>
-                <p>衡量您的企业可用的信号并使用它们来计划改进。</p>
+                <h3>达人合作</h3>
+                <p>找到契合品牌的合作伙伴。</p>
+              </div>
+              <div className="row">
+                <h3>TikTok 广告</h3>
+                <p>Spark Ads 与信息流广告。</p>
               </div>
             </div>
           </div>
         </section>
         <section className="section">
           <div className="shell">
-            <h2>更多相关服务</h2>
-            <p>了解这项工作如何与您更广泛的数字战略联系起来。</p>
-            <a className="inline-link" href="/zh/services/social-media/">查看相关服务</a>
+            <h2>分阶段开展</h2>
+            <p>每个阶段的工作内容如下，可按需求组合。</p>
+            <div className="service-grid">
+              <article className="service-card">
+                <div>
+                  <h3>策略</h3>
+                  <p>受众与趋势研究、内容形式与系列策划、账号设置、发布节奏。</p>
+                </div>
+                <a href="/zh/services/social-media/">了解社交媒体运营 →</a>
+              </article>
+              <article className="service-card">
+                <div>
+                  <h3>内容制作</h3>
+                  <p>开头、脚本与分镜，剪辑与字幕，音乐与趋势改编，并复用到 Reels 与 Shorts。</p>
+                </div>
+                <a href="/zh/services/instagram/">了解Instagram 营销 →</a>
+              </article>
+              <article className="service-card">
+                <div>
+                  <h3>推广放大</h3>
+                  <p>Spark Ads 与信息流广告、达人合作简报、TikTok Shop 建议、效果报告。</p>
+                </div>
+                <a href="/zh/services/ecommerce/">了解跨境电商增长 →</a>
+              </article>
+            </div>
           </div>
         </section>
         <section className="section insight-band">
           <div className="shell insight-layout">
             <div>
-              <p className="insight-kicker">我们如何开展工作</p>
-              <h2>短片内容应该如何规划？</h2>
-              <p>选择相关受众和现实的制作过程，然后测试有用的想法并审查结果。</p>
+              <p className="insight-kicker">执行流程与交付内容</p>
+              <h2>服务流程</h2>
+              <p>需求沟通（受众与目标）→ 策略规划（内容系列与发布节奏）→ 项目执行（脚本、剪辑、发布与推广）→ 数据复盘（播放与转化报告）→ 持续优化（内容形式与投放调整）。</p>
             </div>
             <div className="insight-aside">
               <svg className="insight-mark" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true">
                 <path d="M12 2v20M2 12h20M5 5l14 14M19 5 5 19" />
               </svg>
-              <p>获得人物、音乐和视觉材料的权利和批准。</p>
+              <p>使用音乐与达人内容须符合平台版权规则；TikTok 在部分市场的可用性与政策可能变化，投放前需确认。</p>
               <a href="/zh/free-website-audit/">
-                {"讨论你的目标 "}
+                {"申请免费网站诊断 "}
                 <span aria-hidden="true">↗</span>
               </a>
             </div>
@@ -88,25 +116,29 @@ export default function Page() {
           <div className="shell split">
             <div>
               <h2>常见问题</h2>
-              <p>需要考虑的问题</p>
+              <p>关于TikTok 营销的常见问题</p>
             </div>
             <div>
               <details>
-                <summary>初步沟通后会做什么？</summary>
-                <p>我们会根据您的目标和现有资料，与您确认合作范围、双方分工和下一步安排。具体交付内容和时间表以方案和合同为准。</p>
+                <summary>TikTok 只适合年轻消费者吗？</summary>
+                <p>它的受众比很多人想象的更广。我们会先确认您的客户是否活跃在 TikTok，再给出建议。</p>
               </details>
               <details>
-                <summary>能保证排名或效果吗？</summary>
-                <p>不能。效果取决于市场竞争、网站基础和投入资源。我们会约定评估进展的方式和周期，但不承诺固定排名或业务结果。</p>
+                <summary>一定要拍舞蹈类视频吗？</summary>
+                <p>不需要。知识讲解、幕后花絮和产品演示往往更适合企业。</p>
+              </details>
+              <details>
+                <summary>能保证排名或询盘数量吗？</summary>
+                <p>不能。效果取决于市场竞争、网站基础和投入资源。我们会根据基准数据设定阶段目标，并按约定周期复盘，但不承诺固定排名或业务结果。</p>
               </details>
             </div>
           </div>
         </section>
         <section className="closing">
           <div className="shell">
-            <h2>准备好开始下一步了吗？</h2>
-            <p>告诉我们您的业务、目标客户与计划进入的市场，我们会与您一起确定下一步。</p>
-            <a className="btn btn-primary" href="/zh/free-website-audit/">开始对话</a>
+            <h2>从一次TikTok 营销诊断开始</h2>
+            <p>提交网站地址与目标市场，我们会评估现状并给出优先事项，具体范围以方案和合同为准。</p>
+            <a className="btn btn-primary" href="/zh/free-website-audit/">免费网站诊断</a>
           </div>
         </section>
       </main>

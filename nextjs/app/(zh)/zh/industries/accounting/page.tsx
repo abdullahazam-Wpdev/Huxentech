@@ -34,7 +34,7 @@ export default function Page() {
             <p>按服务类型与客户群体组织内容，展示专业团队与服务地区，并通过本地搜索和预约咨询获取客户。</p>
             <div className="actions">
               <a className="btn btn-primary" href="/zh/free-website-audit/">免费网站诊断</a>
-              <a className="btn btn-secondary" href="/zh/contact/">预约咨询</a>
+              <a className="btn btn-secondary" href="/zh/contact/">预约免费咨询</a>
             </div>
           </div>
         </section>

@@ -34,7 +34,7 @@ export default function Page() {
             <p>系统呈现课程、机构资质与申请流程，针对学生与家长分别设计内容，并优化咨询转化路径。</p>
             <div className="actions">
               <a className="btn btn-primary" href="/zh/free-website-audit/">免费网站诊断</a>
-              <a className="btn btn-secondary" href="/zh/contact/">预约咨询</a>
+              <a className="btn btn-secondary" href="/zh/contact/">预约免费咨询</a>
             </div>
           </div>
         </section>

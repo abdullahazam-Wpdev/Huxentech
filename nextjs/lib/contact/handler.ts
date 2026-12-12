@@ -4,12 +4,13 @@
  *  - Server-side validation (client validation is only a convenience).
  *  - Spam protection: honeypot field + minimum fill time; origin allow-list.
  *  - Rate limiting: 5 submissions / 10 min per hashed IP (database-backed when available, per-instance otherwise).
- *  - Storage: Neon Postgres (`DATABASE_URL`, set by the Vercel Marketplace integration).
+ *  - Storage: Neon Postgres (`DATABASE_URL`, set by the Vercel Marketplace integration). REQUIRED: an enquiry
+ *    only counts as received once it is stored (Round 3 §5); the notification email result is stored with it.
  *  - Notification: Resend REST API (`RESEND_API_KEY`), sent to `CONTACT_TO` (default info@huxentech.com).
  *
  * Secrets are read from server-side environment variables only and are never sent to the browser.
- * If neither storage nor email is configured the endpoint answers 503 `not_configured`, and the page falls back
- * to the email-draft flow so no enquiry is lost.
+ * Without a database the endpoint answers 503 `not_configured`, and the page falls back to the email-draft flow
+ * so no enquiry is lost.
  */
 import { createHash } from "node:crypto";
 
@@ -153,28 +154,25 @@ export async function handleContact(req: Request): Promise<Response> {
   if (!lead) return json(422, { ok: false, error });
 
   const sql = await getSql();
-  if (!sql && !process.env.RESEND_API_KEY) return json(503, { ok: false, error: "not_configured" });
+  if (!sql) return json(503, { ok: false, error: "not_configured" });
 
   const ip = (req.headers.get("x-forwarded-for") || req.headers.get("x-real-ip") || "").split(",")[0].trim();
   const ipHash = createHash("sha256").update(`${process.env.LEAD_SALT || "huxentech"}:${ip}`).digest("hex").slice(0, 32);
 
   try {
-    if (sql) {
-      await ensureSchema(sql);
-      const recent = await sql`SELECT count(*)::int AS n FROM leads WHERE ip_hash = ${ipHash} AND created_at > now() - make_interval(mins => ${RATE.windowMin})`;
-      if ((recent[0]?.n ?? 0) >= RATE.max) return json(429, { ok: false, error: "rate_limited" });
-    } else if (rateLimitedInMemory(ipHash)) {
-      return json(429, { ok: false, error: "rate_limited" });
-    }
+    if (rateLimitedInMemory(ipHash)) return json(429, { ok: false, error: "rate_limited" });
+    await ensureSchema(sql);
+    const recent = await sql`SELECT count(*)::int AS n FROM leads WHERE ip_hash = ${ipHash} AND created_at > now() - make_interval(mins => ${RATE.windowMin})`;
+    if ((recent[0]?.n ?? 0) >= RATE.max) return json(429, { ok: false, error: "rate_limited" });
 
+    // store first: the lead is never lost even if the notification fails
+    const rows = await sql`INSERT INTO leads (form, lang, name, email, company, phone, website, industry, markets, services, message, consent, page, ip_hash, email_status)
+      VALUES (${lead.form}, ${lead.lang}, ${lead.name}, ${lead.email}, ${lead.company}, ${lead.phone}, ${lead.website}, ${lead.industry},
+              ${lead.markets}, ${lead.services}, ${lead.message}, ${lead.consent}, ${lead.page}, ${ipHash}, 'pending') RETURNING id`;
     const emailStatus = await sendEmail(lead);
-    if (sql) {
-      await sql`INSERT INTO leads (form, lang, name, email, company, phone, website, industry, markets, services, message, consent, page, ip_hash, email_status)
-        VALUES (${lead.form}, ${lead.lang}, ${lead.name}, ${lead.email}, ${lead.company}, ${lead.phone}, ${lead.website}, ${lead.industry},
-                ${lead.markets}, ${lead.services}, ${lead.message}, ${lead.consent}, ${lead.page}, ${ipHash}, ${emailStatus})`;
-      return json(200, { ok: true, stored: true, email: emailStatus });
-    }
-    return emailStatus === "sent" ? json(200, { ok: true, stored: false, email: emailStatus }) : json(502, { ok: false, error: "email_failed" });
+    await sql`UPDATE leads SET email_status = ${emailStatus} WHERE id = ${rows[0].id}`;
+    if (emailStatus === "failed") console.error("lead stored but notification email failed", rows[0].id);
+    return json(200, { ok: true, stored: true, email: emailStatus });
   } catch (e) {
     console.error("lead submission failed", e instanceof Error ? e.message : e);
     return json(500, { ok: false, error: "server" });

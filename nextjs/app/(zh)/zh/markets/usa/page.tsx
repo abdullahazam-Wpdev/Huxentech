@@ -34,7 +34,7 @@ export default function Page() {
             <p>美国客户期待快速的网站、直接的价值表达和充分的社会证明。我们帮助您按美国用户习惯规划网站、搜索与广告。</p>
             <div className="actions">
               <a className="btn btn-primary" href="/zh/free-website-audit/">免费网站诊断</a>
-              <a className="btn btn-secondary" href="/zh/contact/">预约咨询</a>
+              <a className="btn btn-secondary" href="/zh/contact/">预约免费咨询</a>
             </div>
           </div>
         </section>

@@ -34,7 +34,7 @@ export default function Page() {
             <p>德国买家重视详尽的规格、文档与清晰流程，也期待高质量的德语内容。我们帮助您按德国市场标准准备网站与营销。</p>
             <div className="actions">
               <a className="btn btn-primary" href="/zh/free-website-audit/">免费网站诊断</a>
-              <a className="btn btn-secondary" href="/zh/contact/">预约咨询</a>
+              <a className="btn btn-secondary" href="/zh/contact/">预约免费咨询</a>
             </div>
           </div>
         </section>

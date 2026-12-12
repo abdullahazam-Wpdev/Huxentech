@@ -34,7 +34,7 @@ export default function Page() {
             <p>清晰说明服务范围与资质，配合风险披露和专业内容，在受监管的广告规则内开展数字营销。</p>
             <div className="actions">
               <a className="btn btn-primary" href="/zh/free-website-audit/">免费网站诊断</a>
-              <a className="btn btn-secondary" href="/zh/contact/">预约咨询</a>
+              <a className="btn btn-secondary" href="/zh/contact/">预约免费咨询</a>
             </div>
           </div>
         </section>

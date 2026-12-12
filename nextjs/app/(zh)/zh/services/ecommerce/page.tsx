@@ -34,7 +34,7 @@ export default function Page() {
             <p>从独立站体验、商品数据到购物广告与复购，系统提升跨境电商的销售表现。</p>
             <div className="actions">
               <a className="btn btn-primary" href="/zh/free-website-audit/">免费网站诊断</a>
-              <a className="btn btn-secondary" href="/zh/contact/">预约咨询</a>
+              <a className="btn btn-secondary" href="/zh/contact/">预约免费咨询</a>
             </div>
           </div>
         </section>

@@ -34,7 +34,7 @@ export default function Page() {
             <p>{"行业：卫生用品制造 · 项目类型：B2B制造企业网站 · 执行范围：网站建设、B2B。"}</p>
             <div className="actions">
               <a className="btn btn-primary" href="/zh/free-website-audit/">免费网站诊断</a>
-              <a className="btn btn-secondary" href="/zh/contact/">预约咨询</a>
+              <a className="btn btn-secondary" href="/zh/contact/">预约免费咨询</a>
             </div>
           </div>
         </section>

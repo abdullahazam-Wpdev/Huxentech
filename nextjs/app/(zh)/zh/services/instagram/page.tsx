@@ -5,8 +5,8 @@ import JsonLd from "@/components/seo/JsonLd";
 import ZhHeader from "@/components/chrome/ZhHeader";
 
 export const metadata: Metadata = {
-  title: { absolute: "Instagram 营销 | HUXENTECH" },
-  description: "开发适合 Instagram 受众的内容和活动。",
+  title: { absolute: "Instagram 营销与内容运营 | HUXENTECH" },
+  description: "Instagram 营销服务：视觉风格与主页、Reels 短视频、快拍与精选、Instagram 购物，配合社群互动与付费推广，按月提供数据洞察。",
   robots: robots("noindex,nofollow"),
   alternates: {
     canonical: "/zh/services/instagram/",
@@ -19,66 +19,94 @@ export const metadata: Metadata = {
 export default function Page() {
   return (
     <>
-      <JsonLd data={{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"@@SITE@@/#org","name":"HUXENTECH","url":"@@SITE@@/","email":"info@huxentech.com","telephone":"+86 158 6784 9392","description":"Website development, Google SEO, GEO, digital advertising, social media marketing and AI solutions for businesses growing internationally.","areaServed":["United States","Canada","United Kingdom","Germany","France","Australia","Singapore","Malaysia"],"knowsAbout":["Website development","Search engine optimisation","Generative engine optimisation","Digital advertising","Social media marketing","AI automation"]},{"@type":"WebSite","@id":"@@SITE@@/#site","url":"@@SITE@@/","name":"HUXENTECH","publisher":{"@id":"@@SITE@@/#org"}},{"@type":"WebPage","@id":"@@SITE@@/zh/services/instagram/#page","url":"@@SITE@@/zh/services/instagram/","name":"Instagram 营销 | HUXENTECH","description":"开发适合 Instagram 受众的内容和活动。","isPartOf":{"@id":"@@SITE@@/#site"},"inLanguage":"zh-Hans"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"@@SITE@@/zh/"},{"@type":"ListItem","position":2,"name":"服务","item":"@@SITE@@/zh/services/"},{"@type":"ListItem","position":3,"name":"Instagram 营销","item":"@@SITE@@/zh/services/instagram/"}]}]}} />
+      <JsonLd data={{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"@@SITE@@/#org","name":"HUXENTECH","url":"@@SITE@@/","email":"info@huxentech.com","telephone":"+86 158 6784 9392","description":"Website development, Google SEO, GEO, digital advertising, social media marketing and AI solutions for businesses growing internationally.","areaServed":["United States","Canada","United Kingdom","Germany","France","Australia","Singapore","Malaysia"],"knowsAbout":["Website development","Search engine optimisation","Generative engine optimisation","Digital advertising","Social media marketing","AI automation"]},{"@type":"WebSite","@id":"@@SITE@@/#site","url":"@@SITE@@/","name":"HUXENTECH","publisher":{"@id":"@@SITE@@/#org"}},{"@type":"WebPage","@id":"@@SITE@@/zh/services/instagram/#page","url":"@@SITE@@/zh/services/instagram/","name":"Instagram 营销与内容运营 | HUXENTECH","description":"Instagram 营销服务：视觉风格与主页、Reels 短视频、快拍与精选、Instagram 购物，配合社群互动与付费推广，按月提供数据洞察。","isPartOf":{"@id":"@@SITE@@/#site"},"inLanguage":"zh-Hans"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"@@SITE@@/zh/"},{"@type":"ListItem","position":2,"name":"服务","item":"@@SITE@@/zh/services/"},{"@type":"ListItem","position":3,"name":"Instagram 营销","item":"@@SITE@@/zh/services/instagram/"}]}]}} />
       <ZhHeader enHref="/services/instagram/" zhHref="/zh/services/instagram/" />
       <main>
         <section className="hero">
           <div className="shell hero-content">
             <div className="crumb">
               <a href="/zh/">首页</a>
-              {" / 服务 / Instagram 营销"}
+              {" / "}
+              <a href="/zh/services/">服务</a>
+              {" / Instagram 营销"}
             </div>
-            <h1>Instagram 营销</h1>
-            <p>开发适合 Instagram 受众的内容和活动。</p>
+            <h1>Instagram 营销：让品牌在视觉中被记住</h1>
+            <p>建立统一的视觉风格，用 Reels、快拍与图文持续展示产品和品牌故事，并通过购物功能缩短转化路径。</p>
             <div className="actions">
               <a className="btn btn-primary" href="/zh/free-website-audit/">免费网站诊断</a>
-              <a className="btn btn-secondary" href="mailto:info@huxentech.com?subject=Consultation%20request">预约咨询</a>
+              <a className="btn btn-secondary" href="/zh/contact/">预约免费咨询</a>
             </div>
           </div>
         </section>
         <section className="section light">
           <div className="shell split">
             <div>
-              <h2>从您的业务需要的工作开始。</h2>
-              <p>开发适合 Instagram 受众的内容和活动。在工作开始之前，我们会与您一起确定范围、责任和成功衡量标准。</p>
+              <h2>服务重点</h2>
+              <p>Instagram 营销的核心交付内容，具体范围以方案和合同为准。</p>
             </div>
             <div className="rows">
               <div className="row">
-                <h3>评估</h3>
-                <p>了解您当前的设置、受众、内容和业务优先级。</p>
+                <h3>视觉识别</h3>
+                <p>让人一眼认出的主页风格。</p>
               </div>
               <div className="row">
-                <h3>计划和执行</h3>
-                <p>与您的团队就适当的工作、访问要求和审核流程达成一致。</p>
+                <h3>Reels 短视频</h3>
+                <p>更容易传播的短视频内容。</p>
               </div>
               <div className="row">
-                <h3>评论</h3>
-                <p>衡量您的企业可用的信号并使用它们来计划改进。</p>
+                <h3>快拍与精选</h3>
+                <p>展示日常与常见问题。</p>
+              </div>
+              <div className="row">
+                <h3>购物功能</h3>
+                <p>在帖子中直接标记商品。</p>
               </div>
             </div>
           </div>
         </section>
         <section className="section">
           <div className="shell">
-            <h2>更多相关服务</h2>
-            <p>了解这项工作如何与您更广泛的数字战略联系起来。</p>
-            <a className="inline-link" href="/zh/services/social-media/">查看相关服务</a>
+            <h2>分阶段开展</h2>
+            <p>每个阶段的工作内容如下，可按需求组合。</p>
+            <div className="service-grid">
+              <article className="service-card">
+                <div>
+                  <h3>主页与风格</h3>
+                  <p>个人简介、链接与精选，视觉风格指南，主页网格与模板，话题标签与关键词研究。</p>
+                </div>
+                <a href="/zh/services/social-media/">了解社交媒体运营 →</a>
+              </article>
+              <article className="service-card">
+                <div>
+                  <h3>内容创作</h3>
+                  <p>Reels 创意与脚本、轮播与快拍内容、幕后花絮、用户内容与达人合作创意。</p>
+                </div>
+                <a href="/zh/services/meta-ads/">了解Meta 广告管理 →</a>
+              </article>
+              <article className="service-card">
+                <div>
+                  <h3>持续增长</h3>
+                  <p>社群互动、开通 Instagram 购物、付费推广，并按月提供数据洞察。</p>
+                </div>
+                <a href="/zh/services/tiktok/">了解TikTok 营销 →</a>
+              </article>
+            </div>
           </div>
         </section>
         <section className="section insight-band">
           <div className="shell insight-layout">
             <div>
-              <p className="insight-kicker">我们如何开展工作</p>
-              <h2>Instagram 如何支持企业？</h2>
-              <p>有用的解释、项目背景和品牌故事的一致组合可以帮助人们理解您的产品。选择您的团队可以维持的格式和频率。</p>
+              <p className="insight-kicker">执行流程与交付内容</p>
+              <h2>服务流程</h2>
+              <p>需求沟通（品牌与目标受众）→ 策略规划（视觉风格与内容支柱）→ 项目执行（内容制作、发布与互动）→ 数据复盘（月度洞察报告）→ 持续优化（内容形式与发布节奏调整）。</p>
             </div>
             <div className="insight-aside">
               <svg className="insight-mark" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true">
                 <path d="M12 2v20M2 12h20M5 5l14 14M19 5 5 19" />
               </svg>
-              <p>定义审核流程并评估询问和更广泛业务目标的参与度。</p>
+              <p>发布内容前由您审核；使用他人图片、音乐或达人内容须获得授权。</p>
               <a href="/zh/free-website-audit/">
-                {"讨论你的目标 "}
+                {"申请免费网站诊断 "}
                 <span aria-hidden="true">↗</span>
               </a>
             </div>
@@ -88,25 +116,29 @@ export default function Page() {
           <div className="shell split">
             <div>
               <h2>常见问题</h2>
-              <p>需要考虑的问题</p>
+              <p>关于Instagram 营销的常见问题</p>
             </div>
             <div>
               <details>
-                <summary>初步沟通后会做什么？</summary>
-                <p>我们会根据您的目标和现有资料，与您确认合作范围、双方分工和下一步安排。具体交付内容和时间表以方案和合同为准。</p>
+                <summary>多久发布一次比较好？</summary>
+                <p>稳定比数量更重要。我们会根据您的资源约定可持续的发布频率。</p>
               </details>
               <details>
-                <summary>能保证排名或效果吗？</summary>
-                <p>不能。效果取决于市场竞争、网站基础和投入资源。我们会约定评估进展的方式和周期，但不承诺固定排名或业务结果。</p>
+                <summary>视频由谁拍摄？</summary>
+                <p>我们负责创意与脚本，并可剪辑您团队拍摄的素材；现场拍摄视项目另行安排。</p>
+              </details>
+              <details>
+                <summary>能保证排名或询盘数量吗？</summary>
+                <p>不能。效果取决于市场竞争、网站基础和投入资源。我们会根据基准数据设定阶段目标，并按约定周期复盘，但不承诺固定排名或业务结果。</p>
               </details>
             </div>
           </div>
         </section>
         <section className="closing">
           <div className="shell">
-            <h2>准备好开始下一步了吗？</h2>
-            <p>告诉我们您的业务、目标客户与计划进入的市场，我们会与您一起确定下一步。</p>
-            <a className="btn btn-primary" href="/zh/free-website-audit/">开始对话</a>
+            <h2>从一次Instagram 营销诊断开始</h2>
+            <p>提交网站地址与目标市场，我们会评估现状并给出优先事项，具体范围以方案和合同为准。</p>
+            <a className="btn btn-primary" href="/zh/free-website-audit/">免费网站诊断</a>
           </div>
         </section>
       </main>

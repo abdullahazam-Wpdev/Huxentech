@@ -38,7 +38,8 @@ const HOME = {
   '§7 目标市场': '目标市场', '§7 排名': '排名', '§7 向Willdou提问': '向Willdou提问', '§7 demo buttons labelled': '（演示）',
 };
 const HOME_FORBIDDEN = ['基金会', '友情链接', '关键词体积', '关键词职位', '能见度', '收购', '发射', '元广告', '非盟', 'KK 木材最大', '状态蜂巢', '卢米娜绽放', '伏桥汽车', '威尔杜', 'Be Found Globally'];
-const SITE_FORBIDDEN = ['huxentech.com/en/', '威尔杜', '扫描我们的二维码', '获得免费的网站审核', '感言', '生长结果'];
+// every §3 'avoid' term of the Round 3 guide + machine-translation residue found in review
+const SITE_FORBIDDEN = ['huxentech.com/en/', '威尔杜', '扫描我们的二维码', '获得免费的网站审核', '感言', '生长结果', '吃水', '关键词体积', '关键词职位', '能见度 + 收购', '元广告', '友情链接', '成绩或者排名', '<span class="av">瓦</span>', '基金会'];
 
 const results = [];
 const check = (name, ok, detail = '') => results.push({ name, ok, detail });

@@ -34,7 +34,7 @@ export default function Page() {
             <p>面向海外华人企业与出海品牌，从信息架构、内容到技术基础，建设兼顾体验、速度与询盘转化的网站。</p>
             <div className="actions">
               <a className="btn btn-primary" href="/zh/free-website-audit/">免费网站诊断</a>
-              <a className="btn btn-secondary" href="/zh/contact/">预约咨询</a>
+              <a className="btn btn-secondary" href="/zh/contact/">预约免费咨询</a>
             </div>
           </div>
         </section>

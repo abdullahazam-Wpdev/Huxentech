@@ -34,7 +34,7 @@ export default function Page() {
             <p>围绕法律服务领域、服务地区与律师专业背景，建设清晰可信的律所网站，并通过本地搜索与合规广告获取咨询。</p>
             <div className="actions">
               <a className="btn btn-primary" href="/zh/free-website-audit/">免费网站诊断</a>
-              <a className="btn btn-secondary" href="/zh/contact/">预约咨询</a>
+              <a className="btn btn-secondary" href="/zh/contact/">预约免费咨询</a>
             </div>
           </div>
         </section>

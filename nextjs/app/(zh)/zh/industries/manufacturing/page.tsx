@@ -34,7 +34,7 @@ export default function Page() {
             <p>以产品目录、应用场景、技术参数和认证为核心建设外贸网站，配合B2B SEO与询盘（RFQ）流程，把搜索流量转化为有效询盘。</p>
             <div className="actions">
               <a className="btn btn-primary" href="/zh/free-website-audit/">免费网站诊断</a>
-              <a className="btn btn-secondary" href="/zh/contact/">预约咨询</a>
+              <a className="btn btn-secondary" href="/zh/contact/">预约免费咨询</a>
             </div>
           </div>
         </section>

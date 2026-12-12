@@ -34,7 +34,7 @@ export default function Page() {
             <p>英国客户更认可清晰、克制、基于事实的表达。我们帮助您用合适的语气与合规的方式进入英国市场。</p>
             <div className="actions">
               <a className="btn btn-primary" href="/zh/free-website-audit/">免费网站诊断</a>
-              <a className="btn btn-secondary" href="/zh/contact/">预约咨询</a>
+              <a className="btn btn-secondary" href="/zh/contact/">预约免费咨询</a>
             </div>
           </div>
         </section>

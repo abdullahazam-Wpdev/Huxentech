@@ -34,7 +34,7 @@ export default function Page() {
             <p>基于目标客户与搜索意图规划Google Ads与Meta广告，配合落地页与转化追踪，持续优化每一笔投放。</p>
             <div className="actions">
               <a className="btn btn-primary" href="/zh/free-website-audit/">免费网站诊断</a>
-              <a className="btn btn-secondary" href="/zh/contact/">预约咨询</a>
+              <a className="btn btn-secondary" href="/zh/contact/">预约免费咨询</a>
             </div>
           </div>
         </section>

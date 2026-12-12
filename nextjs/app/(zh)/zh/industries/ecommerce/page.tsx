@@ -34,7 +34,7 @@ export default function Page() {
             <p>优化产品分类、商品详情和结账体验，清楚说明支付与物流，并通过购物广告和SEO带来精准流量。</p>
             <div className="actions">
               <a className="btn btn-primary" href="/zh/free-website-audit/">免费网站诊断</a>
-              <a className="btn btn-secondary" href="/zh/contact/">预约咨询</a>
+              <a className="btn btn-secondary" href="/zh/contact/">预约免费咨询</a>
             </div>
           </div>
         </section>

@@ -5,8 +5,8 @@ import JsonLd from "@/components/seo/JsonLd";
 import ZhHeader from "@/components/chrome/ZhHeader";
 
 export const metadata: Metadata = {
-  title: { absolute: "WordPress 开发 | HUXENTECH" },
-  description: "在 WordPress 上创建一个易于管理、响应迅速的网站。",
+  title: { absolute: "WordPress 网站开发与多语言 | HUXENTECH" },
+  description: "WordPress 网站开发：轻量定制主题、Gutenberg 区块编辑、WPML/Polylang 多语言、缓存与安全加固，网站快速、安全且易于维护。",
   robots: robots("noindex,nofollow"),
   alternates: {
     canonical: "/zh/services/wordpress/",
@@ -19,66 +19,94 @@ export const metadata: Metadata = {
 export default function Page() {
   return (
     <>
-      <JsonLd data={{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"@@SITE@@/#org","name":"HUXENTECH","url":"@@SITE@@/","email":"info@huxentech.com","telephone":"+86 158 6784 9392","description":"Website development, Google SEO, GEO, digital advertising, social media marketing and AI solutions for businesses growing internationally.","areaServed":["United States","Canada","United Kingdom","Germany","France","Australia","Singapore","Malaysia"],"knowsAbout":["Website development","Search engine optimisation","Generative engine optimisation","Digital advertising","Social media marketing","AI automation"]},{"@type":"WebSite","@id":"@@SITE@@/#site","url":"@@SITE@@/","name":"HUXENTECH","publisher":{"@id":"@@SITE@@/#org"}},{"@type":"WebPage","@id":"@@SITE@@/zh/services/wordpress/#page","url":"@@SITE@@/zh/services/wordpress/","name":"WordPress 开发 | HUXENTECH","description":"在 WordPress 上创建一个易于管理、响应迅速的网站。","isPartOf":{"@id":"@@SITE@@/#site"},"inLanguage":"zh-Hans"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"@@SITE@@/zh/"},{"@type":"ListItem","position":2,"name":"服务","item":"@@SITE@@/zh/services/"},{"@type":"ListItem","position":3,"name":"WordPress 开发","item":"@@SITE@@/zh/services/wordpress/"}]}]}} />
+      <JsonLd data={{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"@@SITE@@/#org","name":"HUXENTECH","url":"@@SITE@@/","email":"info@huxentech.com","telephone":"+86 158 6784 9392","description":"Website development, Google SEO, GEO, digital advertising, social media marketing and AI solutions for businesses growing internationally.","areaServed":["United States","Canada","United Kingdom","Germany","France","Australia","Singapore","Malaysia"],"knowsAbout":["Website development","Search engine optimisation","Generative engine optimisation","Digital advertising","Social media marketing","AI automation"]},{"@type":"WebSite","@id":"@@SITE@@/#site","url":"@@SITE@@/","name":"HUXENTECH","publisher":{"@id":"@@SITE@@/#org"}},{"@type":"WebPage","@id":"@@SITE@@/zh/services/wordpress/#page","url":"@@SITE@@/zh/services/wordpress/","name":"WordPress 网站开发与多语言 | HUXENTECH","description":"WordPress 网站开发：轻量定制主题、Gutenberg 区块编辑、WPML/Polylang 多语言、缓存与安全加固，网站快速、安全且易于维护。","isPartOf":{"@id":"@@SITE@@/#site"},"inLanguage":"zh-Hans"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"@@SITE@@/zh/"},{"@type":"ListItem","position":2,"name":"服务","item":"@@SITE@@/zh/services/"},{"@type":"ListItem","position":3,"name":"WordPress 开发","item":"@@SITE@@/zh/services/wordpress/"}]}]}} />
       <ZhHeader enHref="/services/wordpress/" zhHref="/zh/services/wordpress/" />
       <main>
         <section className="hero">
           <div className="shell hero-content">
             <div className="crumb">
               <a href="/zh/">首页</a>
-              {" / 服务 / WordPress 开发"}
+              {" / "}
+              <a href="/zh/services/">服务</a>
+              {" / WordPress 开发"}
             </div>
-            <h1>WordPress 开发</h1>
-            <p>在 WordPress 上创建一个易于管理、响应迅速的网站。</p>
+            <h1>WordPress 开发：快速、安全、易于编辑的企业网站</h1>
+            <p>用轻量的定制主题和可复用的区块替代臃肿的页面构建器，并为多语言、多市场做好结构规划。</p>
             <div className="actions">
               <a className="btn btn-primary" href="/zh/free-website-audit/">免费网站诊断</a>
-              <a className="btn btn-secondary" href="mailto:info@huxentech.com?subject=Consultation%20request">预约咨询</a>
+              <a className="btn btn-secondary" href="/zh/contact/">预约免费咨询</a>
             </div>
           </div>
         </section>
         <section className="section light">
           <div className="shell split">
             <div>
-              <h2>从您的业务需要的工作开始。</h2>
-              <p>在 WordPress 上创建一个易于管理、响应迅速的网站。在工作开始之前，我们会与您一起确定范围、责任和成功衡量标准。</p>
+              <h2>服务重点</h2>
+              <p>WordPress 开发的核心交付内容，具体范围以方案和合同为准。</p>
             </div>
             <div className="rows">
               <div className="row">
-                <h3>评估</h3>
-                <p>了解您当前的设置、受众、内容和业务优先级。</p>
+                <h3>定制主题</h3>
+                <p>不依赖臃肿的页面构建器。</p>
               </div>
               <div className="row">
-                <h3>计划和执行</h3>
-                <p>与您的团队就适当的工作、访问要求和审核流程达成一致。</p>
+                <h3>Gutenberg 区块</h3>
+                <p>编辑简单且符合品牌规范。</p>
               </div>
               <div className="row">
-                <h3>评论</h3>
-                <p>衡量您的企业可用的信号并使用它们来计划改进。</p>
+                <h3>WPML / Polylang</h3>
+                <p>多语言网站。</p>
+              </div>
+              <div className="row">
+                <h3>性能</h3>
+                <p>快速、有缓存且安全。</p>
               </div>
             </div>
           </div>
         </section>
         <section className="section">
           <div className="shell">
-            <h2>更多相关服务</h2>
-            <p>了解这项工作如何与您更广泛的数字战略联系起来。</p>
-            <a className="inline-link" href="/zh/services/web-design/">查看相关服务</a>
+            <h2>分阶段开展</h2>
+            <p>每个阶段的工作内容如下，可按需求组合。</p>
+            <div className="service-grid">
+              <article className="service-card">
+                <div>
+                  <h3>网站开发</h3>
+                  <p>定制主题开发、可复用 Gutenberg 区块、自定义文章类型与字段、无障碍模板。</p>
+                </div>
+                <a href="/zh/services/web-design/">了解海外营销型网站建设 →</a>
+              </article>
+              <article className="service-card">
+                <div>
+                  <h3>多语言</h3>
+                  <p>WPML 或 Polylang 设置、翻译流程、hreflang 与网址策略、本地化表单与内容。</p>
+                </div>
+                <a href="/zh/services/website-maintenance/">了解网站维护 →</a>
+              </article>
+              <article className="service-card">
+                <div>
+                  <h3>性能与安全</h3>
+                  <p>缓存与图片优化、插件审查与清理、安全加固，按需集成 WooCommerce。</p>
+                </div>
+                <a href="/zh/services/seo/">了解Google SEO →</a>
+              </article>
+            </div>
           </div>
         </section>
         <section className="section insight-band">
           <div className="shell insight-layout">
             <div>
-              <p className="insight-kicker">我们如何开展工作</p>
-              <h2>WordPress 什么时候是有用的选择？</h2>
-              <p>当团队需要既定的发布工作流程时，WordPress 可以适合以内容为主导的网站。正确的选择取决于功能、维护和安全需求。</p>
+              <p className="insight-kicker">执行流程与交付内容</p>
+              <h2>服务流程</h2>
+              <p>需求沟通（页面、功能与语言需求）→ 策略规划（信息架构与主题方案）→ 项目执行（开发、内容录入与测试上线）→ 数据复盘（速度与使用反馈）→ 持续优化（性能与功能迭代）。</p>
             </div>
             <div className="insight-aside">
               <svg className="insight-mark" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true">
                 <path d="M12 2v20M2 12h20M5 5l14 14M19 5 5 19" />
               </svg>
-              <p>在发布前定义谁拥有更新、备份、访问和内容审查。</p>
+              <p>主机、域名与付费插件许可证由您持有；上线前须完成备份与安全设置。</p>
               <a href="/zh/free-website-audit/">
-                {"讨论你的目标 "}
+                {"申请免费网站诊断 "}
                 <span aria-hidden="true">↗</span>
               </a>
             </div>
@@ -88,25 +116,29 @@ export default function Page() {
           <div className="shell split">
             <div>
               <h2>常见问题</h2>
-              <p>需要考虑的问题</p>
+              <p>关于WordPress 开发的常见问题</p>
             </div>
             <div>
               <details>
-                <summary>初步沟通后会做什么？</summary>
-                <p>我们会根据您的目标和现有资料，与您确认合作范围、双方分工和下一步安排。具体交付内容和时间表以方案和合同为准。</p>
+                <summary>定制主题还是页面构建器？</summary>
+                <p>大多数企业网站更适合轻量的定制主题加区块：速度更快、更易维护，编辑同样简单。</p>
               </details>
               <details>
-                <summary>能保证排名或效果吗？</summary>
-                <p>不能。效果取决于市场竞争、网站基础和投入资源。我们会约定评估进展的方式和周期，但不承诺固定排名或业务结果。</p>
+                <summary>WordPress 网站很慢能优化吗？</summary>
+                <p>可以。我们会检查主机、插件、图片与缓存，并按优先级实施优化方案。</p>
+              </details>
+              <details>
+                <summary>能保证排名或询盘数量吗？</summary>
+                <p>不能。效果取决于市场竞争、网站基础和投入资源。我们会根据基准数据设定阶段目标，并按约定周期复盘，但不承诺固定排名或业务结果。</p>
               </details>
             </div>
           </div>
         </section>
         <section className="closing">
           <div className="shell">
-            <h2>准备好开始下一步了吗？</h2>
-            <p>告诉我们您的业务、目标客户与计划进入的市场，我们会与您一起确定下一步。</p>
-            <a className="btn btn-primary" href="/zh/free-website-audit/">开始对话</a>
+            <h2>从一次WordPress 开发诊断开始</h2>
+            <p>提交网站地址与目标市场，我们会评估现状并给出优先事项，具体范围以方案和合同为准。</p>
+            <a className="btn btn-primary" href="/zh/free-website-audit/">免费网站诊断</a>
           </div>
         </section>
       </main>

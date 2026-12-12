@@ -5,8 +5,8 @@ import JsonLd from "@/components/seo/JsonLd";
 import ZhHeader from "@/components/chrome/ZhHeader";
 
 export const metadata: Metadata = {
-  title: { absolute: "谷歌广告管理 | HUXENTECH" },
-  description: "通过符合业务目标的营销活动吸引搜索者。",
+  title: { absolute: "Google Ads 广告投放与管理 | HUXENTECH" },
+  description: "专业的 Google Ads 广告管理：搜索广告、效果最大化广告与购物广告，配合 GA4 转化追踪、搜索词审查与预算控制，按市场和语言持续优化。",
   robots: robots("noindex,nofollow"),
   alternates: {
     canonical: "/zh/services/google-ads/",
@@ -19,66 +19,94 @@ export const metadata: Metadata = {
 export default function Page() {
   return (
     <>
-      <JsonLd data={{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"@@SITE@@/#org","name":"HUXENTECH","url":"@@SITE@@/","email":"info@huxentech.com","telephone":"+86 158 6784 9392","description":"Website development, Google SEO, GEO, digital advertising, social media marketing and AI solutions for businesses growing internationally.","areaServed":["United States","Canada","United Kingdom","Germany","France","Australia","Singapore","Malaysia"],"knowsAbout":["Website development","Search engine optimisation","Generative engine optimisation","Digital advertising","Social media marketing","AI automation"]},{"@type":"WebSite","@id":"@@SITE@@/#site","url":"@@SITE@@/","name":"HUXENTECH","publisher":{"@id":"@@SITE@@/#org"}},{"@type":"WebPage","@id":"@@SITE@@/zh/services/google-ads/#page","url":"@@SITE@@/zh/services/google-ads/","name":"谷歌广告管理 | HUXENTECH","description":"通过符合业务目标的营销活动吸引搜索者。","isPartOf":{"@id":"@@SITE@@/#site"},"inLanguage":"zh-Hans"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"@@SITE@@/zh/"},{"@type":"ListItem","position":2,"name":"服务","item":"@@SITE@@/zh/services/"},{"@type":"ListItem","position":3,"name":"Google 广告管理","item":"@@SITE@@/zh/services/google-ads/"}]}]}} />
+      <JsonLd data={{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"@@SITE@@/#org","name":"HUXENTECH","url":"@@SITE@@/","email":"info@huxentech.com","telephone":"+86 158 6784 9392","description":"Website development, Google SEO, GEO, digital advertising, social media marketing and AI solutions for businesses growing internationally.","areaServed":["United States","Canada","United Kingdom","Germany","France","Australia","Singapore","Malaysia"],"knowsAbout":["Website development","Search engine optimisation","Generative engine optimisation","Digital advertising","Social media marketing","AI automation"]},{"@type":"WebSite","@id":"@@SITE@@/#site","url":"@@SITE@@/","name":"HUXENTECH","publisher":{"@id":"@@SITE@@/#org"}},{"@type":"WebPage","@id":"@@SITE@@/zh/services/google-ads/#page","url":"@@SITE@@/zh/services/google-ads/","name":"Google Ads 广告投放与管理 | HUXENTECH","description":"专业的 Google Ads 广告管理：搜索广告、效果最大化广告与购物广告，配合 GA4 转化追踪、搜索词审查与预算控制，按市场和语言持续优化。","isPartOf":{"@id":"@@SITE@@/#site"},"inLanguage":"zh-Hans"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"@@SITE@@/zh/"},{"@type":"ListItem","position":2,"name":"服务","item":"@@SITE@@/zh/services/"},{"@type":"ListItem","position":3,"name":"Google Ads 广告管理","item":"@@SITE@@/zh/services/google-ads/"}]}]}} />
       <ZhHeader enHref="/services/google-ads/" zhHref="/zh/services/google-ads/" />
       <main>
         <section className="hero">
           <div className="shell hero-content">
             <div className="crumb">
               <a href="/zh/">首页</a>
-              {" / 服务 / Google 广告管理"}
+              {" / "}
+              <a href="/zh/services/">服务</a>
+              {" / Google Ads 广告管理"}
             </div>
-            <h1>谷歌广告管理</h1>
-            <p>通过符合业务目标的营销活动吸引搜索者。</p>
+            <h1>Google Ads：在客户主动搜索时出现</h1>
+            <p>围绕高意向搜索词搭建清晰的账户结构，配合准确的转化追踪，并通过每周优化控制预算、提升询盘质量。</p>
             <div className="actions">
               <a className="btn btn-primary" href="/zh/free-website-audit/">免费网站诊断</a>
-              <a className="btn btn-secondary" href="mailto:info@huxentech.com?subject=Consultation%20request">预约咨询</a>
+              <a className="btn btn-secondary" href="/zh/contact/">预约免费咨询</a>
             </div>
           </div>
         </section>
         <section className="section light">
           <div className="shell split">
             <div>
-              <h2>从您的业务需要的工作开始。</h2>
-              <p>通过符合业务目标的营销活动吸引搜索者。在工作开始之前，我们会与您一起确定范围、责任和成功衡量标准。</p>
+              <h2>服务重点</h2>
+              <p>Google Ads 广告管理的核心交付内容，具体范围以方案和合同为准。</p>
             </div>
             <div className="rows">
               <div className="row">
-                <h3>评估</h3>
-                <p>了解您当前的设置、受众、内容和业务优先级。</p>
+                <h3>搜索广告</h3>
+                <p>覆盖主动搜索您产品与服务的高意向客户。</p>
               </div>
               <div className="row">
-                <h3>计划和执行</h3>
-                <p>与您的团队就适当的工作、访问要求和审核流程达成一致。</p>
+                <h3>效果最大化广告</h3>
+                <p>在 Google 各个平台扩大触达。</p>
               </div>
               <div className="row">
-                <h3>评论</h3>
-                <p>衡量您的企业可用的信号并使用它们来计划改进。</p>
+                <h3>购物广告</h3>
+                <p>让商品直接出现在购物者面前。</p>
+              </div>
+              <div className="row">
+                <h3>搜索词管控</h3>
+                <p>通过否定关键词与预算纪律减少浪费。</p>
               </div>
             </div>
           </div>
         </section>
         <section className="section">
           <div className="shell">
-            <h2>更多相关服务</h2>
-            <p>了解这项工作如何与您更广泛的数字战略联系起来。</p>
-            <a className="inline-link" href="/zh/services/advertising/">查看相关服务</a>
+            <h2>分阶段开展</h2>
+            <p>每个阶段的工作内容如下，可按需求组合。</p>
+            <div className="service-grid">
+              <article className="service-card">
+                <div>
+                  <h3>搭建阶段</h3>
+                  <p>账户与广告系列结构、GA4 转化追踪、关键词与匹配方式策略、广告文案与附加信息。</p>
+                </div>
+                <a href="/zh/services/advertising/">了解数字广告 →</a>
+              </article>
+              <article className="service-card">
+                <div>
+                  <h3>优化阶段</h3>
+                  <p>审查搜索词、调整出价策略、测试广告与素材，并提出落地页建议。</p>
+                </div>
+                <a href="/zh/services/google-merchant-center/">了解Google Merchant Center →</a>
+              </article>
+              <article className="service-card">
+                <div>
+                  <h3>扩展阶段</h3>
+                  <p>拓展新市场与语言，增加效果最大化与购物广告、再营销受众，并做预算节奏规划。</p>
+                </div>
+                <a href="/zh/services/seo/">了解Google SEO →</a>
+              </article>
+            </div>
           </div>
         </section>
         <section className="section insight-band">
           <div className="shell insight-layout">
             <div>
-              <p className="insight-kicker">我们如何开展工作</p>
-              <h2>如何衡量 Google Ads 广告系列？</h2>
-              <p>选择与业务目标相关的转化操作，并一起查看搜索词、着陆页和可用的潜在客户质量信息。</p>
+              <p className="insight-kicker">执行流程与交付内容</p>
+              <h2>服务流程</h2>
+              <p>需求沟通（目标、市场与预算）→ 策略规划（账户结构与关键词策略）→ 项目执行（追踪配置与广告上线）→ 数据复盘（每周检查、每月复盘）→ 持续优化（出价、素材与预算调整）。广告费用由您直接支付给 Google。</p>
             </div>
             <div className="insight-aside">
               <svg className="insight-mark" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true">
                 <path d="M12 2v20M2 12h20M5 5l14 14M19 5 5 19" />
               </svg>
-              <p>就每次合作的预算、目标、跟踪和优化达成一致；性能无法得到保证。</p>
+              <p>投放前需确认账户归属、转化追踪与落地页；受监管行业须遵守 Google 广告政策与当地法规。</p>
               <a href="/zh/free-website-audit/">
-                {"讨论你的目标 "}
+                {"申请免费网站诊断 "}
                 <span aria-hidden="true">↗</span>
               </a>
             </div>
@@ -88,25 +116,29 @@ export default function Page() {
           <div className="shell split">
             <div>
               <h2>常见问题</h2>
-              <p>需要考虑的问题</p>
+              <p>关于Google Ads 广告管理的常见问题</p>
             </div>
             <div>
               <details>
-                <summary>初步沟通后会做什么？</summary>
-                <p>我们会根据您的目标和现有资料，与您确认合作范围、双方分工和下一步安排。具体交付内容和时间表以方案和合同为准。</p>
+                <summary>可以同时在多个国家投放吗？</summary>
+                <p>可以。广告系列按市场和语言分开搭建，预算与效果都便于管理和比较。</p>
               </details>
               <details>
-                <summary>能保证排名或效果吗？</summary>
-                <p>不能。效果取决于市场竞争、网站基础和投入资源。我们会约定评估进展的方式和周期，但不承诺固定排名或业务结果。</p>
+                <summary>多久优化一次？</summary>
+                <p>按约定频率进行，通常每周检查、每月复盘。</p>
+              </details>
+              <details>
+                <summary>能保证排名或询盘数量吗？</summary>
+                <p>不能。效果取决于市场竞争、网站基础和投入资源。我们会根据基准数据设定阶段目标，并按约定周期复盘，但不承诺固定排名或业务结果。</p>
               </details>
             </div>
           </div>
         </section>
         <section className="closing">
           <div className="shell">
-            <h2>准备好开始下一步了吗？</h2>
-            <p>告诉我们您的业务、目标客户与计划进入的市场，我们会与您一起确定下一步。</p>
-            <a className="btn btn-primary" href="/zh/free-website-audit/">开始对话</a>
+            <h2>从一次Google Ads 广告管理诊断开始</h2>
+            <p>提交网站地址与目标市场，我们会评估现状并给出优先事项，具体范围以方案和合同为准。</p>
+            <a className="btn btn-primary" href="/zh/free-website-audit/">免费网站诊断</a>
           </div>
         </section>
       </main>

@@ -34,7 +34,7 @@ export default function Page() {
             <p>结合Willdou AI与自动化工作流，减少重复性营销工作，提升研究、内容与报告的效率。</p>
             <div className="actions">
               <a className="btn btn-primary" href="/zh/free-website-audit/">免费网站诊断</a>
-              <a className="btn btn-secondary" href="/zh/contact/">预约咨询</a>
+              <a className="btn btn-secondary" href="/zh/contact/">预约免费咨询</a>
             </div>
           </div>
         </section>

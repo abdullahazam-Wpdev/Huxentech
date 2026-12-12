@@ -34,7 +34,7 @@ export default function Page() {
             <p>{"行业：木地板 · 项目类型：产品与品牌网站 · 执行范围：网站建设、SEO。"}</p>
             <div className="actions">
               <a className="btn btn-primary" href="/zh/free-website-audit/">免费网站诊断</a>
-              <a className="btn btn-secondary" href="/zh/contact/">预约咨询</a>
+              <a className="btn btn-secondary" href="/zh/contact/">预约免费咨询</a>
             </div>
           </div>
         </section>

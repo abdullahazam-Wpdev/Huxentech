@@ -5,8 +5,8 @@ import JsonLd from "@/components/seo/JsonLd";
 import ZhHeader from "@/components/chrome/ZhHeader";
 
 export const metadata: Metadata = {
-  title: { absolute: "谷歌公司简介 | HUXENTECH" },
-  description: "借助符合条件的 Google 商家资料，在当地建立一致的形象。",
+  title: { absolute: "Google 商家资料优化与管理 | HUXENTECH" },
+  description: "Google 商家资料（Google Business Profile）设置、验证与日常管理：类别与服务、帖子与照片、评价请求与回复，提升地图与本地搜索曝光。",
   robots: robots("noindex,nofollow"),
   alternates: {
     canonical: "/zh/services/google-business-profile/",
@@ -19,66 +19,94 @@ export const metadata: Metadata = {
 export default function Page() {
   return (
     <>
-      <JsonLd data={{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"@@SITE@@/#org","name":"HUXENTECH","url":"@@SITE@@/","email":"info@huxentech.com","telephone":"+86 158 6784 9392","description":"Website development, Google SEO, GEO, digital advertising, social media marketing and AI solutions for businesses growing internationally.","areaServed":["United States","Canada","United Kingdom","Germany","France","Australia","Singapore","Malaysia"],"knowsAbout":["Website development","Search engine optimisation","Generative engine optimisation","Digital advertising","Social media marketing","AI automation"]},{"@type":"WebSite","@id":"@@SITE@@/#site","url":"@@SITE@@/","name":"HUXENTECH","publisher":{"@id":"@@SITE@@/#org"}},{"@type":"WebPage","@id":"@@SITE@@/zh/services/google-business-profile/#page","url":"@@SITE@@/zh/services/google-business-profile/","name":"谷歌公司简介 | HUXENTECH","description":"借助符合条件的 Google 商家资料，在当地建立一致的形象。","isPartOf":{"@id":"@@SITE@@/#site"},"inLanguage":"zh-Hans"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"@@SITE@@/zh/"},{"@type":"ListItem","position":2,"name":"服务","item":"@@SITE@@/zh/services/"},{"@type":"ListItem","position":3,"name":"Google 商家资料","item":"@@SITE@@/zh/services/google-business-profile/"}]}]}} />
+      <JsonLd data={{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"@@SITE@@/#org","name":"HUXENTECH","url":"@@SITE@@/","email":"info@huxentech.com","telephone":"+86 158 6784 9392","description":"Website development, Google SEO, GEO, digital advertising, social media marketing and AI solutions for businesses growing internationally.","areaServed":["United States","Canada","United Kingdom","Germany","France","Australia","Singapore","Malaysia"],"knowsAbout":["Website development","Search engine optimisation","Generative engine optimisation","Digital advertising","Social media marketing","AI automation"]},{"@type":"WebSite","@id":"@@SITE@@/#site","url":"@@SITE@@/","name":"HUXENTECH","publisher":{"@id":"@@SITE@@/#org"}},{"@type":"WebPage","@id":"@@SITE@@/zh/services/google-business-profile/#page","url":"@@SITE@@/zh/services/google-business-profile/","name":"Google 商家资料优化与管理 | HUXENTECH","description":"Google 商家资料（Google Business Profile）设置、验证与日常管理：类别与服务、帖子与照片、评价请求与回复，提升地图与本地搜索曝光。","isPartOf":{"@id":"@@SITE@@/#site"},"inLanguage":"zh-Hans"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"@@SITE@@/zh/"},{"@type":"ListItem","position":2,"name":"服务","item":"@@SITE@@/zh/services/"},{"@type":"ListItem","position":3,"name":"Google 商家资料","item":"@@SITE@@/zh/services/google-business-profile/"}]}]}} />
       <ZhHeader enHref="/services/google-business-profile/" zhHref="/zh/services/google-business-profile/" />
       <main>
         <section className="hero">
           <div className="shell hero-content">
             <div className="crumb">
               <a href="/zh/">首页</a>
-              {" / 服务 / Google 商家资料"}
+              {" / "}
+              <a href="/zh/services/">服务</a>
+              {" / Google 商家资料"}
             </div>
-            <h1>谷歌商家资料</h1>
-            <p>借助符合条件的 Google 商家资料，在当地建立一致的形象。</p>
+            <h1>Google 商家资料：让附近客户在地图上看到准确的信息</h1>
+            <p>从认领验证到日常维护，保持商家信息完整、准确、活跃，并建立真实评价的获取与回复流程。</p>
             <div className="actions">
               <a className="btn btn-primary" href="/zh/free-website-audit/">免费网站诊断</a>
-              <a className="btn btn-secondary" href="mailto:info@huxentech.com?subject=Consultation%20request">预约咨询</a>
+              <a className="btn btn-secondary" href="/zh/contact/">预约免费咨询</a>
             </div>
           </div>
         </section>
         <section className="section light">
           <div className="shell split">
             <div>
-              <h2>从您的业务需要的工作开始。</h2>
-              <p>借助符合条件的 Google 商家资料，在当地建立一致的形象。在工作开始之前，我们会与您一起确定范围、责任和成功衡量标准。</p>
+              <h2>服务重点</h2>
+              <p>Google 商家资料的核心交付内容，具体范围以方案和合同为准。</p>
             </div>
             <div className="rows">
               <div className="row">
-                <h3>评估</h3>
-                <p>了解您当前的设置、受众、内容和业务优先级。</p>
+                <h3>完整的资料</h3>
+                <p>类别、服务项目与营业时间准确齐全。</p>
               </div>
               <div className="row">
-                <h3>计划和执行</h3>
-                <p>与您的团队就适当的工作、访问要求和审核流程达成一致。</p>
+                <h3>持续更新</h3>
+                <p>定期发布帖子、照片并准备常见问答。</p>
               </div>
               <div className="row">
-                <h3>评论</h3>
-                <p>衡量您的企业可用的信号并使用它们来计划改进。</p>
+                <h3>评价维护</h3>
+                <p>规范的评价邀请与回复流程。</p>
+              </div>
+              <div className="row">
+                <h3>数据洞察</h3>
+                <p>跟踪电话、导航与网站点击。</p>
               </div>
             </div>
           </div>
         </section>
         <section className="section">
           <div className="shell">
-            <h2>更多相关服务</h2>
-            <p>了解这项工作如何与您更广泛的数字战略联系起来。</p>
-            <a className="inline-link" href="/zh/services/local-seo/">查看相关服务</a>
+            <h2>分阶段开展</h2>
+            <p>每个阶段的工作内容如下，可按需求组合。</p>
+            <div className="service-grid">
+              <article className="service-card">
+                <div>
+                  <h3>设置与验证</h3>
+                  <p>协助认领与验证，设置主要与次要类别、服务与产品、服务区域与营业时间。</p>
+                </div>
+                <a href="/zh/services/local-seo/">了解Google地图与本地搜索优化 →</a>
+              </article>
+              <article className="service-card">
+                <div>
+                  <h3>日常活跃</h3>
+                  <p>每月发布帖子与优惠，规范上传照片，准备问答，及时更新节假日营业时间。</p>
+                </div>
+                <a href="/zh/industries/local-business/">查看本地商家方案 →</a>
+              </article>
+              <article className="service-card">
+                <div>
+                  <h3>口碑管理</h3>
+                  <p>建立评价邀请流程与回复模板，监控垃圾信息与他人修改，提供效果洞察。</p>
+                </div>
+                <a href="/zh/services/web-design/">了解海外营销型网站建设 →</a>
+              </article>
+            </div>
           </div>
         </section>
         <section className="section insight-band">
           <div className="shell insight-layout">
             <div>
-              <p className="insight-kicker">我们如何开展工作</p>
-              <h2>谁可以使用 Google 商家资料？</h2>
-              <p>资格取决于企业是否根据 Google 目前的规则与客户进行面对面的联系。业务细节必须准确反映实际运营情况。</p>
+              <p className="insight-kicker">执行流程与交付内容</p>
+              <h2>服务流程</h2>
+              <p>需求沟通（门店、服务与区域）→ 策略规划（类别与内容方案）→ 项目执行（资料优化、帖子与评价流程）→ 数据复盘（电话、导航与点击数据）→ 持续优化（按月调整内容与回复）。</p>
             </div>
             <div className="insight-aside">
               <svg className="insight-mark" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true">
                 <path d="M12 2v20M2 12h20M5 5l14 14M19 5 5 19" />
               </svg>
-              <p>检查地址、服务区域、类别和网站详细信息的一致性；不要创建虚构的地点。</p>
+              <p>资料信息须与网站及其他平台保持一致；服务区域型企业需遵守 Google 关于地址显示的规定。</p>
               <a href="/zh/free-website-audit/">
-                {"讨论你的目标 "}
+                {"申请免费网站诊断 "}
                 <span aria-hidden="true">↗</span>
               </a>
             </div>
@@ -88,25 +116,29 @@ export default function Page() {
           <div className="shell split">
             <div>
               <h2>常见问题</h2>
-              <p>需要考虑的问题</p>
+              <p>关于Google 商家资料的常见问题</p>
             </div>
             <div>
               <details>
-                <summary>初步沟通后会做什么？</summary>
-                <p>我们会根据您的目标和现有资料，与您确认合作范围、双方分工和下一步安排。具体交付内容和时间表以方案和合同为准。</p>
+                <summary>Google 商家资料收费吗？</summary>
+                <p>商家资料本身免费。我们的服务包括设置、优化与持续管理。</p>
               </details>
               <details>
-                <summary>能保证排名或效果吗？</summary>
-                <p>不能。效果取决于市场竞争、网站基础和投入资源。我们会约定评估进展的方式和周期，但不承诺固定排名或业务结果。</p>
+                <summary>资料被停用还能恢复吗？</summary>
+                <p>我们可以评估情况并协助提交恢复申请，但最终结果由 Google 决定。</p>
+              </details>
+              <details>
+                <summary>评价可以购买吗？</summary>
+                <p>不可以。评价必须来自真实客户，购买或伪造评价违反 Google 政策。</p>
               </details>
             </div>
           </div>
         </section>
         <section className="closing">
           <div className="shell">
-            <h2>准备好开始下一步了吗？</h2>
-            <p>告诉我们您的业务、目标客户与计划进入的市场，我们会与您一起确定下一步。</p>
-            <a className="btn btn-primary" href="/zh/free-website-audit/">开始对话</a>
+            <h2>从一次Google 商家资料诊断开始</h2>
+            <p>提交网站地址与目标市场，我们会评估现状并给出优先事项，具体范围以方案和合同为准。</p>
+            <a className="btn btn-primary" href="/zh/free-website-audit/">免费网站诊断</a>
           </div>
         </section>
       </main>

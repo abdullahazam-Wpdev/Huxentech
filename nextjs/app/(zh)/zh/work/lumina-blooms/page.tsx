@@ -34,7 +34,7 @@ export default function Page() {
             <p>{"行业：永生花与花礼 · 项目类型：电商网站 · 执行范围：电商、品牌。"}</p>
             <div className="actions">
               <a className="btn btn-primary" href="/zh/free-website-audit/">免费网站诊断</a>
-              <a className="btn btn-secondary" href="/zh/contact/">预约咨询</a>
+              <a className="btn btn-secondary" href="/zh/contact/">预约免费咨询</a>
             </div>
           </div>
         </section>

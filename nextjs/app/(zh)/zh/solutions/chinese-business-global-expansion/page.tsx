@@ -32,7 +32,7 @@ export default function Page() {
             <p>我们帮助中国制造企业、专业服务机构与品牌，向海外客户清楚展示自身实力。</p>
             <div className="actions">
               <a className="btn btn-primary" href="/zh/free-website-audit/">免费网站诊断</a>
-              <a className="btn btn-secondary" href="mailto:info@huxentech.com?subject=Consultation%20request">预约咨询</a>
+              <a className="btn btn-secondary" href="/zh/contact/">预约免费咨询</a>
             </div>
           </div>
         </section>

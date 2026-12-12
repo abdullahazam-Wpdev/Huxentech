@@ -5,8 +5,8 @@ import JsonLd from "@/components/seo/JsonLd";
 import ZhHeader from "@/components/chrome/ZhHeader";
 
 export const metadata: Metadata = {
-  title: { absolute: "Shopify 开发 | HUXENTECH" },
-  description: "使用 Shopify 构建清晰的店面和购物体验。",
+  title: { absolute: "Shopify 独立站开发与国际化 | HUXENTECH" },
+  description: "Shopify 独立站开发：品牌主题定制、应用与系统集成、Shopify Markets 多语言多币种设置与速度优化，帮助品牌面向国际市场销售。",
   robots: robots("noindex,nofollow"),
   alternates: {
     canonical: "/zh/services/shopify/",
@@ -19,66 +19,94 @@ export const metadata: Metadata = {
 export default function Page() {
   return (
     <>
-      <JsonLd data={{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"@@SITE@@/#org","name":"HUXENTECH","url":"@@SITE@@/","email":"info@huxentech.com","telephone":"+86 158 6784 9392","description":"Website development, Google SEO, GEO, digital advertising, social media marketing and AI solutions for businesses growing internationally.","areaServed":["United States","Canada","United Kingdom","Germany","France","Australia","Singapore","Malaysia"],"knowsAbout":["Website development","Search engine optimisation","Generative engine optimisation","Digital advertising","Social media marketing","AI automation"]},{"@type":"WebSite","@id":"@@SITE@@/#site","url":"@@SITE@@/","name":"HUXENTECH","publisher":{"@id":"@@SITE@@/#org"}},{"@type":"WebPage","@id":"@@SITE@@/zh/services/shopify/#page","url":"@@SITE@@/zh/services/shopify/","name":"Shopify 开发 | HUXENTECH","description":"使用 Shopify 构建清晰的店面和购物体验。","isPartOf":{"@id":"@@SITE@@/#site"},"inLanguage":"zh-Hans"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"@@SITE@@/zh/"},{"@type":"ListItem","position":2,"name":"服务","item":"@@SITE@@/zh/services/"},{"@type":"ListItem","position":3,"name":"Shopify 开发","item":"@@SITE@@/zh/services/shopify/"}]}]}} />
+      <JsonLd data={{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"@@SITE@@/#org","name":"HUXENTECH","url":"@@SITE@@/","email":"info@huxentech.com","telephone":"+86 158 6784 9392","description":"Website development, Google SEO, GEO, digital advertising, social media marketing and AI solutions for businesses growing internationally.","areaServed":["United States","Canada","United Kingdom","Germany","France","Australia","Singapore","Malaysia"],"knowsAbout":["Website development","Search engine optimisation","Generative engine optimisation","Digital advertising","Social media marketing","AI automation"]},{"@type":"WebSite","@id":"@@SITE@@/#site","url":"@@SITE@@/","name":"HUXENTECH","publisher":{"@id":"@@SITE@@/#org"}},{"@type":"WebPage","@id":"@@SITE@@/zh/services/shopify/#page","url":"@@SITE@@/zh/services/shopify/","name":"Shopify 独立站开发与国际化 | HUXENTECH","description":"Shopify 独立站开发：品牌主题定制、应用与系统集成、Shopify Markets 多语言多币种设置与速度优化，帮助品牌面向国际市场销售。","isPartOf":{"@id":"@@SITE@@/#site"},"inLanguage":"zh-Hans"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"@@SITE@@/zh/"},{"@type":"ListItem","position":2,"name":"服务","item":"@@SITE@@/zh/services/"},{"@type":"ListItem","position":3,"name":"Shopify 开发","item":"@@SITE@@/zh/services/shopify/"}]}]}} />
       <ZhHeader enHref="/services/shopify/" zhHref="/zh/services/shopify/" />
       <main>
         <section className="hero">
           <div className="shell hero-content">
             <div className="crumb">
               <a href="/zh/">首页</a>
-              {" / 服务 / Shopify 开发"}
+              {" / "}
+              <a href="/zh/services/">服务</a>
+              {" / Shopify 开发"}
             </div>
-            <h1>Shopify 开发</h1>
-            <p>使用 Shopify 构建清晰的店面和购物体验。</p>
+            <h1>Shopify 开发：搭建面向国际市场的独立站</h1>
+            <p>定制品牌主题、配置国际销售所需的语言、币种与物流，并只接入真正需要的应用，保持店铺轻快稳定。</p>
             <div className="actions">
               <a className="btn btn-primary" href="/zh/free-website-audit/">免费网站诊断</a>
-              <a className="btn btn-secondary" href="mailto:info@huxentech.com?subject=Consultation%20request">预约咨询</a>
+              <a className="btn btn-secondary" href="/zh/contact/">预约免费咨询</a>
             </div>
           </div>
         </section>
         <section className="section light">
           <div className="shell split">
             <div>
-              <h2>从您的业务需要的工作开始。</h2>
-              <p>使用 Shopify 构建清晰的店面和购物体验。在工作开始之前，我们会与您一起确定范围、责任和成功衡量标准。</p>
+              <h2>服务重点</h2>
+              <p>Shopify 开发的核心交付内容，具体范围以方案和合同为准。</p>
             </div>
             <div className="rows">
               <div className="row">
-                <h3>评估</h3>
-                <p>了解您当前的设置、受众、内容和业务优先级。</p>
+                <h3>定制主题</h3>
+                <p>为品牌量身设计。</p>
               </div>
               <div className="row">
-                <h3>计划和执行</h3>
-                <p>与您的团队就适当的工作、访问要求和审核流程达成一致。</p>
+                <h3>应用与集成</h3>
+                <p>只接入必要的功能。</p>
               </div>
               <div className="row">
-                <h3>评论</h3>
-                <p>衡量您的企业可用的信号并使用它们来计划改进。</p>
+                <h3>多市场与多语言</h3>
+                <p>面向国际市场销售。</p>
+              </div>
+              <div className="row">
+                <h3>速度</h3>
+                <p>轻量、快速的店铺体验。</p>
               </div>
             </div>
           </div>
         </section>
         <section className="section">
           <div className="shell">
-            <h2>更多相关服务</h2>
-            <p>了解这项工作如何与您更广泛的数字战略联系起来。</p>
-            <a className="inline-link" href="/zh/services/ecommerce/">查看相关服务</a>
+            <h2>分阶段开展</h2>
+            <p>每个阶段的工作内容如下，可按需求组合。</p>
+            <div className="service-grid">
+              <article className="service-card">
+                <div>
+                  <h3>店铺搭建</h3>
+                  <p>主题设计与定制、集合与商品模板、导航与搜索、移动端优先的结账流程。</p>
+                </div>
+                <a href="/zh/services/ecommerce/">了解跨境电商增长 →</a>
+              </article>
+              <article className="service-card">
+                <div>
+                  <h3>国际化</h3>
+                  <p>Shopify Markets 设置、币种与语言、关税与运费设置、本地化内容。</p>
+                </div>
+                <a href="/zh/services/google-merchant-center/">了解Google Merchant Center →</a>
+              </article>
+              <article className="service-card">
+                <div>
+                  <h3>系统集成</h3>
+                  <p>ERP、库存与履约应用，评价与会员，邮件与短信平台，数据分析与像素。</p>
+                </div>
+                <a href="/zh/services/web-design/">了解海外营销型网站建设 →</a>
+              </article>
+            </div>
           </div>
         </section>
         <section className="section insight-band">
           <div className="shell insight-layout">
             <div>
-              <p className="insight-kicker">我们如何开展工作</p>
-              <h2>建立 Shopify 商店之前应该规划什么？</h2>
-              <p>在选择店面体验之前整理产品、导航、支付和运输要求。确认平台和应用程序支持目标市场。</p>
+              <p className="insight-kicker">执行流程与交付内容</p>
+              <h2>服务流程</h2>
+              <p>需求沟通（商品、市场与现有系统）→ 策略规划（店铺结构与国际化方案）→ 项目执行（主题开发、配置与数据迁移，测试后上线）→ 数据复盘（转化与速度数据）→ 持续优化（体验与应用调整）。</p>
             </div>
             <div className="insight-aside">
               <svg className="insight-mark" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true">
                 <path d="M12 2v20M2 12h20M5 5l14 14M19 5 5 19" />
               </svg>
-              <p>查看产品信息、客户政策和跨设备的购买历程。</p>
+              <p>Shopify 订阅费、应用费与交易费由您直接支付给相应平台；支付方式需符合目标市场的规定。</p>
               <a href="/zh/free-website-audit/">
-                {"讨论你的目标 "}
+                {"申请免费网站诊断 "}
                 <span aria-hidden="true">↗</span>
               </a>
             </div>
@@ -88,25 +116,29 @@ export default function Page() {
           <div className="shell split">
             <div>
               <h2>常见问题</h2>
-              <p>需要考虑的问题</p>
+              <p>关于Shopify 开发的常见问题</p>
             </div>
             <div>
               <details>
-                <summary>初步沟通后会做什么？</summary>
-                <p>我们会根据您的目标和现有资料，与您确认合作范围、双方分工和下一步安排。具体交付内容和时间表以方案和合同为准。</p>
+                <summary>可以把现有店铺迁移到 Shopify 吗？</summary>
+                <p>可以。商品、客户、订单与网址都可以迁移，并设置重定向以保护搜索可见度。</p>
               </details>
               <details>
-                <summary>能保证排名或效果吗？</summary>
-                <p>不能。效果取决于市场竞争、网站基础和投入资源。我们会约定评估进展的方式和周期，但不承诺固定排名或业务结果。</p>
+                <summary>可以开发定制应用吗？</summary>
+                <p>当现有应用无法满足需求时，我们可以评估并开发定制集成。</p>
+              </details>
+              <details>
+                <summary>能保证排名或询盘数量吗？</summary>
+                <p>不能。效果取决于市场竞争、网站基础和投入资源。我们会根据基准数据设定阶段目标，并按约定周期复盘，但不承诺固定排名或业务结果。</p>
               </details>
             </div>
           </div>
         </section>
         <section className="closing">
           <div className="shell">
-            <h2>准备好开始下一步了吗？</h2>
-            <p>告诉我们您的业务、目标客户与计划进入的市场，我们会与您一起确定下一步。</p>
-            <a className="btn btn-primary" href="/zh/free-website-audit/">开始对话</a>
+            <h2>从一次Shopify 开发诊断开始</h2>
+            <p>提交网站地址与目标市场，我们会评估现状并给出优先事项，具体范围以方案和合同为准。</p>
+            <a className="btn btn-primary" href="/zh/free-website-audit/">免费网站诊断</a>
           </div>
         </section>
       </main>

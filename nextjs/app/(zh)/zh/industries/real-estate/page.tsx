@@ -34,7 +34,7 @@ export default function Page() {
             <p>展示楼盘项目、服务地区与房产类型，突出经纪人专业背景，并优化预约看房与咨询流程。</p>
             <div className="actions">
               <a className="btn btn-primary" href="/zh/free-website-audit/">免费网站诊断</a>
-              <a className="btn btn-secondary" href="/zh/contact/">预约咨询</a>
+              <a className="btn btn-secondary" href="/zh/contact/">预约免费咨询</a>
             </div>
           </div>
         </section>

@@ -34,7 +34,7 @@ export default function Page() {
             <p>马来西亚用户使用马来语、英语和中文，WhatsApp是常见的首次联系方式。我们帮助您用合适的语言和渠道触达客户。</p>
             <div className="actions">
               <a className="btn btn-primary" href="/zh/free-website-audit/">免费网站诊断</a>
-              <a className="btn btn-secondary" href="/zh/contact/">预约咨询</a>
+              <a className="btn btn-secondary" href="/zh/contact/">预约免费咨询</a>
             </div>
           </div>
         </section>

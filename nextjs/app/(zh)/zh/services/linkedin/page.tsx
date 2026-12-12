@@ -5,8 +5,8 @@ import JsonLd from "@/components/seo/JsonLd";
 import ZhHeader from "@/components/chrome/ZhHeader";
 
 export const metadata: Metadata = {
-  title: { absolute: "领英营销 | HUXENTECH" },
-  description: "在 LinkedIn 上向专业受众传达您的专业知识。",
+  title: { absolute: "LinkedIn 营销与 B2B 获客 | HUXENTECH" },
+  description: "LinkedIn 营销服务：公司主页优化、专家观点内容、按职位与行业定向的 LinkedIn 广告与线索表单，帮助 B2B 企业触达采购与决策者。",
   robots: robots("noindex,nofollow"),
   alternates: {
     canonical: "/zh/services/linkedin/",
@@ -19,66 +19,94 @@ export const metadata: Metadata = {
 export default function Page() {
   return (
     <>
-      <JsonLd data={{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"@@SITE@@/#org","name":"HUXENTECH","url":"@@SITE@@/","email":"info@huxentech.com","telephone":"+86 158 6784 9392","description":"Website development, Google SEO, GEO, digital advertising, social media marketing and AI solutions for businesses growing internationally.","areaServed":["United States","Canada","United Kingdom","Germany","France","Australia","Singapore","Malaysia"],"knowsAbout":["Website development","Search engine optimisation","Generative engine optimisation","Digital advertising","Social media marketing","AI automation"]},{"@type":"WebSite","@id":"@@SITE@@/#site","url":"@@SITE@@/","name":"HUXENTECH","publisher":{"@id":"@@SITE@@/#org"}},{"@type":"WebPage","@id":"@@SITE@@/zh/services/linkedin/#page","url":"@@SITE@@/zh/services/linkedin/","name":"领英营销 | HUXENTECH","description":"在 LinkedIn 上向专业受众传达您的专业知识。","isPartOf":{"@id":"@@SITE@@/#site"},"inLanguage":"zh-Hans"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"@@SITE@@/zh/"},{"@type":"ListItem","position":2,"name":"服务","item":"@@SITE@@/zh/services/"},{"@type":"ListItem","position":3,"name":"LinkedIn 营销","item":"@@SITE@@/zh/services/linkedin/"}]}]}} />
+      <JsonLd data={{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"@@SITE@@/#org","name":"HUXENTECH","url":"@@SITE@@/","email":"info@huxentech.com","telephone":"+86 158 6784 9392","description":"Website development, Google SEO, GEO, digital advertising, social media marketing and AI solutions for businesses growing internationally.","areaServed":["United States","Canada","United Kingdom","Germany","France","Australia","Singapore","Malaysia"],"knowsAbout":["Website development","Search engine optimisation","Generative engine optimisation","Digital advertising","Social media marketing","AI automation"]},{"@type":"WebSite","@id":"@@SITE@@/#site","url":"@@SITE@@/","name":"HUXENTECH","publisher":{"@id":"@@SITE@@/#org"}},{"@type":"WebPage","@id":"@@SITE@@/zh/services/linkedin/#page","url":"@@SITE@@/zh/services/linkedin/","name":"LinkedIn 营销与 B2B 获客 | HUXENTECH","description":"LinkedIn 营销服务：公司主页优化、专家观点内容、按职位与行业定向的 LinkedIn 广告与线索表单，帮助 B2B 企业触达采购与决策者。","isPartOf":{"@id":"@@SITE@@/#site"},"inLanguage":"zh-Hans"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"@@SITE@@/zh/"},{"@type":"ListItem","position":2,"name":"服务","item":"@@SITE@@/zh/services/"},{"@type":"ListItem","position":3,"name":"LinkedIn 营销","item":"@@SITE@@/zh/services/linkedin/"}]}]}} />
       <ZhHeader enHref="/services/linkedin/" zhHref="/zh/services/linkedin/" />
       <main>
         <section className="hero">
           <div className="shell hero-content">
             <div className="crumb">
               <a href="/zh/">首页</a>
-              {" / 服务 / LinkedIn 营销"}
+              {" / "}
+              <a href="/zh/services/">服务</a>
+              {" / LinkedIn 营销"}
             </div>
-            <h1>领英营销</h1>
-            <p>在 LinkedIn 上向专业受众传达您的专业知识。</p>
+            <h1>LinkedIn 营销：触达海外采购与决策者</h1>
+            <p>让公司在 LinkedIn 上显得专业可信，以专家内容建立影响力，并通过精准广告获取 B2B 询盘。</p>
             <div className="actions">
               <a className="btn btn-primary" href="/zh/free-website-audit/">免费网站诊断</a>
-              <a className="btn btn-secondary" href="mailto:info@huxentech.com?subject=Consultation%20request">预约咨询</a>
+              <a className="btn btn-secondary" href="/zh/contact/">预约免费咨询</a>
             </div>
           </div>
         </section>
         <section className="section light">
           <div className="shell split">
             <div>
-              <h2>从您的业务需要的工作开始。</h2>
-              <p>在 LinkedIn 上向专业受众传达您的专业知识。在工作开始之前，我们会与您一起确定范围、责任和成功衡量标准。</p>
+              <h2>服务重点</h2>
+              <p>LinkedIn 营销的核心交付内容，具体范围以方案和合同为准。</p>
             </div>
             <div className="rows">
               <div className="row">
-                <h3>评估</h3>
-                <p>了解您当前的设置、受众、内容和业务优先级。</p>
+                <h3>公司主页</h3>
+                <p>专业可信的 B2B 形象。</p>
               </div>
               <div className="row">
-                <h3>计划和执行</h3>
-                <p>与您的团队就适当的工作、访问要求和审核流程达成一致。</p>
+                <h3>专家观点</h3>
+                <p>由您的专业人员发布的内容。</p>
               </div>
               <div className="row">
-                <h3>评论</h3>
-                <p>衡量您的企业可用的信号并使用它们来计划改进。</p>
+                <h3>LinkedIn 广告</h3>
+                <p>按职位和行业精准触达。</p>
+              </div>
+              <div className="row">
+                <h3>线索表单</h3>
+                <p>在 LinkedIn 内直接获取询盘。</p>
               </div>
             </div>
           </div>
         </section>
         <section className="section">
           <div className="shell">
-            <h2>更多相关服务</h2>
-            <p>了解这项工作如何与您更广泛的数字战略联系起来。</p>
-            <a className="inline-link" href="/zh/services/social-media/">查看相关服务</a>
+            <h2>分阶段开展</h2>
+            <p>每个阶段的工作内容如下，可按需求组合。</p>
+            <div className="service-grid">
+              <article className="service-card">
+                <div>
+                  <h3>品牌形象</h3>
+                  <p>公司主页优化、展示页与服务、员工资料建议、B2B 内容支柱。</p>
+                </div>
+                <a href="/zh/services/social-media/">了解社交媒体运营 →</a>
+              </article>
+              <article className="service-card">
+                <div>
+                  <h3>内容运营</h3>
+                  <p>专家帖子与文章、案例与产品内容、文档与轮播帖子、活动与网络研讨会推广。</p>
+                </div>
+                <a href="/zh/industries/manufacturing/">查看制造业与出口方案 →</a>
+              </article>
+              <article className="service-card">
+                <div>
+                  <h3>需求获取</h3>
+                  <p>按职位与行业定向、线索表单广告、匹配受众与再营销、以销售线索为导向的报告。</p>
+                </div>
+                <a href="/zh/services/advertising/">了解数字广告 →</a>
+              </article>
+            </div>
           </div>
         </section>
         <section className="section insight-band">
           <div className="shell insight-layout">
             <div>
-              <p className="insight-kicker">我们如何开展工作</p>
-              <h2>哪些内容适合专业观众？</h2>
-              <p>解释您的团队解决的问题、您工作背后的决策以及与客户相关的实际见解。使用准确的凭据和批准的示例。</p>
+              <p className="insight-kicker">执行流程与交付内容</p>
+              <h2>服务流程</h2>
+              <p>需求沟通（目标客户与行业）→ 策略规划（内容支柱与广告定向）→ 项目执行（主页优化、内容发布与广告上线）→ 数据复盘（线索与互动报告）→ 持续优化（内容与定向调整）。</p>
             </div>
             <div className="insight-aside">
               <svg className="insight-mark" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true">
                 <path d="M12 2v20M2 12h20M5 5l14 14M19 5 5 19" />
               </svg>
-              <p>在创建计划之前，请获得所有者同意、批准和现实的发布节奏。</p>
+              <p>以个人名义发布的内容须经本人审核确认；广告与线索收集须符合目标市场的隐私法规。</p>
               <a href="/zh/free-website-audit/">
-                {"讨论你的目标 "}
+                {"申请免费网站诊断 "}
                 <span aria-hidden="true">↗</span>
               </a>
             </div>
@@ -88,25 +116,29 @@ export default function Page() {
           <div className="shell split">
             <div>
               <h2>常见问题</h2>
-              <p>需要考虑的问题</p>
+              <p>关于LinkedIn 营销的常见问题</p>
             </div>
             <div>
               <details>
-                <summary>初步沟通后会做什么？</summary>
-                <p>我们会根据您的目标和现有资料，与您确认合作范围、双方分工和下一步安排。具体交付内容和时间表以方案和合同为准。</p>
+                <summary>制造企业适合做 LinkedIn 吗？</summary>
+                <p>对许多 B2B 出口企业来说，LinkedIn 是触达买家、经销商和合作伙伴的重要渠道，配合清晰的官网效果更好。</p>
               </details>
               <details>
-                <summary>能保证排名或效果吗？</summary>
-                <p>不能。效果取决于市场竞争、网站基础和投入资源。我们会约定评估进展的方式和周期，但不承诺固定排名或业务结果。</p>
+                <summary>可以以创始人的名义发帖吗？</summary>
+                <p>可以。我们起草内容并排期，经本人审核后发布，保持真实的个人表达。</p>
+              </details>
+              <details>
+                <summary>能保证排名或询盘数量吗？</summary>
+                <p>不能。效果取决于市场竞争、网站基础和投入资源。我们会根据基准数据设定阶段目标，并按约定周期复盘，但不承诺固定排名或业务结果。</p>
               </details>
             </div>
           </div>
         </section>
         <section className="closing">
           <div className="shell">
-            <h2>准备好开始下一步了吗？</h2>
-            <p>告诉我们您的业务、目标客户与计划进入的市场，我们会与您一起确定下一步。</p>
-            <a className="btn btn-primary" href="/zh/free-website-audit/">开始对话</a>
+            <h2>从一次LinkedIn 营销诊断开始</h2>
+            <p>提交网站地址与目标市场，我们会评估现状并给出优先事项，具体范围以方案和合同为准。</p>
+            <a className="btn btn-primary" href="/zh/free-website-audit/">免费网站诊断</a>
           </div>
         </section>
       </main>

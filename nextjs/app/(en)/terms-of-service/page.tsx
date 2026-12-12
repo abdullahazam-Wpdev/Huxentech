@@ -48,7 +48,7 @@ export default function Page() {
               <p className="xlead" data-fade="">Information about this website and how to contact us.</p>
               {"\n      "}
               <div className="xb-ctas" data-fade="">
-                <a className="btn btn-grad" href="mailto:info@huxentech.com">
+                <a className="btn btn-grad" href="/contact/">
                   {"Contact our team "}
                   <i>
                     <svg viewBox="0 0 10 10" fill="none" strokeWidth="1.6">

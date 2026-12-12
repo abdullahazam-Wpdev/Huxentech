@@ -34,7 +34,7 @@ export default function Page() {
             <p>越来越多用户通过AI助手获取答案。GEO通过清晰的实体信息、结构化内容和可验证证据，提升品牌被AI理解与引用的机会。</p>
             <div className="actions">
               <a className="btn btn-primary" href="/zh/free-website-audit/">免费网站诊断</a>
-              <a className="btn btn-secondary" href="/zh/contact/">预约咨询</a>
+              <a className="btn btn-secondary" href="/zh/contact/">预约免费咨询</a>
             </div>
           </div>
         </section>

@@ -552,7 +552,7 @@ export default function ProductSection() {
                         <b>HUXENTECH</b>
                         <em>领英</em>
                       </span>
-                      <small>{"周一·09:00"}</small>
+                      <small>{"周一 · 09:00"}</small>
                     </header>
                     <p>网站正在流失海外客户的5个信号，以及应对方法。</p>
                     <footer>
@@ -616,7 +616,7 @@ export default function ProductSection() {
                       </span>
                       <small>{"周四 · 10:15"}</small>
                     </header>
-                    <p>SEO vs GEO 一字之差：被谷歌排名，被人工智能引用。</p>
+                    <p>SEO与GEO：一个提升搜索排名，一个争取AI引用。</p>
                     <footer>
                       <em className="st rv">待审核</em>
                       <button type="button" className="wd-appr">批准（演示）</button>
@@ -634,11 +634,11 @@ export default function ProductSection() {
                         <b>HUXENTECH</b>
                         <em>领英</em>
                       </span>
-                      <small>{"周五·08:45"}</small>
+                      <small>{"周五 · 08:45"}</small>
                     </header>
-                    <p>我们的 5 步流程从首次审核到可衡量的增长。</p>
+                    <p>我们的5步服务流程：从需求沟通到持续优化。</p>
                     <footer>
-                      <em className="st dr">吃水</em>
+                      <em className="st dr">草稿</em>
                       <button type="button" className="wd-appr">批准（演示）</button>
                     </footer>
                   </article>
@@ -658,7 +658,7 @@ export default function ProductSection() {
                       </span>
                       <small>{"周六 · 11:00"}</small>
                     </header>
-                    <p>轮播：7 个市场，一种互联增长战略。 🌍</p>
+                    <p>图文轮播：8个目标市场，一套协同增长策略 🌍</p>
                     <footer>
                       <em className="st rv">待审核</em>
                       <button type="button" className="wd-appr">批准（演示）</button>
@@ -674,16 +674,16 @@ export default function ProductSection() {
                 <div className="wd-msgs" id="wdMsgs">
                   {"\n            "}
                   <div className="msg ai">
-                    <span className="av">瓦</span>
-                    <p>嗨！我是Willdou。让我研究关键词、审核页面或为任何市场起草内容。</p>
+                    <span className="av">W</span>
+                    <p>你好！我是 Willdou，可以帮您研究关键词、诊断页面，或为目标市场撰写内容草稿。</p>
                   </div>
                   {"\n          "}
                 </div>
                 {"\n          "}
                 <div className="wd-quick sm">
-                  <button type="button" data-ask="Audit the homepage of yourbrand.com">审核我的主页</button>
-                  <button type="button" data-ask="Find keywords for EV export in Europe">查找关键词</button>
-                  <button type="button" data-ask="Write 3 LinkedIn post ideas">写帖子的想法</button>
+                  <button type="button" data-ask="诊断 yourbrand.com 的网站首页">诊断网站首页</button>
+                  <button type="button" data-ask="研究欧洲电动汽车出口相关关键词">研究关键词</button>
+                  <button type="button" data-ask="生成3条LinkedIn帖子创意">生成帖子创意</button>
                 </div>
                 {"\n          "}
                 <form className="wd-ask" data-form="chat">
@@ -700,7 +700,7 @@ export default function ProductSection() {
               {"\n      "}
             </div>
             {"\n      "}
-            <span className="demo-note">{"交互式演示·说明性数据"}</span>
+            <span className="demo-note">{"交互演示 · 示例数据"}</span>
             {"\n    "}
           </div>
           {"\n    "}

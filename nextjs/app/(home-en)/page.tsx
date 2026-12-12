@@ -18,9 +18,10 @@ export const metadata: Metadata = {
   description: "HUXENTECH helps overseas Chinese businesses and Chinese brands grow globally with website development, Google SEO, GEO and digital marketing.",
   robots: robots("noindex, nofollow"),
   alternates: {
+    canonical: "/",
     languages: { "en": "/", "zh-Hans": "/zh/", "x-default": "/" },
   },
-  openGraph: { type: "website", title: "HUXENTECH — Be Found Globally. Grow Beyond Borders.", description: "Websites, search visibility and intelligent marketing for businesses reaching international markets." },
+  openGraph: { siteName: "HUXENTECH", type: "website", url: "/", title: "HUXENTECH — Be Found Globally. Grow Beyond Borders.", description: "Websites, search visibility and intelligent marketing for businesses reaching international markets." },
 };
 
 export default function Page() {

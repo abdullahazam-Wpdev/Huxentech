@@ -5,8 +5,8 @@ import JsonLd from "@/components/seo/JsonLd";
 import ZhHeader from "@/components/chrome/ZhHeader";
 
 export const metadata: Metadata = {
-  title: { absolute: "网站维护 | HUXENTECH" },
-  description: "计划对现有网站的更新、审查和支持。",
+  title: { absolute: "网站维护与安全监控 | HUXENTECH" },
+  description: "网站维护服务：核心、主题与插件更新，安全监控与加固，经测试的备份恢复，以及每月的小改动与健康报告，支持 WordPress、Shopify 与定制网站。",
   robots: robots("noindex,nofollow"),
   alternates: {
     canonical: "/zh/services/website-maintenance/",
@@ -19,66 +19,94 @@ export const metadata: Metadata = {
 export default function Page() {
   return (
     <>
-      <JsonLd data={{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"@@SITE@@/#org","name":"HUXENTECH","url":"@@SITE@@/","email":"info@huxentech.com","telephone":"+86 158 6784 9392","description":"Website development, Google SEO, GEO, digital advertising, social media marketing and AI solutions for businesses growing internationally.","areaServed":["United States","Canada","United Kingdom","Germany","France","Australia","Singapore","Malaysia"],"knowsAbout":["Website development","Search engine optimisation","Generative engine optimisation","Digital advertising","Social media marketing","AI automation"]},{"@type":"WebSite","@id":"@@SITE@@/#site","url":"@@SITE@@/","name":"HUXENTECH","publisher":{"@id":"@@SITE@@/#org"}},{"@type":"WebPage","@id":"@@SITE@@/zh/services/website-maintenance/#page","url":"@@SITE@@/zh/services/website-maintenance/","name":"网站维护 | HUXENTECH","description":"计划对现有网站的更新、审查和支持。","isPartOf":{"@id":"@@SITE@@/#site"},"inLanguage":"zh-Hans"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"@@SITE@@/zh/"},{"@type":"ListItem","position":2,"name":"服务","item":"@@SITE@@/zh/services/"},{"@type":"ListItem","position":3,"name":"网站维护","item":"@@SITE@@/zh/services/website-maintenance/"}]}]}} />
+      <JsonLd data={{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"@@SITE@@/#org","name":"HUXENTECH","url":"@@SITE@@/","email":"info@huxentech.com","telephone":"+86 158 6784 9392","description":"Website development, Google SEO, GEO, digital advertising, social media marketing and AI solutions for businesses growing internationally.","areaServed":["United States","Canada","United Kingdom","Germany","France","Australia","Singapore","Malaysia"],"knowsAbout":["Website development","Search engine optimisation","Generative engine optimisation","Digital advertising","Social media marketing","AI automation"]},{"@type":"WebSite","@id":"@@SITE@@/#site","url":"@@SITE@@/","name":"HUXENTECH","publisher":{"@id":"@@SITE@@/#org"}},{"@type":"WebPage","@id":"@@SITE@@/zh/services/website-maintenance/#page","url":"@@SITE@@/zh/services/website-maintenance/","name":"网站维护与安全监控 | HUXENTECH","description":"网站维护服务：核心、主题与插件更新，安全监控与加固，经测试的备份恢复，以及每月的小改动与健康报告，支持 WordPress、Shopify 与定制网站。","isPartOf":{"@id":"@@SITE@@/#site"},"inLanguage":"zh-Hans"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"@@SITE@@/zh/"},{"@type":"ListItem","position":2,"name":"服务","item":"@@SITE@@/zh/services/"},{"@type":"ListItem","position":3,"name":"网站维护","item":"@@SITE@@/zh/services/website-maintenance/"}]}]}} />
       <ZhHeader enHref="/services/website-maintenance/" zhHref="/zh/services/website-maintenance/" />
       <main>
         <section className="hero">
           <div className="shell hero-content">
             <div className="crumb">
               <a href="/zh/">首页</a>
-              {" / 服务 / 网站维护"}
+              {" / "}
+              <a href="/zh/services/">服务</a>
+              {" / 网站维护"}
             </div>
-            <h1>网站维护</h1>
-            <p>计划对现有网站的更新、审查和支持。</p>
+            <h1>网站维护：让网站持续安全、稳定、及时更新</h1>
+            <p>定期更新与安全监控降低风险，经过验证的备份确保可恢复，每月的小改进让网站持续变好。</p>
             <div className="actions">
               <a className="btn btn-primary" href="/zh/free-website-audit/">免费网站诊断</a>
-              <a className="btn btn-secondary" href="mailto:info@huxentech.com?subject=Consultation%20request">预约咨询</a>
+              <a className="btn btn-secondary" href="/zh/contact/">预约免费咨询</a>
             </div>
           </div>
         </section>
         <section className="section light">
           <div className="shell split">
             <div>
-              <h2>从您的业务需要的工作开始。</h2>
-              <p>计划对现有网站的更新、审查和支持。在工作开始之前，我们会与您一起确定范围、责任和成功衡量标准。</p>
+              <h2>服务重点</h2>
+              <p>网站维护的核心交付内容，具体范围以方案和合同为准。</p>
             </div>
             <div className="rows">
               <div className="row">
-                <h3>评估</h3>
-                <p>了解您当前的设置、受众、内容和业务优先级。</p>
+                <h3>更新</h3>
+                <p>核心、主题与插件。</p>
               </div>
               <div className="row">
-                <h3>计划和执行</h3>
-                <p>与您的团队就适当的工作、访问要求和审核流程达成一致。</p>
+                <h3>安全</h3>
+                <p>监控与加固。</p>
               </div>
               <div className="row">
-                <h3>评论</h3>
-                <p>衡量您的企业可用的信号并使用它们来计划改进。</p>
+                <h3>备份</h3>
+                <p>经过恢复测试的备份。</p>
+              </div>
+              <div className="row">
+                <h3>小改动</h3>
+                <p>内容与设计的日常调整。</p>
               </div>
             </div>
           </div>
         </section>
         <section className="section">
           <div className="shell">
-            <h2>更多相关服务</h2>
-            <p>了解这项工作如何与您更广泛的数字战略联系起来。</p>
-            <a className="inline-link" href="/zh/services/web-design/">查看相关服务</a>
+            <h2>分阶段开展</h2>
+            <p>每个阶段的工作内容如下，可按需求组合。</p>
+            <div className="service-grid">
+              <article className="service-card">
+                <div>
+                  <h3>日常维护</h3>
+                  <p>核心、插件与主题更新，在线监控，失效链接检查，表单与结账测试。</p>
+                </div>
+                <a href="/zh/services/wordpress/">了解WordPress 开发 →</a>
+              </article>
+              <article className="service-card">
+                <div>
+                  <h3>安全</h3>
+                  <p>安全加固、恶意代码扫描、用户与权限审查、SSL 与域名检查。</p>
+                </div>
+                <a href="/zh/services/shopify/">了解Shopify 开发 →</a>
+              </article>
+              <article className="service-card">
+                <div>
+                  <h3>持续改进</h3>
+                  <p>内容更新与新页面、速度优化、无障碍修复、每月健康报告。</p>
+                </div>
+                <a href="/zh/services/web-design/">了解海外营销型网站建设 →</a>
+              </article>
+            </div>
           </div>
         </section>
         <section className="section insight-band">
           <div className="shell insight-layout">
             <div>
-              <p className="insight-kicker">我们如何开展工作</p>
-              <h2>维护协议应定义什么？</h2>
-              <p>定义更新、备份、访问、监控和支持的责任。适当的工作取决于网站的平台和风险。</p>
+              <p className="insight-kicker">执行流程与交付内容</p>
+              <h2>服务流程</h2>
+              <p>需求沟通（平台与现状）→ 策略规划（维护范围与响应时间）→ 项目执行（更新、监控、备份与改动）→ 数据复盘（每月健康报告）→ 持续优化（安全与性能改进）。</p>
             </div>
             <div className="insight-aside">
               <svg className="insight-mark" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true">
                 <path d="M12 2v20M2 12h20M5 5l14 14M19 5 5 19" />
               </svg>
-              <p>商定合同中的时间表、范围和响应期望。</p>
+              <p>维护范围、响应时间与每月改动额度以合同为准；需要您提供必要的后台与主机访问权限。</p>
               <a href="/zh/free-website-audit/">
-                {"讨论你的目标 "}
+                {"申请免费网站诊断 "}
                 <span aria-hidden="true">↗</span>
               </a>
             </div>
@@ -88,25 +116,29 @@ export default function Page() {
           <div className="shell split">
             <div>
               <h2>常见问题</h2>
-              <p>需要考虑的问题</p>
+              <p>关于网站维护的常见问题</p>
             </div>
             <div>
               <details>
-                <summary>初步沟通后会做什么？</summary>
-                <p>我们会根据您的目标和现有资料，与您确认合作范围、双方分工和下一步安排。具体交付内容和时间表以方案和合同为准。</p>
+                <summary>支持哪些平台？</summary>
+                <p>WordPress、Shopify 以及许多定制网站。我们会先检查您的网站情况再约定维护方案。</p>
               </details>
               <details>
-                <summary>能保证排名或效果吗？</summary>
-                <p>不能。效果取决于市场竞争、网站基础和投入资源。我们会约定评估进展的方式和周期，但不承诺固定排名或业务结果。</p>
+                <summary>网站出现故障怎么办？</summary>
+                <p>紧急问题按约定的响应时间优先处理，备份可用于快速恢复。</p>
+              </details>
+              <details>
+                <summary>维护包含新功能开发吗？</summary>
+                <p>每月包含一定额度的小改动，较大的新功能会单独评估范围与费用。</p>
               </details>
             </div>
           </div>
         </section>
         <section className="closing">
           <div className="shell">
-            <h2>准备好开始下一步了吗？</h2>
-            <p>告诉我们您的业务、目标客户与计划进入的市场，我们会与您一起确定下一步。</p>
-            <a className="btn btn-primary" href="/zh/free-website-audit/">开始对话</a>
+            <h2>从一次网站维护诊断开始</h2>
+            <p>提交网站地址与目标市场，我们会评估现状并给出优先事项，具体范围以方案和合同为准。</p>
+            <a className="btn btn-primary" href="/zh/free-website-audit/">免费网站诊断</a>
           </div>
         </section>
       </main>

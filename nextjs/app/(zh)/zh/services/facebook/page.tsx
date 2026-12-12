@@ -5,8 +5,8 @@ import JsonLd from "@/components/seo/JsonLd";
 import ZhHeader from "@/components/chrome/ZhHeader";
 
 export const metadata: Metadata = {
-  title: { absolute: "脸书营销 | HUXENTECH" },
-  description: "通过 Facebook 内容和活动与相关受众建立联系。",
+  title: { absolute: "Facebook 营销与主页运营 | HUXENTECH" },
+  description: "Facebook 营销服务：主页优化与内容运营、活动与社群、Meta 广告与再营销、Messenger 咨询回复，并通过 Pixel 与转化 API 衡量效果。",
   robots: robots("noindex,nofollow"),
   alternates: {
     canonical: "/zh/services/facebook/",
@@ -19,66 +19,94 @@ export const metadata: Metadata = {
 export default function Page() {
   return (
     <>
-      <JsonLd data={{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"@@SITE@@/#org","name":"HUXENTECH","url":"@@SITE@@/","email":"info@huxentech.com","telephone":"+86 158 6784 9392","description":"Website development, Google SEO, GEO, digital advertising, social media marketing and AI solutions for businesses growing internationally.","areaServed":["United States","Canada","United Kingdom","Germany","France","Australia","Singapore","Malaysia"],"knowsAbout":["Website development","Search engine optimisation","Generative engine optimisation","Digital advertising","Social media marketing","AI automation"]},{"@type":"WebSite","@id":"@@SITE@@/#site","url":"@@SITE@@/","name":"HUXENTECH","publisher":{"@id":"@@SITE@@/#org"}},{"@type":"WebPage","@id":"@@SITE@@/zh/services/facebook/#page","url":"@@SITE@@/zh/services/facebook/","name":"脸书营销 | HUXENTECH","description":"通过 Facebook 内容和活动与相关受众建立联系。","isPartOf":{"@id":"@@SITE@@/#site"},"inLanguage":"zh-Hans"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"@@SITE@@/zh/"},{"@type":"ListItem","position":2,"name":"服务","item":"@@SITE@@/zh/services/"},{"@type":"ListItem","position":3,"name":"Facebook 营销","item":"@@SITE@@/zh/services/facebook/"}]}]}} />
+      <JsonLd data={{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"@@SITE@@/#org","name":"HUXENTECH","url":"@@SITE@@/","email":"info@huxentech.com","telephone":"+86 158 6784 9392","description":"Website development, Google SEO, GEO, digital advertising, social media marketing and AI solutions for businesses growing internationally.","areaServed":["United States","Canada","United Kingdom","Germany","France","Australia","Singapore","Malaysia"],"knowsAbout":["Website development","Search engine optimisation","Generative engine optimisation","Digital advertising","Social media marketing","AI automation"]},{"@type":"WebSite","@id":"@@SITE@@/#site","url":"@@SITE@@/","name":"HUXENTECH","publisher":{"@id":"@@SITE@@/#org"}},{"@type":"WebPage","@id":"@@SITE@@/zh/services/facebook/#page","url":"@@SITE@@/zh/services/facebook/","name":"Facebook 营销与主页运营 | HUXENTECH","description":"Facebook 营销服务：主页优化与内容运营、活动与社群、Meta 广告与再营销、Messenger 咨询回复，并通过 Pixel 与转化 API 衡量效果。","isPartOf":{"@id":"@@SITE@@/#site"},"inLanguage":"zh-Hans"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"@@SITE@@/zh/"},{"@type":"ListItem","position":2,"name":"服务","item":"@@SITE@@/zh/services/"},{"@type":"ListItem","position":3,"name":"Facebook 营销","item":"@@SITE@@/zh/services/facebook/"}]}]}} />
       <ZhHeader enHref="/services/facebook/" zhHref="/zh/services/facebook/" />
       <main>
         <section className="hero">
           <div className="shell hero-content">
             <div className="crumb">
               <a href="/zh/">首页</a>
-              {" / 服务 / Facebook 营销"}
+              {" / "}
+              <a href="/zh/services/">服务</a>
+              {" / Facebook 营销"}
             </div>
-            <h1>脸书营销</h1>
-            <p>通过 Facebook 内容和活动与相关受众建立联系。</p>
+            <h1>Facebook 营销：建立社群，回应每一条咨询</h1>
+            <p>优化主页、规划内容与活动，配合精准广告和及时的消息回复，让 Facebook 成为稳定的客户沟通渠道。</p>
             <div className="actions">
               <a className="btn btn-primary" href="/zh/free-website-audit/">免费网站诊断</a>
-              <a className="btn btn-secondary" href="mailto:info@huxentech.com?subject=Consultation%20request">预约咨询</a>
+              <a className="btn btn-secondary" href="/zh/contact/">预约免费咨询</a>
             </div>
           </div>
         </section>
         <section className="section light">
           <div className="shell split">
             <div>
-              <h2>从您的业务需要的工作开始。</h2>
-              <p>通过 Facebook 内容和活动与相关受众建立联系。在工作开始之前，我们会与您一起确定范围、责任和成功衡量标准。</p>
+              <h2>服务重点</h2>
+              <p>Facebook 营销的核心交付内容，具体范围以方案和合同为准。</p>
             </div>
             <div className="rows">
               <div className="row">
-                <h3>评估</h3>
-                <p>了解您当前的设置、受众、内容和业务优先级。</p>
+                <h3>主页优化</h3>
+                <p>完整、可信的企业主页。</p>
               </div>
               <div className="row">
-                <h3>计划和执行</h3>
-                <p>与您的团队就适当的工作、访问要求和审核流程达成一致。</p>
+                <h3>内容与社群</h3>
+                <p>帖子、活动与社群互动。</p>
               </div>
               <div className="row">
-                <h3>评论</h3>
-                <p>衡量您的企业可用的信号并使用它们来计划改进。</p>
+                <h3>Meta 广告</h3>
+                <p>精准触达与再营销。</p>
+              </div>
+              <div className="row">
+                <h3>Messenger</h3>
+                <p>更快回复客户咨询。</p>
               </div>
             </div>
           </div>
         </section>
         <section className="section">
           <div className="shell">
-            <h2>更多相关服务</h2>
-            <p>了解这项工作如何与您更广泛的数字战略联系起来。</p>
-            <a className="inline-link" href="/zh/services/social-media/">查看相关服务</a>
+            <h2>分阶段开展</h2>
+            <p>每个阶段的工作内容如下，可按需求组合。</p>
+            <div className="service-grid">
+              <article className="service-card">
+                <div>
+                  <h3>主页与内容</h3>
+                  <p>主页设置与认证、内容日历与设计、活动与优惠、评论与评价管理。</p>
+                </div>
+                <a href="/zh/services/social-media/">了解社交媒体运营 →</a>
+              </article>
+              <article className="service-card">
+                <div>
+                  <h3>广告投放</h3>
+                  <p>受众研究与细分、线索与流量广告、网站访客再营销、素材测试。</p>
+                </div>
+                <a href="/zh/services/meta-ads/">了解Meta 广告管理 →</a>
+              </article>
+              <article className="service-card">
+                <div>
+                  <h3>效果衡量</h3>
+                  <p>配置 Pixel 与转化 API、对接线索表单、按月报告并提出下一周期建议。</p>
+                </div>
+                <a href="/zh/services/instagram/">了解Instagram 营销 →</a>
+              </article>
+            </div>
           </div>
         </section>
         <section className="section insight-band">
           <div className="shell insight-layout">
             <div>
-              <p className="insight-kicker">我们如何开展工作</p>
-              <h2>Facebook 内容计划应考虑什么？</h2>
-              <p>为您想要覆盖的客户选择内容主题，让他们轻松了解您的服务和联系选项。</p>
+              <p className="insight-kicker">执行流程与交付内容</p>
+              <h2>服务流程</h2>
+              <p>需求沟通（目标与受众）→ 策略规划（内容方向与广告方案）→ 项目执行（内容发布、互动与广告投放）→ 数据复盘（月度报告）→ 持续优化（内容与受众调整）。</p>
             </div>
             <div className="insight-aside">
               <svg className="insight-mark" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true">
                 <path d="M12 2v20M2 12h20M5 5l14 14M19 5 5 19" />
               </svg>
-              <p>出版、社区管理和广告是独立的活动；在工作开始前商定范围。</p>
+              <p>所有内容发布前由您确认；涉及客户案例与评价的内容须获得授权。</p>
               <a href="/zh/free-website-audit/">
-                {"讨论你的目标 "}
+                {"申请免费网站诊断 "}
                 <span aria-hidden="true">↗</span>
               </a>
             </div>
@@ -88,25 +116,29 @@ export default function Page() {
           <div className="shell split">
             <div>
               <h2>常见问题</h2>
-              <p>需要考虑的问题</p>
+              <p>关于Facebook 营销的常见问题</p>
             </div>
             <div>
               <details>
-                <summary>初步沟通后会做什么？</summary>
-                <p>我们会根据您的目标和现有资料，与您确认合作范围、双方分工和下一步安排。具体交付内容和时间表以方案和合同为准。</p>
+                <summary>B2B 企业还适合用 Facebook 吗？</summary>
+                <p>对部分受众依然适合，特别是社群型和本地业务。我们会先评估是否匹配再给出建议。</p>
               </details>
               <details>
-                <summary>能保证排名或效果吗？</summary>
-                <p>不能。效果取决于市场竞争、网站基础和投入资源。我们会约定评估进展的方式和周期，但不承诺固定排名或业务结果。</p>
+                <summary>可以代为管理评论和私信吗？</summary>
+                <p>可以，在约定时间内处理，并对敏感咨询设置升级规则。</p>
+              </details>
+              <details>
+                <summary>能保证排名或询盘数量吗？</summary>
+                <p>不能。效果取决于市场竞争、网站基础和投入资源。我们会根据基准数据设定阶段目标，并按约定周期复盘，但不承诺固定排名或业务结果。</p>
               </details>
             </div>
           </div>
         </section>
         <section className="closing">
           <div className="shell">
-            <h2>准备好开始下一步了吗？</h2>
-            <p>告诉我们您的业务、目标客户与计划进入的市场，我们会与您一起确定下一步。</p>
-            <a className="btn btn-primary" href="/zh/free-website-audit/">开始对话</a>
+            <h2>从一次Facebook 营销诊断开始</h2>
+            <p>提交网站地址与目标市场，我们会评估现状并给出优先事项，具体范围以方案和合同为准。</p>
+            <a className="btn btn-primary" href="/zh/free-website-audit/">免费网站诊断</a>
           </div>
         </section>
       </main>

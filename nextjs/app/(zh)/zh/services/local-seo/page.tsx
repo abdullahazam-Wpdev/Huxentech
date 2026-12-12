@@ -34,7 +34,7 @@ export default function Page() {
             <p>优化Google商家资料、本地页面与评价，提升“附近”与“城市+服务”类搜索中的曝光，带来电话、导航与预约。</p>
             <div className="actions">
               <a className="btn btn-primary" href="/zh/free-website-audit/">免费网站诊断</a>
-              <a className="btn btn-secondary" href="/zh/contact/">预约咨询</a>
+              <a className="btn btn-secondary" href="/zh/contact/">预约免费咨询</a>
             </div>
           </div>
         </section>
