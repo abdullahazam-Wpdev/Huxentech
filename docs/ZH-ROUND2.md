@@ -32,7 +32,7 @@ Status key: ✅ done · ⚠️ needs owner input · 🔜 next phase
 - ✅ Mobile: 0 overflow or horizontal-scroll issues across all 132 routes at 320, 375 and 390 px.
 
 ## ⚠️ Needs owner input
-1. **WeChat QR code or ID.** None exists on the new site, the old site, or in the repository. The entry point currently says "通过邮件获取微信号" ("get our WeChat ID by email"), which works and is accurate. Send the QR or ID to replace it.
+1. ~~WeChat QR code~~ ✅ Done. The owner-supplied QR, cropped to the code only (it decodes to the same u.wechat.com add-friend link as the original), is shown in a sticky right-edge WeChat button on all 132 pages and on both contact pages. Topbar and footer WeChat links go to the contact page QR.
 2. **Chinese name of Fujian Jinkaili.** The old copy used two different spellings (福建金凯里 / 福建金开利). The English name is used until the correct Chinese name is confirmed.
 3. **Form back end (§10).** Forms currently open the visitor's email app with a pre-filled draft. Server-side submission, spam protection, email notification and lead storage need a provider decision (for example a form or email service).
 4. **GA4 / GSC conversion events (§14).** These need your property IDs.

@@ -77,7 +77,7 @@ export default function Page() {
                   </a>
                 </li>
                 <li id="wechat">
-                  <a href="mailto:info@huxentech.com?subject=WeChat%20contact%20request">
+                  <a href="/media/wechat-qr.webp" data-lightbox="">
                     <span className="xico">
                       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                         <path d="M5 5h14v10H9l-4 4z" />
@@ -86,7 +86,7 @@ export default function Page() {
                     </span>
                     <span>
                       <small>WeChat</small>
-                      <b>Request our WeChat ID by email</b>
+                      <b>Scan our WeChat QR code</b>
                     </span>
                   </a>
                 </li>

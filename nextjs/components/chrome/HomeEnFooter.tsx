@@ -46,8 +46,8 @@ export default function HomeEnFooter() {
           {"\n      "}
           <a className="cc" href="/contact/#wechat">
             <small>WeChat</small>
-            <b>Ask for our WeChat ID</b>
-            <span>By email or on the contact page</span>
+            <b>Scan our QR code</b>
+            <span>On the contact page</span>
           </a>
           {"\n      "}
           <div className="cc">
@@ -122,6 +122,20 @@ export default function HomeEnFooter() {
         </a>
       </div>
       {"\n"}
+      <details className="wxfab" style={{ position: "fixed", right: "0", top: "50%", transform: "translateY(-50%)", zIndex: "90" }}>
+        <summary aria-label="Chat with us on WeChat" style={{ listStyle: "none", cursor: "pointer", display: "flex", flexDirection: "column", alignItems: "center", gap: "6px", padding: "12px 9px 11px 11px", background: "#14111fe6", color: "#fff", border: "1px solid #ffffff26", borderRight: "0", borderRadius: "14px 0 0 14px", boxShadow: "0 12px 32px #0000004d", fontSize: "12px", fontWeight: "600", lineHeight: "1", backdropFilter: "blur(10px)" }}>
+          <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" style={{ display: "block" }}>
+            <path fill="url(#hxg)" d="M9.5 4C5.4 4 2 6.8 2 10.3c0 2 1.1 3.7 2.8 4.9L4.2 17.5l2.6-1.4c.8.2 1.7.4 2.7.4h.4a5.6 5.6 0 0 1-.2-1.5c0-3.5 3.3-6.3 7.4-6.3h.3C16.8 6.1 13.5 4 9.5 4Zm-2.4 3.6a.95.95 0 1 1 0 1.9.95.95 0 0 1 0-1.9Zm4.8 0a.95.95 0 1 1 0 1.9.95.95 0 0 1 0-1.9Z" />
+            <path fill="url(#hxg)" d="M17.1 10.1c-3.3 0-5.9 2.2-5.9 5 0 2.7 2.6 5 5.9 5 .7 0 1.4-.1 2-.3l2 1.1-.5-1.8c1.4-.9 2.4-2.4 2.4-4 0-2.8-2.6-5-5.9-5Zm-2 2.9a.8.8 0 1 1 0 1.6.8.8 0 0 1 0-1.6Zm4 0a.8.8 0 1 1 0 1.6.8.8 0 0 1 0-1.6Z" />
+          </svg>
+          WeChat
+        </summary>
+        <div role="dialog" aria-label="Chat with us on WeChat" style={{ position: "absolute", right: "calc(100% + 12px)", top: "50%", transform: "translateY(-50%)", width: "188px", padding: "14px 14px 12px", background: "#fff", color: "#191522", borderRadius: "16px", boxShadow: "0 20px 50px #00000066", textAlign: "center" }}>
+          <b style={{ display: "block", fontSize: "13px", marginBottom: "10px" }}>Chat with us on WeChat</b>
+          <img src="/media/wechat-qr.webp" alt="HUXENTECH WeChat QR code" width="156" height="156" loading="lazy" decoding="async" style={{ display: "block", width: "156px", height: "156px", margin: "0 auto", borderRadius: "8px" }} />
+          <span style={{ display: "block", fontSize: "12px", color: "#6b6478", marginTop: "8px" }}>Open WeChat and scan to add us</span>
+        </div>
+      </details>
     </footer>
   );
 }

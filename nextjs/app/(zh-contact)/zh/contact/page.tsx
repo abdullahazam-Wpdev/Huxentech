@@ -85,7 +85,8 @@ export default function Page() {
                   </span>
                   <div>
                     <h2>微信</h2>
-                    <a href="mailto:info@huxentech.com?subject=%E8%8E%B7%E5%8F%96%E5%BE%AE%E4%BF%A1%E8%81%94%E7%B3%BB%E6%96%B9%E5%BC%8F">通过邮件获取微信号 ↗</a>
+                    <p>打开微信扫一扫，添加我们</p>
+                    <img src="/media/wechat-qr.webp" alt="HUXENTECH 微信二维码" width="132" height="132" loading="lazy" decoding="async" style={{ display: "block", width: "132px", height: "132px", marginTop: "10px", borderRadius: "8px", border: "1px solid #e6e1ee" }} />
                   </div>
                 </div>
               </div>
