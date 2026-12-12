@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     languages: { "en": "/services/google-ads/", "zh-Hans": "/zh/services/google-ads/", "x-default": "/services/google-ads/" },
   },
   openGraph: { siteName: "HUXENTECH", type: "website", url: "/zh/services/google-ads/", title: "谷歌广告管理 | HUXENTECH", description: "通过符合业务目标的营销活动吸引搜索者。" },
-  twitter: { card: "summary", title: "谷歌广告管理 | HUXENTECH", description: "通过符合业务目标的营销活动吸引搜索者。" },
+  twitter: { card: "summary" },
 };
 
 export default function Page() {

@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     languages: { "en": "/markets/", "zh-Hans": "/zh/markets/", "x-default": "/markets/" },
   },
   openGraph: { siteName: "HUXENTECH", type: "website", url: "/zh/markets/", title: "当地的专业知识。全球野心 | HUXENTECH", description: "我们与覆盖北美、欧洲、澳大利亚和东南亚客户的企业进行远程合作。这些是目标市场，而不是办公地点" },
-  twitter: { card: "summary", title: "当地的专业知识。全球野心 | HUXENTECH", description: "我们与覆盖北美、欧洲、澳大利亚和东南亚客户的企业进行远程合作。这些是目标市场，而不是办公地点" },
+  twitter: { card: "summary" },
 };
 
 export default function Page() {

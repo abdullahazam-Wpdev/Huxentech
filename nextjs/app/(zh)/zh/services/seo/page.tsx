@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     languages: { "en": "/services/seo/", "zh-Hans": "/zh/services/seo/", "x-default": "/services/seo/" },
   },
   openGraph: { siteName: "HUXENTECH", type: "website", url: "/zh/services/seo/", title: "Google SEO优化服务 | HUXENTECH", description: "面向海外市场的Google SEO服务：技术SEO诊断、关键词研究、内容规划与站内优化，按阶段复盘，不承诺固定排名。" },
-  twitter: { card: "summary", title: "Google SEO优化服务 | HUXENTECH", description: "面向海外市场的Google SEO服务：技术SEO诊断、关键词研究、内容规划与站内优化，按阶段复盘，不承诺固定排名。" },
+  twitter: { card: "summary" },
 };
 
 export default function Page() {
@@ -104,8 +104,8 @@ export default function Page() {
           <div className="shell insight-layout">
             <div>
               <p className="insight-kicker">执行流程与交付内容</p>
-              <h2>SEO如何开展</h2>
-              <p>①现状诊断与基准数据 → ②关键词与竞争研究 → ③技术问题修复 → ④内容与页面优化 → ⑤定期报告与复盘。交付物包括：诊断报告、关键词地图、优化记录与阶段报告。</p>
+              <h2>服务流程</h2>
+              <p>需求沟通（目标与基准数据）→ 策略规划（关键词与竞争研究、优化路线）→ 项目执行（技术修复、内容与页面优化）→ 数据复盘（收录、排名与自然流量报告）→ 持续优化（按数据调整重点）。交付物包括：诊断报告、关键词地图、优化记录与阶段报告。</p>
             </div>
             <div className="insight-aside">
               <svg className="insight-mark" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true">

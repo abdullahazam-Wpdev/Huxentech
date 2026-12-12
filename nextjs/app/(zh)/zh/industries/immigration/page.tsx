@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     languages: { "en": "/industries/immigration/", "zh-Hans": "/zh/industries/immigration/", "x-default": "/industries/immigration/" },
   },
   openGraph: { siteName: "HUXENTECH", type: "website", url: "/zh/industries/immigration/", title: "移民服务机构网站与本地SEO | HUXENTECH", description: "为移民服务机构清晰说明服务类别、适用地区、顾问资质与办理流程，附必要免责声明，并通过本地搜索获取咨询。" },
-  twitter: { card: "summary", title: "移民服务机构网站与本地SEO | HUXENTECH", description: "为移民服务机构清晰说明服务类别、适用地区、顾问资质与办理流程，附必要免责声明，并通过本地搜索获取咨询。" },
+  twitter: { card: "summary" },
 };
 
 export default function Page() {

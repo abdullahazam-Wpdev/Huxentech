@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     languages: { "en": "/contact/", "zh-Hans": "/zh/contact/", "x-default": "/contact/" },
   },
   openGraph: { siteName: "HUXENTECH", type: "website", url: "/zh/contact/", title: "联系我们 | HUXENTECH", description: "联系HUXENTECH团队：通过表单、邮件或电话咨询海外营销型网站建设、Google SEO、GEO与数字营销服务，我们会尽快与您沟通下一步安排。" },
-  twitter: { card: "summary", title: "联系我们 | HUXENTECH", description: "联系HUXENTECH团队：通过表单、邮件或电话咨询海外营销型网站建设、Google SEO、GEO与数字营销服务，我们会尽快与您沟通下一步安排。" },
+  twitter: { card: "summary" },
 };
 
 export default function Page() {
@@ -93,40 +93,60 @@ export default function Page() {
             </aside>
             <div className="contact-reference-form">
               <h2>告诉我们您的项目</h2>
-              <p>填写以下信息，您的邮件应用将打开一封待发送的邮件。</p>
-              <form className="contact-form">
+              <p>填写以下信息并提交，HUXENTECH 团队会尽快与您沟通。</p>
+              <form className="contact-form" data-form="contact" data-services-required="" data-subject="网站咨询">
                 <label>
-                  姓名
+                  姓名（必填）
                   <input name="name" required autoComplete="name" />
                 </label>
                 <label>
-                  电子邮箱
+                  公司名称（选填）
+                  <input name="company" autoComplete="organization" />
+                </label>
+                <label>
+                  工作邮箱（必填）
                   <input name="email" type="email" required autoComplete="email" />
                 </label>
                 <label>
-                  电话号码（选填）
-                  <input name="phone" type="tel" autoComplete="tel" />
-                </label>
-                <label>
-                  感兴趣的服务
-                  <select name="service">
+                  目标市场（选填）
+                  <select name="market">
                     <option value="">请选择</option>
-                    <option>网站建设</option>
-                    <option>Google SEO</option>
-                    <option>GEO 优化</option>
-                    <option>数字营销</option>
+                    <option>美国</option>
+                    <option>加拿大</option>
+                    <option>英国</option>
+                    <option>德国</option>
+                    <option>法国</option>
+                    <option>澳大利亚</option>
+                    <option>新加坡</option>
+                    <option>马来西亚</option>
+                    <option>多个市场</option>
                     <option>其他</option>
                   </select>
                 </label>
                 <label className="contact-form-wide">
-                  主题
-                  <input name="subject" required />
+                  需要的服务（必填，可多选）
+                  <select name="services" multiple required size={5}>
+                    <option>海外营销型网站建设</option>
+                    <option>Google SEO</option>
+                    <option>AI搜索优化（GEO）</option>
+                    <option>Google地图与本地搜索优化</option>
+                    <option>数字广告</option>
+                    <option>社交媒体运营</option>
+                    <option>跨境电商增长</option>
+                    <option>AI与营销自动化</option>
+                    <option>其他</option>
+                  </select>
                 </label>
                 <label className="contact-form-wide">
-                  项目详情
-                  <textarea name="message" rows={5} required />
+                  项目需求（选填）
+                  <textarea name="message" rows={5} />
                 </label>
-                <button className="btn btn-primary" type="submit">打开邮件应用 ↗</button>
+                <input type="hidden" name="subject" defaultValue="网站咨询" />
+                <label aria-hidden="true" style={{ position: "absolute", left: "-9999px", width: "1px", height: "1px", overflow: "hidden" }}>
+                  请留空
+                  <input name="hp" tabIndex={-1} autoComplete="off" />
+                </label>
+                <button className="btn btn-primary" type="submit">提交需求</button>
                 <p className="contact-form-wide form-status" role="status" aria-live="polite" />
               </form>
             </div>

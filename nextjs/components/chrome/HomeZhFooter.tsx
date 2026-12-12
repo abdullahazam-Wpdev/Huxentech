@@ -5,16 +5,12 @@ export default function HomeZhFooter() {
       {"\n  "}
       <div className="wrap">
         {"\n    "}
-        <h2 id="ch" data-split="">
-          准备好开启
-          <br />
-          您的全球增长之旅了吗？
-        </h2>
+        <h2 id="ch" data-split="">准备好拓展海外市场了吗？</h2>
         {"\n    "}
         <div className="ctas" data-fade="">
           {"\n      "}
-          <a className="btn btn-grad" href="/zh/free-website-audit/">
-            {"免费网站诊断 "}
+          <a className="btn btn-grad" href="/zh/contact/">
+            {"预约免费咨询 "}
             <i>
               <svg viewBox="0 0 10 10" fill="none" strokeWidth="1.6">
                 <path d="M2 8 8 2M3.5 2H8v4.5" />
@@ -22,7 +18,7 @@ export default function HomeZhFooter() {
             </i>
           </a>
           {"\n      "}
-          <a className="btn btn-ghost" href="mailto:info@huxentech.com?subject=Consultation%20request">预约咨询</a>
+          <a className="btn btn-ghost" href="/zh/free-website-audit/">免费网站诊断</a>
           {"\n    "}
         </div>
         {"\n  "}
@@ -67,7 +63,7 @@ export default function HomeZhFooter() {
               </svg>
               <span className="wm">huxentech</span>
             </a>
-            <p>为拓展全球市场的企业提供网站建设、SEO、GEO及可衡量的数字增长服务。</p>
+            <p>HUXENTECH 专注于海外网站建设、Google SEO、GEO 优化及数字营销服务，帮助企业建立海外品牌影响力并持续获取客户。</p>
             <a className="wd" href="https://willdou.ai/en" target="_blank" rel="noopener">
               <img className="wd-ico" src="/media/willdou-icon.webp" alt="" width="36" height="36" loading="lazy" />
               Willdou AI 技术支持

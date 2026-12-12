@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     languages: { "en": "/services/social-media/", "zh-Hans": "/zh/services/social-media/", "x-default": "/services/social-media/" },
   },
   openGraph: { siteName: "HUXENTECH", type: "website", url: "/zh/services/social-media/", title: "海外社交媒体运营 | HUXENTECH", description: "面向海外市场的社交媒体运营：平台选择、内容策划、发布与社群互动，覆盖LinkedIn、Facebook、Instagram与TikTok。" },
-  twitter: { card: "summary", title: "海外社交媒体运营 | HUXENTECH", description: "面向海外市场的社交媒体运营：平台选择、内容策划、发布与社群互动，覆盖LinkedIn、Facebook、Instagram与TikTok。" },
+  twitter: { card: "summary" },
 };
 
 export default function Page() {
@@ -100,8 +100,8 @@ export default function Page() {
           <div className="shell insight-layout">
             <div>
               <p className="insight-kicker">执行流程与交付内容</p>
-              <h2>社媒运营如何开展</h2>
-              <p>①平台与受众分析 → ②内容支柱与日历规划 → ③内容制作与审核 → ④发布与互动 → ⑤月度数据复盘。交付物包括：内容日历、发布内容与月度报告。</p>
+              <h2>服务流程</h2>
+              <p>需求沟通（品牌与目标受众）→ 策略规划（平台选择、内容支柱与日历）→ 项目执行（内容制作、审核、发布与互动）→ 数据复盘（月度数据报告）→ 持续优化（内容方向调整）。交付物包括：内容日历、发布内容与月度报告。</p>
             </div>
             <div className="insight-aside">
               <svg className="insight-mark" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true">

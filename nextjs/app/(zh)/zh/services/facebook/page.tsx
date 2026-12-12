@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     languages: { "en": "/services/facebook/", "zh-Hans": "/zh/services/facebook/", "x-default": "/services/facebook/" },
   },
   openGraph: { siteName: "HUXENTECH", type: "website", url: "/zh/services/facebook/", title: "脸书营销 | HUXENTECH", description: "通过 Facebook 内容和活动与相关受众建立联系。" },
-  twitter: { card: "summary", title: "脸书营销 | HUXENTECH", description: "通过 Facebook 内容和活动与相关受众建立联系。" },
+  twitter: { card: "summary" },
 };
 
 export default function Page() {

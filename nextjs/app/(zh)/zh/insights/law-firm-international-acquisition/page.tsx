@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     languages: { "en": "/insights/law-firm-international-acquisition/", "zh-Hans": "/zh/insights/law-firm-international-acquisition/", "x-default": "/insights/law-firm-international-acquisition/" },
   },
   openGraph: { siteName: "HUXENTECH", type: "website", url: "/zh/insights/law-firm-international-acquisition/", title: "律师事务所的国际客户获取 | HUXENTECH", description: "清晰的法律服务页面，帮助潜在客户了解律所专长与咨询方式。" },
-  twitter: { card: "summary", title: "律师事务所的国际客户获取 | HUXENTECH", description: "清晰的法律服务页面，帮助潜在客户了解律所专长与咨询方式。" },
+  twitter: { card: "summary" },
 };
 
 export default function Page() {

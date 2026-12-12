@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     languages: { "en": "/services/meta-ads/", "zh-Hans": "/zh/services/meta-ads/", "x-default": "/services/meta-ads/" },
   },
   openGraph: { siteName: "HUXENTECH", type: "website", url: "/zh/services/meta-ads/", title: "Meta 广告管理 | HUXENTECH", description: "跨 Meta 平台规划以受众为中心的广告。" },
-  twitter: { card: "summary", title: "Meta 广告管理 | HUXENTECH", description: "跨 Meta 平台规划以受众为中心的广告。" },
+  twitter: { card: "summary" },
 };
 
 export default function Page() {

@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     languages: { "en": "/industries/healthcare/", "zh-Hans": "/zh/industries/healthcare/", "x-default": "/industries/healthcare/" },
   },
   openGraph: { siteName: "HUXENTECH", type: "website", url: "/zh/industries/healthcare/", title: "医疗健康机构网站与本地搜索 | HUXENTECH", description: "为诊所与医疗健康机构建设可信的网站：服务项目、医生介绍、预约路径与本地搜索优化，内容符合当地医疗广告与隐私要求。" },
-  twitter: { card: "summary", title: "医疗健康机构网站与本地搜索 | HUXENTECH", description: "为诊所与医疗健康机构建设可信的网站：服务项目、医生介绍、预约路径与本地搜索优化，内容符合当地医疗广告与隐私要求。" },
+  twitter: { card: "summary" },
 };
 
 export default function Page() {

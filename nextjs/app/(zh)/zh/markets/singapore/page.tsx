@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     languages: { "en": "/markets/singapore/", "zh-Hans": "/zh/markets/singapore/", "x-default": "/markets/singapore/" },
   },
   openGraph: { siteName: "HUXENTECH", type: "website", url: "/zh/markets/singapore/", title: "新加坡市场数字营销与中英双语网站 | HUXENTECH", description: "进入新加坡市场的数字营销方案：专业的网站表现、中英双语内容、移动端速度与面向东南亚的区域布局。目标市场不代表在当地设有办公室。" },
-  twitter: { card: "summary", title: "新加坡市场数字营销与中英双语网站 | HUXENTECH", description: "进入新加坡市场的数字营销方案：专业的网站表现、中英双语内容、移动端速度与面向东南亚的区域布局。目标市场不代表在当地设有办公室。" },
+  twitter: { card: "summary" },
 };
 
 export default function Page() {

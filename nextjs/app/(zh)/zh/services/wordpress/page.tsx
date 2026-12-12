@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     languages: { "en": "/services/wordpress/", "zh-Hans": "/zh/services/wordpress/", "x-default": "/services/wordpress/" },
   },
   openGraph: { siteName: "HUXENTECH", type: "website", url: "/zh/services/wordpress/", title: "WordPress 开发 | HUXENTECH", description: "在 WordPress 上创建一个易于管理、响应迅速的网站。" },
-  twitter: { card: "summary", title: "WordPress 开发 | HUXENTECH", description: "在 WordPress 上创建一个易于管理、响应迅速的网站。" },
+  twitter: { card: "summary" },
 };
 
 export default function Page() {

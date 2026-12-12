@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     languages: { "en": "/work/kk-global-constructions/", "zh-Hans": "/zh/work/kk-global-constructions/", "x-default": "/work/kk-global-constructions/" },
   },
   openGraph: { siteName: "HUXENTECH", type: "website", url: "/zh/work/kk-global-constructions/", title: "KK Global Constructions 房地产开发企业网站案例 | HUXENTECH", description: "案例：为房地产开发与建筑企业 KK Global Constructions 建设企业官网与SEO基础，重点呈现项目、资质与咨询路径。" },
-  twitter: { card: "summary", title: "KK Global Constructions 房地产开发企业网站案例 | HUXENTECH", description: "案例：为房地产开发与建筑企业 KK Global Constructions 建设企业官网与SEO基础，重点呈现项目、资质与咨询路径。" },
+  twitter: { card: "summary" },
 };
 
 export default function Page() {

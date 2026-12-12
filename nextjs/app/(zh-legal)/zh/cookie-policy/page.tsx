@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     languages: { "en": "/cookie-policy/", "zh-Hans": "/zh/cookie-policy/", "x-default": "/cookie-policy/" },
   },
   openGraph: { siteName: "HUXENTECH", type: "website", url: "/zh/cookie-policy/", title: "Cookie 政策 | HUXENTECH", description: "了解HUXENTECH网站如何使用Cookie及类似技术、各类Cookie的用途，以及您如何管理Cookie偏好。" },
-  twitter: { card: "summary", title: "Cookie 政策 | HUXENTECH", description: "了解HUXENTECH网站如何使用Cookie及类似技术、各类Cookie的用途，以及您如何管理Cookie偏好。" },
+  twitter: { card: "summary" },
 };
 
 export default function Page() {

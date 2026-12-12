@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     languages: { "en": "/insights/seo-vs-geo/", "zh-Hans": "/zh/insights/seo-vs-geo/", "x-default": "/insights/seo-vs-geo/" },
   },
   openGraph: { siteName: "HUXENTECH", type: "website", url: "/zh/insights/seo-vs-geo/", title: "SEO 与 GEO：它们如何协同工作？ | HUXENTECH", description: "传统搜索与AI搜索都青睐清晰、实用、结构良好的信息。" },
-  twitter: { card: "summary", title: "SEO 与 GEO：它们如何协同工作？ | HUXENTECH", description: "传统搜索与AI搜索都青睐清晰、实用、结构良好的信息。" },
+  twitter: { card: "summary" },
 };
 
 export default function Page() {

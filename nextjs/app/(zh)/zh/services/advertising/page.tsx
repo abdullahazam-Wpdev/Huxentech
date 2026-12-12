@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     languages: { "en": "/services/advertising/", "zh-Hans": "/zh/services/advertising/", "x-default": "/services/advertising/" },
   },
   openGraph: { siteName: "HUXENTECH", type: "website", url: "/zh/services/advertising/", title: "Google Ads与Meta广告投放 | HUXENTECH", description: "面向海外市场的数字广告服务：Google Ads与Meta广告策略、账户搭建、落地页与转化追踪，按数据持续优化投放。" },
-  twitter: { card: "summary", title: "Google Ads与Meta广告投放 | HUXENTECH", description: "面向海外市场的数字广告服务：Google Ads与Meta广告策略、账户搭建、落地页与转化追踪，按数据持续优化投放。" },
+  twitter: { card: "summary" },
 };
 
 export default function Page() {
@@ -100,8 +100,8 @@ export default function Page() {
           <div className="shell insight-layout">
             <div>
               <p className="insight-kicker">执行流程与交付内容</p>
-              <h2>广告投放如何开展</h2>
-              <p>①目标与预算确认 → ②账户与追踪配置 → ③广告与落地页上线 → ④测试与优化 → ⑤定期报告。交付物包括：账户结构说明、投放报告与优化记录。广告费用由您直接支付给平台。</p>
+              <h2>服务流程</h2>
+              <p>需求沟通（目标与预算）→ 策略规划（渠道、受众与账户结构）→ 项目执行（追踪配置、广告与落地页上线）→ 数据复盘（花费、点击与转化报告）→ 持续优化（关键词、受众、素材与预算调整）。广告费用由您直接支付给平台。</p>
             </div>
             <div className="insight-aside">
               <svg className="insight-mark" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true">

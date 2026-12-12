@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     languages: { "en": "/terms-of-service/", "zh-Hans": "/zh/terms-of-service/", "x-default": "/terms-of-service/" },
   },
   openGraph: { siteName: "HUXENTECH", type: "website", url: "/zh/terms-of-service/", title: "服务条款 | HUXENTECH", description: "HUXENTECH网站的服务条款：网站内容的使用规则、知识产权、免责声明及适用条款说明。" },
-  twitter: { card: "summary", title: "服务条款 | HUXENTECH", description: "HUXENTECH网站的服务条款：网站内容的使用规则、知识产权、免责声明及适用条款说明。" },
+  twitter: { card: "summary" },
 };
 
 export default function Page() {

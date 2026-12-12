@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     languages: { "en": "/work/fujian-jinkaili/", "zh-Hans": "/zh/work/fujian-jinkaili/", "x-default": "/work/fujian-jinkaili/" },
   },
   openGraph: { siteName: "HUXENTECH", type: "website", url: "/zh/work/fujian-jinkaili/", title: "Fujian Jinkaili 卫生用品制造企业B2B网站案例 | HUXENTECH", description: "案例：为卫生用品制造企业 Fujian Jinkaili 建设B2B外贸网站，重点呈现产能、产品规格与OEM询盘路径。" },
-  twitter: { card: "summary", title: "Fujian Jinkaili 卫生用品制造企业B2B网站案例 | HUXENTECH", description: "案例：为卫生用品制造企业 Fujian Jinkaili 建设B2B外贸网站，重点呈现产能、产品规格与OEM询盘路径。" },
+  twitter: { card: "summary" },
 };
 
 export default function Page() {

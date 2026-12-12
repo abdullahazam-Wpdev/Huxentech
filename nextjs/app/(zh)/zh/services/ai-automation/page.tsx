@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     languages: { "en": "/services/ai-automation/", "zh-Hans": "/zh/services/ai-automation/", "x-default": "/services/ai-automation/" },
   },
   openGraph: { siteName: "HUXENTECH", type: "website", url: "/zh/services/ai-automation/", title: "AI与营销自动化服务 | HUXENTECH", description: "利用Willdou AI及自动化工作流提升营销团队效率：明确已上线功能、演示功能与规划功能，说明工作流、权限、数据安全与集成边界。" },
-  twitter: { card: "summary", title: "AI与营销自动化服务 | HUXENTECH", description: "利用Willdou AI及自动化工作流提升营销团队效率：明确已上线功能、演示功能与规划功能，说明工作流、权限、数据安全与集成边界。" },
+  twitter: { card: "summary" },
 };
 
 export default function Page() {
@@ -100,8 +100,8 @@ export default function Page() {
           <div className="shell insight-layout">
             <div>
               <p className="insight-kicker">执行流程与交付内容</p>
-              <h2>如何开展</h2>
-              <p>①流程与需求调研 → ②方案设计（说明已上线、演示与规划中的功能）→ ③配置与集成 → ④测试与培训 → ⑤持续优化。交付物包括：流程说明、权限与数据说明、使用文档。</p>
+              <h2>服务流程</h2>
+              <p>需求沟通（流程与需求调研）→ 策略规划（方案设计，并说明已上线、演示与规划中的功能）→ 项目执行（配置、集成、测试与培训）→ 数据复盘（使用情况与效率评估）→ 持续优化（流程迭代）。交付物包括：流程说明、权限与数据说明、使用文档。</p>
             </div>
             <div className="insight-aside">
               <svg className="insight-mark" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true">

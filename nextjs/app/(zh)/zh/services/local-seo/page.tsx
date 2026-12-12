@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     languages: { "en": "/services/local-seo/", "zh-Hans": "/zh/services/local-seo/", "x-default": "/services/local-seo/" },
   },
   openGraph: { siteName: "HUXENTECH", type: "website", url: "/zh/services/local-seo/", title: "Google地图与本地SEO优化 | HUXENTECH", description: "面向海外华人本地商家的Google地图与本地搜索优化：商家资料、区域页面、评价管理与本地引用，提升附近客户的曝光与到店咨询。" },
-  twitter: { card: "summary", title: "Google地图与本地SEO优化 | HUXENTECH", description: "面向海外华人本地商家的Google地图与本地搜索优化：商家资料、区域页面、评价管理与本地引用，提升附近客户的曝光与到店咨询。" },
+  twitter: { card: "summary" },
 };
 
 export default function Page() {
@@ -100,8 +100,8 @@ export default function Page() {
           <div className="shell insight-layout">
             <div>
               <p className="insight-kicker">执行流程与交付内容</p>
-              <h2>本地SEO如何开展</h2>
-              <p>①商家资料与本地现状诊断 → ②资料与网站本地信息优化 → ③区域页面与内容 → ④评价与引用管理 → ⑤按月复盘地图曝光、电话与导航数据。</p>
+              <h2>服务流程</h2>
+              <p>需求沟通（门店与服务区域）→ 策略规划（商家资料与区域页面方案）→ 项目执行（资料优化、区域页面、评价与引用管理）→ 数据复盘（地图曝光、电话与导航数据）→ 持续优化（按月调整）。</p>
             </div>
             <div className="insight-aside">
               <svg className="insight-mark" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true">

@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     languages: { "en": "/markets/canada/", "zh-Hans": "/zh/markets/canada/", "x-default": "/markets/canada/" },
   },
   openGraph: { siteName: "HUXENTECH", type: "website", url: "/zh/markets/canada/", title: "加拿大市场数字营销与双语网站 | HUXENTECH", description: "进入加拿大市场的数字营销方案：英法双语考量、隐私合规、本地搜索与华人社区营销。目标市场不代表在当地设有办公室。" },
-  twitter: { card: "summary", title: "加拿大市场数字营销与双语网站 | HUXENTECH", description: "进入加拿大市场的数字营销方案：英法双语考量、隐私合规、本地搜索与华人社区营销。目标市场不代表在当地设有办公室。" },
+  twitter: { card: "summary" },
 };
 
 export default function Page() {

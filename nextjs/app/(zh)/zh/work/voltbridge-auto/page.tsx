@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     languages: { "en": "/work/voltbridge-auto/", "zh-Hans": "/zh/work/voltbridge-auto/", "x-default": "/work/voltbridge-auto/" },
   },
   openGraph: { siteName: "HUXENTECH", type: "website", url: "/zh/work/voltbridge-auto/", title: "VoltBridge Auto 新能源汽车出口网站案例 | HUXENTECH", description: "案例：为新能源及二手车出口企业 VoltBridge Auto 建设出口平台网站，重点在于车辆检索、出口流程说明与快速联系。" },
-  twitter: { card: "summary", title: "VoltBridge Auto 新能源汽车出口网站案例 | HUXENTECH", description: "案例：为新能源及二手车出口企业 VoltBridge Auto 建设出口平台网站，重点在于车辆检索、出口流程说明与快速联系。" },
+  twitter: { card: "summary" },
 };
 
 export default function Page() {

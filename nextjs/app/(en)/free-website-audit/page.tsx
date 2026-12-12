@@ -81,21 +81,21 @@ export default function Page() {
               <div className="xaudit-proof">
                 <div>
                   <b>
-                    <span data-count="12" data-suffix="+">12+</span>
-                  </b>
-                  <span>years of delivery</span>
-                </div>
-                <div>
-                  <b>
-                    <span data-count="500" data-suffix="+">500+</span>
-                  </b>
-                  <span>projects delivered</span>
-                </div>
-                <div>
-                  <b>
-                    <span data-count="7">7</span>
+                    <span data-count="8">8</span>
                   </b>
                   <span>target markets</span>
+                </div>
+                <div>
+                  <b>
+                    <span data-count="12">12</span>
+                  </b>
+                  <span>industries supported</span>
+                </div>
+                <div>
+                  <b>
+                    <span data-count="2">2</span>
+                  </b>
+                  <span>working languages</span>
                 </div>
               </div>
             </div>
@@ -114,7 +114,7 @@ export default function Page() {
                   <span>Tell us where to look — a specialist reviews your site personally.</span>
                 </div>
                 {"\n  "}
-                <form className="xform" data-mailto="" data-subject="Free website audit request">
+                <form className="xform" data-mailto="" data-subject="Free website audit request" data-form="audit">
                   <label className="wide">
                     Website URL
                     <input name="website" type="url" required placeholder="https://yourwebsite.com" autoComplete="url" />
@@ -163,6 +163,10 @@ export default function Page() {
                   </label>
                   <input type="hidden" name="subject" defaultValue="Free website audit request" />
                   {"\n  "}
+                  <label aria-hidden="true" style={{ position: "absolute", left: "-9999px", width: "1px", height: "1px", overflow: "hidden" }}>
+                    Leave this field empty
+                    <input name="hp" tabIndex={-1} autoComplete="off" />
+                  </label>
                   <button className="btn btn-grad" type="submit">
                     {"Get my free audit "}
                     <i>
@@ -172,6 +176,7 @@ export default function Page() {
                     </i>
                   </button>
                   {"\n  "}
+                  <p className="xform-note xform-status" role="status" aria-live="polite" />
                   <p className="xform-note xaudit-trust">
                     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                       <path d="M12 3 5 6v6c0 4.5 3 7.5 7 9 4-1.5 7-4.5 7-9V6z" />

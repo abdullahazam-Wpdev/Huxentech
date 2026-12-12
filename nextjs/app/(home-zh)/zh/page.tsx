@@ -21,7 +21,7 @@ export const metadata: Metadata = {
     canonical: "/zh/",
     languages: { "en": "/", "zh-Hans": "/zh/", "x-default": "/" },
   },
-  openGraph: { type: "website", title: "HUXENTECH — 让全球客户找到您，跨越边界持续增长", description: "海外营销型网站建设、Google SEO、AI搜索优化（GEO）与数字营销，助力企业拓展国际市场。" },
+  openGraph: { siteName: "HUXENTECH", type: "website", url: "/zh/", title: "HUXENTECH — 让全球客户找到您，跨越边界持续增长", description: "海外营销型网站建设、Google SEO、AI搜索优化（GEO）与数字营销，助力企业拓展国际市场。" },
 };
 
 export default function Page() {

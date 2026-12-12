@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     languages: { "en": "/industries/local-business/", "zh-Hans": "/zh/industries/local-business/", "x-default": "/industries/local-business/" },
   },
   openGraph: { siteName: "HUXENTECH", type: "website", url: "/zh/industries/local-business/", title: "本地商家网站与Google地图优化 | HUXENTECH", description: "为海外华人本地商家优化服务项目页面、营业区域、Google商家资料与评价，提升地图曝光，带来更多电话与预约。" },
-  twitter: { card: "summary", title: "本地商家网站与Google地图优化 | HUXENTECH", description: "为海外华人本地商家优化服务项目页面、营业区域、Google商家资料与评价，提升地图曝光，带来更多电话与预约。" },
+  twitter: { card: "summary" },
 };
 
 export default function Page() {

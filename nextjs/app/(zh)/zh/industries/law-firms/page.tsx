@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     languages: { "en": "/industries/law-firms/", "zh-Hans": "/zh/industries/law-firms/", "x-default": "/industries/law-firms/" },
   },
   openGraph: { siteName: "HUXENTECH", type: "website", url: "/zh/industries/law-firms/", title: "律师事务所网站建设与SEO | HUXENTECH", description: "面向海外华人律师事务所的网站建设、本地SEO与合规广告方案：清晰的法律服务页、律师介绍与咨询流程，帮助潜在客户找到并信任您。" },
-  twitter: { card: "summary", title: "律师事务所网站建设与SEO | HUXENTECH", description: "面向海外华人律师事务所的网站建设、本地SEO与合规广告方案：清晰的法律服务页、律师介绍与咨询流程，帮助潜在客户找到并信任您。" },
+  twitter: { card: "summary" },
 };
 
 export default function Page() {

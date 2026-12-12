@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     languages: { "en": "/services/ecommerce/", "zh-Hans": "/zh/services/ecommerce/", "x-default": "/services/ecommerce/" },
   },
   openGraph: { siteName: "HUXENTECH", type: "website", url: "/zh/services/ecommerce/", title: "跨境电商独立站增长服务 | HUXENTECH", description: "跨境电商增长服务：独立站搭建与优化、商品数据、Google购物广告与转化率优化，帮助品牌提升海外销售。" },
-  twitter: { card: "summary", title: "跨境电商独立站增长服务 | HUXENTECH", description: "跨境电商增长服务：独立站搭建与优化、商品数据、Google购物广告与转化率优化，帮助品牌提升海外销售。" },
+  twitter: { card: "summary" },
 };
 
 export default function Page() {
@@ -100,8 +100,8 @@ export default function Page() {
           <div className="shell insight-layout">
             <div>
               <p className="insight-kicker">执行流程与交付内容</p>
-              <h2>电商增长如何开展</h2>
-              <p>①店铺与数据诊断 → ②体验与商品数据优化 → ③广告与渠道布局 → ④转化与复购优化 → ⑤定期复盘。交付物包括：诊断报告、优化记录与阶段报告。</p>
+              <h2>服务流程</h2>
+              <p>需求沟通（店铺现状与目标）→ 策略规划（体验、商品数据与渠道方案）→ 项目执行（店铺优化、商品数据与广告上线）→ 数据复盘（流量、转化与复购数据）→ 持续优化（按数据测试改进）。交付物包括：诊断报告、优化记录与阶段报告。</p>
             </div>
             <div className="insight-aside">
               <svg className="insight-mark" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true">

@@ -78,11 +78,9 @@ $$('[data-filter]').forEach(box=>{const btns=$$('[data-f]',box),cards=$$('[data-
     cards.forEach(c=>{const show=f==='all'||c.dataset.cat.split(' ').includes(f);c.classList.toggle('hide',!show)});
     window.ScrollTrigger&&ScrollTrigger.refresh()}))});
 
-/* mailto forms */
-$$('form[data-mailto]').forEach(form=>form.addEventListener('submit',e=>{e.preventDefault();if(!form.reportValidity())return;const d=new FormData(form);
-  const subject=encodeURIComponent(d.get('subject')||form.dataset.subject||'Website enquiry');
-  const body=[...d.entries()].filter(([k,v])=>k!=='subject'&&v).map(([k,v])=>`${k[0].toUpperCase()+k.slice(1)}: ${v}`).join('\n');
-  location.href=`mailto:info@huxentech.com?subject=${subject}&body=${encodeURIComponent(body)}`}));
+/* lead forms: real submission (/api/contact/) with success / error states */
+/*@@LEADFORM@@*/
+initLeadForms($$('form[data-mailto]'));
 
 /* article table of contents */
 const toc=$$('.xtoc a');if(toc.length){const heads=toc.map(a=>$(a.getAttribute('href'))).filter(Boolean);

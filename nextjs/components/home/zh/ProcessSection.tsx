@@ -25,37 +25,37 @@ export default function ProcessSection() {
           {"\n      "}
           <div className="step">
             <div className="n">01</div>
-            <small>诊断</small>
-            <h3>需求沟通与现状诊断</h3>
-            <p>您提供业务目标与网站权限；我们诊断网站与营销现状，输出诊断结论。</p>
+            <small>01</small>
+            <h3>需求沟通</h3>
+            <p>了解您的业务目标、目标市场与现状，明确合作重点。</p>
           </div>
           {"\n      "}
           <div className="step">
             <div className="n">02</div>
-            <small>策略</small>
-            <h3>市场研究与策略制定</h3>
-            <p>您确认目标市场与客户群体；我们研究竞争与搜索需求，制定增长方案。</p>
+            <small>02</small>
+            <h3>策略规划</h3>
+            <p>研究竞争与搜索需求，制定网站、搜索与营销方案。</p>
           </div>
           {"\n      "}
           <div className="step">
             <div className="n">03</div>
-            <small>执行</small>
-            <h3>网站、内容与营销执行</h3>
-            <p>您提供产品资料并参与审核；我们完成网站、内容与营销物料的制作。</p>
+            <small>03</small>
+            <h3>项目执行</h3>
+            <p>完成网站、内容与营销的制作，经您审核后上线与投放。</p>
           </div>
           {"\n      "}
           <div className="step">
             <div className="n">04</div>
-            <small>上线</small>
-            <h3>上线、投放与持续优化</h3>
-            <p>您确认上线计划与预算；我们负责发布、投放及持续优化，并定期同步进展。</p>
+            <small>04</small>
+            <h3>数据复盘</h3>
+            <p>按约定周期提供数据报告，评估效果与问题。</p>
           </div>
           {"\n      "}
           <div className="step">
             <div className="n">05</div>
-            <small>增长</small>
-            <h3>效果复盘与增长迭代</h3>
-            <p>您参与阶段复盘；我们提供数据报告，并规划下一阶段的增长重点。</p>
+            <small>05</small>
+            <h3>持续优化</h3>
+            <p>根据数据持续优化，规划下一阶段的增长重点。</p>
           </div>
           {"\n    "}
         </div>

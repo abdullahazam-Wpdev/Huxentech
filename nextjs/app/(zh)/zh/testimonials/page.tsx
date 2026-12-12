@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     languages: { "en": "/testimonials/", "zh-Hans": "/zh/testimonials/", "x-default": "/testimonials/" },
   },
   openGraph: { siteName: "HUXENTECH", type: "website", url: "/zh/testimonials/", title: "真实经历，经许可分享 | HUXENTECH", description: "客户评价帮助您了解与我们合作的方式。我们只发布真实且经客户授权的评价。" },
-  twitter: { card: "summary", title: "真实经历，经许可分享 | HUXENTECH", description: "客户评价帮助您了解与我们合作的方式。我们只发布真实且经客户授权的评价。" },
+  twitter: { card: "summary" },
 };
 
 export default function Page() {

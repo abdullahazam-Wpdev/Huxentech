@@ -28,7 +28,7 @@ export default function ServicesSection() {
               <h3>
                 <a className="home-service-link" href="/zh/services/web-design/">网站建设</a>
               </h3>
-              <p>以转化为导向的海外营销型网站，兼顾用户体验、加载速度与可衡量的业务成果。</p>
+              <p>打造专业、高转化的企业官网</p>
               <p>
                 <a className="home-service-link" href="/zh/services/ecommerce/">了解跨境电商增长</a>
               </p>
@@ -52,7 +52,7 @@ export default function ServicesSection() {
               <h3>
                 <a className="home-service-link" href="/zh/services/seo/">Google SEO</a>
               </h3>
-              <p>通过技术优化、关键词研究与内容建设，持续提升自然搜索可见度。</p>
+              <p>提升搜索排名，获取持续自然流量</p>
               <p>
                 <a className="home-service-link" href="/zh/services/local-seo/">了解Google地图与本地搜索优化</a>
               </p>
@@ -77,7 +77,7 @@ export default function ServicesSection() {
               <h3>
                 <a className="home-service-link" href="/zh/services/geo/">AI搜索优化（GEO）</a>
               </h3>
-              <p>提升品牌与内容在AI搜索体验中被理解、发现和引用的机会。</p>
+              <p>提升品牌在 AI 搜索与问答平台中的可见度</p>
             </div>
             {"\n      "}
           </article>
@@ -102,7 +102,7 @@ export default function ServicesSection() {
             <div className="row-text">
               <span className="eyebrow">服务04</span>
               <h3>精准触达目标客户的数字广告。</h3>
-              <p>基于数据制定Google Ads与Meta广告策略，覆盖真正有需求的受众。</p>
+              <p>精准触达目标客户，提升获客效率</p>
               <a className="btn btn-light" href="/zh/services/advertising/">
                 {"咨询广告投放 "}
                 <i>
@@ -128,7 +128,7 @@ export default function ServicesSection() {
             <div className="row-text">
               <span className="eyebrow">服务05</span>
               <h3>建立真实连接的社交媒体运营。</h3>
-              <p>围绕品牌故事与目标受众策划社媒内容，提升品牌认知与客户关系。</p>
+              <p>通过持续内容运营扩大品牌影响力</p>
               <a className="btn btn-light" href="/zh/services/social-media/">
                 {"规划社媒内容 "}
                 <i>

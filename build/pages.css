@@ -466,3 +466,6 @@ a.xsplit{color:inherit}
 @keyframes xtick{from{opacity:0;transform:translateX(14px)}}
 .xt-panel{align-items:center}
 .xb.is-short{min-height:min(760px,82svh);padding-bottom:110px}
+
+/* sticky WeChat button: bottom-right on phones so it never covers content */
+@media (max-width:760px){.wxfab{top:auto!important;bottom:16px!important;transform:none!important}.wxfab>summary{padding:9px 7px 8px 9px!important;gap:4px!important;font-size:11px!important}.wxfab>div{top:auto!important;bottom:0!important;transform:none!important}}

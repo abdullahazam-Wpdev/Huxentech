@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     languages: { "en": "/solutions/overseas-chinese-business/", "zh-Hans": "/zh/solutions/overseas-chinese-business/", "x-default": "/solutions/overseas-chinese-business/" },
   },
   openGraph: { siteName: "HUXENTECH", type: "website", url: "/zh/solutions/overseas-chinese-business/", title: "无论您身在何处，都可以在当地建立更强大的影响力 | HUXENTECH", description: "我们通过清晰的网站、本地搜索与精准营销，帮助海外华人企业连接当地客户。" },
-  twitter: { card: "summary", title: "无论您身在何处，都可以在当地建立更强大的影响力 | HUXENTECH", description: "我们通过清晰的网站、本地搜索与精准营销，帮助海外华人企业连接当地客户。" },
+  twitter: { card: "summary" },
 };
 
 export default function Page() {

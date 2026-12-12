@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     languages: { "en": "/industries/automotive/", "zh-Hans": "/zh/industries/automotive/", "x-default": "/industries/automotive/" },
   },
   openGraph: { siteName: "HUXENTECH", type: "website", url: "/zh/industries/automotive/", title: "汽车出口与零部件企业网站 | HUXENTECH", description: "为汽车整车出口与零部件企业呈现车型、零部件资料与出口流程，获取海外经销商线索，并按地区建立内容页面。" },
-  twitter: { card: "summary", title: "汽车出口与零部件企业网站 | HUXENTECH", description: "为汽车整车出口与零部件企业呈现车型、零部件资料与出口流程，获取海外经销商线索，并按地区建立内容页面。" },
+  twitter: { card: "summary" },
 };
 
 export default function Page() {

@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     languages: { "en": "/services/google-business-profile/", "zh-Hans": "/zh/services/google-business-profile/", "x-default": "/services/google-business-profile/" },
   },
   openGraph: { siteName: "HUXENTECH", type: "website", url: "/zh/services/google-business-profile/", title: "谷歌公司简介 | HUXENTECH", description: "借助符合条件的 Google 商家资料，在当地建立一致的形象。" },
-  twitter: { card: "summary", title: "谷歌公司简介 | HUXENTECH", description: "借助符合条件的 Google 商家资料，在当地建立一致的形象。" },
+  twitter: { card: "summary" },
 };
 
 export default function Page() {

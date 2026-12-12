@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     languages: { "en": "/work/kk-timbermax/", "zh-Hans": "/zh/work/kk-timbermax/", "x-default": "/work/kk-timbermax/" },
   },
   openGraph: { siteName: "HUXENTECH", type: "website", url: "/zh/work/kk-timbermax/", title: "KK TimberMax 木地板品牌网站案例 | HUXENTECH", description: "案例：为木地板品牌 KK TimberMax 建设产品与品牌网站，突出产品视觉、实用信息与面向不同客户的选购路径。" },
-  twitter: { card: "summary", title: "KK TimberMax 木地板品牌网站案例 | HUXENTECH", description: "案例：为木地板品牌 KK TimberMax 建设产品与品牌网站，突出产品视觉、实用信息与面向不同客户的选购路径。" },
+  twitter: { card: "summary" },
 };
 
 export default function Page() {

@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     languages: { "en": "/industries/ecommerce/", "zh-Hans": "/zh/industries/ecommerce/", "x-default": "/industries/ecommerce/" },
   },
   openGraph: { siteName: "HUXENTECH", type: "website", url: "/zh/industries/ecommerce/", title: "跨境电商独立站与购物广告 | HUXENTECH", description: "为跨境电商品牌优化产品分类、商品详情、购物体验与支付物流说明，配合Google购物广告与转化优化，提升独立站销售。" },
-  twitter: { card: "summary", title: "跨境电商独立站与购物广告 | HUXENTECH", description: "为跨境电商品牌优化产品分类、商品详情、购物体验与支付物流说明，配合Google购物广告与转化优化，提升独立站销售。" },
+  twitter: { card: "summary" },
 };
 
 export default function Page() {

@@ -17,18 +17,14 @@ export default function HeroSection() {
         {"\n    "}
         <span className="eyebrow">AI赋能的全球数字营销</span>
         {"\n    "}
-        <h1 id="h1" data-split="">
-          让全球客户找到您。
-          <br />
-          跨越边界，持续增长。
-        </h1>
+        <h1 id="h1" data-split="">让企业在全球市场持续增长</h1>
         {"\n    "}
-        <p className="lead" data-fade="">我们为海外华人企业及出海中国品牌提供海外营销型网站建设、Google SEO、AI搜索优化（GEO）与数字营销服务。专业团队结合自研AI工具，帮助企业获取高质量询盘，实现可持续增长。</p>
+        <p className="lead" data-fade="">从品牌官网建设到 Google SEO、社交媒体营销与 AI 搜索优化，HUXENTECH 帮助企业提升海外品牌曝光，获取更多优质客户。</p>
         {"\n    "}
         <div className="ctas" data-fade="">
           {"\n      "}
-          <a className="btn btn-grad" href="/zh/free-website-audit/">
-            {"免费网站诊断 "}
+          <a className="btn btn-grad" href="/zh/contact/">
+            {"预约免费咨询 "}
             <i>
               <svg viewBox="0 0 10 10" fill="none" strokeWidth="1.6">
                 <path d="M2 8 8 2M3.5 2H8v4.5" />
@@ -36,7 +32,7 @@ export default function HeroSection() {
             </i>
           </a>
           {"\n      "}
-          <a className="btn btn-ghost" href="/zh/results/">查看增长成果</a>
+          <a className="btn btn-ghost" href="/zh/services/">查看我们的服务</a>
           {"\n    "}
         </div>
         {"\n  "}

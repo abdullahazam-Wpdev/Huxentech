@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     languages: { "en": "/services/shopify/", "zh-Hans": "/zh/services/shopify/", "x-default": "/services/shopify/" },
   },
   openGraph: { siteName: "HUXENTECH", type: "website", url: "/zh/services/shopify/", title: "Shopify 开发 | HUXENTECH", description: "使用 Shopify 构建清晰的店面和购物体验。" },
-  twitter: { card: "summary", title: "Shopify 开发 | HUXENTECH", description: "使用 Shopify 构建清晰的店面和购物体验。" },
+  twitter: { card: "summary" },
 };
 
 export default function Page() {

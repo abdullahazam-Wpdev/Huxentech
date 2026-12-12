@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     languages: { "en": "/insights/overseas-chinese-google/", "zh-Hans": "/zh/insights/overseas-chinese-google/", "x-default": "/insights/overseas-chinese-google/" },
   },
   openGraph: { siteName: "HUXENTECH", type: "website", url: "/zh/insights/overseas-chinese-google/", title: "海外华人企业如何在Google上被找到？HUXENTECH", description: "先明确目标客户，再打通网站、本地信息与实用内容。" },
-  twitter: { card: "summary", title: "海外华人企业如何在Google上被找到？HUXENTECH", description: "先明确目标客户，再打通网站、本地信息与实用内容。" },
+  twitter: { card: "summary" },
 };
 
 export default function Page() {

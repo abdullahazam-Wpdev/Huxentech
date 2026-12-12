@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     languages: { "en": "/services/instagram/", "zh-Hans": "/zh/services/instagram/", "x-default": "/services/instagram/" },
   },
   openGraph: { siteName: "HUXENTECH", type: "website", url: "/zh/services/instagram/", title: "Instagram 营销 | HUXENTECH", description: "开发适合 Instagram 受众的内容和活动。" },
-  twitter: { card: "summary", title: "Instagram 营销 | HUXENTECH", description: "开发适合 Instagram 受众的内容和活动。" },
+  twitter: { card: "summary" },
 };
 
 export default function Page() {

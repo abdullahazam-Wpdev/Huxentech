@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     languages: { "en": "/privacy-policy/", "zh-Hans": "/zh/privacy-policy/", "x-default": "/privacy-policy/" },
   },
   openGraph: { siteName: "HUXENTECH", type: "website", url: "/zh/privacy-policy/", title: "隐私政策 | HUXENTECH", description: "了解HUXENTECH如何收集、使用、存储和保护您通过网站表单及邮件提交的个人信息，以及您享有的相关权利。" },
-  twitter: { card: "summary", title: "隐私政策 | HUXENTECH", description: "了解HUXENTECH如何收集、使用、存储和保护您通过网站表单及邮件提交的个人信息，以及您享有的相关权利。" },
+  twitter: { card: "summary" },
 };
 
 export default function Page() {

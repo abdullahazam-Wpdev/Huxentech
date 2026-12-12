@@ -9,13 +9,13 @@ export default function PlansSection() {
         {"\n    "}
         <h2 id="plh" data-split="">匹配不同发展阶段的合作方案。</h2>
         {"\n    "}
-        <p className="sub" data-fade="">每项合作均围绕您的目标、市场与资源定制。具体服务范围、数量、周期及费用以定制方案和合同为准。</p>
+        <p className="sub" data-fade="">具体服务范围、执行周期及费用将根据企业目标和实际需求定制。</p>
         {"\n    "}
         <div className="plan-grid mc" id="planGrid" style={{ textAlign: "left" }}>
           {"\n      "}
           <div className="plan">
-            <h3>基础建设</h3>
-            <p className="d">适合需要建立可信数字基础的企业。</p>
+            <h3>基础合作</h3>
+            <p className="d">适合希望建立海外线上基础的企业。</p>
             <div className="price">
               {"网站 "}
               <small>+ 搜索基础</small>
@@ -37,11 +37,11 @@ export default function PlansSection() {
           </div>
           {"\n      "}
           <div className="plan hl">
-            <h3>持续增长</h3>
-            <p className="d">适合准备持续获取优质客户的企业。</p>
+            <h3>增长合作</h3>
+            <p className="d">适合希望持续提升流量与询盘的企业。</p>
             <div className="price">
-              {"可见度 "}
-              <small>+ 获客</small>
+              {"品牌曝光 "}
+              <small>+ 客户获取</small>
             </div>
             <ul>
               <li>Google SEO与内容</li>
@@ -60,8 +60,8 @@ export default function PlansSection() {
           </div>
           {"\n      "}
           <div className="plan">
-            <h3>全球拓展</h3>
-            <p className="d">适合拓展新市场的企业。</p>
+            <h3>全球增长</h3>
+            <p className="d">适合有多市场布局和长期增长目标的企业。</p>
             <div className="price">
               {"市场 "}
               <small>+ AI</small>

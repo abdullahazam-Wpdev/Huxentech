@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     languages: { "en": "/insights/manufacturer-b2b-leads/", "zh-Hans": "/zh/insights/manufacturer-b2b-leads/", "x-default": "/insights/manufacturer-b2b-leads/" },
   },
   openGraph: { siteName: "HUXENTECH", type: "website", url: "/zh/insights/manufacturer-b2b-leads/", title: "制造企业获取询盘的数字化基础 | HUXENTECH", description: "海外买家在联系前，需要清楚了解产品、能力与合作流程。" },
-  twitter: { card: "summary", title: "制造企业获取询盘的数字化基础 | HUXENTECH", description: "海外买家在联系前，需要清楚了解产品、能力与合作流程。" },
+  twitter: { card: "summary" },
 };
 
 export default function Page() {

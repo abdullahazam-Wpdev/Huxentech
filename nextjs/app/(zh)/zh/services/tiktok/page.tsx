@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     languages: { "en": "/services/tiktok/", "zh-Hans": "/zh/services/tiktok/", "x-default": "/services/tiktok/" },
   },
   openGraph: { siteName: "HUXENTECH", type: "website", url: "/zh/services/tiktok/", title: "TikTok 营销 | HUXENTECH", description: "围绕您的受众和品牌规划简短的内容。" },
-  twitter: { card: "summary", title: "TikTok 营销 | HUXENTECH", description: "围绕您的受众和品牌规划简短的内容。" },
+  twitter: { card: "summary" },
 };
 
 export default function Page() {

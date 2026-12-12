@@ -1,5 +1,6 @@
 /** Chinese inner pages: ports of /assets/inner-shell.js and /assets/site.js. */
 import { Scope } from "./scope";
+import { initLeadForms } from "./lead-form";
 
 export function initZhShell(): () => void {
   const scope = new Scope();
@@ -90,29 +91,9 @@ export function initResults(): () => void {
   return () => scope.dispose();
 }
 
-/** Port of /assets/contact-form.js: mailto forms (contact + free audit), any field set, localised status. */
+/** Port of /assets/contact-form.js: lead forms (contact + free audit) with real submission. */
 export function initContactForm(): () => void {
   const scope = new Scope();
-  const zh = document.documentElement.lang.startsWith("zh");
-  document.querySelectorAll<HTMLFormElement>(".contact-form").forEach((form) => scope.on(form, "submit", (event) => {
-    event.preventDefault();
-    if (!form.reportValidity()) return;
-    const subject = encodeURIComponent(String(new FormData(form).get("subject") || form.dataset.subject || "Website enquiry"));
-    const lines: string[] = [];
-    form.querySelectorAll<HTMLInputElement | HTMLSelectElement | HTMLTextAreaElement>("input[name],select[name],textarea[name]").forEach((el) => {
-      if (el.name === "subject" || el.type === "hidden") return;
-      let v = "";
-      if (el instanceof HTMLInputElement && el.type === "checkbox") v = el.checked ? el.value : "";
-      else if (el instanceof HTMLSelectElement && el.multiple) v = [...el.selectedOptions].map((o) => o.text).join("、");
-      else v = el.value.trim();
-      if (!v) return;
-      const label = el.type === "checkbox" ? (zh ? "隐私政策" : "Privacy policy") : el.closest("label")?.firstChild?.textContent || el.name;
-      const name = label.replace(/[（(].*$/, "").trim();
-      lines.push(el.tagName === "TEXTAREA" ? `\n${name}:\n${v}` : `${name}: ${v}`);
-    });
-    const status = form.querySelector(".form-status");
-    if (status) status.textContent = zh ? "已为您打开邮件应用，请在邮件中确认并点击发送。如未自动打开，请直接发送邮件至 info@huxentech.com。" : "Your email app has opened with a draft. Press send to submit. If nothing opened, email info@huxentech.com.";
-    location.href = `mailto:info@huxentech.com?subject=${subject}&body=${encodeURIComponent(lines.join("\n"))}`;
-  }));
+  initLeadForms(scope, [...document.querySelectorAll<HTMLFormElement>(".contact-form")]);
   return () => scope.dispose();
 }

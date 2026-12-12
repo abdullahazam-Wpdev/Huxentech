@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     languages: { "en": "/markets/france/", "zh-Hans": "/zh/markets/france/", "x-default": "/markets/france/" },
   },
   openGraph: { siteName: "HUXENTECH", type: "website", url: "/zh/markets/france/", title: "法国市场数字营销与法语网站 | HUXENTECH", description: "进入法国市场的数字营销方案：法语优先的内容、品牌与设计表达、Mentions légales与Cookie合规。目标市场不代表在当地设有办公室。" },
-  twitter: { card: "summary", title: "法国市场数字营销与法语网站 | HUXENTECH", description: "进入法国市场的数字营销方案：法语优先的内容、品牌与设计表达、Mentions légales与Cookie合规。目标市场不代表在当地设有办公室。" },
+  twitter: { card: "summary" },
 };
 
 export default function Page() {

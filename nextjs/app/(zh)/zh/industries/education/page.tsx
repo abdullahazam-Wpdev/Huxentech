@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     languages: { "en": "/industries/education/", "zh-Hans": "/zh/industries/education/", "x-default": "/industries/education/" },
   },
   openGraph: { siteName: "HUXENTECH", type: "website", url: "/zh/industries/education/", title: "国际教育机构网站与招生营销 | HUXENTECH", description: "为国际教育与留学机构展示课程、机构信息与申请流程，面向学生与家长开展多语言内容与招生咨询转化。" },
-  twitter: { card: "summary", title: "国际教育机构网站与招生营销 | HUXENTECH", description: "为国际教育与留学机构展示课程、机构信息与申请流程，面向学生与家长开展多语言内容与招生咨询转化。" },
+  twitter: { card: "summary" },
 };
 
 export default function Page() {

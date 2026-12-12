@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     languages: { "en": "/industries/manufacturing/", "zh-Hans": "/zh/industries/manufacturing/", "x-default": "/industries/manufacturing/" },
   },
   openGraph: { siteName: "HUXENTECH", type: "website", url: "/zh/industries/manufacturing/", title: "制造业外贸网站与B2B SEO | HUXENTECH", description: "为制造企业建设外贸独立站：产品目录、技术参数、OEM/ODM与认证展示，配合B2B SEO与RFQ询盘表单，帮助海外进口商和经销商找到您。" },
-  twitter: { card: "summary", title: "制造业外贸网站与B2B SEO | HUXENTECH", description: "为制造企业建设外贸独立站：产品目录、技术参数、OEM/ODM与认证展示，配合B2B SEO与RFQ询盘表单，帮助海外进口商和经销商找到您。" },
+  twitter: { card: "summary" },
 };
 
 export default function Page() {

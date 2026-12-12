@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     languages: { "en": "/work/statehive/", "zh-Hans": "/zh/work/statehive/", "x-default": "/work/statehive/" },
   },
   openGraph: { siteName: "HUXENTECH", type: "website", url: "/zh/work/statehive/", title: "StateHive 数字平台网站案例 | HUXENTECH", description: "案例：为数字平台 StateHive 建设平台官网，简洁说明平台价值、使用方式与注册或演示路径。" },
-  twitter: { card: "summary", title: "StateHive 数字平台网站案例 | HUXENTECH", description: "案例：为数字平台 StateHive 建设平台官网，简洁说明平台价值、使用方式与注册或演示路径。" },
+  twitter: { card: "summary" },
 };
 
 export default function Page() {

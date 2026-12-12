@@ -109,26 +109,38 @@ export default function Page() {
                   <span>Your email app opens with a draft — nothing is sent until you press send.</span>
                 </div>
                 {"\n  "}
-                <form className="xform" data-mailto="" data-subject="Website enquiry">
+                <form className="xform" data-mailto="" data-subject="Website enquiry" data-form="contact" data-services-required="">
                   <label>
-                    Full name
+                    Full name (required)
                     <input name="name" required autoComplete="name" placeholder="Jane Chen" />
                   </label>
                   <label>
-                    Work email
-                    <input name="email" type="email" required autoComplete="email" placeholder="jane@company.com" />
-                  </label>
-                  <label>
-                    Company
+                    Company (optional)
                     <input name="company" autoComplete="organization" placeholder="Company name" />
                   </label>
                   <label>
-                    Website
-                    <input name="website" type="url" placeholder="https://" />
+                    Work email (required)
+                    <input name="email" type="email" required autoComplete="email" placeholder="jane@company.com" />
+                  </label>
+                  <label>
+                    Target market (optional)
+                    <select name="market">
+                      <option value="">Select a market</option>
+                      <option>United States</option>
+                      <option>Canada</option>
+                      <option>United Kingdom</option>
+                      <option>Germany</option>
+                      <option>France</option>
+                      <option>Australia</option>
+                      <option>Singapore</option>
+                      <option>Malaysia</option>
+                      <option>Several markets</option>
+                      <option>Other</option>
+                    </select>
                   </label>
                   {"\n  "}
                   <fieldset className="xpick">
-                    <legend>What do you need help with?</legend>
+                    <legend>Services needed (required, choose one or more)</legend>
                     <label>
                       <input type="checkbox" name="services" defaultValue="Website" />
                       <span>Website</span>
@@ -160,21 +172,26 @@ export default function Page() {
                   </fieldset>
                   {"\n  "}
                   <label className="wide">
-                    How can we help?
-                    <textarea name="message" rows={4} required placeholder="Tell us about your goals, target markets and timeline." />
+                    Project details (optional)
+                    <textarea name="message" rows={4} placeholder="Tell us about your goals, target markets and timeline." />
                   </label>
                   <input type="hidden" name="subject" defaultValue="Website enquiry" />
+                  <label aria-hidden="true" style={{ position: "absolute", left: "-9999px", width: "1px", height: "1px", overflow: "hidden" }}>
+                    Leave this field empty
+                    <input name="hp" tabIndex={-1} autoComplete="off" />
+                  </label>
                   {"\n  "}
                   <button className="btn btn-grad" type="submit">
-                    {"Send message "}
+                    {"Submit enquiry "}
                     <i>
                       <svg viewBox="0 0 10 10" fill="none" strokeWidth="1.6">
                         <path d="M2 8 8 2M3.5 2H8v4.5" />
                       </svg>
                     </i>
                   </button>
+                  <p className="xform-note xform-status" role="status" aria-live="polite" />
                   <p className="xform-note">
-                    {"By sending, you agree to be contacted about your enquiry. See our "}
+                    {"By submitting, you agree to be contacted about your enquiry. See our "}
                     <a href="/privacy-policy/" style={{ textDecoration: "underline" }}>privacy policy</a>
                     .
                   </p>
@@ -484,124 +501,6 @@ export default function Page() {
                     <span>Integrations</span>
                   </div>
                 </article>
-              </div>
-              <div className="xcar-bar">
-                <i />
-              </div>
-            </div>
-          </div>
-        </section>
-        {"\n"}
-        <section className="xs light">
-          <div className="wrap">
-            <div data-carousel="">
-              <div className="xcar-head">
-                <div>
-                  <span className="eyebrow" data-fade="">Client voices</span>
-                  <h2 data-split="">What working together feels like.</h2>
-                  <p className="" style={{ marginTop: "14px", maxWidth: "520px", color: "var(--dark-mute)" }} data-fade="">Sample testimonials shown for layout — they will be replaced with client-approved quotes before launch.</p>
-                </div>
-                {"\n  "}
-                <div className="xcar-nav">
-                  <button type="button" className="xcar-prev" aria-label="Previous">
-                    <svg viewBox="0 0 14 14" aria-hidden="true">
-                      <use href="#arr" />
-                    </svg>
-                  </button>
-                  <button type="button" className="xcar-next" aria-label="Next">
-                    <svg viewBox="0 0 14 14" aria-hidden="true">
-                      <use href="#arr" />
-                    </svg>
-                  </button>
-                </div>
-              </div>
-              {"\n  "}
-              <div className="xcar-track">
-                <figure className="xquote">
-                  {"\n    "}
-                  <svg className="xquote-m" viewBox="0 0 48 36" aria-hidden="true">
-                    <path d="M0 36V20C0 8 7 1 19 0v8c-6 1-9 5-9 12h9v16zm29 0V20c0-12 7-19 19-20v8c-6 1-9 5-9 12h9v16z" />
-                  </svg>
-                  {"\n    "}
-                  <blockquote>The new website finally explains our capabilities the way buyers ask about them. The enquiries we receive now include the details our sales team needs.</blockquote>
-                  {"\n    "}
-                  <figcaption>
-                    <span className="xquote-av">MC</span>
-                    <span>
-                      <b>Export Sales Manager</b>
-                      <small>Manufacturing company</small>
-                    </span>
-                    <em className="xsample">Sample</em>
-                  </figcaption>
-                </figure>
-                <figure className="xquote">
-                  {"\n    "}
-                  <svg className="xquote-m" viewBox="0 0 48 36" aria-hidden="true">
-                    <path d="M0 36V20C0 8 7 1 19 0v8c-6 1-9 5-9 12h9v16zm29 0V20c0-12 7-19 19-20v8c-6 1-9 5-9 12h9v16z" />
-                  </svg>
-                  {"\n    "}
-                  <blockquote>Clear priorities, regular updates and no exaggerated promises. We always knew what was being worked on and why.</blockquote>
-                  {"\n    "}
-                  <figcaption>
-                    <span className="xquote-av">PS</span>
-                    <span>
-                      <b>Founder</b>
-                      <small>Professional services firm</small>
-                    </span>
-                    <em className="xsample">Sample</em>
-                  </figcaption>
-                </figure>
-                <figure className="xquote">
-                  {"\n    "}
-                  <svg className="xquote-m" viewBox="0 0 48 36" aria-hidden="true">
-                    <path d="M0 36V20C0 8 7 1 19 0v8c-6 1-9 5-9 12h9v16zm29 0V20c0-12 7-19 19-20v8c-6 1-9 5-9 12h9v16z" />
-                  </svg>
-                  {"\n    "}
-                  <blockquote>They planned English and Chinese pages properly instead of just translating. Our local customers can find us much more easily on Maps.</blockquote>
-                  {"\n    "}
-                  <figcaption>
-                    <span className="xquote-av">LB</span>
-                    <span>
-                      <b>Owner</b>
-                      <small>Local business</small>
-                    </span>
-                    <em className="xsample">Sample</em>
-                  </figcaption>
-                </figure>
-                <figure className="xquote">
-                  {"\n    "}
-                  <svg className="xquote-m" viewBox="0 0 48 36" aria-hidden="true">
-                    <path d="M0 36V20C0 8 7 1 19 0v8c-6 1-9 5-9 12h9v16zm29 0V20c0-12 7-19 19-20v8c-6 1-9 5-9 12h9v16z" />
-                  </svg>
-                  {"\n    "}
-                  <blockquote>One team handled design, development and search together, so nothing fell between agencies.</blockquote>
-                  {"\n    "}
-                  <figcaption>
-                    <span className="xquote-av">EB</span>
-                    <span>
-                      <b>Marketing Lead</b>
-                      <small>E-commerce brand</small>
-                    </span>
-                    <em className="xsample">Sample</em>
-                  </figcaption>
-                </figure>
-                <figure className="xquote">
-                  {"\n    "}
-                  <svg className="xquote-m" viewBox="0 0 48 36" aria-hidden="true">
-                    <path d="M0 36V20C0 8 7 1 19 0v8c-6 1-9 5-9 12h9v16zm29 0V20c0-12 7-19 19-20v8c-6 1-9 5-9 12h9v16z" />
-                  </svg>
-                  {"\n    "}
-                  <blockquote>The handover was thorough. Our team can update products and pages without waiting on developers.</blockquote>
-                  {"\n    "}
-                  <figcaption>
-                    <span className="xquote-av">CC</span>
-                    <span>
-                      <b>Operations Manager</b>
-                      <small>Construction company</small>
-                    </span>
-                    <em className="xsample">Sample</em>
-                  </figcaption>
-                </figure>
               </div>
               <div className="xcar-bar">
                 <i />

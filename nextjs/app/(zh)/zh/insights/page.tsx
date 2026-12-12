@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     languages: { "en": "/insights/", "zh-Hans": "/zh/insights/", "x-default": "/insights/" },
   },
   openGraph: { siteName: "HUXENTECH", type: "website", url: "/zh/insights/", title: "跨境发展的想法 | HUXENTECH", description: "关于网站建设、搜索优化、AI搜索与海外获客的实用指南。" },
-  twitter: { card: "summary", title: "跨境发展的想法 | HUXENTECH", description: "关于网站建设、搜索优化、AI搜索与海外获客的实用指南。" },
+  twitter: { card: "summary" },
 };
 
 export default function Page() {

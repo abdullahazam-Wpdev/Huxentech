@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     languages: { "en": "/work/lumina-blooms/", "zh-Hans": "/zh/work/lumina-blooms/", "x-default": "/work/lumina-blooms/" },
   },
   openGraph: { siteName: "HUXENTECH", type: "website", url: "/zh/work/lumina-blooms/", title: "Lumina Blooms 永生花礼品电商网站案例 | HUXENTECH", description: "案例：为永生花礼品品牌 Lumina Blooms 建设电商网站，优化按场合选购、产品细节展示与结账体验。" },
-  twitter: { card: "summary", title: "Lumina Blooms 永生花礼品电商网站案例 | HUXENTECH", description: "案例：为永生花礼品品牌 Lumina Blooms 建设电商网站，优化按场合选购、产品细节展示与结账体验。" },
+  twitter: { card: "summary" },
 };
 
 export default function Page() {

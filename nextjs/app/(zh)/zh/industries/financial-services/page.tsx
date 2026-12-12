@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     languages: { "en": "/industries/financial-services/", "zh-Hans": "/zh/industries/financial-services/", "x-default": "/industries/financial-services/" },
   },
   openGraph: { siteName: "HUXENTECH", type: "website", url: "/zh/industries/financial-services/", title: "金融服务机构网站与合规营销 | HUXENTECH", description: "为金融服务机构建设合规、专业的网站：服务范围、资质披露、风险提示与专业内容，配合受监管行业的广告要求开展数字营销。" },
-  twitter: { card: "summary", title: "金融服务机构网站与合规营销 | HUXENTECH", description: "为金融服务机构建设合规、专业的网站：服务范围、资质披露、风险提示与专业内容，配合受监管行业的广告要求开展数字营销。" },
+  twitter: { card: "summary" },
 };
 
 export default function Page() {

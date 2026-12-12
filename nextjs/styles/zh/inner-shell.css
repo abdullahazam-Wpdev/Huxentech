@@ -72,3 +72,6 @@
 .inner-page .hero h1,.inner-page .hero p,.inner-page .hero .actions{position:relative;z-index:1}
 .inner-page .hero .crumb{right:50px;bottom:0;z-index:1}
 @media(max-width:760px){.inner-page .hero:before{inset:-20% -70% -35%}.inner-page .hero .crumb{right:20px;bottom:0}}
+
+/* sticky WeChat button: bottom-right on phones so it never covers content */
+@media (max-width:760px){.wxfab{top:auto!important;bottom:16px!important;transform:none!important}.wxfab>summary{padding:9px 7px 8px 9px!important;gap:4px!important;font-size:11px!important}.wxfab>div{top:auto!important;bottom:0!important;transform:none!important}}

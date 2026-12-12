@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     languages: { "en": "/industries/accounting/", "zh-Hans": "/zh/industries/accounting/", "x-default": "/industries/accounting/" },
   },
   openGraph: { siteName: "HUXENTECH", type: "website", url: "/zh/industries/accounting/", title: "会计税务事务所网站与本地SEO | HUXENTECH", description: "为会计与税务事务所清晰呈现服务类型、目标客户、服务地区与专业团队，配合本地搜索与预约咨询，获取更多个人与企业客户。" },
-  twitter: { card: "summary", title: "会计税务事务所网站与本地SEO | HUXENTECH", description: "为会计与税务事务所清晰呈现服务类型、目标客户、服务地区与专业团队，配合本地搜索与预约咨询，获取更多个人与企业客户。" },
+  twitter: { card: "summary" },
 };
 
 export default function Page() {

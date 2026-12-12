@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     languages: { "en": "/markets/australia/", "zh-Hans": "/zh/markets/australia/", "x-default": "/markets/australia/" },
   },
   openGraph: { siteName: "HUXENTECH", type: "website", url: "/zh/markets/australia/", title: "澳大利亚市场数字营销与本地SEO | HUXENTECH", description: "进入澳大利亚市场的数字营销方案：直接友好的表达、本地案例与评价、移动端与Google地图优化。目标市场不代表在当地设有办公室。" },
-  twitter: { card: "summary", title: "澳大利亚市场数字营销与本地SEO | HUXENTECH", description: "进入澳大利亚市场的数字营销方案：直接友好的表达、本地案例与评价、移动端与Google地图优化。目标市场不代表在当地设有办公室。" },
+  twitter: { card: "summary" },
 };
 
 export default function Page() {

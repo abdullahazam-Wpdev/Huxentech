@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     languages: { "en": "/services/custom-software/", "zh-Hans": "/zh/services/custom-software/", "x-default": "/services/custom-software/" },
   },
   openGraph: { siteName: "HUXENTECH", type: "website", url: "/zh/services/custom-software/", title: "定制软件开发 | HUXENTECH", description: "为特定业务流程开发定制软件。" },
-  twitter: { card: "summary", title: "定制软件开发 | HUXENTECH", description: "为特定业务流程开发定制软件。" },
+  twitter: { card: "summary" },
 };
 
 export default function Page() {

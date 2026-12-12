@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     languages: { "en": "/industries/construction/", "zh-Hans": "/zh/industries/construction/", "x-default": "/industries/construction/" },
   },
   openGraph: { siteName: "HUXENTECH", type: "website", url: "/zh/industries/construction/", title: "建筑装修公司网站与本地SEO | HUXENTECH", description: "为建筑与装修企业展示项目案例、服务区域与资质，配合Google地图、本地评价和报价咨询流程，获取更多本地项目询价。" },
-  twitter: { card: "summary", title: "建筑装修公司网站与本地SEO | HUXENTECH", description: "为建筑与装修企业展示项目案例、服务区域与资质，配合Google地图、本地评价和报价咨询流程，获取更多本地项目询价。" },
+  twitter: { card: "summary" },
 };
 
 export default function Page() {

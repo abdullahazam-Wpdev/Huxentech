@@ -13,7 +13,7 @@ export default function ProductSection() {
             {"\n        "}
             <span className="eyebrow">自研AI技术</span>
             {"\n        "}
-            <h2 id="ph" data-split="">不止于营销服务，更以自研AI技术提升执行效率。</h2>
+            <h2 id="ph" data-split="">AI 驱动的数字营销增长平台</h2>
             {"\n        "}
             <div className="ctas">
               {"\n          "}
@@ -32,7 +32,7 @@ export default function ProductSection() {
             {"\n      "}
           </div>
           {"\n      "}
-          <p>HUXENTECH将专业营销服务与Willdou AI技术结合，覆盖SEO研究、网站诊断、内容策划及社交媒体工作流等场景。我们以专业团队制定策略，并通过技术工具提升执行效率与协作质量。下方为演示界面，所示均为示例数据与模拟操作。</p>
+          <p>Willdou AI 正在整合 SEO、GEO 与数字营销工作流程，帮助企业提升营销效率，实现更系统化的增长管理。以下内容为功能演示数据，仅用于展示平台能力。</p>
           {"\n    "}
         </div>
         {"\n    "}
@@ -136,7 +136,7 @@ export default function ProductSection() {
                   <em>HUXENTECH</em>
                 </h4>
                 {"\n          "}
-                <p className="wd-sub">{"演示界面 / 示例数据 · SEO、社媒与AI工作台集中一处"}</p>
+                <p className="wd-sub">以下内容为功能演示数据，仅用于展示平台能力。</p>
                 {"\n          "}
                 <div className="wd-quick">
                   <button type="button" data-ask="为春季新品发布生成一张宣传图">生成图片</button>
@@ -338,7 +338,7 @@ export default function ProductSection() {
                         </div>
                         {"\n                  "}
                         <div>
-                          <span>链接情况</span>
+                          <span>外链</span>
                           <div className="bar">
                             <span style={{ "--v": "86%" } as CSSProperties} />
                           </div>
@@ -432,8 +432,8 @@ export default function ProductSection() {
                         <tr>
                           <th data-k="0">关键词</th>
                           <th data-k="1">目标市场</th>
-                          <th data-k="2">搜索量</th>
-                          <th data-k="3">排名</th>
+                          <th data-k="2">月均搜索量</th>
+                          <th data-k="3">关键词排名</th>
                           <th>趋势</th>
                         </tr>
                       </thead>

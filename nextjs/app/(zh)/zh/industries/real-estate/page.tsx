@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     languages: { "en": "/industries/real-estate/", "zh-Hans": "/zh/industries/real-estate/", "x-default": "/industries/real-estate/" },
   },
   openGraph: { siteName: "HUXENTECH", type: "website", url: "/zh/industries/real-estate/", title: "房地产网站与本地搜索营销 | HUXENTECH", description: "为房地产开发商与经纪机构展示项目、服务地区、房产类型与经纪人信息，配合本地搜索和预约看房咨询获取客户。" },
-  twitter: { card: "summary", title: "房地产网站与本地搜索营销 | HUXENTECH", description: "为房地产开发商与经纪机构展示项目、服务地区、房产类型与经纪人信息，配合本地搜索和预约看房咨询获取客户。" },
+  twitter: { card: "summary" },
 };
 
 export default function Page() {

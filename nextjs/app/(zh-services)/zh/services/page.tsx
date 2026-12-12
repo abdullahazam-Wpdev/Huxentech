@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     languages: { "en": "/services/", "zh-Hans": "/zh/services/", "x-default": "/services/" },
   },
   openGraph: { siteName: "HUXENTECH", type: "website", url: "/zh/services/", title: "助力可持续增长的数字服务 | HUXENTECH", description: "将网站、搜索、营销与技术整合为一套切实可行的增长策略。" },
-  twitter: { card: "summary", title: "助力可持续增长的数字服务 | HUXENTECH", description: "将网站、搜索、营销与技术整合为一套切实可行的增长策略。" },
+  twitter: { card: "summary" },
 };
 
 export default function Page() {

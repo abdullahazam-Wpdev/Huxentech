@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     languages: { "en": "/markets/uk/", "zh-Hans": "/zh/markets/uk/", "x-default": "/markets/uk/" },
   },
   openGraph: { siteName: "HUXENTECH", type: "website", url: "/zh/markets/uk/", title: "英国市场数字营销与SEO | HUXENTECH", description: "进入英国市场的数字营销方案：英式英语内容、低调可信的品牌表达、UK GDPR合规与Google搜索策略。目标市场不代表在当地设有办公室。" },
-  twitter: { card: "summary", title: "英国市场数字营销与SEO | HUXENTECH", description: "进入英国市场的数字营销方案：英式英语内容、低调可信的品牌表达、UK GDPR合规与Google搜索策略。目标市场不代表在当地设有办公室。" },
+  twitter: { card: "summary" },
 };
 
 export default function Page() {

@@ -135,19 +135,7 @@ export default function Page() {
           <div className="wrap xb-stats" data-fade="">
             <div>
               <b>
-                <span data-count="12" data-suffix="+">12+</span>
-              </b>
-              <span>Years of digital delivery</span>
-            </div>
-            <div>
-              <b>
-                <span data-count="500" data-suffix="+">500+</span>
-              </b>
-              <span>Projects delivered</span>
-            </div>
-            <div>
-              <b>
-                <span data-count="7" data-suffix="">7</span>
+                <span data-count="8" data-suffix="">8</span>
               </b>
               <span>Target markets</span>
             </div>
@@ -155,7 +143,19 @@ export default function Page() {
               <b>
                 <span data-count="2" data-suffix="">2</span>
               </b>
-              <span>{"China offices · remote delivery"}</span>
+              <span>{"Working languages · EN & 中文"}</span>
+            </div>
+            <div>
+              <b>
+                <span data-count="6" data-suffix="">6</span>
+              </b>
+              <span>Published case studies</span>
+            </div>
+            <div>
+              <b>
+                <span data-count="12" data-suffix="">12</span>
+              </b>
+              <span>Industries supported</span>
             </div>
           </div>
           {"\n  "}

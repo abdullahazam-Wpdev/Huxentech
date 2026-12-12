@@ -45,5 +45,15 @@
         }
       ]
     }
+  ],
+  "rewrites": [
+    {
+      "source": "/api/contact/",
+      "destination": "https://huxentech-nextjs.vercel.app/api/contact/"
+    },
+    {
+      "source": "/api/contact",
+      "destination": "https://huxentech-nextjs.vercel.app/api/contact/"
+    }
   ]
 }

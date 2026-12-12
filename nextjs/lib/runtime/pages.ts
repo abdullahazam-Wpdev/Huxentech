@@ -6,6 +6,7 @@ import { buildChoreography, type Keyframe } from "./choreography";
 import { createDust, createField, initialState, type FieldState } from "./field";
 import { gsap, ScrollTrigger, setupGsap, setupLenis } from "./gsap";
 import { $, $$, Scope, splitWords } from "./scope";
+import { initLeadForms } from "./lead-form";
 
 export function initPages(): () => void {
   const scope = new Scope();
@@ -135,14 +136,8 @@ export function initPages(): () => void {
     }));
   });
 
-  /* mailto forms */
-  $$<HTMLFormElement>("form[data-mailto]").forEach((form) => scope.on(form, "submit", (e) => {
-    e.preventDefault(); if (!form.reportValidity()) return;
-    const d = new FormData(form);
-    const subject = encodeURIComponent(String(d.get("subject") || form.dataset.subject || "Website enquiry"));
-    const body = [...d.entries()].filter(([k, v]) => k !== "subject" && v).map(([k, v]) => `${k[0].toUpperCase() + k.slice(1)}: ${v}`).join("\n");
-    location.href = `mailto:info@huxentech.com?subject=${subject}&body=${encodeURIComponent(body)}`;
-  }));
+  /* lead forms: real submission (/api/contact/) with success / error states */
+  initLeadForms(scope, $$<HTMLFormElement>("form[data-mailto]"));
 
   /* article table of contents */
   const toc = $$<HTMLAnchorElement>(".xtoc a");

@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     languages: { "en": "/services/geo/", "zh-Hans": "/zh/services/geo/", "x-default": "/services/geo/" },
   },
   openGraph: { siteName: "HUXENTECH", type: "website", url: "/zh/services/geo/", title: "AI搜索优化（GEO）服务 | HUXENTECH", description: "GEO（生成式引擎优化）服务：通过清晰的实体信息、结构化内容与可验证的证据，提升品牌在AI搜索中被理解、发现和引用的机会。" },
-  twitter: { card: "summary", title: "AI搜索优化（GEO）服务 | HUXENTECH", description: "GEO（生成式引擎优化）服务：通过清晰的实体信息、结构化内容与可验证的证据，提升品牌在AI搜索中被理解、发现和引用的机会。" },
+  twitter: { card: "summary" },
 };
 
 export default function Page() {
@@ -100,8 +100,8 @@ export default function Page() {
           <div className="shell insight-layout">
             <div>
               <p className="insight-kicker">执行流程与交付内容</p>
-              <h2>GEO如何开展</h2>
-              <p>①品牌与实体信息审查 → ②核心问题与内容规划 → ③内容与结构化数据优化 → ④可信度建设 → ⑤定期检查与调整。交付物包括：实体信息清单、FAQ与内容优化记录、检查报告。</p>
+              <h2>服务流程</h2>
+              <p>需求沟通（品牌与业务信息）→ 策略规划（核心问题与内容规划）→ 项目执行（内容、FAQ与结构化数据优化，可信度建设）→ 数据复盘（AI助手回答检查）→ 持续优化（根据检查结果调整）。交付物包括：实体信息清单、内容优化记录与检查报告。</p>
             </div>
             <div className="insight-aside">
               <svg className="insight-mark" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true">

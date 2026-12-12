@@ -33,3 +33,4 @@
   .aud-grid .acard li{font-size:11.5px!important;padding:5px 10px!important}
   .aud-grid .acard ul{gap:6px!important}
 }
+@media (max-width:760px){.wxfab{top:auto!important;bottom:16px!important;transform:none!important}.wxfab>summary{padding:9px 7px 8px 9px!important;gap:4px!important;font-size:11px!important}.wxfab>div{top:auto!important;bottom:0!important;transform:none!important}}

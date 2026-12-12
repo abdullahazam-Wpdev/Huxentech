@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     languages: { "en": "/free-website-audit/", "zh-Hans": "/zh/free-website-audit/", "x-default": "/free-website-audit/" },
   },
   openGraph: { siteName: "HUXENTECH", type: "website", url: "/zh/free-website-audit/", title: "从更清晰地了解您的网站开始 | HUXENTECH", description: "请求免费的初始网站审核并告诉我们您想要进入哪些市场。我们的团队将跟进讨论适当的后续步骤。" },
-  twitter: { card: "summary", title: "从更清晰地了解您的网站开始 | HUXENTECH", description: "请求免费的初始网站审核并告诉我们您想要进入哪些市场。我们的团队将跟进讨论适当的后续步骤。" },
+  twitter: { card: "summary" },
 };
 
 export default function Page() {
@@ -41,10 +41,10 @@ export default function Page() {
             <div>
               <h2>免费获取网站诊断报告</h2>
               <p>提交网站地址及目标市场，我们将初步评估网站技术SEO、搜索可见度、内容结构及潜在优化机会。实际诊断范围以已接入工具和人工审核能力为准。</p>
-              <div className="notice" style={{ color: "#eee" }}>提交后将打开您的邮件应用并生成草稿，点击发送后我们才会收到请求。本页面不会自动扫描网站或即时生成结果。</div>
+              <div className="notice" style={{ color: "#eee" }}>提交后，我们的团队会人工审核您的网站并与您联系。本页面不会自动扫描网站或即时生成结果。</div>
             </div>
             <div className="contact-reference-form">
-              <form className="contact-form" data-subject="免费网站诊断申请">
+              <form className="contact-form" data-form="audit" data-subject="免费网站诊断申请">
                 <label className="contact-form-wide">
                   网站地址（必填）
                   <input name="website" type="url" required autoComplete="url" placeholder="https://" />
@@ -92,6 +92,10 @@ export default function Page() {
                   </span>
                 </label>
                 <input type="hidden" name="subject" defaultValue="免费网站诊断申请" />
+                <label aria-hidden="true" style={{ position: "absolute", left: "-9999px", width: "1px", height: "1px", overflow: "hidden" }}>
+                  请留空
+                  <input name="hp" tabIndex={-1} autoComplete="off" />
+                </label>
                 <button className="btn btn-primary" type="submit">提交诊断申请 ↗</button>
                 <p className="contact-form-wide form-status" role="status" aria-live="polite" />
               </form>

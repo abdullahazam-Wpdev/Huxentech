@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     languages: { "en": "/services/linkedin/", "zh-Hans": "/zh/services/linkedin/", "x-default": "/services/linkedin/" },
   },
   openGraph: { siteName: "HUXENTECH", type: "website", url: "/zh/services/linkedin/", title: "领英营销 | HUXENTECH", description: "在 LinkedIn 上向专业受众传达您的专业知识。" },
-  twitter: { card: "summary", title: "领英营销 | HUXENTECH", description: "在 LinkedIn 上向专业受众传达您的专业知识。" },
+  twitter: { card: "summary" },
 };
 
 export default function Page() {

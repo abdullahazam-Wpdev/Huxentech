@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     languages: { "en": "/markets/malaysia/", "zh-Hans": "/zh/markets/malaysia/", "x-default": "/markets/malaysia/" },
   },
   openGraph: { siteName: "HUXENTECH", type: "website", url: "/zh/markets/malaysia/", title: "马来西亚市场数字营销与多语言网站 | HUXENTECH", description: "进入马来西亚市场的数字营销方案：马来语、英语与中文多语言内容，WhatsApp沟通、移动端体验与本地信任建设。目标市场不代表在当地设有办公室。" },
-  twitter: { card: "summary", title: "马来西亚市场数字营销与多语言网站 | HUXENTECH", description: "进入马来西亚市场的数字营销方案：马来语、英语与中文多语言内容，WhatsApp沟通、移动端体验与本地信任建设。目标市场不代表在当地设有办公室。" },
+  twitter: { card: "summary" },
 };
 
 export default function Page() {

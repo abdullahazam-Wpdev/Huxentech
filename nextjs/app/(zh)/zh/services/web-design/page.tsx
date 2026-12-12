@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     languages: { "en": "/services/web-design/", "zh-Hans": "/zh/services/web-design/", "x-default": "/services/web-design/" },
   },
   openGraph: { siteName: "HUXENTECH", type: "website", url: "/zh/services/web-design/", title: "海外营销型网站建设 | HUXENTECH", description: "为出海企业建设以转化为导向的海外营销型网站：多语言结构、移动端体验、技术SEO基础与询盘表单，帮助海外客户理解并联系您。" },
-  twitter: { card: "summary", title: "海外营销型网站建设 | HUXENTECH", description: "为出海企业建设以转化为导向的海外营销型网站：多语言结构、移动端体验、技术SEO基础与询盘表单，帮助海外客户理解并联系您。" },
+  twitter: { card: "summary" },
 };
 
 export default function Page() {
@@ -104,8 +104,8 @@ export default function Page() {
           <div className="shell insight-layout">
             <div>
               <p className="insight-kicker">执行流程与交付内容</p>
-              <h2>从需求到上线的流程</h2>
-              <p>①需求沟通与现状诊断 → ②信息架构与内容规划 → ③设计稿确认 → ④开发与内容录入 → ⑤测试（移动端、速度、表单、SEO设置）→ ⑥上线与培训。交付物包括：网站源码或后台账号、页面清单、SEO基础设置记录、使用说明。</p>
+              <h2>服务流程</h2>
+              <p>需求沟通（目标客户、市场与功能需求）→ 策略规划（信息架构、内容与设计方案）→ 项目执行（设计、开发与内容录入，测试后上线）→ 数据复盘（访问与询盘数据）→ 持续优化（页面与转化路径迭代）。交付物包括：网站源码或后台账号、页面清单、SEO基础设置记录与使用说明。</p>
             </div>
             <div className="insight-aside">
               <svg className="insight-mark" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true">

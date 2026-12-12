@@ -66,14 +66,14 @@ export default function Page() {
               <div className="xabout-card">
                 <span className="xtag">At a glance</span>
                 <div className="big">
-                  <span data-count="12" data-suffix="+">12+</span>
+                  <span data-count="8">8</span>
                 </div>
-                <p>Years of digital delivery for businesses reaching new markets.</p>
+                <p>Target markets served through remote collaboration.</p>
                 <hr />
                 <div className="big" style={{ fontSize: "clamp(2.6rem,4vw,3.6rem)" }}>
-                  <span data-count="500" data-suffix="+">500+</span>
+                  <span data-count="12">12</span>
                 </div>
-                <p>Projects delivered across websites, search and marketing.</p>
+                <p>Industries with dedicated solutions.</p>
                 <hr />
                 <div className="xchips" style={{ marginTop: "0" }}>
                   <span className="xchip">USA</span>
@@ -447,124 +447,6 @@ export default function Page() {
                     <span>Integrations</span>
                   </div>
                 </article>
-              </div>
-              <div className="xcar-bar">
-                <i />
-              </div>
-            </div>
-          </div>
-        </section>
-        {"\n"}
-        <section className="xs light">
-          <div className="wrap">
-            <div data-carousel="">
-              <div className="xcar-head">
-                <div>
-                  <span className="eyebrow" data-fade="">Client voices</span>
-                  <h2 data-split="">What working together feels like.</h2>
-                  <p className="" style={{ marginTop: "14px", maxWidth: "520px", color: "var(--dark-mute)" }} data-fade="">Sample testimonials shown for layout — they will be replaced with client-approved quotes before launch.</p>
-                </div>
-                {"\n  "}
-                <div className="xcar-nav">
-                  <button type="button" className="xcar-prev" aria-label="Previous">
-                    <svg viewBox="0 0 14 14" aria-hidden="true">
-                      <use href="#arr" />
-                    </svg>
-                  </button>
-                  <button type="button" className="xcar-next" aria-label="Next">
-                    <svg viewBox="0 0 14 14" aria-hidden="true">
-                      <use href="#arr" />
-                    </svg>
-                  </button>
-                </div>
-              </div>
-              {"\n  "}
-              <div className="xcar-track">
-                <figure className="xquote">
-                  {"\n    "}
-                  <svg className="xquote-m" viewBox="0 0 48 36" aria-hidden="true">
-                    <path d="M0 36V20C0 8 7 1 19 0v8c-6 1-9 5-9 12h9v16zm29 0V20c0-12 7-19 19-20v8c-6 1-9 5-9 12h9v16z" />
-                  </svg>
-                  {"\n    "}
-                  <blockquote>The new website finally explains our capabilities the way buyers ask about them. The enquiries we receive now include the details our sales team needs.</blockquote>
-                  {"\n    "}
-                  <figcaption>
-                    <span className="xquote-av">MC</span>
-                    <span>
-                      <b>Export Sales Manager</b>
-                      <small>Manufacturing company</small>
-                    </span>
-                    <em className="xsample">Sample</em>
-                  </figcaption>
-                </figure>
-                <figure className="xquote">
-                  {"\n    "}
-                  <svg className="xquote-m" viewBox="0 0 48 36" aria-hidden="true">
-                    <path d="M0 36V20C0 8 7 1 19 0v8c-6 1-9 5-9 12h9v16zm29 0V20c0-12 7-19 19-20v8c-6 1-9 5-9 12h9v16z" />
-                  </svg>
-                  {"\n    "}
-                  <blockquote>Clear priorities, regular updates and no exaggerated promises. We always knew what was being worked on and why.</blockquote>
-                  {"\n    "}
-                  <figcaption>
-                    <span className="xquote-av">PS</span>
-                    <span>
-                      <b>Founder</b>
-                      <small>Professional services firm</small>
-                    </span>
-                    <em className="xsample">Sample</em>
-                  </figcaption>
-                </figure>
-                <figure className="xquote">
-                  {"\n    "}
-                  <svg className="xquote-m" viewBox="0 0 48 36" aria-hidden="true">
-                    <path d="M0 36V20C0 8 7 1 19 0v8c-6 1-9 5-9 12h9v16zm29 0V20c0-12 7-19 19-20v8c-6 1-9 5-9 12h9v16z" />
-                  </svg>
-                  {"\n    "}
-                  <blockquote>They planned English and Chinese pages properly instead of just translating. Our local customers can find us much more easily on Maps.</blockquote>
-                  {"\n    "}
-                  <figcaption>
-                    <span className="xquote-av">LB</span>
-                    <span>
-                      <b>Owner</b>
-                      <small>Local business</small>
-                    </span>
-                    <em className="xsample">Sample</em>
-                  </figcaption>
-                </figure>
-                <figure className="xquote">
-                  {"\n    "}
-                  <svg className="xquote-m" viewBox="0 0 48 36" aria-hidden="true">
-                    <path d="M0 36V20C0 8 7 1 19 0v8c-6 1-9 5-9 12h9v16zm29 0V20c0-12 7-19 19-20v8c-6 1-9 5-9 12h9v16z" />
-                  </svg>
-                  {"\n    "}
-                  <blockquote>One team handled design, development and search together, so nothing fell between agencies.</blockquote>
-                  {"\n    "}
-                  <figcaption>
-                    <span className="xquote-av">EB</span>
-                    <span>
-                      <b>Marketing Lead</b>
-                      <small>E-commerce brand</small>
-                    </span>
-                    <em className="xsample">Sample</em>
-                  </figcaption>
-                </figure>
-                <figure className="xquote">
-                  {"\n    "}
-                  <svg className="xquote-m" viewBox="0 0 48 36" aria-hidden="true">
-                    <path d="M0 36V20C0 8 7 1 19 0v8c-6 1-9 5-9 12h9v16zm29 0V20c0-12 7-19 19-20v8c-6 1-9 5-9 12h9v16z" />
-                  </svg>
-                  {"\n    "}
-                  <blockquote>The handover was thorough. Our team can update products and pages without waiting on developers.</blockquote>
-                  {"\n    "}
-                  <figcaption>
-                    <span className="xquote-av">CC</span>
-                    <span>
-                      <b>Operations Manager</b>
-                      <small>Construction company</small>
-                    </span>
-                    <em className="xsample">Sample</em>
-                  </figcaption>
-                </figure>
               </div>
               <div className="xcar-bar">
                 <i />

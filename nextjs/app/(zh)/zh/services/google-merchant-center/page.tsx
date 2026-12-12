@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     languages: { "en": "/services/google-merchant-center/", "zh-Hans": "/zh/services/google-merchant-center/", "x-default": "/services/google-merchant-center/" },
   },
   openGraph: { siteName: "HUXENTECH", type: "website", url: "/zh/services/google-merchant-center/", title: "谷歌商业中心 | HUXENTECH", description: "为符合条件的 Google 购物体验准备产品信息。" },
-  twitter: { card: "summary", title: "谷歌商业中心 | HUXENTECH", description: "为符合条件的 Google 购物体验准备产品信息。" },
+  twitter: { card: "summary" },
 };
 
 export default function Page() {
