@@ -21,3 +21,12 @@
 .legal-notice{padding:24px;background:#fff;border:1px solid #d7cee8;border-radius:12px}.legal-notice strong{color:#4c357c}.legal-notice p{margin:10px 0 0}
 .fbot nav{flex-wrap:wrap}
 @media(max-width:760px){.contact-layout,.legal-layout{grid-template-columns:1fr;gap:42px}.legal-layout aside{position:static}.contact-details{margin-top:35px}.contact-panel{padding:26px}.fbot nav{gap:12px 18px}}
+
+/* Round 2: audit form (select + multi-select + consent checkbox) in the underline field style */
+.contact-form select{width:100%;padding:10px 4px;border:0;border-bottom:1px solid #bab4c4;border-radius:0;background:transparent;color:#191522;font:inherit;font-weight:400}
+.contact-form select[multiple]{padding:4px;border:1px solid #bab4c4;border-radius:6px;scrollbar-width:thin}
+.contact-form select[multiple] option{padding:5px 8px;border-radius:4px}
+.contact-form input[type=checkbox]{width:16px;height:16px;padding:0;margin:0 6px 0 0;vertical-align:-3px;accent-color:#7051b3}
+.contact-form label span{font-weight:400;line-height:1.6}
+.contact-form .form-status{margin:0;font-size:13px;color:#4a3fb0}
+.contact-form label span a{color:#4a3fb0;text-decoration:underline;text-underline-offset:2px}

@@ -1,0 +1,80 @@
+# HUXENTECH
+
+> HUXENTECH helps overseas Chinese businesses and Chinese companies expanding internationally with website development, Google SEO, GEO (generative engine optimisation), digital advertising, social media marketing and AI automation. The team is based in China and works remotely with clients in the United States, Canada, the United Kingdom, Europe, Australia, Singapore and Malaysia.
+
+Contact: info@huxentech.com · +86 158 6784 9392. Results and rankings are never guaranteed; scope and reporting are agreed with each client.
+
+## Key pages
+
+- [Services](https://huxentech1122.vercel.app/services/): all services
+- [Industries](https://huxentech1122.vercel.app/industries/): sectors we support
+- [Markets](https://huxentech1122.vercel.app/markets/): target markets
+- [Work](https://huxentech1122.vercel.app/work/): case studies
+- [About](https://huxentech1122.vercel.app/about/): team and approach
+- [Contact](https://huxentech1122.vercel.app/contact/): get in touch
+- [Free website audit](https://huxentech1122.vercel.app/free-website-audit/): request an initial review
+
+## Services
+
+- [Website Development for international growth](https://huxentech1122.vercel.app/services/web-design/): Build a credible, fast and accessible website that helps the right visitors understand your offer and take the next step.
+- [Google SEO for international growth](https://huxentech1122.vercel.app/services/seo/): Build a sustainable search presence through technical SEO, useful content and a clear view of the opportunities that matter.
+- [GEO Optimization for international growth](https://huxentech1122.vercel.app/services/geo/): Improve the clarity, accessibility and evidence behind your content for AI-assisted discovery alongside traditional search.
+- [Local SEO & Google Maps for international growth](https://huxentech1122.vercel.app/services/local-seo/): Strengthen local discovery with relevant location content and a consistent Google Business Profile where eligible.
+- [Digital Advertising for international growth](https://huxentech1122.vercel.app/services/advertising/): Plan and improve Google and Meta campaigns around customer intent, measurable actions and business priorities.
+- [Social Media Marketing for international growth](https://huxentech1122.vercel.app/services/social-media/): Build awareness and stronger relationships with social content shaped around the people you want to reach.
+- [E-commerce Growth for international growth](https://huxentech1122.vercel.app/services/ecommerce/): Connect storefront experience, product discovery and marketing to support a more useful shopping journey.
+- [AI & Automation for international growth](https://huxentech1122.vercel.app/services/ai-automation/): Explore practical AI and automation opportunities for research, content and repeatable digital workflows.
+- [Custom Software Development for international growth](https://huxentech1122.vercel.app/services/custom-software/): Explore tailored software for specific business workflows.
+- [Facebook Marketing for international growth](https://huxentech1122.vercel.app/services/facebook/): Connect with relevant audiences through Facebook content and campaigns.
+- [Google Ads Management for international growth](https://huxentech1122.vercel.app/services/google-ads/): Reach searchers with campaigns aligned to business objectives.
+- [Google Business Profile for international growth](https://huxentech1122.vercel.app/services/google-business-profile/): Build a consistent local presence with an eligible Google Business Profile.
+- [Google Merchant Center for international growth](https://huxentech1122.vercel.app/services/google-merchant-center/): Prepare product information for eligible Google shopping experiences.
+- [Instagram Marketing for international growth](https://huxentech1122.vercel.app/services/instagram/): Develop content and campaigns suited to Instagram audiences.
+- [LinkedIn Marketing for international growth](https://huxentech1122.vercel.app/services/linkedin/): Communicate your expertise to professional audiences on LinkedIn.
+- [Meta Ads Management for international growth](https://huxentech1122.vercel.app/services/meta-ads/): Plan audience-focused advertising across Meta platforms.
+- [Shopify Development for international growth](https://huxentech1122.vercel.app/services/shopify/): Build a clear storefront and shopping experience using Shopify.
+- [TikTok Marketing for international growth](https://huxentech1122.vercel.app/services/tiktok/): Plan short-form content around your audience and brand.
+- [Website Maintenance for international growth](https://huxentech1122.vercel.app/services/website-maintenance/): Plan updates, reviews and support for an existing website.
+- [WordPress Development for international growth](https://huxentech1122.vercel.app/services/wordpress/): Create a manageable, responsive website on WordPress.
+
+## Industries
+
+- [Manufacturing websites & digital marketing](https://huxentech1122.vercel.app/industries/manufacturing/): Present products, production capabilities and enquiry information in a way that supports informed B2B conversations.
+- [Construction websites & digital marketing](https://huxentech1122.vercel.app/industries/construction/): Give homeowners, developers and commercial buyers clear information about your services, projects and process.
+- [E-commerce websites & digital marketing](https://huxentech1122.vercel.app/industries/ecommerce/): Improve the journey from product discovery to a confident purchase across devices and channels.
+- [Automotive websites & digital marketing](https://huxentech1122.vercel.app/industries/automotive/): Present vehicles, services and export capabilities with useful information and clear next steps.
+- [Education websites & digital marketing](https://huxentech1122.vercel.app/industries/education/): Organize programmes, guidance and next steps around the questions international students ask.
+- [Healthcare websites & digital marketing](https://huxentech1122.vercel.app/industries/healthcare/): Help people find clear, accessible information about your services while respecting applicable healthcare rules.
+- [Law firms websites & digital marketing](https://huxentech1122.vercel.app/industries/law-firms/): Clear practice-area content, search visibility and thoughtful enquiry paths can help a firm connect with people facing complex legal questions.
+- [Accounting websites & digital marketing](https://huxentech1122.vercel.app/industries/accounting/): Explain your services clearly to individuals and businesses seeking accounting or tax support.
+- [Financial services websites & digital marketing](https://huxentech1122.vercel.app/industries/financial-services/): Build a credible digital experience that explains your offer and supports compliant communications.
+- [Immigration websites & digital marketing](https://huxentech1122.vercel.app/industries/immigration/): Create an accessible digital presence that helps prospective clients understand services and seek appropriate advice.
+- [Local business websites & digital marketing](https://huxentech1122.vercel.app/industries/local-business/): Connect local search, your website and clear contact paths to help nearby customers discover your services.
+- [Real estate websites & digital marketing](https://huxentech1122.vercel.app/industries/real-estate/): Give buyers, sellers and investors a clear path through your services and property information.
+
+## Markets
+
+- [Websites & digital marketing for United States](https://huxentech1122.vercel.app/markets/usa/): Digital growth support for overseas Chinese businesses and companies reaching customers in United States. We work remotely and tailor the approach to your 
+- [Websites & digital marketing for Canada](https://huxentech1122.vercel.app/markets/canada/): Digital growth support for overseas Chinese businesses and companies reaching customers in Canada. We work remotely and tailor the approach to your market.
+- [Websites & digital marketing for United Kingdom](https://huxentech1122.vercel.app/markets/uk/): Digital growth support for overseas Chinese businesses and companies reaching customers in United Kingdom. We work remotely and tailor the approach to your
+- [Websites & digital marketing for Germany](https://huxentech1122.vercel.app/markets/germany/): Digital growth support for overseas Chinese businesses and companies reaching customers in Germany. We work remotely and tailor the approach to your market
+- [Websites & digital marketing for France](https://huxentech1122.vercel.app/markets/france/): Digital growth support for overseas Chinese businesses and companies reaching customers in France. We work remotely and tailor the approach to your market.
+- [Websites & digital marketing for Australia](https://huxentech1122.vercel.app/markets/australia/): Digital growth support for overseas Chinese businesses and companies reaching customers in Australia. We work remotely and tailor the approach to your mark
+- [Websites & digital marketing for Singapore](https://huxentech1122.vercel.app/markets/singapore/): Digital growth support for overseas Chinese businesses and companies reaching customers in Singapore. We work remotely and tailor the approach to your mark
+- [Websites & digital marketing for Malaysia](https://huxentech1122.vercel.app/markets/malaysia/): Digital growth support for overseas Chinese businesses and companies reaching customers in Malaysia. We work remotely and tailor the approach to your marke
+
+## Case studies
+
+- [KK Global Constructions — case study](https://huxentech1122.vercel.app/work/kk-global-constructions/): KK Global Constructions: a corporate website for construction & property development, featured in the HUXENTECH portfolio.
+- [KK TimberMax — case study](https://huxentech1122.vercel.app/work/kk-timbermax/): KK TimberMax: a product & brand website for timber flooring, featured in the HUXENTECH portfolio.
+- [Fujian Jinkaili — case study](https://huxentech1122.vercel.app/work/fujian-jinkaili/): Fujian Jinkaili: a b2b manufacturer website for hygiene products manufacturing, featured in the HUXENTECH portfolio.
+- [StateHive — case study](https://huxentech1122.vercel.app/work/statehive/): StateHive: a platform website for digital platform, featured in the HUXENTECH portfolio.
+- [Lumina Blooms — case study](https://huxentech1122.vercel.app/work/lumina-blooms/): Lumina Blooms: a e-commerce store for preserved flowers & floral gifts, featured in the HUXENTECH portfolio.
+- [VoltBridge Auto — case study](https://huxentech1122.vercel.app/work/voltbridge-auto/): VoltBridge Auto: a export platform website for automotive & ev export, featured in the HUXENTECH portfolio.
+
+## Guides
+
+- [SEO vs GEO: how do they work together?](https://huxentech1122.vercel.app/insights/seo-vs-geo/): Traditional search and AI-assisted discovery both reward clear, useful and accessible information. Here is how to plan for both without doubling your workload.
+- [How overseas Chinese businesses can get found on Google](https://huxentech1122.vercel.app/insights/overseas-chinese-google/): Practical steps to make a local business easier to find for customers searching in English, Chinese or both.
+- [International customer acquisition for law firms](https://huxentech1122.vercel.app/insights/law-firm-international-acquisition/): How law firms can help prospective clients across borders find, understand and trust their expertise.
+- [A practical digital foundation for manufacturer enquiries](https://huxentech1122.vercel.app/insights/manufacturer-b2b-leads/): What international buyers look for before they send an RFQ — and how to give it to them.

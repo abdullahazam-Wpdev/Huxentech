@@ -1,0 +1,35 @@
+/* Copied verbatim from the original index.html <style id="mobile-v2"> block. */
+
+/* ===== homepage — distinct mobile layout (desktop untouched) ===== */
+@media (max-width:760px){
+  /* hero: left-aligned editorial layout */
+  .hero{padding-top:200px!important;text-align:left}
+  .hero-inner{text-align:left}
+  .hero .eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:10.5px;letter-spacing:.22em;padding:7px 12px;border-radius:20px;background:rgba(20,16,40,.7);border:1px solid #ab96ff40}
+  .hero h1{font-size:clamp(2.6rem,12.4vw,3.4rem)!important;line-height:1!important;letter-spacing:-.045em;text-align:left;margin-top:18px}
+  .hero .lead{font-size:15.5px!important;line-height:1.7;margin:20px 0 0!important;max-width:none;text-align:left}
+  .hero .ctas{display:grid!important;grid-template-columns:1fr;gap:10px;justify-items:stretch;margin-top:28px}
+  .hero .ctas .btn{width:100%;justify-content:space-between;height:52px;font-size:15px}
+  .hero .ctas .btn-ghost{justify-content:center;border:1px solid #ffffff1f}
+  /* trust points: swipeable cards */
+  .trust{display:flex!important;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;align-self:stretch;margin-inline:0!important;padding:4px 16px 8px;border-top:0!important;margin-top:44px!important;width:100%!important;max-width:none!important;scroll-padding-inline:16px}
+  .trust::-webkit-scrollbar{display:none}
+  .trust>div{flex:0 0 66%;scroll-snap-align:start;padding:18px!important;border:1px solid #ffffff1a!important;border-radius:18px;background:linear-gradient(160deg,rgba(36,31,72,.75),rgba(13,12,26,.85))}
+  .trust>div b{display:block;font-size:17px;margin-bottom:4px}
+  /* services: compact stacked cards */
+  .row .art{min-height:150px!important;max-height:170px}
+  .row-text{padding:26px 22px!important}
+  .row h3{font-size:1.65rem!important}
+  /* industries: swipe carousel with inline numbers */
+  .aud-grid{display:flex!important;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin-inline:-16px;padding:6px 16px 14px!important;background:none!important;border:0!important}
+  .aud-grid::-webkit-scrollbar{display:none}
+  .aud-grid .acard{flex:0 0 84%;scroll-snap-align:start;min-height:0!important;padding:22px 20px!important;display:grid!important;grid-template-columns:auto 1fr;column-gap:14px;align-content:start;border-radius:22px}
+  .aud-grid .acard>.ix{font-size:2rem!important;line-height:1;margin:2px 0 0}
+  .aud-grid .acard>div{grid-column:2}
+  .aud-grid .acard h3{font-size:1.15rem!important;margin-bottom:6px}
+  .aud-grid .acard p{font-size:14px!important}
+  .aud-grid .acard ul{margin-top:12px!important}
+  .aud-grid .acard{background:linear-gradient(170deg,rgba(26,22,52,.94),rgba(11,10,22,.96))!important;border:1px solid #ffffff1a!important}
+  .aud-grid .acard li{font-size:11.5px!important;padding:5px 10px!important}
+  .aud-grid .acard ul{gap:6px!important}
+}

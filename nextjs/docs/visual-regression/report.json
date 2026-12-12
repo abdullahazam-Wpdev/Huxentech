@@ -1,0 +1,11846 @@
+[
+{
+"browser": "chromium",
+"vw": 1024,
+"route": "/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1024,
+13287
+],
+"nextSize": [
+1024,
+13287
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 30928
+},
+{
+"browser": "chromium",
+"vw": 1024,
+"route": "/about/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1024,
+11060
+],
+"nextSize": [
+1024,
+11060
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 27383
+},
+{
+"browser": "chromium",
+"vw": 1024,
+"route": "/contact/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1024,
+6343
+],
+"nextSize": [
+1024,
+6343
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 10972
+},
+{
+"browser": "chromium",
+"vw": 1024,
+"route": "/free-website-audit/",
+"diffPixels": 4355,
+"diffPct": 0.0494,
+"origSize": [
+1024,
+8607
+],
+"nextSize": [
+1024,
+8607
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 24124
+},
+{
+"browser": "chromium",
+"vw": 1024,
+"route": "/industries/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1024,
+6789
+],
+"nextSize": [
+1024,
+6789
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 14412
+},
+{
+"browser": "chromium",
+"vw": 1024,
+"route": "/industries/healthcare/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1024,
+8002
+],
+"nextSize": [
+1024,
+8002
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 15455
+},
+{
+"browser": "chromium",
+"vw": 1024,
+"route": "/insights/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1024,
+8463
+],
+"nextSize": [
+1024,
+8463
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 25332
+},
+{
+"browser": "chromium",
+"vw": 1024,
+"route": "/insights/law-firm-international-acquisition/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1024,
+5223
+],
+"nextSize": [
+1024,
+5223
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 10000
+},
+{
+"browser": "chromium",
+"vw": 1024,
+"route": "/markets/",
+"diffPixels": 3481,
+"diffPct": 0.0477,
+"origSize": [
+1024,
+7122
+],
+"nextSize": [
+1024,
+7122
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 13813
+},
+{
+"browser": "chromium",
+"vw": 1024,
+"route": "/markets/usa/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1024,
+9392
+],
+"nextSize": [
+1024,
+9392
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 16462
+},
+{
+"browser": "chromium",
+"vw": 1024,
+"route": "/privacy-policy/",
+"diffPixels": 1109,
+"diffPct": 0.031,
+"origSize": [
+1024,
+3495
+],
+"nextSize": [
+1024,
+3495
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 7828
+},
+{
+"browser": "chromium",
+"vw": 1024,
+"route": "/results/",
+"diffPixels": 5370,
+"diffPct": 0.0593,
+"origSize": [
+1024,
+8845
+],
+"nextSize": [
+1024,
+8845
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 13416
+},
+{
+"browser": "chromium",
+"vw": 1024,
+"route": "/services/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1024,
+9394
+],
+"nextSize": [
+1024,
+9394
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 25528
+},
+{
+"browser": "chromium",
+"vw": 1024,
+"route": "/services/seo/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1024,
+10357
+],
+"nextSize": [
+1024,
+10357
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 27843
+},
+{
+"browser": "chromium",
+"vw": 1024,
+"route": "/solutions/overseas-chinese-business/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1024,
+7482
+],
+"nextSize": [
+1024,
+7482
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 13430
+},
+{
+"browser": "chromium",
+"vw": 1024,
+"route": "/testimonials/",
+"diffPixels": 169,
+"diffPct": 0.004,
+"origSize": [
+1024,
+4138
+],
+"nextSize": [
+1024,
+4138
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 8785
+},
+{
+"browser": "chromium",
+"vw": 1024,
+"route": "/work/",
+"diffPixels": 325,
+"diffPct": 0.0039,
+"origSize": [
+1024,
+8071
+],
+"nextSize": [
+1024,
+8071
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 24016
+},
+{
+"browser": "chromium",
+"vw": 1024,
+"route": "/work/statehive/",
+"diffPixels": 248,
+"diffPct": 0.003,
+"origSize": [
+1024,
+8148
+],
+"nextSize": [
+1024,
+8148
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 24050
+},
+{
+"browser": "chromium",
+"vw": 1024,
+"route": "/zh/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1024,
+13011
+],
+"nextSize": [
+1024,
+13011
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 29955
+},
+{
+"browser": "chromium",
+"vw": 1024,
+"route": "/zh/about/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1024,
+5518
+],
+"nextSize": [
+1024,
+5518
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 19571
+},
+{
+"browser": "chromium",
+"vw": 1024,
+"route": "/zh/contact/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1024,
+3370
+],
+"nextSize": [
+1024,
+3370
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 7314
+},
+{
+"browser": "chromium",
+"vw": 1024,
+"route": "/zh/privacy-policy/",
+"diffPixels": 1,
+"diffPct": 0,
+"origSize": [
+1024,
+2965
+],
+"nextSize": [
+1024,
+2965
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 6342
+},
+{
+"browser": "chromium",
+"vw": 1024,
+"route": "/zh/results/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1024,
+6480
+],
+"nextSize": [
+1024,
+6480
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 10730
+},
+{
+"browser": "chromium",
+"vw": 1024,
+"route": "/zh/services/",
+"diffPixels": 55,
+"diffPct": 0.0011,
+"origSize": [
+1024,
+4755
+],
+"nextSize": [
+1024,
+4755
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 18802
+},
+{
+"browser": "chromium",
+"vw": 1024,
+"route": "/zh/services/seo/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1024,
+4553
+],
+"nextSize": [
+1024,
+4553
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 8401
+},
+{
+"browser": "chromium",
+"vw": 1280,
+"route": "/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1280,
+12795
+],
+"nextSize": [
+1280,
+12795
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 33597
+},
+{
+"browser": "chromium",
+"vw": 1280,
+"route": "/about/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1280,
+10954
+],
+"nextSize": [
+1280,
+10954
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 31504
+},
+{
+"browser": "chromium",
+"vw": 1280,
+"route": "/contact/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1280,
+5987
+],
+"nextSize": [
+1280,
+5987
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 12682
+},
+{
+"browser": "chromium",
+"vw": 1280,
+"route": "/free-website-audit/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1280,
+8728
+],
+"nextSize": [
+1280,
+8728
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 26115
+},
+{
+"browser": "chromium",
+"vw": 1280,
+"route": "/industries/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1280,
+6741
+],
+"nextSize": [
+1280,
+6741
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 15198
+},
+{
+"browser": "chromium",
+"vw": 1280,
+"route": "/industries/healthcare/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1280,
+8125
+],
+"nextSize": [
+1280,
+8125
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 17343
+},
+{
+"browser": "chromium",
+"vw": 1280,
+"route": "/insights/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1280,
+7852
+],
+"nextSize": [
+1280,
+7852
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 25361
+},
+{
+"browser": "chromium",
+"vw": 1280,
+"route": "/insights/law-firm-international-acquisition/",
+"diffPixels": 1778,
+"diffPct": 0.0276,
+"origSize": [
+1280,
+5033
+],
+"nextSize": [
+1280,
+5033
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 9966
+},
+{
+"browser": "chromium",
+"vw": 1280,
+"route": "/markets/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1280,
+7072
+],
+"nextSize": [
+1280,
+7072
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 13856
+},
+{
+"browser": "chromium",
+"vw": 1280,
+"route": "/markets/usa/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1280,
+9371
+],
+"nextSize": [
+1280,
+9371
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 18479
+},
+{
+"browser": "chromium",
+"vw": 1280,
+"route": "/privacy-policy/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1280,
+3246
+],
+"nextSize": [
+1280,
+3246
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 8011
+},
+{
+"browser": "chromium",
+"vw": 1280,
+"route": "/results/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1280,
+7846
+],
+"nextSize": [
+1280,
+7846
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 13995
+},
+{
+"browser": "chromium",
+"vw": 1280,
+"route": "/services/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1280,
+9465
+],
+"nextSize": [
+1280,
+9465
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 26407
+},
+{
+"browser": "chromium",
+"vw": 1280,
+"route": "/services/seo/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1280,
+10395
+],
+"nextSize": [
+1280,
+10395
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 29041
+},
+{
+"browser": "chromium",
+"vw": 1280,
+"route": "/solutions/overseas-chinese-business/",
+"diffPixels": 393,
+"diffPct": 0.0039,
+"origSize": [
+1280,
+7793
+],
+"nextSize": [
+1280,
+7793
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 14027
+},
+{
+"browser": "chromium",
+"vw": 1280,
+"route": "/testimonials/",
+"diffPixels": 1112,
+"diffPct": 0.0208,
+"origSize": [
+1280,
+4185
+],
+"nextSize": [
+1280,
+4185
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 9299
+},
+{
+"browser": "chromium",
+"vw": 1280,
+"route": "/work/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1280,
+7989
+],
+"nextSize": [
+1280,
+7989
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 25320
+},
+{
+"browser": "chromium",
+"vw": 1280,
+"route": "/work/statehive/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1280,
+8416
+],
+"nextSize": [
+1280,
+8416
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 26573
+},
+{
+"browser": "chromium",
+"vw": 1280,
+"route": "/zh/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1280,
+12569
+],
+"nextSize": [
+1280,
+12569
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 31447
+},
+{
+"browser": "chromium",
+"vw": 1280,
+"route": "/zh/about/",
+"diffPixels": 269,
+"diffPct": 0.0038,
+"origSize": [
+1280,
+5542
+],
+"nextSize": [
+1280,
+5542
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 20392
+},
+{
+"browser": "chromium",
+"vw": 1280,
+"route": "/zh/contact/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1280,
+3194
+],
+"nextSize": [
+1280,
+3194
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 7469
+},
+{
+"browser": "chromium",
+"vw": 1280,
+"route": "/zh/privacy-policy/",
+"diffPixels": 1,
+"diffPct": 0,
+"origSize": [
+1280,
+2813
+],
+"nextSize": [
+1280,
+2813
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 7161
+},
+{
+"browser": "chromium",
+"vw": 1280,
+"route": "/zh/results/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1280,
+6880
+],
+"nextSize": [
+1280,
+6880
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 11893
+},
+{
+"browser": "chromium",
+"vw": 1280,
+"route": "/zh/services/",
+"diffPixels": 1,
+"diffPct": 0,
+"origSize": [
+1280,
+4739
+],
+"nextSize": [
+1280,
+4739
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 19652
+},
+{
+"browser": "chromium",
+"vw": 1280,
+"route": "/zh/services/seo/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1280,
+4556
+],
+"nextSize": [
+1280,
+4556
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 9070
+},
+{
+"browser": "chromium",
+"vw": 1366,
+"route": "/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1366,
+12791
+],
+"nextSize": [
+1366,
+12791
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 34545
+},
+{
+"browser": "chromium",
+"vw": 1366,
+"route": "/about/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1366,
+11135
+],
+"nextSize": [
+1366,
+11135
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 32102
+},
+{
+"browser": "chromium",
+"vw": 1366,
+"route": "/contact/",
+"diffPixels": 345,
+"diffPct": 0.0041,
+"origSize": [
+1366,
+6098
+],
+"nextSize": [
+1366,
+6098
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 13043
+},
+{
+"browser": "chromium",
+"vw": 1366,
+"route": "/free-website-audit/",
+"diffPixels": 377,
+"diffPct": 0.0031,
+"origSize": [
+1366,
+8932
+],
+"nextSize": [
+1366,
+8932
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 27136
+},
+{
+"browser": "chromium",
+"vw": 1366,
+"route": "/industries/",
+"diffPixels": 329,
+"diffPct": 0.0035,
+"origSize": [
+1366,
+6890
+],
+"nextSize": [
+1366,
+6890
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 15729
+},
+{
+"browser": "chromium",
+"vw": 1366,
+"route": "/industries/healthcare/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1366,
+8149
+],
+"nextSize": [
+1366,
+8149
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 18850
+},
+{
+"browser": "chromium",
+"vw": 1366,
+"route": "/insights/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1366,
+8052
+],
+"nextSize": [
+1366,
+8052
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 25483
+},
+{
+"browser": "chromium",
+"vw": 1366,
+"route": "/insights/law-firm-international-acquisition/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1366,
+5110
+],
+"nextSize": [
+1366,
+5110
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 10165
+},
+{
+"browser": "chromium",
+"vw": 1366,
+"route": "/markets/",
+"diffPixels": 3656,
+"diffPct": 0.0378,
+"origSize": [
+1366,
+7074
+],
+"nextSize": [
+1366,
+7074
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 14172
+},
+{
+"browser": "chromium",
+"vw": 1366,
+"route": "/markets/usa/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1366,
+9398
+],
+"nextSize": [
+1366,
+9398
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 18097
+},
+{
+"browser": "chromium",
+"vw": 1366,
+"route": "/privacy-policy/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1366,
+3289
+],
+"nextSize": [
+1366,
+3289
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 8117
+},
+{
+"browser": "chromium",
+"vw": 1366,
+"route": "/results/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1366,
+7996
+],
+"nextSize": [
+1366,
+7996
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 15180
+},
+{
+"browser": "chromium",
+"vw": 1366,
+"route": "/services/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1366,
+9657
+],
+"nextSize": [
+1366,
+9657
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 28272
+},
+{
+"browser": "chromium",
+"vw": 1366,
+"route": "/services/seo/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1366,
+10610
+],
+"nextSize": [
+1366,
+10610
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 30918
+},
+{
+"browser": "chromium",
+"vw": 1366,
+"route": "/solutions/overseas-chinese-business/",
+"diffPixels": 399,
+"diffPct": 0.0037,
+"origSize": [
+1366,
+7860
+],
+"nextSize": [
+1366,
+7860
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 14250
+},
+{
+"browser": "chromium",
+"vw": 1366,
+"route": "/testimonials/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1366,
+4312
+],
+"nextSize": [
+1366,
+4312
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 10205
+},
+{
+"browser": "chromium",
+"vw": 1366,
+"route": "/work/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1366,
+8196
+],
+"nextSize": [
+1366,
+8196
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 27929
+},
+{
+"browser": "chromium",
+"vw": 1366,
+"route": "/work/statehive/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1366,
+8644
+],
+"nextSize": [
+1366,
+8644
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 27646
+},
+{
+"browser": "chromium",
+"vw": 1366,
+"route": "/zh/",
+"diffPixels": 974,
+"diffPct": 0.0056,
+"origSize": [
+1366,
+12656
+],
+"nextSize": [
+1366,
+12656
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 37205
+},
+{
+"browser": "chromium",
+"vw": 1366,
+"route": "/zh/about/",
+"diffPixels": 1,
+"diffPct": 0,
+"origSize": [
+1366,
+5659
+],
+"nextSize": [
+1366,
+5659
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 20932
+},
+{
+"browser": "chromium",
+"vw": 1366,
+"route": "/zh/contact/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1366,
+3239
+],
+"nextSize": [
+1366,
+3239
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 7478
+},
+{
+"browser": "chromium",
+"vw": 1366,
+"route": "/zh/privacy-policy/",
+"diffPixels": 1,
+"diffPct": 0,
+"origSize": [
+1366,
+2891
+],
+"nextSize": [
+1366,
+2891
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 7345
+},
+{
+"browser": "chromium",
+"vw": 1366,
+"route": "/zh/results/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1366,
+7116
+],
+"nextSize": [
+1366,
+7116
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 11955
+},
+{
+"browser": "chromium",
+"vw": 1366,
+"route": "/zh/services/",
+"diffPixels": 1,
+"diffPct": 0,
+"origSize": [
+1366,
+4859
+],
+"nextSize": [
+1366,
+4859
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 20403
+},
+{
+"browser": "chromium",
+"vw": 1366,
+"route": "/zh/services/seo/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1366,
+4657
+],
+"nextSize": [
+1366,
+4657
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 9704
+},
+{
+"browser": "chromium",
+"vw": 1440,
+"route": "/",
+"diffPixels": 977,
+"diffPct": 0.0053,
+"origSize": [
+1440,
+12794
+],
+"nextSize": [
+1440,
+12794
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 39350
+},
+{
+"browser": "chromium",
+"vw": 1440,
+"route": "/about/",
+"diffPixels": 484,
+"diffPct": 0.003,
+"origSize": [
+1440,
+11113
+],
+"nextSize": [
+1440,
+11113
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 38091
+},
+{
+"browser": "chromium",
+"vw": 1440,
+"route": "/contact/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1440,
+6077
+],
+"nextSize": [
+1440,
+6077
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 14544
+},
+{
+"browser": "chromium",
+"vw": 1440,
+"route": "/cookie-policy/",
+"diffPixels": 422,
+"diffPct": 0.0089,
+"origSize": [
+1440,
+3308
+],
+"nextSize": [
+1440,
+3308
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 9009
+},
+{
+"browser": "chromium",
+"vw": 1440,
+"route": "/free-website-audit/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1440,
+8989
+],
+"nextSize": [
+1440,
+8989
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 29691
+},
+{
+"browser": "chromium",
+"vw": 1440,
+"route": "/industries/",
+"diffPixels": 315,
+"diffPct": 0.0031,
+"origSize": [
+1440,
+6959
+],
+"nextSize": [
+1440,
+6959
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 16545
+},
+{
+"browser": "chromium",
+"vw": 1440,
+"route": "/industries/accounting/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1440,
+8180
+],
+"nextSize": [
+1440,
+8180
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 20598
+},
+{
+"browser": "chromium",
+"vw": 1440,
+"route": "/industries/automotive/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1440,
+8138
+],
+"nextSize": [
+1440,
+8138
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 23123
+},
+{
+"browser": "chromium",
+"vw": 1440,
+"route": "/industries/construction/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1440,
+8222
+],
+"nextSize": [
+1440,
+8222
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 20990
+},
+{
+"browser": "chromium",
+"vw": 1440,
+"route": "/industries/ecommerce/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1440,
+8251
+],
+"nextSize": [
+1440,
+8251
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 20637
+},
+{
+"browser": "chromium",
+"vw": 1440,
+"route": "/industries/education/",
+"diffPixels": 324,
+"diffPct": 0.0028,
+"origSize": [
+1440,
+8151
+],
+"nextSize": [
+1440,
+8151
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 20112
+},
+{
+"browser": "chromium",
+"vw": 1440,
+"route": "/industries/financial-services/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1440,
+8165
+],
+"nextSize": [
+1440,
+8165
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 19920
+},
+{
+"browser": "chromium",
+"vw": 1440,
+"route": "/industries/healthcare/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1440,
+8153
+],
+"nextSize": [
+1440,
+8153
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 19658
+},
+{
+"browser": "chromium",
+"vw": 1440,
+"route": "/industries/immigration/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1440,
+8123
+],
+"nextSize": [
+1440,
+8123
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 19414
+},
+{
+"browser": "chromium",
+"vw": 1440,
+"route": "/industries/law-firms/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1440,
+8293
+],
+"nextSize": [
+1440,
+8293
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 19566
+},
+{
+"browser": "chromium",
+"vw": 1440,
+"route": "/industries/local-business/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1440,
+8123
+],
+"nextSize": [
+1440,
+8123
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 19959
+},
+{
+"browser": "chromium",
+"vw": 1440,
+"route": "/industries/manufacturing/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1440,
+8307
+],
+"nextSize": [
+1440,
+8307
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 19931
+},
+{
+"browser": "chromium",
+"vw": 1440,
+"route": "/industries/real-estate/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1440,
+8097
+],
+"nextSize": [
+1440,
+8097
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 18107
+},
+{
+"browser": "chromium",
+"vw": 1440,
+"route": "/insights/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1440,
+8116
+],
+"nextSize": [
+1440,
+8116
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 30428
+},
+{
+"browser": "chromium",
+"vw": 1440,
+"route": "/insights/law-firm-international-acquisition/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1440,
+5140
+],
+"nextSize": [
+1440,
+5140
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 11730
+},
+{
+"browser": "chromium",
+"vw": 1440,
+"route": "/insights/manufacturer-b2b-leads/",
+"diffPixels": 218,
+"diffPct": 0.0029,
+"origSize": [
+1440,
+5211
+],
+"nextSize": [
+1440,
+5211
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 12042
+},
+{
+"browser": "chromium",
+"vw": 1440,
+"route": "/insights/overseas-chinese-google/",
+"diffPixels": 218,
+"diffPct": 0.0028,
+"origSize": [
+1440,
+5356
+],
+"nextSize": [
+1440,
+5356
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 11356
+},
+{
+"browser": "chromium",
+"vw": 1440,
+"route": "/insights/seo-vs-geo/",
+"diffPixels": 218,
+"diffPct": 0.0027,
+"origSize": [
+1440,
+5700
+],
+"nextSize": [
+1440,
+5700
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 13349
+},
+{
+"browser": "chromium",
+"vw": 1440,
+"route": "/markets/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1440,
+7142
+],
+"nextSize": [
+1440,
+7142
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 16508
+},
+{
+"browser": "chromium",
+"vw": 1440,
+"route": "/markets/australia/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1440,
+9384
+],
+"nextSize": [
+1440,
+9384
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 20215
+},
+{
+"browser": "chromium",
+"vw": 1440,
+"route": "/markets/canada/",
+"diffPixels": 350,
+"diffPct": 0.0026,
+"origSize": [
+1440,
+9342
+],
+"nextSize": [
+1440,
+9342
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 20579
+},
+{
+"browser": "chromium",
+"vw": 1440,
+"route": "/markets/france/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1440,
+9342
+],
+"nextSize": [
+1440,
+9342
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 21100
+},
+{
+"browser": "chromium",
+"vw": 1440,
+"route": "/markets/germany/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1440,
+9342
+],
+"nextSize": [
+1440,
+9342
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 20863
+},
+{
+"browser": "chromium",
+"vw": 1440,
+"route": "/markets/malaysia/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1440,
+9342
+],
+"nextSize": [
+1440,
+9342
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 21625
+},
+{
+"browser": "chromium",
+"vw": 1440,
+"route": "/markets/singapore/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1440,
+9377
+],
+"nextSize": [
+1440,
+9377
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 21168
+},
+{
+"browser": "chromium",
+"vw": 1440,
+"route": "/markets/uk/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1440,
+9377
+],
+"nextSize": [
+1440,
+9377
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 20647
+},
+{
+"browser": "chromium",
+"vw": 1440,
+"route": "/markets/usa/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1440,
+9452
+],
+"nextSize": [
+1440,
+9452
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 21174
+},
+{
+"browser": "chromium",
+"vw": 1440,
+"route": "/privacy-policy/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1440,
+3308
+],
+"nextSize": [
+1440,
+3308
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 9030
+},
+{
+"browser": "chromium",
+"vw": 1440,
+"route": "/results/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1440,
+8156
+],
+"nextSize": [
+1440,
+8156
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 19074
+},
+{
+"browser": "chromium",
+"vw": 1440,
+"route": "/services/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1440,
+9715
+],
+"nextSize": [
+1440,
+9715
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 29266
+},
+{
+"browser": "chromium",
+"vw": 1440,
+"route": "/services/advertising/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1440,
+10550
+],
+"nextSize": [
+1440,
+10550
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 31628
+},
+{
+"browser": "chromium",
+"vw": 1440,
+"route": "/services/ai-automation/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1440,
+9580
+],
+"nextSize": [
+1440,
+9580
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 20140
+},
+{
+"browser": "chromium",
+"vw": 1440,
+"route": "/services/custom-software/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1440,
+9558
+],
+"nextSize": [
+1440,
+9558
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 20033
+},
+{
+"browser": "chromium",
+"vw": 1440,
+"route": "/services/ecommerce/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1440,
+9557
+],
+"nextSize": [
+1440,
+9557
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 20942
+},
+{
+"browser": "chromium",
+"vw": 1440,
+"route": "/services/facebook/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1440,
+10663
+],
+"nextSize": [
+1440,
+10663
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 32200
+},
+{
+"browser": "chromium",
+"vw": 1440,
+"route": "/services/geo/",
+"diffPixels": 360,
+"diffPct": 0.0024,
+"origSize": [
+1440,
+10589
+],
+"nextSize": [
+1440,
+10589
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 33736
+},
+{
+"browser": "chromium",
+"vw": 1440,
+"route": "/services/google-ads/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1440,
+9582
+],
+"nextSize": [
+1440,
+9582
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 19332
+},
+{
+"browser": "chromium",
+"vw": 1440,
+"route": "/services/google-business-profile/",
+"diffPixels": 311,
+"diffPct": 0.0022,
+"origSize": [
+1440,
+9664
+],
+"nextSize": [
+1440,
+9664
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 20453
+},
+{
+"browser": "chromium",
+"vw": 1440,
+"route": "/services/google-merchant-center/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1440,
+9640
+],
+"nextSize": [
+1440,
+9640
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 19843
+},
+{
+"browser": "chromium",
+"vw": 1440,
+"route": "/services/instagram/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1440,
+9574
+],
+"nextSize": [
+1440,
+9574
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 19008
+},
+{
+"browser": "chromium",
+"vw": 1440,
+"route": "/services/linkedin/",
+"diffPixels": 311,
+"diffPct": 0.0022,
+"origSize": [
+1440,
+9664
+],
+"nextSize": [
+1440,
+9664
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 18769
+},
+{
+"browser": "chromium",
+"vw": 1440,
+"route": "/services/local-seo/",
+"diffPixels": 353,
+"diffPct": 0.0023,
+"origSize": [
+1440,
+10671
+],
+"nextSize": [
+1440,
+10671
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 33452
+},
+{
+"browser": "chromium",
+"vw": 1440,
+"route": "/services/meta-ads/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1440,
+10551
+],
+"nextSize": [
+1440,
+10551
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 33889
+},
+{
+"browser": "chromium",
+"vw": 1440,
+"route": "/services/seo/",
+"diffPixels": 353,
+"diffPct": 0.0023,
+"origSize": [
+1440,
+10671
+],
+"nextSize": [
+1440,
+10671
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 33942
+},
+{
+"browser": "chromium",
+"vw": 1440,
+"route": "/services/shopify/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1440,
+9640
+],
+"nextSize": [
+1440,
+9640
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 19419
+},
+{
+"browser": "chromium",
+"vw": 1440,
+"route": "/services/social-media/",
+"diffPixels": 284,
+"diffPct": 0.0019,
+"origSize": [
+1440,
+10623
+],
+"nextSize": [
+1440,
+10623
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 33296
+},
+{
+"browser": "chromium",
+"vw": 1440,
+"route": "/services/tiktok/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1440,
+9574
+],
+"nextSize": [
+1440,
+9574
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 21292
+},
+{
+"browser": "chromium",
+"vw": 1440,
+"route": "/services/web-design/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1440,
+10589
+],
+"nextSize": [
+1440,
+10589
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 32043
+},
+{
+"browser": "chromium",
+"vw": 1440,
+"route": "/services/website-maintenance/",
+"diffPixels": 388,
+"diffPct": 0.0028,
+"origSize": [
+1440,
+9582
+],
+"nextSize": [
+1440,
+9582
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 19975
+},
+{
+"browser": "chromium",
+"vw": 1440,
+"route": "/services/wordpress/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1440,
+9582
+],
+"nextSize": [
+1440,
+9582
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 21375
+},
+{
+"browser": "chromium",
+"vw": 1440,
+"route": "/solutions/chinese-business-global-expansion/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1440,
+7825
+],
+"nextSize": [
+1440,
+7825
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 18604
+},
+{
+"browser": "chromium",
+"vw": 1440,
+"route": "/solutions/overseas-chinese-business/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1440,
+7963
+],
+"nextSize": [
+1440,
+7963
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 18531
+},
+{
+"browser": "chromium",
+"vw": 1440,
+"route": "/terms-of-service/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1440,
+3308
+],
+"nextSize": [
+1440,
+3308
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 9227
+},
+{
+"browser": "chromium",
+"vw": 1440,
+"route": "/testimonials/",
+"diffPixels": 1534,
+"diffPct": 0.0242,
+"origSize": [
+1440,
+4396
+],
+"nextSize": [
+1440,
+4396
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 11478
+},
+{
+"browser": "chromium",
+"vw": 1440,
+"route": "/work/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1440,
+8346
+],
+"nextSize": [
+1440,
+8346
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 29029
+},
+{
+"browser": "chromium",
+"vw": 1440,
+"route": "/work/fujian-jinkaili/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1440,
+8805
+],
+"nextSize": [
+1440,
+8805
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 28510
+},
+{
+"browser": "chromium",
+"vw": 1440,
+"route": "/work/kk-global-constructions/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1440,
+8888
+],
+"nextSize": [
+1440,
+8888
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 28892
+},
+{
+"browser": "chromium",
+"vw": 1440,
+"route": "/work/kk-timbermax/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1440,
+8791
+],
+"nextSize": [
+1440,
+8791
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 28979
+},
+{
+"browser": "chromium",
+"vw": 1440,
+"route": "/work/lumina-blooms/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1440,
+8805
+],
+"nextSize": [
+1440,
+8805
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 27223
+},
+{
+"browser": "chromium",
+"vw": 1440,
+"route": "/work/statehive/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1440,
+8791
+],
+"nextSize": [
+1440,
+8791
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 27401
+},
+{
+"browser": "chromium",
+"vw": 1440,
+"route": "/work/voltbridge-auto/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1440,
+8791
+],
+"nextSize": [
+1440,
+8791
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 28072
+},
+{
+"browser": "chromium",
+"vw": 1440,
+"route": "/zh/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1440,
+12706
+],
+"nextSize": [
+1440,
+12706
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 37913
+},
+{
+"browser": "chromium",
+"vw": 1440,
+"route": "/zh/about/",
+"diffPixels": 1,
+"diffPct": 0,
+"origSize": [
+1440,
+5718
+],
+"nextSize": [
+1440,
+5718
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 21588
+},
+{
+"browser": "chromium",
+"vw": 1440,
+"route": "/zh/contact/",
+"diffPixels": 1,
+"diffPct": 0,
+"origSize": [
+1440,
+3268
+],
+"nextSize": [
+1440,
+3268
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 7985
+},
+{
+"browser": "chromium",
+"vw": 1440,
+"route": "/zh/cookie-policy/",
+"diffPixels": 1,
+"diffPct": 0,
+"origSize": [
+1440,
+2921
+],
+"nextSize": [
+1440,
+2921
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 7793
+},
+{
+"browser": "chromium",
+"vw": 1440,
+"route": "/zh/free-website-audit/",
+"diffPixels": 1,
+"diffPct": 0,
+"origSize": [
+1440,
+3962
+],
+"nextSize": [
+1440,
+3962
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 9348
+},
+{
+"browser": "chromium",
+"vw": 1440,
+"route": "/zh/industries/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1440,
+4111
+],
+"nextSize": [
+1440,
+4111
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 9059
+},
+{
+"browser": "chromium",
+"vw": 1440,
+"route": "/zh/industries/accounting/",
+"diffPixels": 1,
+"diffPct": 0,
+"origSize": [
+1440,
+4497
+],
+"nextSize": [
+1440,
+4497
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 8601
+},
+{
+"browser": "chromium",
+"vw": 1440,
+"route": "/zh/industries/automotive/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1440,
+4469
+],
+"nextSize": [
+1440,
+4469
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 8622
+},
+{
+"browser": "chromium",
+"vw": 1440,
+"route": "/zh/industries/construction/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1440,
+4469
+],
+"nextSize": [
+1440,
+4469
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 8946
+},
+{
+"browser": "chromium",
+"vw": 1440,
+"route": "/zh/industries/ecommerce/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1440,
+4469
+],
+"nextSize": [
+1440,
+4469
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 9444
+},
+{
+"browser": "chromium",
+"vw": 1440,
+"route": "/zh/industries/education/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1440,
+4469
+],
+"nextSize": [
+1440,
+4469
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 9179
+},
+{
+"browser": "chromium",
+"vw": 1440,
+"route": "/zh/industries/financial-services/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1440,
+4469
+],
+"nextSize": [
+1440,
+4469
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 8784
+},
+{
+"browser": "chromium",
+"vw": 1440,
+"route": "/zh/industries/healthcare/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1440,
+4469
+],
+"nextSize": [
+1440,
+4469
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 8908
+},
+{
+"browser": "chromium",
+"vw": 1440,
+"route": "/zh/industries/immigration/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1440,
+4469
+],
+"nextSize": [
+1440,
+4469
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 8698
+},
+{
+"browser": "chromium",
+"vw": 1440,
+"route": "/zh/industries/law-firms/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1440,
+4627
+],
+"nextSize": [
+1440,
+4627
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 10748
+},
+{
+"browser": "chromium",
+"vw": 1440,
+"route": "/zh/industries/local-business/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1440,
+4442
+],
+"nextSize": [
+1440,
+4442
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 9148
+},
+{
+"browser": "chromium",
+"vw": 1440,
+"route": "/zh/industries/manufacturing/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1440,
+4601
+],
+"nextSize": [
+1440,
+4601
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 10174
+},
+{
+"browser": "chromium",
+"vw": 1440,
+"route": "/zh/industries/real-estate/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1440,
+4442
+],
+"nextSize": [
+1440,
+4442
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 8655
+},
+{
+"browser": "chromium",
+"vw": 1440,
+"route": "/zh/insights/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1440,
+3603
+],
+"nextSize": [
+1440,
+3603
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 8527
+},
+{
+"browser": "chromium",
+"vw": 1440,
+"route": "/zh/insights/law-firm-international-acquisition/",
+"diffPixels": 1,
+"diffPct": 0,
+"origSize": [
+1440,
+3699
+],
+"nextSize": [
+1440,
+3699
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 8469
+},
+{
+"browser": "chromium",
+"vw": 1440,
+"route": "/zh/insights/manufacturer-b2b-leads/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1440,
+3699
+],
+"nextSize": [
+1440,
+3699
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 8346
+},
+{
+"browser": "chromium",
+"vw": 1440,
+"route": "/zh/insights/overseas-chinese-google/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1440,
+3725
+],
+"nextSize": [
+1440,
+3725
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 8358
+},
+{
+"browser": "chromium",
+"vw": 1440,
+"route": "/zh/insights/seo-vs-geo/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1440,
+3752
+],
+"nextSize": [
+1440,
+3752
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 8354
+},
+{
+"browser": "chromium",
+"vw": 1440,
+"route": "/zh/markets/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1440,
+3849
+],
+"nextSize": [
+1440,
+3849
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 8999
+},
+{
+"browser": "chromium",
+"vw": 1440,
+"route": "/zh/markets/australia/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1440,
+4493
+],
+"nextSize": [
+1440,
+4493
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 8424
+},
+{
+"browser": "chromium",
+"vw": 1440,
+"route": "/zh/markets/canada/",
+"diffPixels": 1,
+"diffPct": 0,
+"origSize": [
+1440,
+4464
+],
+"nextSize": [
+1440,
+4464
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 8659
+},
+{
+"browser": "chromium",
+"vw": 1440,
+"route": "/zh/markets/france/",
+"diffPixels": 1,
+"diffPct": 0,
+"origSize": [
+1440,
+4436
+],
+"nextSize": [
+1440,
+4436
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 8951
+},
+{
+"browser": "chromium",
+"vw": 1440,
+"route": "/zh/markets/germany/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1440,
+4491
+],
+"nextSize": [
+1440,
+4491
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 8990
+},
+{
+"browser": "chromium",
+"vw": 1440,
+"route": "/zh/markets/malaysia/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1440,
+4493
+],
+"nextSize": [
+1440,
+4493
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 8926
+},
+{
+"browser": "chromium",
+"vw": 1440,
+"route": "/zh/markets/singapore/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1440,
+4436
+],
+"nextSize": [
+1440,
+4436
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 9022
+},
+{
+"browser": "chromium",
+"vw": 1440,
+"route": "/zh/markets/uk/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1440,
+4436
+],
+"nextSize": [
+1440,
+4436
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 8942
+},
+{
+"browser": "chromium",
+"vw": 1440,
+"route": "/zh/markets/usa/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1440,
+4491
+],
+"nextSize": [
+1440,
+4491
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 9245
+},
+{
+"browser": "chromium",
+"vw": 1440,
+"route": "/zh/privacy-policy/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1440,
+2921
+],
+"nextSize": [
+1440,
+2921
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 8183
+},
+{
+"browser": "chromium",
+"vw": 1440,
+"route": "/zh/results/",
+"diffPixels": 246,
+"diffPct": 0.0023,
+"origSize": [
+1440,
+7270
+],
+"nextSize": [
+1440,
+7270
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 13911
+},
+{
+"browser": "chromium",
+"vw": 1440,
+"route": "/zh/services/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1440,
+4924
+],
+"nextSize": [
+1440,
+4924
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 19695
+},
+{
+"browser": "chromium",
+"vw": 1440,
+"route": "/zh/services/advertising/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1440,
+4601
+],
+"nextSize": [
+1440,
+4601
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 9644
+},
+{
+"browser": "chromium",
+"vw": 1440,
+"route": "/zh/services/ai-automation/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1440,
+4601
+],
+"nextSize": [
+1440,
+4601
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 9652
+},
+{
+"browser": "chromium",
+"vw": 1440,
+"route": "/zh/services/custom-software/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1440,
+4162
+],
+"nextSize": [
+1440,
+4162
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 8592
+},
+{
+"browser": "chromium",
+"vw": 1440,
+"route": "/zh/services/ecommerce/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1440,
+4601
+],
+"nextSize": [
+1440,
+4601
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 9752
+},
+{
+"browser": "chromium",
+"vw": 1440,
+"route": "/zh/services/facebook/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1440,
+4134
+],
+"nextSize": [
+1440,
+4134
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 8681
+},
+{
+"browser": "chromium",
+"vw": 1440,
+"route": "/zh/services/geo/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1440,
+4680
+],
+"nextSize": [
+1440,
+4680
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 9401
+},
+{
+"browser": "chromium",
+"vw": 1440,
+"route": "/zh/services/google-ads/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1440,
+4134
+],
+"nextSize": [
+1440,
+4134
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 8576
+},
+{
+"browser": "chromium",
+"vw": 1440,
+"route": "/zh/services/google-business-profile/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1440,
+4162
+],
+"nextSize": [
+1440,
+4162
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 8467
+},
+{
+"browser": "chromium",
+"vw": 1440,
+"route": "/zh/services/google-merchant-center/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1440,
+4134
+],
+"nextSize": [
+1440,
+4134
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 8456
+},
+{
+"browser": "chromium",
+"vw": 1440,
+"route": "/zh/services/instagram/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1440,
+4162
+],
+"nextSize": [
+1440,
+4162
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 8280
+},
+{
+"browser": "chromium",
+"vw": 1440,
+"route": "/zh/services/linkedin/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1440,
+4093
+],
+"nextSize": [
+1440,
+4093
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 8314
+},
+{
+"browser": "chromium",
+"vw": 1440,
+"route": "/zh/services/local-seo/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1440,
+4628
+],
+"nextSize": [
+1440,
+4628
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 9197
+},
+{
+"browser": "chromium",
+"vw": 1440,
+"route": "/zh/services/meta-ads/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1440,
+4134
+],
+"nextSize": [
+1440,
+4134
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 8553
+},
+{
+"browser": "chromium",
+"vw": 1440,
+"route": "/zh/services/seo/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1440,
+4731
+],
+"nextSize": [
+1440,
+4731
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 9571
+},
+{
+"browser": "chromium",
+"vw": 1440,
+"route": "/zh/services/shopify/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1440,
+4134
+],
+"nextSize": [
+1440,
+4134
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 8998
+},
+{
+"browser": "chromium",
+"vw": 1440,
+"route": "/zh/services/social-media/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1440,
+4628
+],
+"nextSize": [
+1440,
+4628
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 9537
+},
+{
+"browser": "chromium",
+"vw": 1440,
+"route": "/zh/services/tiktok/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1440,
+4065
+],
+"nextSize": [
+1440,
+4065
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 8727
+},
+{
+"browser": "chromium",
+"vw": 1440,
+"route": "/zh/services/web-design/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1440,
+4786
+],
+"nextSize": [
+1440,
+4786
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 9777
+},
+{
+"browser": "chromium",
+"vw": 1440,
+"route": "/zh/services/website-maintenance/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1440,
+4065
+],
+"nextSize": [
+1440,
+4065
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 9116
+},
+{
+"browser": "chromium",
+"vw": 1440,
+"route": "/zh/services/wordpress/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1440,
+4162
+],
+"nextSize": [
+1440,
+4162
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 9304
+},
+{
+"browser": "chromium",
+"vw": 1440,
+"route": "/zh/solutions/chinese-business-global-expansion/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1440,
+3936
+],
+"nextSize": [
+1440,
+3936
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 10181
+},
+{
+"browser": "chromium",
+"vw": 1440,
+"route": "/zh/solutions/overseas-chinese-business/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1440,
+3867
+],
+"nextSize": [
+1440,
+3867
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 13300
+},
+{
+"browser": "chromium",
+"vw": 1440,
+"route": "/zh/terms-of-service/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1440,
+2921
+],
+"nextSize": [
+1440,
+2921
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 11332
+},
+{
+"browser": "chromium",
+"vw": 1440,
+"route": "/zh/testimonials/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1440,
+2709
+],
+"nextSize": [
+1440,
+2709
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 12992
+},
+{
+"browser": "chromium",
+"vw": 1440,
+"route": "/zh/work/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1440,
+4889
+],
+"nextSize": [
+1440,
+4889
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 21784
+},
+{
+"browser": "chromium",
+"vw": 1440,
+"route": "/zh/work/fujian-jinkaili/",
+"diffPixels": 1,
+"diffPct": 0,
+"origSize": [
+1440,
+4290
+],
+"nextSize": [
+1440,
+4290
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 16615
+},
+{
+"browser": "chromium",
+"vw": 1440,
+"route": "/zh/work/kk-global-constructions/",
+"diffPixels": 1,
+"diffPct": 0,
+"origSize": [
+1440,
+4343
+],
+"nextSize": [
+1440,
+4343
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 18519
+},
+{
+"browser": "chromium",
+"vw": 1440,
+"route": "/zh/work/kk-timbermax/",
+"diffPixels": 1,
+"diffPct": 0,
+"origSize": [
+1440,
+4290
+],
+"nextSize": [
+1440,
+4290
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 15055
+},
+{
+"browser": "chromium",
+"vw": 1440,
+"route": "/zh/work/lumina-blooms/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1440,
+4290
+],
+"nextSize": [
+1440,
+4290
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 16470
+},
+{
+"browser": "chromium",
+"vw": 1440,
+"route": "/zh/work/statehive/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1440,
+4264
+],
+"nextSize": [
+1440,
+4264
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 12967
+},
+{
+"browser": "chromium",
+"vw": 1440,
+"route": "/zh/work/voltbridge-auto/",
+"diffPixels": 1,
+"diffPct": 0,
+"origSize": [
+1440,
+4264
+],
+"nextSize": [
+1440,
+4264
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 11996
+},
+{
+"browser": "chromium",
+"vw": 1600,
+"route": "/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1600,
+12820
+],
+"nextSize": [
+1600,
+12820
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 38229
+},
+{
+"browser": "chromium",
+"vw": 1600,
+"route": "/about/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1600,
+11231
+],
+"nextSize": [
+1600,
+11231
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 33615
+},
+{
+"browser": "chromium",
+"vw": 1600,
+"route": "/contact/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1600,
+6099
+],
+"nextSize": [
+1600,
+6099
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 13956
+},
+{
+"browser": "chromium",
+"vw": 1600,
+"route": "/free-website-audit/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1600,
+9017
+],
+"nextSize": [
+1600,
+9017
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 28867
+},
+{
+"browser": "chromium",
+"vw": 1600,
+"route": "/industries/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1600,
+6975
+],
+"nextSize": [
+1600,
+6975
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 19943
+},
+{
+"browser": "chromium",
+"vw": 1600,
+"route": "/industries/healthcare/",
+"diffPixels": 373,
+"diffPct": 0.0028,
+"origSize": [
+1600,
+8204
+],
+"nextSize": [
+1600,
+8204
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 21641
+},
+{
+"browser": "chromium",
+"vw": 1600,
+"route": "/insights/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1600,
+8175
+],
+"nextSize": [
+1600,
+8175
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 28519
+},
+{
+"browser": "chromium",
+"vw": 1600,
+"route": "/insights/law-firm-international-acquisition/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1600,
+5163
+],
+"nextSize": [
+1600,
+5163
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 10734
+},
+{
+"browser": "chromium",
+"vw": 1600,
+"route": "/markets/",
+"diffPixels": 401,
+"diffPct": 0.0035,
+"origSize": [
+1600,
+7181
+],
+"nextSize": [
+1600,
+7181
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 16109
+},
+{
+"browser": "chromium",
+"vw": 1600,
+"route": "/markets/usa/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1600,
+9505
+],
+"nextSize": [
+1600,
+9505
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 20017
+},
+{
+"browser": "chromium",
+"vw": 1600,
+"route": "/privacy-policy/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1600,
+3324
+],
+"nextSize": [
+1600,
+3324
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 9590
+},
+{
+"browser": "chromium",
+"vw": 1600,
+"route": "/results/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1600,
+8231
+],
+"nextSize": [
+1600,
+8231
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 17888
+},
+{
+"browser": "chromium",
+"vw": 1600,
+"route": "/services/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1600,
+9759
+],
+"nextSize": [
+1600,
+9759
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 28453
+},
+{
+"browser": "chromium",
+"vw": 1600,
+"route": "/services/seo/",
+"diffPixels": 380,
+"diffPct": 0.0022,
+"origSize": [
+1600,
+10716
+],
+"nextSize": [
+1600,
+10716
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 35774
+},
+{
+"browser": "chromium",
+"vw": 1600,
+"route": "/solutions/overseas-chinese-business/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1600,
+8005
+],
+"nextSize": [
+1600,
+8005
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 16481
+},
+{
+"browser": "chromium",
+"vw": 1600,
+"route": "/testimonials/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1600,
+4434
+],
+"nextSize": [
+1600,
+4434
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 11483
+},
+{
+"browser": "chromium",
+"vw": 1600,
+"route": "/work/",
+"diffPixels": 1205,
+"diffPct": 0.009,
+"origSize": [
+1600,
+8377
+],
+"nextSize": [
+1600,
+8377
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 29683
+},
+{
+"browser": "chromium",
+"vw": 1600,
+"route": "/work/statehive/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1600,
+8840
+],
+"nextSize": [
+1600,
+8840
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 28980
+},
+{
+"browser": "chromium",
+"vw": 1600,
+"route": "/zh/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1600,
+12732
+],
+"nextSize": [
+1600,
+12732
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 39619
+},
+{
+"browser": "chromium",
+"vw": 1600,
+"route": "/zh/about/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1600,
+5765
+],
+"nextSize": [
+1600,
+5765
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 21327
+},
+{
+"browser": "chromium",
+"vw": 1600,
+"route": "/zh/contact/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1600,
+3309
+],
+"nextSize": [
+1600,
+3309
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 7928
+},
+{
+"browser": "chromium",
+"vw": 1600,
+"route": "/zh/privacy-policy/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1600,
+2951
+],
+"nextSize": [
+1600,
+2951
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 8774
+},
+{
+"browser": "chromium",
+"vw": 1600,
+"route": "/zh/results/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1600,
+7298
+],
+"nextSize": [
+1600,
+7298
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 13666
+},
+{
+"browser": "chromium",
+"vw": 1600,
+"route": "/zh/services/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1600,
+4969
+],
+"nextSize": [
+1600,
+4969
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 20594
+},
+{
+"browser": "chromium",
+"vw": 1600,
+"route": "/zh/services/seo/",
+"diffPixels": 5,
+"diffPct": 0.0001,
+"origSize": [
+1600,
+4772
+],
+"nextSize": [
+1600,
+4772
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 9367
+},
+{
+"browser": "chromium",
+"vw": 1920,
+"route": "/",
+"diffPixels": 965,
+"diffPct": 0.0039,
+"origSize": [
+1920,
+12820
+],
+"nextSize": [
+1920,
+12820
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 41620
+},
+{
+"browser": "chromium",
+"vw": 1920,
+"route": "/about/",
+"diffPixels": 423,
+"diffPct": 0.002,
+"origSize": [
+1920,
+11231
+],
+"nextSize": [
+1920,
+11231
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 37612
+},
+{
+"browser": "chromium",
+"vw": 1920,
+"route": "/contact/",
+"diffPixels": 401,
+"diffPct": 0.0034,
+"origSize": [
+1920,
+6099
+],
+"nextSize": [
+1920,
+6099
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 15529
+},
+{
+"browser": "chromium",
+"vw": 1920,
+"route": "/free-website-audit/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1920,
+9017
+],
+"nextSize": [
+1920,
+9017
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 33945
+},
+{
+"browser": "chromium",
+"vw": 1920,
+"route": "/industries/",
+"diffPixels": 403,
+"diffPct": 0.003,
+"origSize": [
+1920,
+6975
+],
+"nextSize": [
+1920,
+6975
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 21365
+},
+{
+"browser": "chromium",
+"vw": 1920,
+"route": "/industries/healthcare/",
+"diffPixels": 392,
+"diffPct": 0.0025,
+"origSize": [
+1920,
+8204
+],
+"nextSize": [
+1920,
+8204
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 23803
+},
+{
+"browser": "chromium",
+"vw": 1920,
+"route": "/insights/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1920,
+8175
+],
+"nextSize": [
+1920,
+8175
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 30856
+},
+{
+"browser": "chromium",
+"vw": 1920,
+"route": "/insights/law-firm-international-acquisition/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1920,
+5163
+],
+"nextSize": [
+1920,
+5163
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 12107
+},
+{
+"browser": "chromium",
+"vw": 1920,
+"route": "/markets/",
+"diffPixels": 469,
+"diffPct": 0.0034,
+"origSize": [
+1920,
+7181
+],
+"nextSize": [
+1920,
+7181
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 19258
+},
+{
+"browser": "chromium",
+"vw": 1920,
+"route": "/markets/usa/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1920,
+9505
+],
+"nextSize": [
+1920,
+9505
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 25639
+},
+{
+"browser": "chromium",
+"vw": 1920,
+"route": "/privacy-policy/",
+"diffPixels": 1112,
+"diffPct": 0.0174,
+"origSize": [
+1920,
+3324
+],
+"nextSize": [
+1920,
+3324
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 10779
+},
+{
+"browser": "chromium",
+"vw": 1920,
+"route": "/results/",
+"diffPixels": 8649,
+"diffPct": 0.0547,
+"origSize": [
+1920,
+8231
+],
+"nextSize": [
+1920,
+8231
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 19367
+},
+{
+"browser": "chromium",
+"vw": 1920,
+"route": "/services/",
+"diffPixels": 409,
+"diffPct": 0.0022,
+"origSize": [
+1920,
+9759
+],
+"nextSize": [
+1920,
+9759
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 31091
+},
+{
+"browser": "chromium",
+"vw": 1920,
+"route": "/services/seo/",
+"diffPixels": 406,
+"diffPct": 0.002,
+"origSize": [
+1920,
+10716
+],
+"nextSize": [
+1920,
+10716
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 34675
+},
+{
+"browser": "chromium",
+"vw": 1920,
+"route": "/solutions/overseas-chinese-business/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1920,
+8005
+],
+"nextSize": [
+1920,
+8005
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 19101
+},
+{
+"browser": "chromium",
+"vw": 1920,
+"route": "/testimonials/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1920,
+4434
+],
+"nextSize": [
+1920,
+4434
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 11888
+},
+{
+"browser": "chromium",
+"vw": 1920,
+"route": "/work/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1920,
+8377
+],
+"nextSize": [
+1920,
+8377
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 34707
+},
+{
+"browser": "chromium",
+"vw": 1920,
+"route": "/work/statehive/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1920,
+8840
+],
+"nextSize": [
+1920,
+8840
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 23395
+},
+{
+"browser": "chromium",
+"vw": 1920,
+"route": "/zh/",
+"diffPixels": 964,
+"diffPct": 0.0039,
+"origSize": [
+1920,
+12732
+],
+"nextSize": [
+1920,
+12732
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 43290
+},
+{
+"browser": "chromium",
+"vw": 1920,
+"route": "/zh/about/",
+"diffPixels": 1,
+"diffPct": 0,
+"origSize": [
+1920,
+5765
+],
+"nextSize": [
+1920,
+5765
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 22822
+},
+{
+"browser": "chromium",
+"vw": 1920,
+"route": "/zh/contact/",
+"diffPixels": 1,
+"diffPct": 0,
+"origSize": [
+1920,
+3309
+],
+"nextSize": [
+1920,
+3309
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 8070
+},
+{
+"browser": "chromium",
+"vw": 1920,
+"route": "/zh/privacy-policy/",
+"diffPixels": 1,
+"diffPct": 0,
+"origSize": [
+1920,
+2951
+],
+"nextSize": [
+1920,
+2951
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 9457
+},
+{
+"browser": "chromium",
+"vw": 1920,
+"route": "/zh/results/",
+"diffPixels": 327,
+"diffPct": 0.0023,
+"origSize": [
+1920,
+7298
+],
+"nextSize": [
+1920,
+7298
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 14887
+},
+{
+"browser": "chromium",
+"vw": 1920,
+"route": "/zh/services/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1920,
+4973
+],
+"nextSize": [
+1920,
+4973
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 22591
+},
+{
+"browser": "chromium",
+"vw": 1920,
+"route": "/zh/services/seo/",
+"diffPixels": 1,
+"diffPct": 0,
+"origSize": [
+1920,
+4775
+],
+"nextSize": [
+1920,
+4775
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 9656
+},
+{
+"browser": "chromium",
+"vw": 320,
+"route": "/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+320,
+14324
+],
+"nextSize": [
+320,
+14324
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 28466
+},
+{
+"browser": "chromium",
+"vw": 320,
+"route": "/about/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+320,
+13883
+],
+"nextSize": [
+320,
+13883
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 29623
+},
+{
+"browser": "chromium",
+"vw": 320,
+"route": "/contact/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+320,
+9184
+],
+"nextSize": [
+320,
+9184
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 13025
+},
+{
+"browser": "chromium",
+"vw": 320,
+"route": "/free-website-audit/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+320,
+12862
+],
+"nextSize": [
+320,
+12862
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 28050
+},
+{
+"browser": "chromium",
+"vw": 320,
+"route": "/industries/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+320,
+12075
+],
+"nextSize": [
+320,
+12075
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 17499
+},
+{
+"browser": "chromium",
+"vw": 320,
+"route": "/industries/healthcare/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+320,
+12809
+],
+"nextSize": [
+320,
+12809
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 18750
+},
+{
+"browser": "chromium",
+"vw": 320,
+"route": "/insights/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+320,
+11485
+],
+"nextSize": [
+320,
+11485
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 25450
+},
+{
+"browser": "chromium",
+"vw": 320,
+"route": "/insights/law-firm-international-acquisition/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+320,
+6654
+],
+"nextSize": [
+320,
+6654
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 9339
+},
+{
+"browser": "chromium",
+"vw": 320,
+"route": "/markets/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+320,
+9916
+],
+"nextSize": [
+320,
+9916
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 14199
+},
+{
+"browser": "chromium",
+"vw": 320,
+"route": "/markets/usa/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+320,
+14625
+],
+"nextSize": [
+320,
+14625
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 20052
+},
+{
+"browser": "chromium",
+"vw": 320,
+"route": "/privacy-policy/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+320,
+3907
+],
+"nextSize": [
+320,
+3907
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 7687
+},
+{
+"browser": "chromium",
+"vw": 320,
+"route": "/results/",
+"diffPixels": 101,
+"diffPct": 0.0025,
+"origSize": [
+320,
+12654
+],
+"nextSize": [
+320,
+12654
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 15866
+},
+{
+"browser": "chromium",
+"vw": 320,
+"route": "/services/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+320,
+15058
+],
+"nextSize": [
+320,
+15058
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 30996
+},
+{
+"browser": "chromium",
+"vw": 320,
+"route": "/services/seo/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+320,
+13704
+],
+"nextSize": [
+320,
+13704
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 29215
+},
+{
+"browser": "chromium",
+"vw": 320,
+"route": "/solutions/overseas-chinese-business/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+320,
+11777
+],
+"nextSize": [
+320,
+11777
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 15435
+},
+{
+"browser": "chromium",
+"vw": 320,
+"route": "/testimonials/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+320,
+5166
+],
+"nextSize": [
+320,
+5166
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 8899
+},
+{
+"browser": "chromium",
+"vw": 320,
+"route": "/work/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+320,
+9154
+],
+"nextSize": [
+320,
+9154
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 23866
+},
+{
+"browser": "chromium",
+"vw": 320,
+"route": "/work/statehive/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+320,
+9828
+],
+"nextSize": [
+320,
+9828
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 23941
+},
+{
+"browser": "chromium",
+"vw": 320,
+"route": "/zh/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+320,
+13003
+],
+"nextSize": [
+320,
+13003
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 28191
+},
+{
+"browser": "chromium",
+"vw": 320,
+"route": "/zh/about/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+320,
+5937
+],
+"nextSize": [
+320,
+5937
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 20106
+},
+{
+"browser": "chromium",
+"vw": 320,
+"route": "/zh/contact/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+320,
+4070
+],
+"nextSize": [
+320,
+4070
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 7907
+},
+{
+"browser": "chromium",
+"vw": 320,
+"route": "/zh/privacy-policy/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+320,
+3224
+],
+"nextSize": [
+320,
+3224
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 7096
+},
+{
+"browser": "chromium",
+"vw": 320,
+"route": "/zh/results/",
+"diffPixels": 56,
+"diffPct": 0.002,
+"origSize": [
+320,
+8746
+],
+"nextSize": [
+320,
+8746
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 12560
+},
+{
+"browser": "chromium",
+"vw": 320,
+"route": "/zh/services/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+320,
+6300
+],
+"nextSize": [
+320,
+6300
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 20227
+},
+{
+"browser": "chromium",
+"vw": 320,
+"route": "/zh/services/seo/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+320,
+5761
+],
+"nextSize": [
+320,
+5761
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 9233
+},
+{
+"browser": "chromium",
+"vw": 375,
+"route": "/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+375,
+13721
+],
+"nextSize": [
+375,
+13721
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 28064
+},
+{
+"browser": "chromium",
+"vw": 375,
+"route": "/about/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+375,
+13296
+],
+"nextSize": [
+375,
+13296
+],
+"status": 200,
+"firstAttemptPct": 5.8837,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 56711
+},
+{
+"browser": "chromium",
+"vw": 375,
+"route": "/contact/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+375,
+8723
+],
+"nextSize": [
+375,
+8723
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 13302
+},
+{
+"browser": "chromium",
+"vw": 375,
+"route": "/free-website-audit/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+375,
+12252
+],
+"nextSize": [
+375,
+12252
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 27287
+},
+{
+"browser": "chromium",
+"vw": 375,
+"route": "/industries/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+375,
+11551
+],
+"nextSize": [
+375,
+11551
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 17022
+},
+{
+"browser": "chromium",
+"vw": 375,
+"route": "/industries/healthcare/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+375,
+11465
+],
+"nextSize": [
+375,
+11465
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 17806
+},
+{
+"browser": "chromium",
+"vw": 375,
+"route": "/insights/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+375,
+11367
+],
+"nextSize": [
+375,
+11367
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 26143
+},
+{
+"browser": "chromium",
+"vw": 375,
+"route": "/insights/law-firm-international-acquisition/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+375,
+6188
+],
+"nextSize": [
+375,
+6188
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 9489
+},
+{
+"browser": "chromium",
+"vw": 375,
+"route": "/markets/",
+"diffPixels": 1774,
+"diffPct": 0.0523,
+"origSize": [
+375,
+9042
+],
+"nextSize": [
+375,
+9042
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 13677
+},
+{
+"browser": "chromium",
+"vw": 375,
+"route": "/markets/usa/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+375,
+13272
+],
+"nextSize": [
+375,
+13272
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 18602
+},
+{
+"browser": "chromium",
+"vw": 375,
+"route": "/privacy-policy/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+375,
+3779
+],
+"nextSize": [
+375,
+3779
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 6718
+},
+{
+"browser": "chromium",
+"vw": 375,
+"route": "/results/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+375,
+13139
+],
+"nextSize": [
+375,
+13139
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 17268
+},
+{
+"browser": "chromium",
+"vw": 375,
+"route": "/services/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+375,
+14388
+],
+"nextSize": [
+375,
+14388
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 30976
+},
+{
+"browser": "chromium",
+"vw": 375,
+"route": "/services/seo/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+375,
+12746
+],
+"nextSize": [
+375,
+12746
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 28147
+},
+{
+"browser": "chromium",
+"vw": 375,
+"route": "/solutions/overseas-chinese-business/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+375,
+10433
+],
+"nextSize": [
+375,
+10433
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 14774
+},
+{
+"browser": "chromium",
+"vw": 375,
+"route": "/testimonials/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+375,
+5257
+],
+"nextSize": [
+375,
+5257
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 8806
+},
+{
+"browser": "chromium",
+"vw": 375,
+"route": "/work/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+375,
+9140
+],
+"nextSize": [
+375,
+9140
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 23607
+},
+{
+"browser": "chromium",
+"vw": 375,
+"route": "/work/statehive/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+375,
+9456
+],
+"nextSize": [
+375,
+9456
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 24807
+},
+{
+"browser": "chromium",
+"vw": 375,
+"route": "/zh/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+375,
+12831
+],
+"nextSize": [
+375,
+12831
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 28262
+},
+{
+"browser": "chromium",
+"vw": 375,
+"route": "/zh/about/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+375,
+5796
+],
+"nextSize": [
+375,
+5796
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 19762
+},
+{
+"browser": "chromium",
+"vw": 375,
+"route": "/zh/contact/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+375,
+3914
+],
+"nextSize": [
+375,
+3914
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 7632
+},
+{
+"browser": "chromium",
+"vw": 375,
+"route": "/zh/privacy-policy/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+375,
+3109
+],
+"nextSize": [
+375,
+3109
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 6442
+},
+{
+"browser": "chromium",
+"vw": 375,
+"route": "/zh/results/",
+"diffPixels": 102,
+"diffPct": 0.003,
+"origSize": [
+375,
+9089
+],
+"nextSize": [
+375,
+9089
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 13329
+},
+{
+"browser": "chromium",
+"vw": 375,
+"route": "/zh/services/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+375,
+6195
+],
+"nextSize": [
+375,
+6195
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 20517
+},
+{
+"browser": "chromium",
+"vw": 375,
+"route": "/zh/services/seo/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+375,
+5645
+],
+"nextSize": [
+375,
+5645
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 10118
+},
+{
+"browser": "chromium",
+"vw": 390,
+"route": "/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+390,
+13641
+],
+"nextSize": [
+390,
+13641
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 31268
+},
+{
+"browser": "chromium",
+"vw": 390,
+"route": "/about/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+390,
+13290
+],
+"nextSize": [
+390,
+13290
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 30312
+},
+{
+"browser": "chromium",
+"vw": 390,
+"route": "/contact/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+390,
+8689
+],
+"nextSize": [
+390,
+8689
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 14228
+},
+{
+"browser": "chromium",
+"vw": 390,
+"route": "/cookie-policy/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+390,
+3758
+],
+"nextSize": [
+390,
+3758
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 8019
+},
+{
+"browser": "chromium",
+"vw": 390,
+"route": "/free-website-audit/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+390,
+12225
+],
+"nextSize": [
+390,
+12225
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 28806
+},
+{
+"browser": "chromium",
+"vw": 390,
+"route": "/industries/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+390,
+11418
+],
+"nextSize": [
+390,
+11418
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 18000
+},
+{
+"browser": "chromium",
+"vw": 390,
+"route": "/industries/accounting/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+390,
+11252
+],
+"nextSize": [
+390,
+11252
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 17737
+},
+{
+"browser": "chromium",
+"vw": 390,
+"route": "/industries/automotive/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+390,
+11359
+],
+"nextSize": [
+390,
+11359
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 17967
+},
+{
+"browser": "chromium",
+"vw": 390,
+"route": "/industries/construction/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+390,
+11445
+],
+"nextSize": [
+390,
+11445
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 18265
+},
+{
+"browser": "chromium",
+"vw": 390,
+"route": "/industries/ecommerce/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+390,
+11419
+],
+"nextSize": [
+390,
+11419
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 18630
+},
+{
+"browser": "chromium",
+"vw": 390,
+"route": "/industries/education/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+390,
+11196
+],
+"nextSize": [
+390,
+11196
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 17735
+},
+{
+"browser": "chromium",
+"vw": 390,
+"route": "/industries/financial-services/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+390,
+11234
+],
+"nextSize": [
+390,
+11234
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 17945
+},
+{
+"browser": "chromium",
+"vw": 390,
+"route": "/industries/healthcare/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+390,
+11370
+],
+"nextSize": [
+390,
+11370
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 17681
+},
+{
+"browser": "chromium",
+"vw": 390,
+"route": "/industries/immigration/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+390,
+11223
+],
+"nextSize": [
+390,
+11223
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 17930
+},
+{
+"browser": "chromium",
+"vw": 390,
+"route": "/industries/law-firms/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+390,
+11326
+],
+"nextSize": [
+390,
+11326
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 17791
+},
+{
+"browser": "chromium",
+"vw": 390,
+"route": "/industries/local-business/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+390,
+11038
+],
+"nextSize": [
+390,
+11038
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 17927
+},
+{
+"browser": "chromium",
+"vw": 390,
+"route": "/industries/manufacturing/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+390,
+11601
+],
+"nextSize": [
+390,
+11601
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 17914
+},
+{
+"browser": "chromium",
+"vw": 390,
+"route": "/industries/real-estate/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+390,
+11117
+],
+"nextSize": [
+390,
+11117
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 17995
+},
+{
+"browser": "chromium",
+"vw": 390,
+"route": "/insights/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+390,
+11373
+],
+"nextSize": [
+390,
+11373
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 30480
+},
+{
+"browser": "chromium",
+"vw": 390,
+"route": "/insights/law-firm-international-acquisition/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+390,
+6042
+],
+"nextSize": [
+390,
+6042
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 10945
+},
+{
+"browser": "chromium",
+"vw": 390,
+"route": "/insights/manufacturer-b2b-leads/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+390,
+6147
+],
+"nextSize": [
+390,
+6147
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 11304
+},
+{
+"browser": "chromium",
+"vw": 390,
+"route": "/insights/overseas-chinese-google/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+390,
+6400
+],
+"nextSize": [
+390,
+6400
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 12377
+},
+{
+"browser": "chromium",
+"vw": 390,
+"route": "/insights/seo-vs-geo/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+390,
+6991
+],
+"nextSize": [
+390,
+6991
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 13616
+},
+{
+"browser": "chromium",
+"vw": 390,
+"route": "/markets/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+390,
+9029
+],
+"nextSize": [
+390,
+9029
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 14962
+},
+{
+"browser": "chromium",
+"vw": 390,
+"route": "/markets/australia/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+390,
+12911
+],
+"nextSize": [
+390,
+12911
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 23122
+},
+{
+"browser": "chromium",
+"vw": 390,
+"route": "/markets/canada/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+390,
+12951
+],
+"nextSize": [
+390,
+12951
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 21802
+},
+{
+"browser": "chromium",
+"vw": 390,
+"route": "/markets/france/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+390,
+12848
+],
+"nextSize": [
+390,
+12848
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 21719
+},
+{
+"browser": "chromium",
+"vw": 390,
+"route": "/markets/germany/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+390,
+12900
+],
+"nextSize": [
+390,
+12900
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 21110
+},
+{
+"browser": "chromium",
+"vw": 390,
+"route": "/markets/malaysia/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+390,
+12876
+],
+"nextSize": [
+390,
+12876
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 19432
+},
+{
+"browser": "chromium",
+"vw": 390,
+"route": "/markets/singapore/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+390,
+12916
+],
+"nextSize": [
+390,
+12916
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 18743
+},
+{
+"browser": "chromium",
+"vw": 390,
+"route": "/markets/uk/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+390,
+13028
+],
+"nextSize": [
+390,
+13028
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 19265
+},
+{
+"browser": "chromium",
+"vw": 390,
+"route": "/markets/usa/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+390,
+13104
+],
+"nextSize": [
+390,
+13104
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 19100
+},
+{
+"browser": "chromium",
+"vw": 390,
+"route": "/privacy-policy/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+390,
+3781
+],
+"nextSize": [
+390,
+3781
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 7321
+},
+{
+"browser": "chromium",
+"vw": 390,
+"route": "/results/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+390,
+13284
+],
+"nextSize": [
+390,
+13284
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 18874
+},
+{
+"browser": "chromium",
+"vw": 390,
+"route": "/services/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+390,
+14248
+],
+"nextSize": [
+390,
+14248
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 28971
+},
+{
+"browser": "chromium",
+"vw": 390,
+"route": "/services/advertising/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+390,
+12558
+],
+"nextSize": [
+390,
+12558
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 28692
+},
+{
+"browser": "chromium",
+"vw": 390,
+"route": "/services/ai-automation/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+390,
+11526
+],
+"nextSize": [
+390,
+11526
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 17845
+},
+{
+"browser": "chromium",
+"vw": 390,
+"route": "/services/custom-software/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+390,
+11626
+],
+"nextSize": [
+390,
+11626
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 18138
+},
+{
+"browser": "chromium",
+"vw": 390,
+"route": "/services/ecommerce/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+390,
+11573
+],
+"nextSize": [
+390,
+11573
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 17321
+},
+{
+"browser": "chromium",
+"vw": 390,
+"route": "/services/facebook/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+390,
+12528
+],
+"nextSize": [
+390,
+12528
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 27916
+},
+{
+"browser": "chromium",
+"vw": 390,
+"route": "/services/geo/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+390,
+12832
+],
+"nextSize": [
+390,
+12832
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 29494
+},
+{
+"browser": "chromium",
+"vw": 390,
+"route": "/services/google-ads/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+390,
+11535
+],
+"nextSize": [
+390,
+11535
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 16119
+},
+{
+"browser": "chromium",
+"vw": 390,
+"route": "/services/google-business-profile/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+390,
+11551
+],
+"nextSize": [
+390,
+11551
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 16700
+},
+{
+"browser": "chromium",
+"vw": 390,
+"route": "/services/google-merchant-center/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+390,
+11519
+],
+"nextSize": [
+390,
+11519
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 17206
+},
+{
+"browser": "chromium",
+"vw": 390,
+"route": "/services/instagram/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+390,
+11507
+],
+"nextSize": [
+390,
+11507
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 16882
+},
+{
+"browser": "chromium",
+"vw": 390,
+"route": "/services/linkedin/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+390,
+11597
+],
+"nextSize": [
+390,
+11597
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 17241
+},
+{
+"browser": "chromium",
+"vw": 390,
+"route": "/services/local-seo/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+390,
+12631
+],
+"nextSize": [
+390,
+12631
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 27197
+},
+{
+"browser": "chromium",
+"vw": 390,
+"route": "/services/meta-ads/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+390,
+12410
+],
+"nextSize": [
+390,
+12410
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 28339
+},
+{
+"browser": "chromium",
+"vw": 390,
+"route": "/services/seo/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+390,
+12644
+],
+"nextSize": [
+390,
+12644
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 28072
+},
+{
+"browser": "chromium",
+"vw": 390,
+"route": "/services/shopify/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+390,
+11609
+],
+"nextSize": [
+390,
+11609
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 16373
+},
+{
+"browser": "chromium",
+"vw": 390,
+"route": "/services/social-media/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+390,
+12491
+],
+"nextSize": [
+390,
+12491
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 28831
+},
+{
+"browser": "chromium",
+"vw": 390,
+"route": "/services/tiktok/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+390,
+11529
+],
+"nextSize": [
+390,
+11529
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 16606
+},
+{
+"browser": "chromium",
+"vw": 390,
+"route": "/services/web-design/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+390,
+12638
+],
+"nextSize": [
+390,
+12638
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 27686
+},
+{
+"browser": "chromium",
+"vw": 390,
+"route": "/services/website-maintenance/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+390,
+11485
+],
+"nextSize": [
+390,
+11485
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 16692
+},
+{
+"browser": "chromium",
+"vw": 390,
+"route": "/services/wordpress/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+390,
+11511
+],
+"nextSize": [
+390,
+11511
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 18219
+},
+{
+"browser": "chromium",
+"vw": 390,
+"route": "/solutions/chinese-business-global-expansion/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+390,
+10280
+],
+"nextSize": [
+390,
+10280
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 16960
+},
+{
+"browser": "chromium",
+"vw": 390,
+"route": "/solutions/overseas-chinese-business/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+390,
+10287
+],
+"nextSize": [
+390,
+10287
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 16718
+},
+{
+"browser": "chromium",
+"vw": 390,
+"route": "/terms-of-service/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+390,
+3758
+],
+"nextSize": [
+390,
+3758
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 7853
+},
+{
+"browser": "chromium",
+"vw": 390,
+"route": "/testimonials/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+390,
+5272
+],
+"nextSize": [
+390,
+5272
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 9263
+},
+{
+"browser": "chromium",
+"vw": 390,
+"route": "/work/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+390,
+9176
+],
+"nextSize": [
+390,
+9176
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 23345
+},
+{
+"browser": "chromium",
+"vw": 390,
+"route": "/work/fujian-jinkaili/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+390,
+9583
+],
+"nextSize": [
+390,
+9583
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 24840
+},
+{
+"browser": "chromium",
+"vw": 390,
+"route": "/work/kk-global-constructions/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+390,
+9609
+],
+"nextSize": [
+390,
+9609
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 24733
+},
+{
+"browser": "chromium",
+"vw": 390,
+"route": "/work/kk-timbermax/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+390,
+9470
+],
+"nextSize": [
+390,
+9470
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 24034
+},
+{
+"browser": "chromium",
+"vw": 390,
+"route": "/work/lumina-blooms/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+390,
+9499
+],
+"nextSize": [
+390,
+9499
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 25185
+},
+{
+"browser": "chromium",
+"vw": 390,
+"route": "/work/statehive/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+390,
+9325
+],
+"nextSize": [
+390,
+9325
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 25115
+},
+{
+"browser": "chromium",
+"vw": 390,
+"route": "/work/voltbridge-auto/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+390,
+9432
+],
+"nextSize": [
+390,
+9432
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 24593
+},
+{
+"browser": "chromium",
+"vw": 390,
+"route": "/zh/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+390,
+12739
+],
+"nextSize": [
+390,
+12739
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 31287
+},
+{
+"browser": "chromium",
+"vw": 390,
+"route": "/zh/about/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+390,
+5692
+],
+"nextSize": [
+390,
+5692
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 24586
+},
+{
+"browser": "chromium",
+"vw": 390,
+"route": "/zh/contact/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+390,
+3899
+],
+"nextSize": [
+390,
+3899
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 8707
+},
+{
+"browser": "chromium",
+"vw": 390,
+"route": "/zh/cookie-policy/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+390,
+3094
+],
+"nextSize": [
+390,
+3094
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 6919
+},
+{
+"browser": "chromium",
+"vw": 390,
+"route": "/zh/free-website-audit/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+390,
+4331
+],
+"nextSize": [
+390,
+4331
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 8579
+},
+{
+"browser": "chromium",
+"vw": 390,
+"route": "/zh/industries/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+390,
+6160
+],
+"nextSize": [
+390,
+6160
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 10883
+},
+{
+"browser": "chromium",
+"vw": 390,
+"route": "/zh/industries/accounting/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+390,
+5415
+],
+"nextSize": [
+390,
+5415
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 12907
+},
+{
+"browser": "chromium",
+"vw": 390,
+"route": "/zh/industries/automotive/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+390,
+5362
+],
+"nextSize": [
+390,
+5362
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 12455
+},
+{
+"browser": "chromium",
+"vw": 390,
+"route": "/zh/industries/construction/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+390,
+5362
+],
+"nextSize": [
+390,
+5362
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 9626
+},
+{
+"browser": "chromium",
+"vw": 390,
+"route": "/zh/industries/ecommerce/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+390,
+5295
+],
+"nextSize": [
+390,
+5295
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 9229
+},
+{
+"browser": "chromium",
+"vw": 390,
+"route": "/zh/industries/education/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+390,
+5336
+],
+"nextSize": [
+390,
+5336
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 9532
+},
+{
+"browser": "chromium",
+"vw": 390,
+"route": "/zh/industries/financial-services/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+390,
+5389
+],
+"nextSize": [
+390,
+5389
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 9333
+},
+{
+"browser": "chromium",
+"vw": 390,
+"route": "/zh/industries/healthcare/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+390,
+5362
+],
+"nextSize": [
+390,
+5362
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 9239
+},
+{
+"browser": "chromium",
+"vw": 390,
+"route": "/zh/industries/immigration/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+390,
+5362
+],
+"nextSize": [
+390,
+5362
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 9992
+},
+{
+"browser": "chromium",
+"vw": 390,
+"route": "/zh/industries/law-firms/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+390,
+5522
+],
+"nextSize": [
+390,
+5522
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 9351
+},
+{
+"browser": "chromium",
+"vw": 390,
+"route": "/zh/industries/local-business/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+390,
+5322
+],
+"nextSize": [
+390,
+5322
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 9345
+},
+{
+"browser": "chromium",
+"vw": 390,
+"route": "/zh/industries/manufacturing/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+390,
+5551
+],
+"nextSize": [
+390,
+5551
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 9979
+},
+{
+"browser": "chromium",
+"vw": 390,
+"route": "/zh/industries/real-estate/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+390,
+5309
+],
+"nextSize": [
+390,
+5309
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 10365
+},
+{
+"browser": "chromium",
+"vw": 390,
+"route": "/zh/insights/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+390,
+4087
+],
+"nextSize": [
+390,
+4087
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 8576
+},
+{
+"browser": "chromium",
+"vw": 390,
+"route": "/zh/insights/law-firm-international-acquisition/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+390,
+3905
+],
+"nextSize": [
+390,
+3905
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 8267
+},
+{
+"browser": "chromium",
+"vw": 390,
+"route": "/zh/insights/manufacturer-b2b-leads/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+390,
+3905
+],
+"nextSize": [
+390,
+3905
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 8170
+},
+{
+"browser": "chromium",
+"vw": 390,
+"route": "/zh/insights/overseas-chinese-google/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+390,
+3985
+],
+"nextSize": [
+390,
+3985
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 8273
+},
+{
+"browser": "chromium",
+"vw": 390,
+"route": "/zh/insights/seo-vs-geo/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+390,
+3958
+],
+"nextSize": [
+390,
+3958
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 8234
+},
+{
+"browser": "chromium",
+"vw": 390,
+"route": "/zh/markets/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+390,
+5171
+],
+"nextSize": [
+390,
+5171
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 9661
+},
+{
+"browser": "chromium",
+"vw": 390,
+"route": "/zh/markets/australia/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+390,
+5457
+],
+"nextSize": [
+390,
+5457
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 10159
+},
+{
+"browser": "chromium",
+"vw": 390,
+"route": "/zh/markets/canada/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+390,
+5457
+],
+"nextSize": [
+390,
+5457
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 9643
+},
+{
+"browser": "chromium",
+"vw": 390,
+"route": "/zh/markets/france/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+390,
+5405
+],
+"nextSize": [
+390,
+5405
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 9046
+},
+{
+"browser": "chromium",
+"vw": 390,
+"route": "/zh/markets/germany/",
+"diffPixels": 2,
+"diffPct": 0.0001,
+"origSize": [
+390,
+5405
+],
+"nextSize": [
+390,
+5405
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 9397
+},
+{
+"browser": "chromium",
+"vw": 390,
+"route": "/zh/markets/malaysia/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+390,
+5405
+],
+"nextSize": [
+390,
+5405
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 9903
+},
+{
+"browser": "chromium",
+"vw": 390,
+"route": "/zh/markets/singapore/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+390,
+5431
+],
+"nextSize": [
+390,
+5431
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 9740
+},
+{
+"browser": "chromium",
+"vw": 390,
+"route": "/zh/markets/uk/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+390,
+5405
+],
+"nextSize": [
+390,
+5405
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 9348
+},
+{
+"browser": "chromium",
+"vw": 390,
+"route": "/zh/markets/usa/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+390,
+5577
+],
+"nextSize": [
+390,
+5577
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 12728
+},
+{
+"browser": "chromium",
+"vw": 390,
+"route": "/zh/privacy-policy/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+390,
+3094
+],
+"nextSize": [
+390,
+3094
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 11678
+},
+{
+"browser": "chromium",
+"vw": 390,
+"route": "/zh/results/",
+"diffPixels": 827,
+"diffPct": 0.0231,
+"origSize": [
+390,
+9184
+],
+"nextSize": [
+390,
+9184
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 17038
+},
+{
+"browser": "chromium",
+"vw": 390,
+"route": "/zh/services/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+390,
+6134
+],
+"nextSize": [
+390,
+6134
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 20804
+},
+{
+"browser": "chromium",
+"vw": 390,
+"route": "/zh/services/advertising/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+390,
+5415
+],
+"nextSize": [
+390,
+5415
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 12019
+},
+{
+"browser": "chromium",
+"vw": 390,
+"route": "/zh/services/ai-automation/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+390,
+5508
+],
+"nextSize": [
+390,
+5508
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 9902
+},
+{
+"browser": "chromium",
+"vw": 390,
+"route": "/zh/services/custom-software/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+390,
+4480
+],
+"nextSize": [
+390,
+4480
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 9027
+},
+{
+"browser": "chromium",
+"vw": 390,
+"route": "/zh/services/ecommerce/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+390,
+5441
+],
+"nextSize": [
+390,
+5441
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 10037
+},
+{
+"browser": "chromium",
+"vw": 390,
+"route": "/zh/services/facebook/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+390,
+4480
+],
+"nextSize": [
+390,
+4480
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 8072
+},
+{
+"browser": "chromium",
+"vw": 390,
+"route": "/zh/services/geo/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+390,
+5521
+],
+"nextSize": [
+390,
+5521
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 9603
+},
+{
+"browser": "chromium",
+"vw": 390,
+"route": "/zh/services/google-ads/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+390,
+4480
+],
+"nextSize": [
+390,
+4480
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 8381
+},
+{
+"browser": "chromium",
+"vw": 390,
+"route": "/zh/services/google-business-profile/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+390,
+4506
+],
+"nextSize": [
+390,
+4506
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 8140
+},
+{
+"browser": "chromium",
+"vw": 390,
+"route": "/zh/services/google-merchant-center/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+390,
+4480
+],
+"nextSize": [
+390,
+4480
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 8549
+},
+{
+"browser": "chromium",
+"vw": 390,
+"route": "/zh/services/instagram/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+390,
+4506
+],
+"nextSize": [
+390,
+4506
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 8198
+},
+{
+"browser": "chromium",
+"vw": 390,
+"route": "/zh/services/linkedin/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+390,
+4506
+],
+"nextSize": [
+390,
+4506
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 8229
+},
+{
+"browser": "chromium",
+"vw": 390,
+"route": "/zh/services/local-seo/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+390,
+5389
+],
+"nextSize": [
+390,
+5389
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 9716
+},
+{
+"browser": "chromium",
+"vw": 390,
+"route": "/zh/services/meta-ads/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+390,
+4480
+],
+"nextSize": [
+390,
+4480
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 8379
+},
+{
+"browser": "chromium",
+"vw": 390,
+"route": "/zh/services/seo/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+390,
+5630
+],
+"nextSize": [
+390,
+5630
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 9875
+},
+{
+"browser": "chromium",
+"vw": 390,
+"route": "/zh/services/shopify/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+390,
+4453
+],
+"nextSize": [
+390,
+4453
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 8276
+},
+{
+"browser": "chromium",
+"vw": 390,
+"route": "/zh/services/social-media/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+390,
+5415
+],
+"nextSize": [
+390,
+5415
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 9352
+},
+{
+"browser": "chromium",
+"vw": 390,
+"route": "/zh/services/tiktok/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+390,
+4453
+],
+"nextSize": [
+390,
+4453
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 8175
+},
+{
+"browser": "chromium",
+"vw": 390,
+"route": "/zh/services/web-design/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+390,
+5683
+],
+"nextSize": [
+390,
+5683
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 9249
+},
+{
+"browser": "chromium",
+"vw": 390,
+"route": "/zh/services/website-maintenance/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+390,
+4453
+],
+"nextSize": [
+390,
+4453
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 8619
+},
+{
+"browser": "chromium",
+"vw": 390,
+"route": "/zh/services/wordpress/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+390,
+4506
+],
+"nextSize": [
+390,
+4506
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 8192
+},
+{
+"browser": "chromium",
+"vw": 390,
+"route": "/zh/solutions/chinese-business-global-expansion/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+390,
+4574
+],
+"nextSize": [
+390,
+4574
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 8439
+},
+{
+"browser": "chromium",
+"vw": 390,
+"route": "/zh/solutions/overseas-chinese-business/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+390,
+4601
+],
+"nextSize": [
+390,
+4601
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 8539
+},
+{
+"browser": "chromium",
+"vw": 390,
+"route": "/zh/terms-of-service/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+390,
+3094
+],
+"nextSize": [
+390,
+3094
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 6597
+},
+{
+"browser": "chromium",
+"vw": 390,
+"route": "/zh/testimonials/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+390,
+2654
+],
+"nextSize": [
+390,
+2654
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 6797
+},
+{
+"browser": "chromium",
+"vw": 390,
+"route": "/zh/work/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+390,
+5412
+],
+"nextSize": [
+390,
+5412
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 9407
+},
+{
+"browser": "chromium",
+"vw": 390,
+"route": "/zh/work/fujian-jinkaili/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+390,
+5120
+],
+"nextSize": [
+390,
+5120
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 9225
+},
+{
+"browser": "chromium",
+"vw": 390,
+"route": "/zh/work/kk-global-constructions/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+390,
+5146
+],
+"nextSize": [
+390,
+5146
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 9086
+},
+{
+"browser": "chromium",
+"vw": 390,
+"route": "/zh/work/kk-timbermax/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+390,
+5120
+],
+"nextSize": [
+390,
+5120
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 9189
+},
+{
+"browser": "chromium",
+"vw": 390,
+"route": "/zh/work/lumina-blooms/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+390,
+5120
+],
+"nextSize": [
+390,
+5120
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 9406
+},
+{
+"browser": "chromium",
+"vw": 390,
+"route": "/zh/work/statehive/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+390,
+5094
+],
+"nextSize": [
+390,
+5094
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 9578
+},
+{
+"browser": "chromium",
+"vw": 390,
+"route": "/zh/work/voltbridge-auto/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+390,
+5067
+],
+"nextSize": [
+390,
+5067
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 9133
+},
+{
+"browser": "chromium",
+"vw": 430,
+"route": "/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+430,
+13242
+],
+"nextSize": [
+430,
+13242
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 28399
+},
+{
+"browser": "chromium",
+"vw": 430,
+"route": "/about/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+430,
+12663
+],
+"nextSize": [
+430,
+12663
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 29755
+},
+{
+"browser": "chromium",
+"vw": 430,
+"route": "/contact/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+430,
+8384
+],
+"nextSize": [
+430,
+8384
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 13063
+},
+{
+"browser": "chromium",
+"vw": 430,
+"route": "/free-website-audit/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+430,
+11774
+],
+"nextSize": [
+430,
+11774
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 27362
+},
+{
+"browser": "chromium",
+"vw": 430,
+"route": "/industries/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+430,
+11058
+],
+"nextSize": [
+430,
+11058
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 17321
+},
+{
+"browser": "chromium",
+"vw": 430,
+"route": "/industries/healthcare/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+430,
+10824
+],
+"nextSize": [
+430,
+10824
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 16905
+},
+{
+"browser": "chromium",
+"vw": 430,
+"route": "/insights/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+430,
+11341
+],
+"nextSize": [
+430,
+11341
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 27015
+},
+{
+"browser": "chromium",
+"vw": 430,
+"route": "/insights/law-firm-international-acquisition/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+430,
+5821
+],
+"nextSize": [
+430,
+5821
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 9115
+},
+{
+"browser": "chromium",
+"vw": 430,
+"route": "/markets/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+430,
+8833
+],
+"nextSize": [
+430,
+8833
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 14044
+},
+{
+"browser": "chromium",
+"vw": 430,
+"route": "/markets/usa/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+430,
+12834
+],
+"nextSize": [
+430,
+12834
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 18691
+},
+{
+"browser": "chromium",
+"vw": 430,
+"route": "/privacy-policy/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+430,
+3647
+],
+"nextSize": [
+430,
+3647
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 8346
+},
+{
+"browser": "chromium",
+"vw": 430,
+"route": "/results/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+430,
+13642
+],
+"nextSize": [
+430,
+13642
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 19080
+},
+{
+"browser": "chromium",
+"vw": 430,
+"route": "/services/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+430,
+14078
+],
+"nextSize": [
+430,
+14078
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 29828
+},
+{
+"browser": "chromium",
+"vw": 430,
+"route": "/services/seo/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+430,
+12354
+],
+"nextSize": [
+430,
+12354
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 29018
+},
+{
+"browser": "chromium",
+"vw": 430,
+"route": "/solutions/overseas-chinese-business/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+430,
+10078
+],
+"nextSize": [
+430,
+10078
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 15062
+},
+{
+"browser": "chromium",
+"vw": 430,
+"route": "/testimonials/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+430,
+5313
+],
+"nextSize": [
+430,
+5313
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 9244
+},
+{
+"browser": "chromium",
+"vw": 430,
+"route": "/work/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+430,
+9165
+],
+"nextSize": [
+430,
+9165
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 24192
+},
+{
+"browser": "chromium",
+"vw": 430,
+"route": "/work/statehive/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+430,
+9266
+],
+"nextSize": [
+430,
+9266
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 24456
+},
+{
+"browser": "chromium",
+"vw": 430,
+"route": "/zh/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+430,
+12691
+],
+"nextSize": [
+430,
+12691
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 28666
+},
+{
+"browser": "chromium",
+"vw": 430,
+"route": "/zh/about/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+430,
+5612
+],
+"nextSize": [
+430,
+5612
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 19391
+},
+{
+"browser": "chromium",
+"vw": 430,
+"route": "/zh/contact/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+430,
+3905
+],
+"nextSize": [
+430,
+3905
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 7372
+},
+{
+"browser": "chromium",
+"vw": 430,
+"route": "/zh/privacy-policy/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+430,
+3099
+],
+"nextSize": [
+430,
+3099
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 6516
+},
+{
+"browser": "chromium",
+"vw": 430,
+"route": "/zh/results/",
+"diffPixels": 279,
+"diffPct": 0.0069,
+"origSize": [
+430,
+9423
+],
+"nextSize": [
+430,
+9423
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 14985
+},
+{
+"browser": "chromium",
+"vw": 430,
+"route": "/zh/services/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+430,
+6097
+],
+"nextSize": [
+430,
+6097
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 21028
+},
+{
+"browser": "chromium",
+"vw": 430,
+"route": "/zh/services/seo/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+430,
+5609
+],
+"nextSize": [
+430,
+5609
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 9407
+},
+{
+"browser": "chromium",
+"vw": 768,
+"route": "/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+768,
+13852
+],
+"nextSize": [
+768,
+13852
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 28411
+},
+{
+"browser": "chromium",
+"vw": 768,
+"route": "/about/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+768,
+12167
+],
+"nextSize": [
+768,
+12167
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 30377
+},
+{
+"browser": "chromium",
+"vw": 768,
+"route": "/contact/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+768,
+7313
+],
+"nextSize": [
+768,
+7313
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 12676
+},
+{
+"browser": "chromium",
+"vw": 768,
+"route": "/free-website-audit/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+768,
+9987
+],
+"nextSize": [
+768,
+9987
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 25941
+},
+{
+"browser": "chromium",
+"vw": 768,
+"route": "/industries/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+768,
+9892
+],
+"nextSize": [
+768,
+9892
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 17094
+},
+{
+"browser": "chromium",
+"vw": 768,
+"route": "/industries/healthcare/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+768,
+9624
+],
+"nextSize": [
+768,
+9624
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 17751
+},
+{
+"browser": "chromium",
+"vw": 768,
+"route": "/insights/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+768,
+8725
+],
+"nextSize": [
+768,
+8725
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 24583
+},
+{
+"browser": "chromium",
+"vw": 768,
+"route": "/insights/law-firm-international-acquisition/",
+"diffPixels": 395,
+"diffPct": 0.0098,
+"origSize": [
+768,
+5245
+],
+"nextSize": [
+768,
+5245
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 8892
+},
+{
+"browser": "chromium",
+"vw": 768,
+"route": "/markets/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+768,
+7834
+],
+"nextSize": [
+768,
+7834
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 12449
+},
+{
+"browser": "chromium",
+"vw": 768,
+"route": "/markets/usa/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+768,
+10461
+],
+"nextSize": [
+768,
+10461
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 16969
+},
+{
+"browser": "chromium",
+"vw": 768,
+"route": "/privacy-policy/",
+"diffPixels": 336,
+"diffPct": 0.0131,
+"origSize": [
+768,
+3352
+],
+"nextSize": [
+768,
+3352
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 7989
+},
+{
+"browser": "chromium",
+"vw": 768,
+"route": "/results/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+768,
+8265
+],
+"nextSize": [
+768,
+8265
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 12650
+},
+{
+"browser": "chromium",
+"vw": 768,
+"route": "/services/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+768,
+12967
+],
+"nextSize": [
+768,
+12967
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 29111
+},
+{
+"browser": "chromium",
+"vw": 768,
+"route": "/services/seo/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+768,
+11747
+],
+"nextSize": [
+768,
+11747
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 29625
+},
+{
+"browser": "chromium",
+"vw": 768,
+"route": "/solutions/overseas-chinese-business/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+768,
+9155
+],
+"nextSize": [
+768,
+9155
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 15203
+},
+{
+"browser": "chromium",
+"vw": 768,
+"route": "/testimonials/",
+"diffPixels": 54,
+"diffPct": 0.0017,
+"origSize": [
+768,
+4159
+],
+"nextSize": [
+768,
+4159
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 9399
+},
+{
+"browser": "chromium",
+"vw": 768,
+"route": "/work/",
+"diffPixels": 54,
+"diffPct": 0.0009,
+"origSize": [
+768,
+7550
+],
+"nextSize": [
+768,
+7550
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 23174
+},
+{
+"browser": "chromium",
+"vw": 768,
+"route": "/work/statehive/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+768,
+8638
+],
+"nextSize": [
+768,
+8638
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 24717
+},
+{
+"browser": "chromium",
+"vw": 768,
+"route": "/zh/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+768,
+13284
+],
+"nextSize": [
+768,
+13284
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 28666
+},
+{
+"browser": "chromium",
+"vw": 768,
+"route": "/zh/about/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+768,
+5464
+],
+"nextSize": [
+768,
+5464
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 19346
+},
+{
+"browser": "chromium",
+"vw": 768,
+"route": "/zh/contact/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+768,
+3299
+],
+"nextSize": [
+768,
+3299
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 7825
+},
+{
+"browser": "chromium",
+"vw": 768,
+"route": "/zh/privacy-policy/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+768,
+2860
+],
+"nextSize": [
+768,
+2860
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 7300
+},
+{
+"browser": "chromium",
+"vw": 768,
+"route": "/zh/results/",
+"diffPixels": 66,
+"diffPct": 0.0015,
+"origSize": [
+768,
+5901
+],
+"nextSize": [
+768,
+5901
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 10160
+},
+{
+"browser": "chromium",
+"vw": 768,
+"route": "/zh/services/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+768,
+4950
+],
+"nextSize": [
+768,
+4950
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 19482
+},
+{
+"browser": "chromium",
+"vw": 768,
+"route": "/zh/services/seo/",
+"diffPixels": 1,
+"diffPct": 0,
+"origSize": [
+768,
+4642
+],
+"nextSize": [
+768,
+4642
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 8700
+},
+{
+"browser": "firefox",
+"vw": 1440,
+"route": "/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1440,
+12793
+],
+"nextSize": [
+1440,
+12793
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 43484
+},
+{
+"browser": "firefox",
+"vw": 1440,
+"route": "/about/",
+"diffPixels": 26327,
+"diffPct": 0.164,
+"origSize": [
+1440,
+11149
+],
+"nextSize": [
+1440,
+11149
+],
+"status": 200,
+"firstAttemptPct": 0.3075,
+"origErrors": [],
+"nextErrors": [],
+"fail": true,
+"ms": 92242
+},
+{
+"browser": "firefox",
+"vw": 1440,
+"route": "/contact/",
+"diffPixels": 4812,
+"diffPct": 0.055,
+"origSize": [
+1440,
+6077
+],
+"nextSize": [
+1440,
+6077
+],
+"status": 200,
+"firstAttemptPct": 0.1244,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 41066
+},
+{
+"browser": "firefox",
+"vw": 1440,
+"route": "/free-website-audit/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1440,
+8989
+],
+"nextSize": [
+1440,
+8989
+],
+"status": 200,
+"firstAttemptPct": 0.1062,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 81304
+},
+{
+"browser": "firefox",
+"vw": 1440,
+"route": "/industries/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1440,
+6961
+],
+"nextSize": [
+1440,
+6961
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 34171
+},
+{
+"browser": "firefox",
+"vw": 1440,
+"route": "/industries/healthcare/",
+"diffPixels": 5413,
+"diffPct": 0.0461,
+"origSize": [
+1440,
+8153
+],
+"nextSize": [
+1440,
+8153
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 37247
+},
+{
+"browser": "firefox",
+"vw": 1440,
+"route": "/insights/",
+"diffPixels": 5687,
+"diffPct": 0.0487,
+"origSize": [
+1440,
+8117
+],
+"nextSize": [
+1440,
+8117
+],
+"status": 200,
+"firstAttemptPct": 1.8027,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 77535
+},
+{
+"browser": "firefox",
+"vw": 1440,
+"route": "/insights/law-firm-international-acquisition/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1440,
+5141
+],
+"nextSize": [
+1440,
+5141
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 23143
+},
+{
+"browser": "firefox",
+"vw": 1440,
+"route": "/markets/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1440,
+7143
+],
+"nextSize": [
+1440,
+7143
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 27960
+},
+{
+"browser": "firefox",
+"vw": 1440,
+"route": "/markets/usa/",
+"diffPixels": 11101,
+"diffPct": 0.0818,
+"origSize": [
+1440,
+9427
+],
+"nextSize": [
+1440,
+9427
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 32610
+},
+{
+"browser": "firefox",
+"vw": 1440,
+"route": "/privacy-policy/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1440,
+3308
+],
+"nextSize": [
+1440,
+3308
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 12055
+},
+{
+"browser": "firefox",
+"vw": 1440,
+"route": "/results/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1440,
+8157
+],
+"nextSize": [
+1440,
+8157
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 42824
+},
+{
+"browser": "firefox",
+"vw": 1440,
+"route": "/services/",
+"diffPixels": 136251,
+"diffPct": 0.9735,
+"origSize": [
+1440,
+9719
+],
+"nextSize": [
+1440,
+9719
+],
+"status": 200,
+"firstAttemptPct": 0.1917,
+"origErrors": [],
+"nextErrors": [],
+"fail": true,
+"ms": 95745
+},
+{
+"browser": "firefox",
+"vw": 1440,
+"route": "/services/seo/",
+"diffPixels": 2321,
+"diffPct": 0.0151,
+"origSize": [
+1440,
+10672
+],
+"nextSize": [
+1440,
+10672
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 59102
+},
+{
+"browser": "firefox",
+"vw": 1440,
+"route": "/solutions/overseas-chinese-business/",
+"diffPixels": 6250,
+"diffPct": 0.0547,
+"origSize": [
+1440,
+7931
+],
+"nextSize": [
+1440,
+7931
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 17031
+},
+{
+"browser": "firefox",
+"vw": 1440,
+"route": "/testimonials/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1440,
+4397
+],
+"nextSize": [
+1440,
+4397
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 22639
+},
+{
+"browser": "firefox",
+"vw": 1440,
+"route": "/work/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1440,
+8347
+],
+"nextSize": [
+1440,
+8347
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 36377
+},
+{
+"browser": "firefox",
+"vw": 1440,
+"route": "/work/statehive/",
+"diffPixels": 13208,
+"diffPct": 0.1043,
+"origSize": [
+1440,
+8790
+],
+"nextSize": [
+1440,
+8790
+],
+"status": 200,
+"firstAttemptPct": 0.1171,
+"origErrors": [],
+"nextErrors": [],
+"fail": true,
+"ms": 79987
+},
+{
+"browser": "firefox",
+"vw": 1440,
+"route": "/zh/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1440,
+12704
+],
+"nextSize": [
+1440,
+12704
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 48840
+},
+{
+"browser": "firefox",
+"vw": 1440,
+"route": "/zh/about/",
+"diffPixels": 14,
+"diffPct": 0.0002,
+"origSize": [
+1440,
+5718
+],
+"nextSize": [
+1440,
+5718
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 22037
+},
+{
+"browser": "firefox",
+"vw": 1440,
+"route": "/zh/contact/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1440,
+3269
+],
+"nextSize": [
+1440,
+3269
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 9478
+},
+{
+"browser": "firefox",
+"vw": 1440,
+"route": "/zh/privacy-policy/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1440,
+2922
+],
+"nextSize": [
+1440,
+2922
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 10433
+},
+{
+"browser": "firefox",
+"vw": 1440,
+"route": "/zh/results/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1440,
+7270
+],
+"nextSize": [
+1440,
+7270
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 13533
+},
+{
+"browser": "firefox",
+"vw": 1440,
+"route": "/zh/services/",
+"diffPixels": 14,
+"diffPct": 0.0002,
+"origSize": [
+1440,
+4924
+],
+"nextSize": [
+1440,
+4924
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 22224
+},
+{
+"browser": "firefox",
+"vw": 1440,
+"route": "/zh/services/seo/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+1440,
+4732
+],
+"nextSize": [
+1440,
+4732
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 10807
+},
+{
+"browser": "firefox",
+"vw": 390,
+"route": "/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+390,
+13668
+],
+"nextSize": [
+390,
+13668
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 32466
+},
+{
+"browser": "firefox",
+"vw": 390,
+"route": "/about/",
+"diffPixels": 1356,
+"diffPct": 0.0262,
+"origSize": [
+390,
+13264
+],
+"nextSize": [
+390,
+13264
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 32209
+},
+{
+"browser": "firefox",
+"vw": 390,
+"route": "/contact/",
+"diffPixels": 2367,
+"diffPct": 0.0701,
+"origSize": [
+390,
+8663
+],
+"nextSize": [
+390,
+8663
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 15941
+},
+{
+"browser": "firefox",
+"vw": 390,
+"route": "/free-website-audit/",
+"diffPixels": 3221,
+"diffPct": 0.0677,
+"origSize": [
+390,
+12198
+],
+"nextSize": [
+390,
+12198
+],
+"status": 200,
+"firstAttemptPct": 0.1426,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 57988
+},
+{
+"browser": "firefox",
+"vw": 390,
+"route": "/industries/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+390,
+11452
+],
+"nextSize": [
+390,
+11452
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 18664
+},
+{
+"browser": "firefox",
+"vw": 390,
+"route": "/industries/healthcare/",
+"diffPixels": 1540,
+"diffPct": 0.0349,
+"origSize": [
+390,
+11312
+],
+"nextSize": [
+390,
+11312
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 18990
+},
+{
+"browser": "firefox",
+"vw": 390,
+"route": "/insights/",
+"diffPixels": 2501,
+"diffPct": 0.0563,
+"origSize": [
+390,
+11399
+],
+"nextSize": [
+390,
+11399
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 27038
+},
+{
+"browser": "firefox",
+"vw": 390,
+"route": "/insights/law-firm-international-acquisition/",
+"diffPixels": 1811,
+"diffPct": 0.0768,
+"origSize": [
+390,
+6045
+],
+"nextSize": [
+390,
+6045
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 12308
+},
+{
+"browser": "firefox",
+"vw": 390,
+"route": "/markets/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+390,
+9031
+],
+"nextSize": [
+390,
+9031
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 15953
+},
+{
+"browser": "firefox",
+"vw": 390,
+"route": "/markets/usa/",
+"diffPixels": 218,
+"diffPct": 0.0043,
+"origSize": [
+390,
+13133
+],
+"nextSize": [
+390,
+13133
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 20833
+},
+{
+"browser": "firefox",
+"vw": 390,
+"route": "/privacy-policy/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+390,
+3782
+],
+"nextSize": [
+390,
+3782
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 7860
+},
+{
+"browser": "firefox",
+"vw": 390,
+"route": "/results/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+390,
+13285
+],
+"nextSize": [
+390,
+13285
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 21440
+},
+{
+"browser": "firefox",
+"vw": 390,
+"route": "/services/",
+"diffPixels": 1281,
+"diffPct": 0.0229,
+"origSize": [
+390,
+14340
+],
+"nextSize": [
+390,
+14340
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 33218
+},
+{
+"browser": "firefox",
+"vw": 390,
+"route": "/services/seo/",
+"diffPixels": 865,
+"diffPct": 0.0175,
+"origSize": [
+390,
+12645
+],
+"nextSize": [
+390,
+12645
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 30337
+},
+{
+"browser": "firefox",
+"vw": 390,
+"route": "/solutions/overseas-chinese-business/",
+"diffPixels": 102,
+"diffPct": 0.0025,
+"origSize": [
+390,
+10308
+],
+"nextSize": [
+390,
+10308
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 15727
+},
+{
+"browser": "firefox",
+"vw": 390,
+"route": "/testimonials/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+390,
+5273
+],
+"nextSize": [
+390,
+5273
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 11632
+},
+{
+"browser": "firefox",
+"vw": 390,
+"route": "/work/",
+"diffPixels": 3214,
+"diffPct": 0.0898,
+"origSize": [
+390,
+9177
+],
+"nextSize": [
+390,
+9177
+],
+"status": 200,
+"firstAttemptPct": 0.8591,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 48701
+},
+{
+"browser": "firefox",
+"vw": 390,
+"route": "/work/statehive/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+390,
+9296
+],
+"nextSize": [
+390,
+9296
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 25846
+},
+{
+"browser": "firefox",
+"vw": 390,
+"route": "/zh/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+390,
+12738
+],
+"nextSize": [
+390,
+12738
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 30079
+},
+{
+"browser": "firefox",
+"vw": 390,
+"route": "/zh/about/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+390,
+5692
+],
+"nextSize": [
+390,
+5692
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 20479
+},
+{
+"browser": "firefox",
+"vw": 390,
+"route": "/zh/contact/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+390,
+3900
+],
+"nextSize": [
+390,
+3900
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 8346
+},
+{
+"browser": "firefox",
+"vw": 390,
+"route": "/zh/privacy-policy/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+390,
+3093
+],
+"nextSize": [
+390,
+3093
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 7104
+},
+{
+"browser": "firefox",
+"vw": 390,
+"route": "/zh/results/",
+"diffPixels": 165,
+"diffPct": 0.0046,
+"origSize": [
+390,
+9184
+],
+"nextSize": [
+390,
+9184
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 13237
+},
+{
+"browser": "firefox",
+"vw": 390,
+"route": "/zh/services/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+390,
+6134
+],
+"nextSize": [
+390,
+6134
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 20666
+},
+{
+"browser": "firefox",
+"vw": 390,
+"route": "/zh/services/seo/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+390,
+5630
+],
+"nextSize": [
+390,
+5630
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 10405
+},
+{
+"browser": "firefox",
+"vw": 768,
+"route": "/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+768,
+13852
+],
+"nextSize": [
+768,
+13852
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 33864
+},
+{
+"browser": "firefox",
+"vw": 768,
+"route": "/about/",
+"diffPixels": 18188,
+"diffPct": 0.1946,
+"origSize": [
+768,
+12167
+],
+"nextSize": [
+768,
+12167
+],
+"status": 200,
+"firstAttemptPct": 0.1495,
+"origErrors": [],
+"nextErrors": [],
+"fail": true,
+"ms": 83108
+},
+{
+"browser": "firefox",
+"vw": 768,
+"route": "/contact/",
+"diffPixels": 8123,
+"diffPct": 0.1446,
+"origSize": [
+768,
+7314
+],
+"nextSize": [
+768,
+7314
+],
+"status": 200,
+"firstAttemptPct": 0.1205,
+"origErrors": [],
+"nextErrors": [],
+"fail": true,
+"ms": 35046
+},
+{
+"browser": "firefox",
+"vw": 768,
+"route": "/free-website-audit/",
+"diffPixels": 3120,
+"diffPct": 0.0406,
+"origSize": [
+768,
+10009
+],
+"nextSize": [
+768,
+10009
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 29513
+},
+{
+"browser": "firefox",
+"vw": 768,
+"route": "/industries/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+768,
+9898
+],
+"nextSize": [
+768,
+9898
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 20793
+},
+{
+"browser": "firefox",
+"vw": 768,
+"route": "/industries/healthcare/",
+"diffPixels": 2939,
+"diffPct": 0.0398,
+"origSize": [
+768,
+9624
+],
+"nextSize": [
+768,
+9624
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 22727
+},
+{
+"browser": "firefox",
+"vw": 768,
+"route": "/insights/",
+"diffPixels": 484,
+"diffPct": 0.0072,
+"origSize": [
+768,
+8727
+],
+"nextSize": [
+768,
+8727
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 31850
+},
+{
+"browser": "firefox",
+"vw": 768,
+"route": "/insights/law-firm-international-acquisition/",
+"diffPixels": 12313,
+"diffPct": 0.3056,
+"origSize": [
+768,
+5246
+],
+"nextSize": [
+768,
+5246
+],
+"status": 200,
+"firstAttemptPct": 0.1894,
+"origErrors": [],
+"nextErrors": [],
+"fail": true,
+"ms": 34237
+},
+{
+"browser": "firefox",
+"vw": 768,
+"route": "/markets/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+768,
+7835
+],
+"nextSize": [
+768,
+7835
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 18305
+},
+{
+"browser": "firefox",
+"vw": 768,
+"route": "/markets/usa/",
+"diffPixels": 3489,
+"diffPct": 0.0435,
+"origSize": [
+768,
+10435
+],
+"nextSize": [
+768,
+10435
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 19422
+},
+{
+"browser": "firefox",
+"vw": 768,
+"route": "/privacy-policy/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+768,
+3352
+],
+"nextSize": [
+768,
+3352
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 29942
+},
+{
+"browser": "firefox",
+"vw": 768,
+"route": "/results/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+768,
+8218
+],
+"nextSize": [
+768,
+8218
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 23794
+},
+{
+"browser": "firefox",
+"vw": 768,
+"route": "/services/",
+"diffPixels": 1751,
+"diffPct": 0.0176,
+"origSize": [
+768,
+12976
+],
+"nextSize": [
+768,
+12976
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 35287
+},
+{
+"browser": "firefox",
+"vw": 768,
+"route": "/services/seo/",
+"diffPixels": 1771,
+"diffPct": 0.0196,
+"origSize": [
+768,
+11748
+],
+"nextSize": [
+768,
+11748
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 38933
+},
+{
+"browser": "firefox",
+"vw": 768,
+"route": "/solutions/overseas-chinese-business/",
+"diffPixels": 2808,
+"diffPct": 0.0399,
+"origSize": [
+768,
+9154
+],
+"nextSize": [
+768,
+9154
+],
+"status": 200,
+"firstAttemptPct": 0.1083,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 44286
+},
+{
+"browser": "firefox",
+"vw": 768,
+"route": "/testimonials/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+768,
+4159
+],
+"nextSize": [
+768,
+4159
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 10166
+},
+{
+"browser": "firefox",
+"vw": 768,
+"route": "/work/",
+"diffPixels": 1234,
+"diffPct": 0.0212,
+"origSize": [
+768,
+7579
+],
+"nextSize": [
+768,
+7579
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 26031
+},
+{
+"browser": "firefox",
+"vw": 768,
+"route": "/work/statehive/",
+"diffPixels": 5832,
+"diffPct": 0.0879,
+"origSize": [
+768,
+8639
+],
+"nextSize": [
+768,
+8639
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 27930
+},
+{
+"browser": "firefox",
+"vw": 768,
+"route": "/zh/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+768,
+13284
+],
+"nextSize": [
+768,
+13284
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 40947
+},
+{
+"browser": "firefox",
+"vw": 768,
+"route": "/zh/about/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+768,
+5464
+],
+"nextSize": [
+768,
+5464
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 21955
+},
+{
+"browser": "firefox",
+"vw": 768,
+"route": "/zh/contact/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+768,
+3300
+],
+"nextSize": [
+768,
+3300
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 8128
+},
+{
+"browser": "firefox",
+"vw": 768,
+"route": "/zh/privacy-policy/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+768,
+2860
+],
+"nextSize": [
+768,
+2860
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 7409
+},
+{
+"browser": "firefox",
+"vw": 768,
+"route": "/zh/results/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+768,
+5902
+],
+"nextSize": [
+768,
+5902
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 11615
+},
+{
+"browser": "firefox",
+"vw": 768,
+"route": "/zh/services/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+768,
+4950
+],
+"nextSize": [
+768,
+4950
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 19757
+},
+{
+"browser": "firefox",
+"vw": 768,
+"route": "/zh/services/seo/",
+"diffPixels": 0,
+"diffPct": 0,
+"origSize": [
+768,
+4642
+],
+"nextSize": [
+768,
+4642
+],
+"status": 200,
+"firstAttemptPct": null,
+"origErrors": [],
+"nextErrors": [],
+"fail": false,
+"ms": 9209
+}
+]

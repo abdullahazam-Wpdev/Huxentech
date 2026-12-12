@@ -1,0 +1,3 @@
+# The Next.js migration lives in /nextjs and is deployed as its own Vercel project (Root Directory = nextjs).
+# Keep its source out of the existing static-site deployment.
+/nextjs

@@ -1,0 +1,33 @@
+/* Copied verbatim from /assets/contact-legal.css. */
+.contact-section,.legal-section{background:#f0eef5;color:#191522}
+.contact-layout,.legal-layout{display:grid;grid-template-columns:1fr 1fr;gap:10%;align-items:start}
+.contact-layout>div:first-child>p{max-width:520px;color:#5b5568}
+.contact-details{display:grid;grid-template-columns:1fr 1fr;gap:32px;margin-top:55px}
+.contact-details div{display:flex;flex-direction:column;gap:8px}
+.contact-details small{font-size:12px;font-weight:700;color:#645879}
+.contact-details a,.contact-details span{font-size:15px;overflow-wrap:anywhere}
+.contact-details a:hover,.legal-copy a:hover{text-decoration:underline}
+.contact-panel{padding:clamp(26px,4vw,55px);background:#fff;border:1px solid #17131e12;border-radius:16px}
+.contact-panel h2{font-size:clamp(1.8rem,3vw,2.5rem);margin-bottom:12px}
+.contact-panel>p{font-size:14px;color:#625b6e;margin:0 0 30px}
+.contact-form{display:grid;gap:18px}
+.contact-form label{font-size:13px;font-weight:700;color:#393148;display:grid;gap:7px}
+.contact-form input,.contact-form textarea{width:100%;padding:12px 4px;border:0;border-bottom:1px solid #bab4c4;border-radius:0;background:transparent;color:#191522;font:inherit;resize:vertical}
+.contact-form input:focus-visible,.contact-form textarea:focus-visible{outline:2px solid #7051b3;outline-offset:3px}
+.contact-form button{justify-self:start;cursor:pointer;margin-top:8px}
+.legal-layout{grid-template-columns:.7fr 1.3fr}
+.legal-layout aside{position:sticky;top:120px}.legal-layout aside p{font-size:12px;letter-spacing:.1em;color:#645879}
+.legal-layout aside h2{font-size:clamp(2rem,3vw,3rem)}.legal-layout aside a,.legal-copy a{color:#563b96;text-decoration:underline;text-underline-offset:4px}
+.legal-copy h2{font-size:clamp(1.5rem,2vw,2rem);margin:50px 0 16px}.legal-copy p{color:#514a5d}
+.legal-notice{padding:24px;background:#fff;border:1px solid #d7cee8;border-radius:12px}.legal-notice strong{color:#4c357c}.legal-notice p{margin:10px 0 0}
+.fbot nav{flex-wrap:wrap}
+@media(max-width:760px){.contact-layout,.legal-layout{grid-template-columns:1fr;gap:42px}.legal-layout aside{position:static}.contact-details{margin-top:35px}.contact-panel{padding:26px}.fbot nav{gap:12px 18px}}
+
+/* Round 2: audit form (select + multi-select + consent checkbox) in the underline field style */
+.contact-form select{width:100%;padding:10px 4px;border:0;border-bottom:1px solid #bab4c4;border-radius:0;background:transparent;color:#191522;font:inherit;font-weight:400}
+.contact-form select[multiple]{padding:4px;border:1px solid #bab4c4;border-radius:6px;scrollbar-width:thin}
+.contact-form select[multiple] option{padding:5px 8px;border-radius:4px}
+.contact-form input[type=checkbox]{width:16px;height:16px;padding:0;margin:0 6px 0 0;vertical-align:-3px;accent-color:#7051b3}
+.contact-form label span{font-weight:400;line-height:1.6}
+.contact-form .form-status{margin:0;font-size:13px;color:#4a3fb0}
+.contact-form label span a{color:#4a3fb0;text-decoration:underline;text-underline-offset:2px}
