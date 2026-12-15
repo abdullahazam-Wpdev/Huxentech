@@ -78,7 +78,7 @@ $$('.xspot').forEach(c=>c.addEventListener('pointermove',e=>{const r=c.getBoundi
 $$('[data-filter]').forEach(box=>{const btns=$$('[data-f]',box),cards=$$('[data-cat]',box),more=$('[data-show-more]',box),moreWrap=$('[data-more-wrap]',box);let filter='all',limit=12;
   const render=()=>{let matched=0;cards.forEach(c=>{const matches=filter==='all'||c.dataset.cat.split(' ').includes(filter);if(matches)matched++;c.classList.toggle('hide',!matches||!!more&&matched>limit)});if(moreWrap)moreWrap.hidden=matched<=limit;window.ScrollTrigger&&ScrollTrigger.refresh()};
   btns.forEach(b=>b.addEventListener('click',()=>{btns.forEach(x=>x.classList.toggle('on',x===b));filter=b.dataset.f;limit=12;render()}));
-  if(more)more.addEventListener('click',()=>{limit+=12;render()})});
+  if(more)more.addEventListener('click',()=>{limit=cards.length;render()})});
 
 /* lead forms: real submission (/api/contact/) with success / error states */
 /*@@LEADFORM@@*/

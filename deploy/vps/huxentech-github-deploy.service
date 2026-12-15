@@ -1,0 +1,15 @@
+[Unit]
+Description=Deploy HuxenTech website updates from GitHub
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+User=huxen1453
+Group=huxen1453
+Environment=GIT_TERMINAL_PROMPT=0
+ExecStart=/usr/bin/python3 /home/huxentech.com/github-deploy/github_deploy.py
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectSystem=strict
+ReadWritePaths=/home/huxentech.com

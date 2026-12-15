@@ -1,0 +1,11 @@
+[Unit]
+Description=Check GitHub for HuxenTech website updates
+
+[Timer]
+OnBootSec=1min
+OnUnitInactiveSec=2min
+RandomizedDelaySec=10s
+Unit=huxentech-github-deploy.service
+
+[Install]
+WantedBy=timers.target

@@ -1826,7 +1826,7 @@ export default function Page() {
                 </a>
               </div>
               <div data-more-wrap="" style={{ textAlign: "center", marginTop: "28px" }}>
-                <button className="btn btn-ghost" type="button" data-show-more="">查看更多网站作品</button>
+                <button className="btn btn-ghost" type="button" data-show-more="">查看全部网站作品</button>
               </div>
               <noscript>{"<style>.xwork a.hide{display:block}[data-more-wrap]{display:none}</style>"}</noscript>
             </div>

@@ -1459,7 +1459,7 @@ export default function Page() {
                 </a>
               </div>
               <div data-more-wrap="" style={{ textAlign: "center", marginTop: "28px" }}>
-                <button className="btn btn-ghost" type="button" data-show-more="">Show more websites</button>
+                <button className="btn btn-ghost" type="button" data-show-more="">Show all websites</button>
               </div>
               <noscript>{"<style>.xwork a.hide{display:block}[data-more-wrap]{display:none}</style>"}</noscript>
             </div>

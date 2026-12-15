@@ -138,7 +138,7 @@ export function initPages(): () => void {
       ScrollTrigger.refresh();
     };
     btns.forEach((b) => scope.on(b, "click", () => { btns.forEach((x) => x.classList.toggle("on", x === b)); filter = b.dataset.f || "all"; limit = 12; render(); }));
-    if (more) scope.on(more, "click", () => { limit += 12; render(); });
+    if (more) scope.on(more, "click", () => { limit = cards.length; render(); });
   });
 
   /* lead forms: real submission (/api/contact/) with success / error states */
