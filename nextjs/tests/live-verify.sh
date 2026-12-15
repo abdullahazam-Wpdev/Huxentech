@@ -16,6 +16,9 @@ same=sum(urllib.request.urlopen('https://huxentech1122.vercel.app/'+f[:-len('ind
 print(f'static live identical to committed files: {same}/{len(fs)}')
 EOF
 echo "## 3 Round 2 + Round 3 acceptance (live)";                  node tests/structure/zh-round2-acceptance.mjs 2>&1 | tail -3
+echo "## 3b Production SEO audit (live Next.js)";                BASE=$NEXT_URL node tests/structure/seo-audit.mjs 2>&1 | tail -4
+echo "## 3c Production SEO audit (live static)";                 BASE=$ORIG_URL node tests/structure/seo-audit.mjs 2>&1 | tail -4
+echo "## 3d Page-by-page review (source)";                       node tests/structure/page-review.mjs 2>&1 | tail -1
 echo "## 4 Mobile overflow (live Next.js)";                       node tests/structure/mobile-overflow.mjs 2>&1 | tail -3
 echo "## 4b Mobile overflow (live static)";                       NEXT_URL=$ORIG_URL node tests/structure/mobile-overflow.mjs 2>&1 | tail -3
 echo "## 5 Behaviour + accessibility (live static vs live Next.js)"; npx playwright test --project=chromium --project=firefox 2>&1 | grep -E "passed|failed|flaky|✘" | tail -12

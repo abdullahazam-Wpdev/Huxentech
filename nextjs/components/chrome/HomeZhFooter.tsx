@@ -7,6 +7,8 @@ export default function HomeZhFooter() {
         {"\n    "}
         <h2 id="ch" data-split="">准备好拓展海外市场了吗？</h2>
         {"\n    "}
+        <p>与 HUXENTECH 团队沟通您的业务目标，获取适合企业现阶段的数字营销建议。</p>
+        {"\n    "}
         <div className="ctas" data-fade="">
           {"\n      "}
           <a className="btn btn-grad" href="/zh/contact/">

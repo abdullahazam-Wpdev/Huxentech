@@ -128,7 +128,7 @@ export default function ServicesSection() {
             <div className="row-text">
               <span className="eyebrow">服务05</span>
               <h3>建立真实连接的社交媒体运营。</h3>
-              <p>通过持续内容运营扩大品牌影响力</p>
+              <p>通过持续内容运营扩大品牌影响力。以高质量内容建立专业形象与客户信任。</p>
               <a className="btn btn-light" href="/zh/services/social-media/">
                 {"规划社媒内容 "}
                 <i>

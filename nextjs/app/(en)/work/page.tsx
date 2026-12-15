@@ -24,7 +24,7 @@ export default function Page() {
       <JsonLd data={{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"@@SITE@@/#org","name":"HUXENTECH","url":"@@SITE@@/","email":"info@huxentech.com","telephone":"+86 158 6784 9392","description":"Website development, Google SEO, GEO, digital advertising, social media marketing and AI solutions for businesses growing internationally.","areaServed":["United States","Canada","United Kingdom","Germany","France","Australia","Singapore","Malaysia"],"knowsAbout":["Website development","Search engine optimisation","Generative engine optimisation","Digital advertising","Social media marketing","AI automation"]},{"@type":"WebSite","@id":"@@SITE@@/#site","url":"@@SITE@@/","name":"HUXENTECH","publisher":{"@id":"@@SITE@@/#org"},"inLanguage":"en"},{"@type":"WebPage","@id":"@@SITE@@/work/#page","url":"@@SITE@@/work/","name":"Selected work | HUXENTECH","description":"Explore website projects across construction, manufacturing, digital platforms, e-commerce and automotive.","isPartOf":{"@id":"@@SITE@@/#site"},"inLanguage":"en"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"@@SITE@@/"},{"@type":"ListItem","position":2,"name":"Work","item":"@@SITE@@/work/"}]}]}} />
       <ProgressTop />
       <EnTopbar zhHref="/zh/work/" />
-      <EnHeader />
+      <EnHeader enHref="/work/" zhHref="/zh/work/" />
       <main id="top">
         {"\n"}
         <section className="xb is-center" data-field="top" aria-labelledby="h1">
@@ -110,7 +110,7 @@ export default function Page() {
                 <span className="eyebrow" data-fade="">Projects</span>
                 <h2 data-split="">Real businesses. Global websites.</h2>
               </div>
-              <p data-fade="">Filter by sector. Each case study shows the priorities behind the work.</p>
+              <p data-fade="">Filter by sector. View our case studies and website showcases.</p>
             </div>
             <div data-filter="">
               <div className="xfilter">
@@ -212,7 +212,1256 @@ export default function Page() {
                     </span>
                   </div>
                 </a>
+                <a href="https://llglobalgroup.com.au/" target="_blank" rel="noopener noreferrer" data-cat="other">
+                  <span className="n">07</span>
+                  <img src="/media/showcase/178.webp" alt="LL Global Group website showcase" loading="lazy" decoding="async" width="1100" height="734" style={{ filter: "hue-rotate(255deg) saturate(.9)" }} />
+                  <div className="cap">
+                    <div>
+                      <h3>LL Global Group</h3>
+                      <div className="cat">{"Website showcase · Visit website ↗"}</div>
+                    </div>
+                    <span className="go">
+                      <svg viewBox="0 0 14 14" aria-hidden="true">
+                        <use href="#ne" />
+                      </svg>
+                    </span>
+                  </div>
+                </a>
+                <a href="https://bdclog.com/" target="_blank" rel="noopener noreferrer" data-cat="other">
+                  <span className="n">08</span>
+                  <img src="/media/showcase/176.webp" alt="BDC Logistics website showcase" loading="lazy" decoding="async" width="1100" height="734" style={{ filter: "hue-rotate(255deg) saturate(.9)" }} />
+                  <div className="cap">
+                    <div>
+                      <h3>BDC Logistics</h3>
+                      <div className="cat">{"Website showcase · Visit website ↗"}</div>
+                    </div>
+                    <span className="go">
+                      <svg viewBox="0 0 14 14" aria-hidden="true">
+                        <use href="#ne" />
+                      </svg>
+                    </span>
+                  </div>
+                </a>
+                <a href="https://ahyylcn.com/" target="_blank" rel="noopener noreferrer" data-cat="other">
+                  <span className="n">09</span>
+                  <img src="/media/showcase/173.webp" alt="HF.DENUO website showcase" loading="lazy" decoding="async" width="1100" height="734" style={{ filter: "hue-rotate(255deg) saturate(.9)" }} />
+                  <div className="cap">
+                    <div>
+                      <h3>HF.DENUO</h3>
+                      <div className="cat">{"Website showcase · Visit website ↗"}</div>
+                    </div>
+                    <span className="go">
+                      <svg viewBox="0 0 14 14" aria-hidden="true">
+                        <use href="#ne" />
+                      </svg>
+                    </span>
+                  </div>
+                </a>
+                <a href="https://smartspothd.com/" target="_blank" rel="noopener noreferrer" data-cat="manufacturing">
+                  <span className="n">10</span>
+                  <img src="/media/showcase/171.webp" alt="SmartSpot website showcase" loading="lazy" decoding="async" width="1100" height="734" style={{ filter: "hue-rotate(255deg) saturate(.9)" }} />
+                  <div className="cap">
+                    <div>
+                      <h3>SmartSpot</h3>
+                      <div className="cat">{"Website showcase · Visit website ↗"}</div>
+                    </div>
+                    <span className="go">
+                      <svg viewBox="0 0 14 14" aria-hidden="true">
+                        <use href="#ne" />
+                      </svg>
+                    </span>
+                  </div>
+                </a>
+                <a href="https://mythjinn.sg" target="_blank" rel="noopener noreferrer" data-cat="other">
+                  <span className="n">11</span>
+                  <img src="/media/showcase/170.webp" alt="Myth Jinn website showcase" loading="lazy" decoding="async" width="1100" height="734" style={{ filter: "hue-rotate(255deg) saturate(.9)" }} />
+                  <div className="cap">
+                    <div>
+                      <h3>Myth Jinn</h3>
+                      <div className="cat">{"Website showcase · Visit website ↗"}</div>
+                    </div>
+                    <span className="go">
+                      <svg viewBox="0 0 14 14" aria-hidden="true">
+                        <use href="#ne" />
+                      </svg>
+                    </span>
+                  </div>
+                </a>
+                <a href="https://mojokaraokebar.com.au/" target="_blank" rel="noopener noreferrer" data-cat="other">
+                  <span className="n">12</span>
+                  <img src="/media/showcase/169.webp" alt="MOJO Karaoke Bar website showcase" loading="lazy" decoding="async" width="1100" height="734" style={{ filter: "hue-rotate(255deg) saturate(.9)" }} />
+                  <div className="cap">
+                    <div>
+                      <h3>MOJO Karaoke Bar</h3>
+                      <div className="cat">{"Website showcase · Visit website ↗"}</div>
+                    </div>
+                    <span className="go">
+                      <svg viewBox="0 0 14 14" aria-hidden="true">
+                        <use href="#ne" />
+                      </svg>
+                    </span>
+                  </div>
+                </a>
+                <a href="https://lovetendu.com" target="_blank" rel="noopener noreferrer" data-cat="ecommerce" className="hide">
+                  <span className="n">13</span>
+                  <img src="/media/showcase/167.webp" alt="Love Tendu website showcase" loading="lazy" decoding="async" width="1100" height="734" style={{ filter: "hue-rotate(255deg) saturate(.9)" }} />
+                  <div className="cap">
+                    <div>
+                      <h3>Love Tendu</h3>
+                      <div className="cat">{"Website showcase · Visit website ↗"}</div>
+                    </div>
+                    <span className="go">
+                      <svg viewBox="0 0 14 14" aria-hidden="true">
+                        <use href="#ne" />
+                      </svg>
+                    </span>
+                  </div>
+                </a>
+                <a href="https://justepack.com/" target="_blank" rel="noopener noreferrer" data-cat="other" className="hide">
+                  <span className="n">14</span>
+                  <img src="/media/showcase/166.webp" alt="JustePack website showcase" loading="lazy" decoding="async" width="1100" height="734" style={{ filter: "hue-rotate(255deg) saturate(.9)" }} />
+                  <div className="cap">
+                    <div>
+                      <h3>JustePack</h3>
+                      <div className="cat">{"Website showcase · Visit website ↗"}</div>
+                    </div>
+                    <span className="go">
+                      <svg viewBox="0 0 14 14" aria-hidden="true">
+                        <use href="#ne" />
+                      </svg>
+                    </span>
+                  </div>
+                </a>
+                <a href="https://girdertrailer.com/" target="_blank" rel="noopener noreferrer" data-cat="manufacturing" className="hide">
+                  <span className="n">15</span>
+                  <img src="/media/showcase/165.webp" alt="Girder Trailer website showcase" loading="lazy" decoding="async" width="1100" height="734" style={{ filter: "hue-rotate(255deg) saturate(.9)" }} />
+                  <div className="cap">
+                    <div>
+                      <h3>Girder Trailer</h3>
+                      <div className="cat">{"Website showcase · Visit website ↗"}</div>
+                    </div>
+                    <span className="go">
+                      <svg viewBox="0 0 14 14" aria-hidden="true">
+                        <use href="#ne" />
+                      </svg>
+                    </span>
+                  </div>
+                </a>
+                <a href="https://detaillab.global/" target="_blank" rel="noopener noreferrer" data-cat="automotive" className="hide">
+                  <span className="n">16</span>
+                  <img src="/media/showcase/163.webp" alt="Detail Lab website showcase" loading="lazy" decoding="async" width="1100" height="734" style={{ filter: "hue-rotate(255deg) saturate(.9)" }} />
+                  <div className="cap">
+                    <div>
+                      <h3>Detail Lab</h3>
+                      <div className="cat">{"Website showcase · Visit website ↗"}</div>
+                    </div>
+                    <span className="go">
+                      <svg viewBox="0 0 14 14" aria-hidden="true">
+                        <use href="#ne" />
+                      </svg>
+                    </span>
+                  </div>
+                </a>
+                <a href="https://asianstirfries.com.au/" target="_blank" rel="noopener noreferrer" data-cat="other" className="hide">
+                  <span className="n">17</span>
+                  <img src="/media/showcase/162.webp" alt="Asian Stir Fries website showcase" loading="lazy" decoding="async" width="1100" height="734" style={{ filter: "hue-rotate(255deg) saturate(.9)" }} />
+                  <div className="cap">
+                    <div>
+                      <h3>Asian Stir Fries</h3>
+                      <div className="cat">{"Website showcase · Visit website ↗"}</div>
+                    </div>
+                    <span className="go">
+                      <svg viewBox="0 0 14 14" aria-hidden="true">
+                        <use href="#ne" />
+                      </svg>
+                    </span>
+                  </div>
+                </a>
+                <a href="https://gogoyi.com/" target="_blank" rel="noopener noreferrer" data-cat="ecommerce" className="hide">
+                  <span className="n">18</span>
+                  <img src="/media/showcase/161.webp" alt="Gogoyi website showcase" loading="lazy" decoding="async" width="1100" height="734" style={{ filter: "hue-rotate(255deg) saturate(.9)" }} />
+                  <div className="cap">
+                    <div>
+                      <h3>Gogoyi</h3>
+                      <div className="cat">{"Website showcase · Visit website ↗"}</div>
+                    </div>
+                    <span className="go">
+                      <svg viewBox="0 0 14 14" aria-hidden="true">
+                        <use href="#ne" />
+                      </svg>
+                    </span>
+                  </div>
+                </a>
+                <a href="https://allchempeptide.com/" target="_blank" rel="noopener noreferrer" data-cat="other" className="hide">
+                  <span className="n">19</span>
+                  <img src="/media/showcase/160.webp" alt="ALL Chemistry website showcase" loading="lazy" decoding="async" width="1100" height="734" style={{ filter: "hue-rotate(255deg) saturate(.9)" }} />
+                  <div className="cap">
+                    <div>
+                      <h3>ALL Chemistry</h3>
+                      <div className="cat">{"Website showcase · Visit website ↗"}</div>
+                    </div>
+                    <span className="go">
+                      <svg viewBox="0 0 14 14" aria-hidden="true">
+                        <use href="#ne" />
+                      </svg>
+                    </span>
+                  </div>
+                </a>
+                <a href="https://global-gongyuan.com/" target="_blank" rel="noopener noreferrer" data-cat="manufacturing" className="hide">
+                  <span className="n">20</span>
+                  <img src="/media/showcase/159.webp" alt="Gongyuan website showcase" loading="lazy" decoding="async" width="1100" height="734" style={{ filter: "hue-rotate(255deg) saturate(.9)" }} />
+                  <div className="cap">
+                    <div>
+                      <h3>Gongyuan</h3>
+                      <div className="cat">{"Website showcase · Visit website ↗"}</div>
+                    </div>
+                    <span className="go">
+                      <svg viewBox="0 0 14 14" aria-hidden="true">
+                        <use href="#ne" />
+                      </svg>
+                    </span>
+                  </div>
+                </a>
+                <a href="https://yjsports.cn/" target="_blank" rel="noopener noreferrer" data-cat="ecommerce" className="hide">
+                  <span className="n">21</span>
+                  <img src="/media/showcase/157.webp" alt="YJ Sports website showcase" loading="lazy" decoding="async" width="1100" height="734" style={{ filter: "hue-rotate(255deg) saturate(.9)" }} />
+                  <div className="cap">
+                    <div>
+                      <h3>YJ Sports</h3>
+                      <div className="cat">{"Website showcase · Visit website ↗"}</div>
+                    </div>
+                    <span className="go">
+                      <svg viewBox="0 0 14 14" aria-hidden="true">
+                        <use href="#ne" />
+                      </svg>
+                    </span>
+                  </div>
+                </a>
+                <a href="https://pcbsky.de/" target="_blank" rel="noopener noreferrer" data-cat="manufacturing" className="hide">
+                  <span className="n">22</span>
+                  <img src="/media/showcase/156.webp" alt="PCBSky website showcase" loading="lazy" decoding="async" width="1100" height="734" style={{ filter: "hue-rotate(255deg) saturate(.9)" }} />
+                  <div className="cap">
+                    <div>
+                      <h3>PCBSky</h3>
+                      <div className="cat">{"Website showcase · Visit website ↗"}</div>
+                    </div>
+                    <span className="go">
+                      <svg viewBox="0 0 14 14" aria-hidden="true">
+                        <use href="#ne" />
+                      </svg>
+                    </span>
+                  </div>
+                </a>
+                <a href="https://yostartech.com/" target="_blank" rel="noopener noreferrer" data-cat="other" className="hide">
+                  <span className="n">23</span>
+                  <img src="/media/showcase/155.webp" alt="Yostar Tech website showcase" loading="lazy" decoding="async" width="1100" height="734" style={{ filter: "hue-rotate(255deg) saturate(.9)" }} />
+                  <div className="cap">
+                    <div>
+                      <h3>Yostar Tech</h3>
+                      <div className="cat">{"Website showcase · Visit website ↗"}</div>
+                    </div>
+                    <span className="go">
+                      <svg viewBox="0 0 14 14" aria-hidden="true">
+                        <use href="#ne" />
+                      </svg>
+                    </span>
+                  </div>
+                </a>
+                <a href="https://anbecrown.com/" target="_blank" rel="noopener noreferrer" data-cat="manufacturing" className="hide">
+                  <span className="n">24</span>
+                  <img src="/media/showcase/154.webp" alt="Anbecrown website showcase" loading="lazy" decoding="async" width="1100" height="734" style={{ filter: "hue-rotate(255deg) saturate(.9)" }} />
+                  <div className="cap">
+                    <div>
+                      <h3>Anbecrown</h3>
+                      <div className="cat">{"Website showcase · Visit website ↗"}</div>
+                    </div>
+                    <span className="go">
+                      <svg viewBox="0 0 14 14" aria-hidden="true">
+                        <use href="#ne" />
+                      </svg>
+                    </span>
+                  </div>
+                </a>
+                <a href="https://aluminiumsunrise.com/" target="_blank" rel="noopener noreferrer" data-cat="construction" className="hide">
+                  <span className="n">25</span>
+                  <img src="/media/showcase/152.webp" alt="YSUN website showcase" loading="lazy" decoding="async" width="1100" height="734" style={{ filter: "hue-rotate(255deg) saturate(.9)" }} />
+                  <div className="cap">
+                    <div>
+                      <h3>YSUN</h3>
+                      <div className="cat">{"Website showcase · Visit website ↗"}</div>
+                    </div>
+                    <span className="go">
+                      <svg viewBox="0 0 14 14" aria-hidden="true">
+                        <use href="#ne" />
+                      </svg>
+                    </span>
+                  </div>
+                </a>
+                <a href="https://danlicontrol.com/" target="_blank" rel="noopener noreferrer" data-cat="manufacturing" className="hide">
+                  <span className="n">26</span>
+                  <img src="/media/showcase/150.webp" alt="Danli Intelligent Control website showcase" loading="lazy" decoding="async" width="1100" height="734" style={{ filter: "hue-rotate(255deg) saturate(.9)" }} />
+                  <div className="cap">
+                    <div>
+                      <h3>Danli Intelligent Control</h3>
+                      <div className="cat">{"Website showcase · Visit website ↗"}</div>
+                    </div>
+                    <span className="go">
+                      <svg viewBox="0 0 14 14" aria-hidden="true">
+                        <use href="#ne" />
+                      </svg>
+                    </span>
+                  </div>
+                </a>
+                <a href="https://silkensleep.shop/" target="_blank" rel="noopener noreferrer" data-cat="ecommerce" className="hide">
+                  <span className="n">27</span>
+                  <img src="/media/showcase/148.webp" alt="Silken Sleep website showcase" loading="lazy" decoding="async" width="1100" height="734" style={{ filter: "hue-rotate(255deg) saturate(.9)" }} />
+                  <div className="cap">
+                    <div>
+                      <h3>Silken Sleep</h3>
+                      <div className="cat">{"Website showcase · Visit website ↗"}</div>
+                    </div>
+                    <span className="go">
+                      <svg viewBox="0 0 14 14" aria-hidden="true">
+                        <use href="#ne" />
+                      </svg>
+                    </span>
+                  </div>
+                </a>
+                <a href="https://zskogur.com/" target="_blank" rel="noopener noreferrer" data-cat="other" className="hide">
+                  <span className="n">28</span>
+                  <img src="/media/showcase/147.webp" alt="Zskogur website showcase" loading="lazy" decoding="async" width="1100" height="734" style={{ filter: "hue-rotate(255deg) saturate(.9)" }} />
+                  <div className="cap">
+                    <div>
+                      <h3>Zskogur</h3>
+                      <div className="cat">{"Website showcase · Visit website ↗"}</div>
+                    </div>
+                    <span className="go">
+                      <svg viewBox="0 0 14 14" aria-hidden="true">
+                        <use href="#ne" />
+                      </svg>
+                    </span>
+                  </div>
+                </a>
+                <a href="https://dingdianled.com/" target="_blank" rel="noopener noreferrer" data-cat="manufacturing" className="hide">
+                  <span className="n">29</span>
+                  <img src="/media/showcase/146.webp" alt="U Vertex website showcase" loading="lazy" decoding="async" width="1100" height="734" style={{ filter: "hue-rotate(255deg) saturate(.9)" }} />
+                  <div className="cap">
+                    <div>
+                      <h3>U Vertex</h3>
+                      <div className="cat">{"Website showcase · Visit website ↗"}</div>
+                    </div>
+                    <span className="go">
+                      <svg viewBox="0 0 14 14" aria-hidden="true">
+                        <use href="#ne" />
+                      </svg>
+                    </span>
+                  </div>
+                </a>
+                <a href="https://verithread.org/" target="_blank" rel="noopener noreferrer" data-cat="platform" className="hide">
+                  <span className="n">30</span>
+                  <img src="/media/showcase/145.webp" alt="VeriThread website showcase" loading="lazy" decoding="async" width="1100" height="734" style={{ filter: "hue-rotate(255deg) saturate(.9)" }} />
+                  <div className="cap">
+                    <div>
+                      <h3>VeriThread</h3>
+                      <div className="cat">{"Website showcase · Visit website ↗"}</div>
+                    </div>
+                    <span className="go">
+                      <svg viewBox="0 0 14 14" aria-hidden="true">
+                        <use href="#ne" />
+                      </svg>
+                    </span>
+                  </div>
+                </a>
+                <a href="https://asmartsolarbatteries.com.au/" target="_blank" rel="noopener noreferrer" data-cat="other" className="hide">
+                  <span className="n">31</span>
+                  <img src="/media/showcase/142.webp" alt="A-Smart Solar Batteries website showcase" loading="lazy" decoding="async" width="1100" height="734" style={{ filter: "hue-rotate(255deg) saturate(.9)" }} />
+                  <div className="cap">
+                    <div>
+                      <h3>A-Smart Solar Batteries</h3>
+                      <div className="cat">{"Website showcase · Visit website ↗"}</div>
+                    </div>
+                    <span className="go">
+                      <svg viewBox="0 0 14 14" aria-hidden="true">
+                        <use href="#ne" />
+                      </svg>
+                    </span>
+                  </div>
+                </a>
+                <a href="https://cn.tflenergy.com/" target="_blank" rel="noopener noreferrer" data-cat="other" className="hide">
+                  <span className="n">32</span>
+                  <img src="/media/showcase/141.webp" alt="TFL Energy website showcase" loading="lazy" decoding="async" width="1100" height="734" style={{ filter: "hue-rotate(255deg) saturate(.9)" }} />
+                  <div className="cap">
+                    <div>
+                      <h3>TFL Energy</h3>
+                      <div className="cat">{"Website showcase · Visit website ↗"}</div>
+                    </div>
+                    <span className="go">
+                      <svg viewBox="0 0 14 14" aria-hidden="true">
+                        <use href="#ne" />
+                      </svg>
+                    </span>
+                  </div>
+                </a>
+                <a href="https://xintanfilter.com" target="_blank" rel="noopener noreferrer" data-cat="manufacturing" className="hide">
+                  <span className="n">33</span>
+                  <img src="/media/showcase/139.webp" alt="Xintan Filter website showcase" loading="lazy" decoding="async" width="1100" height="734" style={{ filter: "hue-rotate(255deg) saturate(.9)" }} />
+                  <div className="cap">
+                    <div>
+                      <h3>Xintan Filter</h3>
+                      <div className="cat">{"Website showcase · Visit website ↗"}</div>
+                    </div>
+                    <span className="go">
+                      <svg viewBox="0 0 14 14" aria-hidden="true">
+                        <use href="#ne" />
+                      </svg>
+                    </span>
+                  </div>
+                </a>
+                <a href="https://whalecove.com.au/" target="_blank" rel="noopener noreferrer" data-cat="other" className="hide">
+                  <span className="n">34</span>
+                  <img src="/media/showcase/136.webp" alt="Whale Cove website showcase" loading="lazy" decoding="async" width="1100" height="734" style={{ filter: "hue-rotate(255deg) saturate(.9)" }} />
+                  <div className="cap">
+                    <div>
+                      <h3>Whale Cove</h3>
+                      <div className="cat">{"Website showcase · Visit website ↗"}</div>
+                    </div>
+                    <span className="go">
+                      <svg viewBox="0 0 14 14" aria-hidden="true">
+                        <use href="#ne" />
+                      </svg>
+                    </span>
+                  </div>
+                </a>
+                <a href="https://woshengtech.com/" target="_blank" rel="noopener noreferrer" data-cat="manufacturing" className="hide">
+                  <span className="n">35</span>
+                  <img src="/media/showcase/134.webp" alt="Wosheng Tech website showcase" loading="lazy" decoding="async" width="1100" height="734" style={{ filter: "hue-rotate(255deg) saturate(.9)" }} />
+                  <div className="cap">
+                    <div>
+                      <h3>Wosheng Tech</h3>
+                      <div className="cat">{"Website showcase · Visit website ↗"}</div>
+                    </div>
+                    <span className="go">
+                      <svg viewBox="0 0 14 14" aria-hidden="true">
+                        <use href="#ne" />
+                      </svg>
+                    </span>
+                  </div>
+                </a>
+                <a href="http://materialdepot.crazydou.com/" target="_blank" rel="noopener noreferrer" data-cat="construction" className="hide">
+                  <span className="n">36</span>
+                  <img src="/media/showcase/133.webp" alt="Material Depot website showcase" loading="lazy" decoding="async" width="1100" height="734" style={{ filter: "hue-rotate(255deg) saturate(.9)" }} />
+                  <div className="cap">
+                    <div>
+                      <h3>Material Depot</h3>
+                      <div className="cat">{"Website showcase · Visit website ↗"}</div>
+                    </div>
+                    <span className="go">
+                      <svg viewBox="0 0 14 14" aria-hidden="true">
+                        <use href="#ne" />
+                      </svg>
+                    </span>
+                  </div>
+                </a>
+                <a href="https://shiyuntrailer.com/" target="_blank" rel="noopener noreferrer" data-cat="manufacturing" className="hide">
+                  <span className="n">37</span>
+                  <img src="/media/showcase/132.webp" alt="Shiyun Trailer website showcase" loading="lazy" decoding="async" width="1100" height="734" style={{ filter: "hue-rotate(255deg) saturate(.9)" }} />
+                  <div className="cap">
+                    <div>
+                      <h3>Shiyun Trailer</h3>
+                      <div className="cat">{"Website showcase · Visit website ↗"}</div>
+                    </div>
+                    <span className="go">
+                      <svg viewBox="0 0 14 14" aria-hidden="true">
+                        <use href="#ne" />
+                      </svg>
+                    </span>
+                  </div>
+                </a>
+                <a href="https://shantui-crl.com/" target="_blank" rel="noopener noreferrer" data-cat="manufacturing" className="hide">
+                  <span className="n">38</span>
+                  <img src="/media/showcase/131.webp" alt="Shantui CRL website showcase" loading="lazy" decoding="async" width="1100" height="734" style={{ filter: "hue-rotate(255deg) saturate(.9)" }} />
+                  <div className="cap">
+                    <div>
+                      <h3>Shantui CRL</h3>
+                      <div className="cat">{"Website showcase · Visit website ↗"}</div>
+                    </div>
+                    <span className="go">
+                      <svg viewBox="0 0 14 14" aria-hidden="true">
+                        <use href="#ne" />
+                      </svg>
+                    </span>
+                  </div>
+                </a>
+                <a href="https://rcybm.com/" target="_blank" rel="noopener noreferrer" data-cat="construction" className="hide">
+                  <span className="n">39</span>
+                  <img src="/media/showcase/130.webp" alt="RCYBM website showcase" loading="lazy" decoding="async" width="1100" height="734" style={{ filter: "hue-rotate(255deg) saturate(.9)" }} />
+                  <div className="cap">
+                    <div>
+                      <h3>RCYBM</h3>
+                      <div className="cat">{"Website showcase · Visit website ↗"}</div>
+                    </div>
+                    <span className="go">
+                      <svg viewBox="0 0 14 14" aria-hidden="true">
+                        <use href="#ne" />
+                      </svg>
+                    </span>
+                  </div>
+                </a>
+                <a href="https://zuoyouid.com/" target="_blank" rel="noopener noreferrer" data-cat="other" className="hide">
+                  <span className="n">40</span>
+                  <img src="/media/showcase/129.webp" alt="Zuoyou Industrial Design website showcase" loading="lazy" decoding="async" width="1100" height="734" style={{ filter: "hue-rotate(255deg) saturate(.9)" }} />
+                  <div className="cap">
+                    <div>
+                      <h3>Zuoyou Industrial Design</h3>
+                      <div className="cat">{"Website showcase · Visit website ↗"}</div>
+                    </div>
+                    <span className="go">
+                      <svg viewBox="0 0 14 14" aria-hidden="true">
+                        <use href="#ne" />
+                      </svg>
+                    </span>
+                  </div>
+                </a>
+                <a href="https://yunware-teaware.cn/" target="_blank" rel="noopener noreferrer" data-cat="ecommerce" className="hide">
+                  <span className="n">41</span>
+                  <img src="/media/showcase/128.webp" alt="Yunware website showcase" loading="lazy" decoding="async" width="1100" height="734" style={{ filter: "hue-rotate(255deg) saturate(.9)" }} />
+                  <div className="cap">
+                    <div>
+                      <h3>Yunware</h3>
+                      <div className="cat">{"Website showcase · Visit website ↗"}</div>
+                    </div>
+                    <span className="go">
+                      <svg viewBox="0 0 14 14" aria-hidden="true">
+                        <use href="#ne" />
+                      </svg>
+                    </span>
+                  </div>
+                </a>
+                <a href="https://themenswear.top/" target="_blank" rel="noopener noreferrer" data-cat="ecommerce" className="hide">
+                  <span className="n">42</span>
+                  <img src="/media/showcase/126.webp" alt="The Menswear website showcase" loading="lazy" decoding="async" width="1100" height="734" style={{ filter: "hue-rotate(255deg) saturate(.9)" }} />
+                  <div className="cap">
+                    <div>
+                      <h3>The Menswear</h3>
+                      <div className="cat">{"Website showcase · Visit website ↗"}</div>
+                    </div>
+                    <span className="go">
+                      <svg viewBox="0 0 14 14" aria-hidden="true">
+                        <use href="#ne" />
+                      </svg>
+                    </span>
+                  </div>
+                </a>
+                <a href="https://mistapex.com/" target="_blank" rel="noopener noreferrer" data-cat="manufacturing" className="hide">
+                  <span className="n">43</span>
+                  <img src="/media/showcase/125.webp" alt="MistApex website showcase" loading="lazy" decoding="async" width="1100" height="734" style={{ filter: "hue-rotate(255deg) saturate(.9)" }} />
+                  <div className="cap">
+                    <div>
+                      <h3>MistApex</h3>
+                      <div className="cat">{"Website showcase · Visit website ↗"}</div>
+                    </div>
+                    <span className="go">
+                      <svg viewBox="0 0 14 14" aria-hidden="true">
+                        <use href="#ne" />
+                      </svg>
+                    </span>
+                  </div>
+                </a>
+                <a href="http://nybonmachinery.com" target="_blank" rel="noopener noreferrer" data-cat="manufacturing" className="hide">
+                  <span className="n">44</span>
+                  <img src="/media/showcase/124.webp" alt="Nybon Machinery website showcase" loading="lazy" decoding="async" width="1100" height="734" style={{ filter: "hue-rotate(255deg) saturate(.9)" }} />
+                  <div className="cap">
+                    <div>
+                      <h3>Nybon Machinery</h3>
+                      <div className="cat">{"Website showcase · Visit website ↗"}</div>
+                    </div>
+                    <span className="go">
+                      <svg viewBox="0 0 14 14" aria-hidden="true">
+                        <use href="#ne" />
+                      </svg>
+                    </span>
+                  </div>
+                </a>
+                <a href="https://needcovergroup.com/" target="_blank" rel="noopener noreferrer" data-cat="platform" className="hide">
+                  <span className="n">45</span>
+                  <img src="/media/showcase/121.webp" alt="Need Cover website showcase" loading="lazy" decoding="async" width="1100" height="734" style={{ filter: "hue-rotate(255deg) saturate(.9)" }} />
+                  <div className="cap">
+                    <div>
+                      <h3>Need Cover</h3>
+                      <div className="cat">{"Website showcase · Visit website ↗"}</div>
+                    </div>
+                    <span className="go">
+                      <svg viewBox="0 0 14 14" aria-hidden="true">
+                        <use href="#ne" />
+                      </svg>
+                    </span>
+                  </div>
+                </a>
+                <a href="https://kirkiandminoxidil.com/" target="_blank" rel="noopener noreferrer" data-cat="ecommerce" className="hide">
+                  <span className="n">46</span>
+                  <img src="/media/showcase/120.webp" alt={"Kirki & Minoxidil website showcase"} loading="lazy" decoding="async" width="1100" height="734" style={{ filter: "hue-rotate(255deg) saturate(.9)" }} />
+                  <div className="cap">
+                    <div>
+                      <h3>{"Kirki & Minoxidil"}</h3>
+                      <div className="cat">{"Website showcase · Visit website ↗"}</div>
+                    </div>
+                    <span className="go">
+                      <svg viewBox="0 0 14 14" aria-hidden="true">
+                        <use href="#ne" />
+                      </svg>
+                    </span>
+                  </div>
+                </a>
+                <a href="https://buddhastoneshop.com/" target="_blank" rel="noopener noreferrer" data-cat="ecommerce" className="hide">
+                  <span className="n">47</span>
+                  <img src="/media/showcase/117.webp" alt="Buddha Stone website showcase" loading="lazy" decoding="async" width="1100" height="734" style={{ filter: "hue-rotate(255deg) saturate(.9)" }} />
+                  <div className="cap">
+                    <div>
+                      <h3>Buddha Stone</h3>
+                      <div className="cat">{"Website showcase · Visit website ↗"}</div>
+                    </div>
+                    <span className="go">
+                      <svg viewBox="0 0 14 14" aria-hidden="true">
+                        <use href="#ne" />
+                      </svg>
+                    </span>
+                  </div>
+                </a>
+                <a href="https://kailashenergy.com/" target="_blank" rel="noopener noreferrer" data-cat="ecommerce" className="hide">
+                  <span className="n">48</span>
+                  <img src="/media/showcase/116.webp" alt="Kailash Energy website showcase" loading="lazy" decoding="async" width="1100" height="734" style={{ filter: "hue-rotate(255deg) saturate(.9)" }} />
+                  <div className="cap">
+                    <div>
+                      <h3>Kailash Energy</h3>
+                      <div className="cat">{"Website showcase · Visit website ↗"}</div>
+                    </div>
+                    <span className="go">
+                      <svg viewBox="0 0 14 14" aria-hidden="true">
+                        <use href="#ne" />
+                      </svg>
+                    </span>
+                  </div>
+                </a>
+                <a href="https://switick.cn/" target="_blank" rel="noopener noreferrer" data-cat="other" className="hide">
+                  <span className="n">49</span>
+                  <img src="/media/showcase/115.webp" alt="SWITICK website showcase" loading="lazy" decoding="async" width="1100" height="734" style={{ filter: "hue-rotate(255deg) saturate(.9)" }} />
+                  <div className="cap">
+                    <div>
+                      <h3>SWITICK</h3>
+                      <div className="cat">{"Website showcase · Visit website ↗"}</div>
+                    </div>
+                    <span className="go">
+                      <svg viewBox="0 0 14 14" aria-hidden="true">
+                        <use href="#ne" />
+                      </svg>
+                    </span>
+                  </div>
+                </a>
+                <a href="https://vaporba.com/" target="_blank" rel="noopener noreferrer" data-cat="manufacturing" className="hide">
+                  <span className="n">50</span>
+                  <img src="/media/showcase/112.webp" alt="Vaporba website showcase" loading="lazy" decoding="async" width="1100" height="734" style={{ filter: "hue-rotate(255deg) saturate(.9)" }} />
+                  <div className="cap">
+                    <div>
+                      <h3>Vaporba</h3>
+                      <div className="cat">{"Website showcase · Visit website ↗"}</div>
+                    </div>
+                    <span className="go">
+                      <svg viewBox="0 0 14 14" aria-hidden="true">
+                        <use href="#ne" />
+                      </svg>
+                    </span>
+                  </div>
+                </a>
+                <a href="/media/showcase/111.webp" target="_blank" rel="noopener noreferrer" data-cat="platform" className="hide">
+                  <span className="n">51</span>
+                  <img src="/media/showcase/111.webp" alt="STLEA website showcase" loading="lazy" decoding="async" width="1100" height="734" style={{ filter: "hue-rotate(255deg) saturate(.9)" }} />
+                  <div className="cap">
+                    <div>
+                      <h3>STLEA</h3>
+                      <div className="cat">{"Website showcase · View image ↗"}</div>
+                    </div>
+                    <span className="go">
+                      <svg viewBox="0 0 14 14" aria-hidden="true">
+                        <use href="#ne" />
+                      </svg>
+                    </span>
+                  </div>
+                </a>
+                <a href="https://starmycredithk.com/" target="_blank" rel="noopener noreferrer" data-cat="platform" className="hide">
+                  <span className="n">52</span>
+                  <img src="/media/showcase/110.webp" alt="Star My Credit HK website showcase" loading="lazy" decoding="async" width="1100" height="734" style={{ filter: "hue-rotate(255deg) saturate(.9)" }} />
+                  <div className="cap">
+                    <div>
+                      <h3>Star My Credit HK</h3>
+                      <div className="cat">{"Website showcase · Visit website ↗"}</div>
+                    </div>
+                    <span className="go">
+                      <svg viewBox="0 0 14 14" aria-hidden="true">
+                        <use href="#ne" />
+                      </svg>
+                    </span>
+                  </div>
+                </a>
+                <a href="/media/showcase/109.webp" target="_blank" rel="noopener noreferrer" data-cat="platform" className="hide">
+                  <span className="n">53</span>
+                  <img src="/media/showcase/109.webp" alt="Sleeping Stream website showcase" loading="lazy" decoding="async" width="1100" height="734" style={{ filter: "hue-rotate(255deg) saturate(.9)" }} />
+                  <div className="cap">
+                    <div>
+                      <h3>Sleeping Stream</h3>
+                      <div className="cat">{"Website showcase · View image ↗"}</div>
+                    </div>
+                    <span className="go">
+                      <svg viewBox="0 0 14 14" aria-hidden="true">
+                        <use href="#ne" />
+                      </svg>
+                    </span>
+                  </div>
+                </a>
+                <a href="https://tbpsec.com/" target="_blank" rel="noopener noreferrer" data-cat="other" className="hide">
+                  <span className="n">54</span>
+                  <img src="/media/showcase/108.webp" alt="TBPSEC website showcase" loading="lazy" decoding="async" width="1100" height="734" style={{ filter: "hue-rotate(255deg) saturate(.9)" }} />
+                  <div className="cap">
+                    <div>
+                      <h3>TBPSEC</h3>
+                      <div className="cat">{"Website showcase · Visit website ↗"}</div>
+                    </div>
+                    <span className="go">
+                      <svg viewBox="0 0 14 14" aria-hidden="true">
+                        <use href="#ne" />
+                      </svg>
+                    </span>
+                  </div>
+                </a>
+                <a href="https://skynacycpv.com/" target="_blank" rel="noopener noreferrer" data-cat="platform" className="hide">
+                  <span className="n">55</span>
+                  <img src="/media/showcase/107.webp" alt="Skynacy CPV website showcase" loading="lazy" decoding="async" width="1100" height="734" style={{ filter: "hue-rotate(255deg) saturate(.9)" }} />
+                  <div className="cap">
+                    <div>
+                      <h3>Skynacy CPV</h3>
+                      <div className="cat">{"Website showcase · Visit website ↗"}</div>
+                    </div>
+                    <span className="go">
+                      <svg viewBox="0 0 14 14" aria-hidden="true">
+                        <use href="#ne" />
+                      </svg>
+                    </span>
+                  </div>
+                </a>
+                <a href="/media/showcase/106.webp" target="_blank" rel="noopener noreferrer" data-cat="platform" className="hide">
+                  <span className="n">56</span>
+                  <img src="/media/showcase/106.webp" alt="Xiaohui In China website showcase" loading="lazy" decoding="async" width="1100" height="734" style={{ filter: "hue-rotate(255deg) saturate(.9)" }} />
+                  <div className="cap">
+                    <div>
+                      <h3>Xiaohui In China</h3>
+                      <div className="cat">{"Website showcase · View image ↗"}</div>
+                    </div>
+                    <span className="go">
+                      <svg viewBox="0 0 14 14" aria-hidden="true">
+                        <use href="#ne" />
+                      </svg>
+                    </span>
+                  </div>
+                </a>
+                <a href="https://shengjifood.com/" target="_blank" rel="noopener noreferrer" data-cat="other" className="hide">
+                  <span className="n">57</span>
+                  <img src="/media/showcase/105.webp" alt="Shengji Food website showcase" loading="lazy" decoding="async" width="1100" height="734" style={{ filter: "hue-rotate(255deg) saturate(.9)" }} />
+                  <div className="cap">
+                    <div>
+                      <h3>Shengji Food</h3>
+                      <div className="cat">{"Website showcase · Visit website ↗"}</div>
+                    </div>
+                    <span className="go">
+                      <svg viewBox="0 0 14 14" aria-hidden="true">
+                        <use href="#ne" />
+                      </svg>
+                    </span>
+                  </div>
+                </a>
+                <a href="https://pbgoilfactory.com/" target="_blank" rel="noopener noreferrer" data-cat="automotive" className="hide">
+                  <span className="n">58</span>
+                  <img src="/media/showcase/104.webp" alt="PBG Lubricants website showcase" loading="lazy" decoding="async" width="1100" height="734" style={{ filter: "hue-rotate(255deg) saturate(.9)" }} />
+                  <div className="cap">
+                    <div>
+                      <h3>PBG Lubricants</h3>
+                      <div className="cat">{"Website showcase · Visit website ↗"}</div>
+                    </div>
+                    <span className="go">
+                      <svg viewBox="0 0 14 14" aria-hidden="true">
+                        <use href="#ne" />
+                      </svg>
+                    </span>
+                  </div>
+                </a>
+                <a href="https://mf-aceros.com/" target="_blank" rel="noopener noreferrer" data-cat="manufacturing" className="hide">
+                  <span className="n">59</span>
+                  <img src="/media/showcase/103.webp" alt="MF Aceros website showcase" loading="lazy" decoding="async" width="1100" height="734" style={{ filter: "hue-rotate(255deg) saturate(.9)" }} />
+                  <div className="cap">
+                    <div>
+                      <h3>MF Aceros</h3>
+                      <div className="cat">{"Website showcase · Visit website ↗"}</div>
+                    </div>
+                    <span className="go">
+                      <svg viewBox="0 0 14 14" aria-hidden="true">
+                        <use href="#ne" />
+                      </svg>
+                    </span>
+                  </div>
+                </a>
+                <a href="https://wjieco-autoparts.com/" target="_blank" rel="noopener noreferrer" data-cat="automotive" className="hide">
+                  <span className="n">60</span>
+                  <img src="/media/showcase/101.webp" alt="WJIECO website showcase" loading="lazy" decoding="async" width="1100" height="734" style={{ filter: "hue-rotate(255deg) saturate(.9)" }} />
+                  <div className="cap">
+                    <div>
+                      <h3>WJIECO</h3>
+                      <div className="cat">{"Website showcase · Visit website ↗"}</div>
+                    </div>
+                    <span className="go">
+                      <svg viewBox="0 0 14 14" aria-hidden="true">
+                        <use href="#ne" />
+                      </svg>
+                    </span>
+                  </div>
+                </a>
+                <a href="https://kogomold.com/" target="_blank" rel="noopener noreferrer" data-cat="manufacturing" className="hide">
+                  <span className="n">61</span>
+                  <img src="/media/showcase/100.webp" alt="KOGO Mold website showcase" loading="lazy" decoding="async" width="1100" height="734" style={{ filter: "hue-rotate(255deg) saturate(.9)" }} />
+                  <div className="cap">
+                    <div>
+                      <h3>KOGO Mold</h3>
+                      <div className="cat">{"Website showcase · Visit website ↗"}</div>
+                    </div>
+                    <span className="go">
+                      <svg viewBox="0 0 14 14" aria-hidden="true">
+                        <use href="#ne" />
+                      </svg>
+                    </span>
+                  </div>
+                </a>
+                <a href="https://grandcamsolutions.com/" target="_blank" rel="noopener noreferrer" data-cat="manufacturing" className="hide">
+                  <span className="n">62</span>
+                  <img src="/media/showcase/98.webp" alt="GrandCam Solutions website showcase" loading="lazy" decoding="async" width="1100" height="734" style={{ filter: "hue-rotate(255deg) saturate(.9)" }} />
+                  <div className="cap">
+                    <div>
+                      <h3>GrandCam Solutions</h3>
+                      <div className="cat">{"Website showcase · Visit website ↗"}</div>
+                    </div>
+                    <span className="go">
+                      <svg viewBox="0 0 14 14" aria-hidden="true">
+                        <use href="#ne" />
+                      </svg>
+                    </span>
+                  </div>
+                </a>
+                <a href="https://ningbojiawo.com/" target="_blank" rel="noopener noreferrer" data-cat="manufacturing" className="hide">
+                  <span className="n">63</span>
+                  <img src="/media/showcase/96.webp" alt="Ningbo Jiawo website showcase" loading="lazy" decoding="async" width="1100" height="734" style={{ filter: "hue-rotate(255deg) saturate(.9)" }} />
+                  <div className="cap">
+                    <div>
+                      <h3>Ningbo Jiawo</h3>
+                      <div className="cat">{"Website showcase · Visit website ↗"}</div>
+                    </div>
+                    <span className="go">
+                      <svg viewBox="0 0 14 14" aria-hidden="true">
+                        <use href="#ne" />
+                      </svg>
+                    </span>
+                  </div>
+                </a>
+                <a href="http://ulight-cn.com/" target="_blank" rel="noopener noreferrer" data-cat="construction" className="hide">
+                  <span className="n">64</span>
+                  <img src="/media/showcase/94.webp" alt="U-Light website showcase" loading="lazy" decoding="async" width="1100" height="734" style={{ filter: "hue-rotate(255deg) saturate(.9)" }} />
+                  <div className="cap">
+                    <div>
+                      <h3>U-Light</h3>
+                      <div className="cat">{"Website showcase · Visit website ↗"}</div>
+                    </div>
+                    <span className="go">
+                      <svg viewBox="0 0 14 14" aria-hidden="true">
+                        <use href="#ne" />
+                      </svg>
+                    </span>
+                  </div>
+                </a>
+                <a href="https://furgearhub.com/" target="_blank" rel="noopener noreferrer" data-cat="ecommerce" className="hide">
+                  <span className="n">65</span>
+                  <img src="/media/showcase/93.webp" alt="Furgearhub website showcase" loading="lazy" decoding="async" width="1100" height="734" style={{ filter: "hue-rotate(255deg) saturate(.9)" }} />
+                  <div className="cap">
+                    <div>
+                      <h3>Furgearhub</h3>
+                      <div className="cat">{"Website showcase · Visit website ↗"}</div>
+                    </div>
+                    <span className="go">
+                      <svg viewBox="0 0 14 14" aria-hidden="true">
+                        <use href="#ne" />
+                      </svg>
+                    </span>
+                  </div>
+                </a>
+                <a href="https://velvetmuseshop.com/" target="_blank" rel="noopener noreferrer" data-cat="ecommerce" className="hide">
+                  <span className="n">66</span>
+                  <img src="/media/showcase/92.webp" alt="Velvet Muse website showcase" loading="lazy" decoding="async" width="1100" height="734" style={{ filter: "hue-rotate(255deg) saturate(.9)" }} />
+                  <div className="cap">
+                    <div>
+                      <h3>Velvet Muse</h3>
+                      <div className="cat">{"Website showcase · Visit website ↗"}</div>
+                    </div>
+                    <span className="go">
+                      <svg viewBox="0 0 14 14" aria-hidden="true">
+                        <use href="#ne" />
+                      </svg>
+                    </span>
+                  </div>
+                </a>
+                <a href="https://yunwuyun.net/" target="_blank" rel="noopener noreferrer" data-cat="platform" className="hide">
+                  <span className="n">67</span>
+                  <img src="/media/showcase/89.webp" alt="Uni Freight website showcase" loading="lazy" decoding="async" width="1100" height="734" style={{ filter: "hue-rotate(255deg) saturate(.9)" }} />
+                  <div className="cap">
+                    <div>
+                      <h3>Uni Freight</h3>
+                      <div className="cat">{"Website showcase · Visit website ↗"}</div>
+                    </div>
+                    <span className="go">
+                      <svg viewBox="0 0 14 14" aria-hidden="true">
+                        <use href="#ne" />
+                      </svg>
+                    </span>
+                  </div>
+                </a>
+                <a href="https://primetechsolution.us/" target="_blank" rel="noopener noreferrer" data-cat="platform" className="hide">
+                  <span className="n">68</span>
+                  <img src="/media/showcase/88.webp" alt="PrimeTech Solution website showcase" loading="lazy" decoding="async" width="1100" height="734" style={{ filter: "hue-rotate(255deg) saturate(.9)" }} />
+                  <div className="cap">
+                    <div>
+                      <h3>PrimeTech Solution</h3>
+                      <div className="cat">{"Website showcase · Visit website ↗"}</div>
+                    </div>
+                    <span className="go">
+                      <svg viewBox="0 0 14 14" aria-hidden="true">
+                        <use href="#ne" />
+                      </svg>
+                    </span>
+                  </div>
+                </a>
+                <a href="https://yftdlight.com/" target="_blank" rel="noopener noreferrer" data-cat="construction" className="hide">
+                  <span className="n">69</span>
+                  <img src="/media/showcase/86.webp" alt="YFTD LED website showcase" loading="lazy" decoding="async" width="1100" height="734" style={{ filter: "hue-rotate(255deg) saturate(.9)" }} />
+                  <div className="cap">
+                    <div>
+                      <h3>YFTD LED</h3>
+                      <div className="cat">{"Website showcase · Visit website ↗"}</div>
+                    </div>
+                    <span className="go">
+                      <svg viewBox="0 0 14 14" aria-hidden="true">
+                        <use href="#ne" />
+                      </svg>
+                    </span>
+                  </div>
+                </a>
+                <a href="https://novalink.hk/" target="_blank" rel="noopener noreferrer" data-cat="automotive" className="hide">
+                  <span className="n">70</span>
+                  <img src="/media/showcase/84.webp" alt="NovaLink Auto website showcase" loading="lazy" decoding="async" width="1100" height="734" style={{ filter: "hue-rotate(255deg) saturate(.9)" }} />
+                  <div className="cap">
+                    <div>
+                      <h3>NovaLink Auto</h3>
+                      <div className="cat">{"Website showcase · Visit website ↗"}</div>
+                    </div>
+                    <span className="go">
+                      <svg viewBox="0 0 14 14" aria-hidden="true">
+                        <use href="#ne" />
+                      </svg>
+                    </span>
+                  </div>
+                </a>
+                <a href="https://texoocean.com/" target="_blank" rel="noopener noreferrer" data-cat="other" className="hide">
+                  <span className="n">71</span>
+                  <img src="/media/showcase/83.webp" alt="Zillion Textiles website showcase" loading="lazy" decoding="async" width="1100" height="734" style={{ filter: "hue-rotate(255deg) saturate(.9)" }} />
+                  <div className="cap">
+                    <div>
+                      <h3>Zillion Textiles</h3>
+                      <div className="cat">{"Website showcase · Visit website ↗"}</div>
+                    </div>
+                    <span className="go">
+                      <svg viewBox="0 0 14 14" aria-hidden="true">
+                        <use href="#ne" />
+                      </svg>
+                    </span>
+                  </div>
+                </a>
+                <a href="https://dongguancartech.com/" target="_blank" rel="noopener noreferrer" data-cat="automotive" className="hide">
+                  <span className="n">72</span>
+                  <img src="/media/showcase/82.webp" alt="CARtech website showcase" loading="lazy" decoding="async" width="1100" height="734" style={{ filter: "hue-rotate(255deg) saturate(.9)" }} />
+                  <div className="cap">
+                    <div>
+                      <h3>CARtech</h3>
+                      <div className="cat">{"Website showcase · Visit website ↗"}</div>
+                    </div>
+                    <span className="go">
+                      <svg viewBox="0 0 14 14" aria-hidden="true">
+                        <use href="#ne" />
+                      </svg>
+                    </span>
+                  </div>
+                </a>
+                <a href="https://cnevlink.com/" target="_blank" rel="noopener noreferrer" data-cat="automotive" className="hide">
+                  <span className="n">73</span>
+                  <img src="/media/showcase/81.webp" alt="EV LINK website showcase" loading="lazy" decoding="async" width="1100" height="734" style={{ filter: "hue-rotate(255deg) saturate(.9)" }} />
+                  <div className="cap">
+                    <div>
+                      <h3>EV LINK</h3>
+                      <div className="cat">{"Website showcase · Visit website ↗"}</div>
+                    </div>
+                    <span className="go">
+                      <svg viewBox="0 0 14 14" aria-hidden="true">
+                        <use href="#ne" />
+                      </svg>
+                    </span>
+                  </div>
+                </a>
+                <a href="https://snapshell.com.au/" target="_blank" rel="noopener noreferrer" data-cat="manufacturing" className="hide">
+                  <span className="n">74</span>
+                  <img src="/media/showcase/80.webp" alt="SnapShell website showcase" loading="lazy" decoding="async" width="1100" height="734" style={{ filter: "hue-rotate(255deg) saturate(.9)" }} />
+                  <div className="cap">
+                    <div>
+                      <h3>SnapShell</h3>
+                      <div className="cat">{"Website showcase · Visit website ↗"}</div>
+                    </div>
+                    <span className="go">
+                      <svg viewBox="0 0 14 14" aria-hidden="true">
+                        <use href="#ne" />
+                      </svg>
+                    </span>
+                  </div>
+                </a>
+                <a href="https://redcapalf.com/" target="_blank" rel="noopener noreferrer" data-cat="other" className="hide">
+                  <span className="n">75</span>
+                  <img src="/media/showcase/78.webp" alt="Kelly Sister website showcase" loading="lazy" decoding="async" width="1100" height="734" style={{ filter: "hue-rotate(255deg) saturate(.9)" }} />
+                  <div className="cap">
+                    <div>
+                      <h3>Kelly Sister</h3>
+                      <div className="cat">{"Website showcase · Visit website ↗"}</div>
+                    </div>
+                    <span className="go">
+                      <svg viewBox="0 0 14 14" aria-hidden="true">
+                        <use href="#ne" />
+                      </svg>
+                    </span>
+                  </div>
+                </a>
+                <a href="https://chineseknotshop.com/" target="_blank" rel="noopener noreferrer" data-cat="ecommerce" className="hide">
+                  <span className="n">76</span>
+                  <img src="/media/showcase/77.webp" alt="Chinese Knot Shop website showcase" loading="lazy" decoding="async" width="1100" height="734" style={{ filter: "hue-rotate(255deg) saturate(.9)" }} />
+                  <div className="cap">
+                    <div>
+                      <h3>Chinese Knot Shop</h3>
+                      <div className="cat">{"Website showcase · Visit website ↗"}</div>
+                    </div>
+                    <span className="go">
+                      <svg viewBox="0 0 14 14" aria-hidden="true">
+                        <use href="#ne" />
+                      </svg>
+                    </span>
+                  </div>
+                </a>
+                <a href="https://www.vermith.com/" target="_blank" rel="noopener noreferrer" data-cat="ecommerce" className="hide">
+                  <span className="n">77</span>
+                  <img src="/media/showcase/73.webp" alt="Vermith website showcase" loading="lazy" decoding="async" width="1100" height="734" style={{ filter: "hue-rotate(255deg) saturate(.9)" }} />
+                  <div className="cap">
+                    <div>
+                      <h3>Vermith</h3>
+                      <div className="cat">{"Website showcase · Visit website ↗"}</div>
+                    </div>
+                    <span className="go">
+                      <svg viewBox="0 0 14 14" aria-hidden="true">
+                        <use href="#ne" />
+                      </svg>
+                    </span>
+                  </div>
+                </a>
+                <a href="https://sdshiyuntrailer.com/" target="_blank" rel="noopener noreferrer" data-cat="automotive" className="hide">
+                  <span className="n">78</span>
+                  <img src="/media/showcase/72.webp" alt="Shiyun website showcase" loading="lazy" decoding="async" width="1100" height="734" style={{ filter: "hue-rotate(255deg) saturate(.9)" }} />
+                  <div className="cap">
+                    <div>
+                      <h3>Shiyun</h3>
+                      <div className="cat">{"Website showcase · Visit website ↗"}</div>
+                    </div>
+                    <span className="go">
+                      <svg viewBox="0 0 14 14" aria-hidden="true">
+                        <use href="#ne" />
+                      </svg>
+                    </span>
+                  </div>
+                </a>
+                <a href="https://wirelocksys.com/" target="_blank" rel="noopener noreferrer" data-cat="construction" className="hide">
+                  <span className="n">79</span>
+                  <img src="/media/showcase/71.webp" alt="Wirelock website showcase" loading="lazy" decoding="async" width="1100" height="734" style={{ filter: "hue-rotate(255deg) saturate(.9)" }} />
+                  <div className="cap">
+                    <div>
+                      <h3>Wirelock</h3>
+                      <div className="cat">{"Website showcase · Visit website ↗"}</div>
+                    </div>
+                    <span className="go">
+                      <svg viewBox="0 0 14 14" aria-hidden="true">
+                        <use href="#ne" />
+                      </svg>
+                    </span>
+                  </div>
+                </a>
+                <a href="https://dewiss.com/" target="_blank" rel="noopener noreferrer" data-cat="construction" className="hide">
+                  <span className="n">80</span>
+                  <img src="/media/showcase/70.webp" alt="DEWISS website showcase" loading="lazy" decoding="async" width="1100" height="734" style={{ filter: "hue-rotate(255deg) saturate(.9)" }} />
+                  <div className="cap">
+                    <div>
+                      <h3>DEWISS</h3>
+                      <div className="cat">{"Website showcase · Visit website ↗"}</div>
+                    </div>
+                    <span className="go">
+                      <svg viewBox="0 0 14 14" aria-hidden="true">
+                        <use href="#ne" />
+                      </svg>
+                    </span>
+                  </div>
+                </a>
+                <a href="https://guyangcn.com/" target="_blank" rel="noopener noreferrer" data-cat="manufacturing" className="hide">
+                  <span className="n">81</span>
+                  <img src="/media/showcase/69.webp" alt="Guyang Machinery website showcase" loading="lazy" decoding="async" width="1100" height="734" style={{ filter: "hue-rotate(255deg) saturate(.9)" }} />
+                  <div className="cap">
+                    <div>
+                      <h3>Guyang Machinery</h3>
+                      <div className="cat">{"Website showcase · Visit website ↗"}</div>
+                    </div>
+                    <span className="go">
+                      <svg viewBox="0 0 14 14" aria-hidden="true">
+                        <use href="#ne" />
+                      </svg>
+                    </span>
+                  </div>
+                </a>
+                <a href="https://keephydro.com/" target="_blank" rel="noopener noreferrer" data-cat="ecommerce" className="hide">
+                  <span className="n">82</span>
+                  <img src="/media/showcase/68.webp" alt="KeepHydro website showcase" loading="lazy" decoding="async" width="1100" height="734" style={{ filter: "hue-rotate(255deg) saturate(.9)" }} />
+                  <div className="cap">
+                    <div>
+                      <h3>KeepHydro</h3>
+                      <div className="cat">{"Website showcase · Visit website ↗"}</div>
+                    </div>
+                    <span className="go">
+                      <svg viewBox="0 0 14 14" aria-hidden="true">
+                        <use href="#ne" />
+                      </svg>
+                    </span>
+                  </div>
+                </a>
+                <a href="https://eraofcars.com" target="_blank" rel="noopener noreferrer" data-cat="automotive" className="hide">
+                  <span className="n">83</span>
+                  <img src="/media/showcase/64.webp" alt="Era of Cars website showcase" loading="lazy" decoding="async" width="1100" height="734" style={{ filter: "hue-rotate(255deg) saturate(.9)" }} />
+                  <div className="cap">
+                    <div>
+                      <h3>Era of Cars</h3>
+                      <div className="cat">{"Website showcase · Visit website ↗"}</div>
+                    </div>
+                    <span className="go">
+                      <svg viewBox="0 0 14 14" aria-hidden="true">
+                        <use href="#ne" />
+                      </svg>
+                    </span>
+                  </div>
+                </a>
+                <a href="https://homjoys.com" target="_blank" rel="noopener noreferrer" data-cat="ecommerce" className="hide">
+                  <span className="n">84</span>
+                  <img src="/media/showcase/51.webp" alt="HomJoys website showcase" loading="lazy" decoding="async" width="1100" height="734" style={{ filter: "hue-rotate(255deg) saturate(.9)" }} />
+                  <div className="cap">
+                    <div>
+                      <h3>HomJoys</h3>
+                      <div className="cat">{"Website showcase · Visit website ↗"}</div>
+                    </div>
+                    <span className="go">
+                      <svg viewBox="0 0 14 14" aria-hidden="true">
+                        <use href="#ne" />
+                      </svg>
+                    </span>
+                  </div>
+                </a>
+                <a href="https://www.yondmir.com" target="_blank" rel="noopener noreferrer" data-cat="ecommerce" className="hide">
+                  <span className="n">85</span>
+                  <img src="/media/showcase/49.webp" alt="YondMir website showcase" loading="lazy" decoding="async" width="1100" height="734" style={{ filter: "hue-rotate(255deg) saturate(.9)" }} />
+                  <div className="cap">
+                    <div>
+                      <h3>YondMir</h3>
+                      <div className="cat">{"Website showcase · Visit website ↗"}</div>
+                    </div>
+                    <span className="go">
+                      <svg viewBox="0 0 14 14" aria-hidden="true">
+                        <use href="#ne" />
+                      </svg>
+                    </span>
+                  </div>
+                </a>
+                <a href="https://mingyuanwood.com/" target="_blank" rel="noopener noreferrer" data-cat="construction" className="hide">
+                  <span className="n">86</span>
+                  <img src="/media/showcase/48.webp" alt="Mingyuan Woods website showcase" loading="lazy" decoding="async" width="1100" height="734" style={{ filter: "hue-rotate(255deg) saturate(.9)" }} />
+                  <div className="cap">
+                    <div>
+                      <h3>Mingyuan Woods</h3>
+                      <div className="cat">{"Website showcase · Visit website ↗"}</div>
+                    </div>
+                    <span className="go">
+                      <svg viewBox="0 0 14 14" aria-hidden="true">
+                        <use href="#ne" />
+                      </svg>
+                    </span>
+                  </div>
+                </a>
+                <a href="https://duffinoutdoor.com" target="_blank" rel="noopener noreferrer" data-cat="other" className="hide">
+                  <span className="n">87</span>
+                  <img src="/media/showcase/47.webp" alt="Duffin Outdoor website showcase" loading="lazy" decoding="async" width="1100" height="734" style={{ filter: "hue-rotate(255deg) saturate(.9)" }} />
+                  <div className="cap">
+                    <div>
+                      <h3>Duffin Outdoor</h3>
+                      <div className="cat">{"Website showcase · Visit website ↗"}</div>
+                    </div>
+                    <span className="go">
+                      <svg viewBox="0 0 14 14" aria-hidden="true">
+                        <use href="#ne" />
+                      </svg>
+                    </span>
+                  </div>
+                </a>
+                <a href="https://eversolidmetal.com/" target="_blank" rel="noopener noreferrer" data-cat="manufacturing" className="hide">
+                  <span className="n">88</span>
+                  <img src="/media/showcase/43.webp" alt="EverSolid website showcase" loading="lazy" decoding="async" width="1100" height="734" style={{ filter: "hue-rotate(255deg) saturate(.9)" }} />
+                  <div className="cap">
+                    <div>
+                      <h3>EverSolid</h3>
+                      <div className="cat">{"Website showcase · Visit website ↗"}</div>
+                    </div>
+                    <span className="go">
+                      <svg viewBox="0 0 14 14" aria-hidden="true">
+                        <use href="#ne" />
+                      </svg>
+                    </span>
+                  </div>
+                </a>
+                <a href="https://szbaxd.com/" target="_blank" rel="noopener noreferrer" data-cat="manufacturing" className="hide">
+                  <span className="n">89</span>
+                  <img src="/media/showcase/16.webp" alt="BAXD website showcase" loading="lazy" decoding="async" width="1100" height="734" style={{ filter: "hue-rotate(255deg) saturate(.9)" }} />
+                  <div className="cap">
+                    <div>
+                      <h3>BAXD</h3>
+                      <div className="cat">{"Website showcase · Visit website ↗"}</div>
+                    </div>
+                    <span className="go">
+                      <svg viewBox="0 0 14 14" aria-hidden="true">
+                        <use href="#ne" />
+                      </svg>
+                    </span>
+                  </div>
+                </a>
               </div>
+              <div data-more-wrap="" style={{ textAlign: "center", marginTop: "28px" }}>
+                <button className="btn btn-ghost" type="button" data-show-more="">Show more websites</button>
+              </div>
+              <noscript>{"<style>.xwork a.hide{display:block}[data-more-wrap]{display:none}</style>"}</noscript>
             </div>
           </div>
         </section>

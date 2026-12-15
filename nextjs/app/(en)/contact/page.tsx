@@ -25,7 +25,7 @@ export default function Page() {
       <JsonLd data={{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"@@SITE@@/#org","name":"HUXENTECH","url":"@@SITE@@/","email":"info@huxentech.com","telephone":"+86 158 6784 9392","description":"Website development, Google SEO, GEO, digital advertising, social media marketing and AI solutions for businesses growing internationally.","areaServed":["United States","Canada","United Kingdom","Germany","France","Australia","Singapore","Malaysia"],"knowsAbout":["Website development","Search engine optimisation","Generative engine optimisation","Digital advertising","Social media marketing","AI automation"]},{"@type":"WebSite","@id":"@@SITE@@/#site","url":"@@SITE@@/","name":"HUXENTECH","publisher":{"@id":"@@SITE@@/#org"},"inLanguage":"en"},{"@type":"WebPage","@id":"@@SITE@@/contact/#page","url":"@@SITE@@/contact/","name":"Contact us | HUXENTECH","description":"Contact HUXENTECH — share your goals and markets and we’ll discuss the right next step.","isPartOf":{"@id":"@@SITE@@/#site"},"inLanguage":"en"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"@@SITE@@/"},{"@type":"ListItem","position":2,"name":"Contact","item":"@@SITE@@/contact/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"When will you reply?","acceptedAnswer":{"@type":"Answer","text":"We reply during China business hours (UTC+8). If you are in a different time zone, let us know the best time to reach you."}},{"@type":"Question","name":"Can we talk in Chinese?","acceptedAnswer":{"@type":"Answer","text":"Yes. We work in Chinese and English; let us know your preference."}},{"@type":"Question","name":"What happens after an initial conversation?","acceptedAnswer":{"@type":"Answer","text":"We review your goals and the information available, then discuss scope, responsibilities and next steps. Specific deliverables and timelines are agreed before work begins."}},{"@type":"Question","name":"Can results or rankings be guaranteed?","acceptedAnswer":{"@type":"Answer","text":"No. Outcomes depend on the market, competition, website and resources. We agree meaningful ways to review progress without promising rankings or business results."}},{"@type":"Question","name":"Do you work with clients outside China?","acceptedAnswer":{"@type":"Answer","text":"Yes. Our team is based in China and works remotely with clients across international markets, with communication planned around time zones."}}]}]}} />
       <ProgressTop />
       <EnTopbar zhHref="/zh/contact/" />
-      <EnHeader />
+      <EnHeader enHref="/contact/" zhHref="/zh/contact/" />
       <main id="top">
         {"\n"}
         <section className="xb is-contact" data-field="rise" aria-labelledby="h1">
@@ -121,6 +121,10 @@ export default function Page() {
                   <label>
                     Work email (required)
                     <input name="email" type="email" required autoComplete="email" placeholder="jane@company.com" />
+                  </label>
+                  <label>
+                    Phone (optional)
+                    <input name="phone" type="tel" autoComplete="tel" />
                   </label>
                   <label>
                     Target market (optional)

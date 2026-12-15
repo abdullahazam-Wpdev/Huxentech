@@ -271,6 +271,11 @@ const GROUPS = {
   'zh-services': { lang: 'zh-Hans', body: { className: 'inner-page', id: 'page-top' }, kind: 'zh', extra: ['results.css'], scripts: ['results'] },
   'zh-results': { lang: 'zh-Hans', body: { className: 'inner-page', id: 'page-top' }, kind: 'zh', order: ['site.css', 'navigation.css', 'results.css', 'inner-shell.css'], scripts: ['results'] },
 };
+// Chinese inner pages now use the English page structure and runtime, with translated chrome.
+for (const g of ['zh', 'zh-legal', 'zh-about', 'zh-audit', 'zh-contact', 'zh-services', 'zh-results']) {
+  GROUPS[g].kind = 'zh-xp';
+  GROUPS[g].body = { className: g === 'zh-about' ? 'xp is-about-page' : 'xp ' };
+}
 const ZH_BASE = ['site.css', 'navigation.css', 'inner-shell.css'];
 const ZH_FONTS = 'https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap';
 function groupOf(file, doc, h) {
@@ -279,6 +284,15 @@ function groupOf(file, doc, h) {
   const body = find(doc, (n) => n.tagName === 'body');
   const cls = attr(body, 'class');
   if (!file.startsWith('zh/')) return cls === 'xp is-about-page' ? 'en-about' : 'en';
+  if (cls === 'xp ' || cls === 'xp is-about-page') {
+    if (file === 'zh/about/index.html') return 'zh-about';
+    if (file === 'zh/contact/index.html') return 'zh-contact';
+    if (file === 'zh/free-website-audit/index.html') return 'zh-audit';
+    if (file === 'zh/services/index.html') return 'zh-services';
+    if (file === 'zh/results/index.html') return 'zh-results';
+    if (/^zh\/(privacy-policy|terms-of-service|cookie-policy)\/index\.html$/.test(file)) return 'zh-legal';
+    return 'zh';
+  }
   const css = h.css.filter((c) => c.startsWith('/assets/')).map((c) => c.replace('/assets/', ''));
   if (h.css.filter((c) => !c.startsWith('/assets/')).join() !== ZH_FONTS) throw new Error(`${file}: unexpected external stylesheet`);
   const key = css.join(',');
@@ -399,11 +413,13 @@ shared('svg', (p) => [p.parts.svg], pages, null, 'SvgDefs', { comment: 'Inline S
 shared('canvas', (p) => [p.parts.canvas], [...HOME_EN, ...HOME_ZH, ...ALL_INNER_EN], null, 'FieldCanvas', { comment: 'Full-screen WebGL field canvas, drawn by the client runtime.' });
 shared('ptop', (p) => [p.parts.ptop], [...HOME_EN, ...HOME_ZH, ...ALL_INNER_EN], null, 'ProgressTop', { comment: 'Scroll progress bar (scaled by the client runtime).' });
 shared('enTopbar', (p) => [p.parts.topbar], ALL_INNER_EN, PARAMS.enTopbar, 'EnTopbar', { props: ['zhHref'], comment: 'Inner-page topbar; zhHref = matching Chinese page.' });
-shared('enHeader', (p) => [p.parts.header], ALL_INNER_EN, null, 'EnHeader', { comment: 'Inner-page header + mega menu (English).' });
+shared('enHeader', (p) => [p.parts.header], ALL_INNER_EN, PARAMS.zhHeader, 'EnHeader', { props: ['enHref', 'zhHref'], comment: 'English inner-page header; language links point at the current page.' });
 shared('enFooter', (p) => [p.parts.footer], ALL_INNER_EN, null, 'EnFooter', { comment: 'Inner-page CTA footer (English).' });
-shared('zhTopbar', (p) => [p.parts.topbar], ALL_ZH, null, 'ZhTopbar', { comment: 'Chinese inner-page topbar.' });
-shared('zhHeader', (p) => [p.parts.header], ALL_ZH, PARAMS.zhHeader, 'ZhHeader', { props: ['enHref', 'zhHref'], comment: 'Chinese inner-page header; language links point at the current page.' });
-shared('zhFooter', (p) => [p.parts.footer], ALL_ZH, null, 'ZhFooter', { comment: 'Chinese inner-page footer.' });
+if (ALL_ZH.length) {
+  shared('zhTopbar', (p) => [p.parts.topbar], ALL_ZH, null, 'ZhTopbar', { comment: 'Chinese inner-page topbar.' });
+  shared('zhHeader', (p) => [p.parts.header], ALL_ZH, PARAMS.zhHeader, 'ZhHeader', { props: ['enHref', 'zhHref'], comment: 'Chinese inner-page header; language links point at the current page.' });
+  shared('zhFooter', (p) => [p.parts.footer], ALL_ZH, null, 'ZhFooter', { comment: 'Chinese inner-page footer.' });
+}
 for (const [loc, list] of [['En', HOME_EN], ['Zh', HOME_ZH]]) {
   shared(`home${loc}Topbar`, (p) => [p.parts.topbar], list, null, `Home${loc}Topbar`);
   shared(`home${loc}Header`, (p) => [p.parts.header], list, null, `Home${loc}Header`);
@@ -427,7 +443,7 @@ const fontPreload = `<link rel="preload" href="/assets/fonts/dmsans-latin.woff2"
 for (const [g, d] of Object.entries(GROUPS)) {
   const imports = [];
   if (d.kind === 'home') imports.push(...styleNames.map((s) => `@/styles/home/${s}`));
-  if (d.kind === 'en') imports.push('@/styles/en/site.css');
+  if (d.kind === 'en' || d.kind === 'zh-xp') imports.push('@/styles/en/site.css');
   if (d.kind === 'zh') imports.push(...(d.order || [...ZH_BASE, ...(d.extra || [])]).map((s) => `@/styles/zh/${s}`));
   const L = (d.locale === 'zh' ? 'Zh' : 'En');
   let head, before, after, runtime, chromeImports;
@@ -437,6 +453,12 @@ for (const [g, d] of Object.entries(GROUPS)) {
     after = `<Home${L}Footer />\n        <NavigationRuntime />\n        <HomeRuntime locale="${d.locale}" />`;
     chromeImports = ['SvgDefs', 'FieldCanvas', 'ProgressTop', `Home${L}Topbar`, `Home${L}Header`, `Home${L}Footer`];
     runtime = [`import NavigationRuntime from "@/components/runtime/NavigationRuntime";`, `import HomeRuntime from "@/components/runtime/HomeRuntime";`];
+  } else if (d.kind === 'zh-xp') {
+    head = `<>${fontPreload}</>`;
+    before = `<SvgDefs />\n        <FieldCanvas />`;
+    after = `<NavigationRuntime />\n        <PagesRuntime />`;
+    chromeImports = ['SvgDefs', 'FieldCanvas'];
+    runtime = [`import NavigationRuntime from "@/components/runtime/NavigationRuntime";`, `import PagesRuntime from "@/components/runtime/PagesRuntime";`];
   } else if (d.kind === 'en') {
     head = `<>${fontPreload}</>`;
     before = `<SvgDefs />\n        <FieldCanvas />`;
@@ -526,9 +548,14 @@ for (const pg of pages) {
     if (ctx.imports.has('css')) imports.push(`import type { CSSProperties } from "react";`);
     if (d.kind === 'en') {
       const v = paramValues(pg.parts.topbar, PARAMS.enTopbar);
+      const h = paramValues(pg.parts.header, PARAMS.zhHeader);
       imports.push(`import ProgressTop from "@/components/chrome/ProgressTop";`, `import EnTopbar from "@/components/chrome/EnTopbar";`, `import EnHeader from "@/components/chrome/EnHeader";`);
       const extras = (pg.parts.extras || []).map((n) => toJsx(n, ctx, '      ').trim() + '\n      ').join('');
-      body = `${extras}<ProgressTop />\n      <EnTopbar zhHref=${JSON.stringify(v.zhHref)} />\n      <EnHeader />\n      ${body}`;
+      body = `${extras}<ProgressTop />\n      <EnTopbar zhHref=${JSON.stringify(v.zhHref)} />\n      <EnHeader enHref=${JSON.stringify(h.enHref)} zhHref=${JSON.stringify(h.zhHref)} />\n      ${body}`;
+    } else if (d.kind === 'zh-xp') {
+      const extras = (pg.parts.extras || []).map((n) => toJsx(n, ctx, '      ').trim() + '\n      ').join('');
+      body = `${extras}${toJsx(pg.parts.ptop, ctx, '      ').trim()}\n      ${toJsx(pg.parts.topbar, ctx, '      ').trim()}\n      ${toJsx(pg.parts.header, ctx, '      ').trim()}\n      ${body}\n      ${toJsx(pg.parts.footer, ctx, '      ').trim()}`;
+      if (ctx.imports.has('css') && !imports.some((s) => s.includes('CSSProperties'))) imports.push(`import type { CSSProperties } from "react";`);
     } else {
       const v = paramValues(pg.parts.header, PARAMS.zhHeader);
       imports.push(`import ZhHeader from "@/components/chrome/ZhHeader";`);

@@ -24,7 +24,7 @@ export default function Page() {
       <JsonLd data={{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"@@SITE@@/#org","name":"HUXENTECH","url":"@@SITE@@/","email":"info@huxentech.com","telephone":"+86 158 6784 9392","description":"Website development, Google SEO, GEO, digital advertising, social media marketing and AI solutions for businesses growing internationally.","areaServed":["United States","Canada","United Kingdom","Germany","France","Australia","Singapore","Malaysia"],"knowsAbout":["Website development","Search engine optimisation","Generative engine optimisation","Digital advertising","Social media marketing","AI automation"]},{"@type":"WebSite","@id":"@@SITE@@/#site","url":"@@SITE@@/","name":"HUXENTECH","publisher":{"@id":"@@SITE@@/#org"},"inLanguage":"en"},{"@type":"WebPage","@id":"@@SITE@@/cookie-policy/#page","url":"@@SITE@@/cookie-policy/","name":"Cookie policy | HUXENTECH","description":"Cookie policy for the HUXENTECH website.","isPartOf":{"@id":"@@SITE@@/#site"},"inLanguage":"en"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"@@SITE@@/"},{"@type":"ListItem","position":2,"name":"Cookie policy","item":"@@SITE@@/cookie-policy/"}]}]}} />
       <ProgressTop />
       <EnTopbar zhHref="/zh/cookie-policy/" />
-      <EnHeader />
+      <EnHeader enHref="/cookie-policy/" zhHref="/zh/cookie-policy/" />
       <main id="top">
         {"\n"}
         <section className="xb is-center is-short" data-field="halo" aria-labelledby="h1">

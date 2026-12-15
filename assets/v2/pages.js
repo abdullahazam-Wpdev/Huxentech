@@ -203,7 +203,9 @@ const io=new IntersectionObserver(es=>es.forEach(e=>{e.isIntersecting?onScreen.a
 [banner,...coverEls].forEach(el=>el&&io.observe(el));
 let paused=false,t0=performance.now();
 document.addEventListener('visibilitychange',()=>{const p=paused;paused=document.hidden;if(p&&!paused)requestAnimationFrame(frame)});
-const spots=$$('.xglow');
+const spots=$$('.xglow'),visibleSpots=new Set();
+const spotObserver=new IntersectionObserver(entries=>entries.forEach(entry=>{entry.isIntersecting?visibleSpots.add(entry.target):visibleSpots.delete(entry.target)}),{rootMargin:'160px 0px'});
+spots.forEach(el=>spotObserver.observe(el));
 function frame(now){
   if(paused)return;
   const t=RM?2:(now-t0)/1000;
@@ -211,7 +213,7 @@ function frame(now){
   if(field&&!covered)field.draw(t);
   if(banner&&onScreen.has(banner)&&!RM)drawDust();
   /* cards lit by the field glow */
-  if(field&&spots.length){const[gx,gy,gr,gi]=field.glow();for(const el of spots){const b=el.getBoundingClientRect();if(b.bottom<0||b.top>innerHeight)continue;
+  if(field&&visibleSpots.size){const[gx,gy,gr,gi]=field.glow();for(const el of visibleSpots){const b=el.getBoundingClientRect();if(b.bottom<0||b.top>innerHeight)continue;
     const d=Math.hypot(gx-(b.left+b.width/2),gy-(b.top+b.height/2))/(gr*1.6+1);el.style.setProperty('--li',(gi*Math.max(0,1-d*.6)).toFixed(3))}}
   requestAnimationFrame(frame);
 }
@@ -252,10 +254,10 @@ $$('[data-carousel]').forEach(box=>{const tr=$('.xcar-track',box),prev=$('.xcar-
 $$('.xspot').forEach(c=>c.addEventListener('pointermove',e=>{const r=c.getBoundingClientRect();c.style.setProperty('--mx',(e.clientX-r.left)+'px');c.style.setProperty('--my',(e.clientY-r.top)+'px')}));
 
 /* work filter */
-$$('[data-filter]').forEach(box=>{const btns=$$('[data-f]',box),cards=$$('[data-cat]',box);
-  btns.forEach(b=>b.addEventListener('click',()=>{btns.forEach(x=>x.classList.toggle('on',x===b));const f=b.dataset.f;
-    cards.forEach(c=>{const show=f==='all'||c.dataset.cat.split(' ').includes(f);c.classList.toggle('hide',!show)});
-    window.ScrollTrigger&&ScrollTrigger.refresh()}))});
+$$('[data-filter]').forEach(box=>{const btns=$$('[data-f]',box),cards=$$('[data-cat]',box),more=$('[data-show-more]',box),moreWrap=$('[data-more-wrap]',box);let filter='all',limit=12;
+  const render=()=>{let matched=0;cards.forEach(c=>{const matches=filter==='all'||c.dataset.cat.split(' ').includes(filter);if(matches)matched++;c.classList.toggle('hide',!matches||!!more&&matched>limit)});if(moreWrap)moreWrap.hidden=matched<=limit;window.ScrollTrigger&&ScrollTrigger.refresh()};
+  btns.forEach(b=>b.addEventListener('click',()=>{btns.forEach(x=>x.classList.toggle('on',x===b));filter=b.dataset.f;limit=12;render()}));
+  if(more)more.addEventListener('click',()=>{limit+=12;render()})});
 
 /* lead forms: real submission (/api/contact/) with success / error states */
 /* Lead forms (Round 3 §5): validate → POST /api/contact/ → success / error state.

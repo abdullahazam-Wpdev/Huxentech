@@ -32,6 +32,7 @@ if start in s:
            '<label>Full name (required)<input name="name" required autocomplete="name" placeholder="Jane Chen"></label>'
            '<label>Company (optional)<input name="company" autocomplete="organization" placeholder="Company name"></label>'
            '<label>Work email (required)<input name="email" type="email" required autocomplete="email" placeholder="jane@company.com"></label>'
+           '<label>Phone (optional)<input name="phone" type="tel" autocomplete="tel"></label>'
            f'<label>Target market (optional)<select name="market"><option value="">Select a market</option>{mk}<option>Several markets</option><option>Other</option></select></label>\n'
            "  ${pick('services',['Website','SEO','GEO','Advertising','Social media','E-commerce','AI'])}\n"
            '  <label class="wide">Project details (optional)<textarea name="message" rows="4" placeholder="Tell us about your goals, target markets and timeline."></textarea></label><input type="hidden" name="subject" value="Website enquiry">' + HP_EN + '\n'
@@ -58,6 +59,7 @@ if 'data-services-required' not in s:
            '<label>姓名（必填）<input name="name" required autocomplete="name"></label>'
            '<label>公司名称（选填）<input name="company" autocomplete="organization"></label>'
            '<label>工作邮箱（必填）<input name="email" type="email" required autocomplete="email"></label>'
+           '<label>联系电话（选填）<input name="phone" type="tel" autocomplete="tel"></label>'
            '<label>目标市场（选填）<select name="market"><option value="">请选择</option>' + ''.join(f'<option>{m}</option>' for m in MKT) + '</select></label>'
            '<label class="contact-form-wide">需要的服务（必填，可多选）<select name="services" multiple required size="5">' + ''.join(f'<option>{x}</option>' for x in SVC) + '</select></label>'
            '<label class="contact-form-wide">项目需求（选填）<textarea name="message" rows="5"></textarea></label>'

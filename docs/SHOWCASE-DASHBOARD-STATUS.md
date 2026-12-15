@@ -1,0 +1,7 @@
+# Showcase and dashboard status
+
+The supplied Daily live sites check spreadsheet contains 87 website URLs. As checked on 2026-12-15, 79 match the existing legacy showcase entries and six match the site's original detailed case studies. The two remaining domains are `gbsdcurtain.com` and `janaoris.com`. They are not in the original portfolio API, and their pages could not be loaded from the local browser or the VPS at the time of checking. A search index contains an older page for gbsdcurtain.com, but that is not an authenticated original website screenshot. Do not substitute an unrelated image or claim these two entries were added.
+
+Both live work pages now apply the established hue rotation to all 83 legacy showcase images, including on hover. The prior production files are backed up at `/home/huxentech.com/showcase-colors-before-20261215.tar.gz`.
+
+The API host has a Laravel admin protected by its existing authentication and admin middleware, with CRUD routes for works, blogs, services, SEO settings and translations. The current public site is static HTML, so editing that older system does not by itself update the public pages. A new dashboard must provide a tested publishing integration for both languages, page content and metadata, shared header/footer, safe custom scripts, media and case/insight management, revision/rollback, inquiries, and real analytics. Search Console/GA4 access was previously deferred. None of that publishing integration or the requested new dashboard was implemented in this change.

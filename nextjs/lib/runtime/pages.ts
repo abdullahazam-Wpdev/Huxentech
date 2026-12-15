@@ -32,7 +32,9 @@ export function initPages(): () => void {
   let paused = false;
   const t0 = performance.now();
   scope.on(document, "visibilitychange", () => { const p = paused; paused = document.hidden; if (p && !paused) scope.raf(frame); });
-  const spots = $$(".xglow");
+  const spots = $$(".xglow"), visibleSpots = new Set<Element>();
+  const spotObserver = scope.observe(new IntersectionObserver((entries) => entries.forEach((entry) => { if (entry.isIntersecting) visibleSpots.add(entry.target); else visibleSpots.delete(entry.target); }), { rootMargin: "160px 0px" }));
+  spots.forEach((el) => spotObserver.observe(el));
   function frame(now: number) {
     if (paused) return;
     const t = RM ? 2 : (now - t0) / 1000;
@@ -41,12 +43,12 @@ export function initPages(): () => void {
     if (field && !covered) field.draw(t);
     if (banner && onScreen.has(banner) && !RM) drawDust();
     /* cards lit by the field glow */
-    if (field && spots.length) {
+    if (field && visibleSpots.size) {
       const [gx, gy, gr, gi] = field.glow();
-      for (const el of spots) {
+      for (const el of visibleSpots) {
         const b = el.getBoundingClientRect(); if (b.bottom < 0 || b.top > innerHeight) continue;
         const d = Math.hypot(gx - (b.left + b.width / 2), gy - (b.top + b.height / 2)) / (gr * 1.6 + 1);
-        el.style.setProperty("--li", (gi * Math.max(0, 1 - d * 0.6)).toFixed(3));
+        (el as HTMLElement).style.setProperty("--li", (gi * Math.max(0, 1 - d * 0.6)).toFixed(3));
       }
     }
     scope.raf(frame);
@@ -127,13 +129,16 @@ export function initPages(): () => void {
 
   /* work filter */
   $$("[data-filter]").forEach((box) => {
-    const btns = $$("[data-f]", box), cards = $$("[data-cat]", box);
-    btns.forEach((b) => scope.on(b, "click", () => {
-      btns.forEach((x) => x.classList.toggle("on", x === b));
-      const f = b.dataset.f;
-      cards.forEach((c) => { const show = f === "all" || (c.dataset.cat || "").split(" ").includes(f || ""); c.classList.toggle("hide", !show); });
+    const btns = $$("[data-f]", box), cards = $$("[data-cat]", box), more = $<HTMLButtonElement>("[data-show-more]", box), moreWrap = $<HTMLElement>("[data-more-wrap]", box);
+    let filter = "all", limit = 12;
+    const render = () => {
+      let matched = 0;
+      cards.forEach((c) => { const matches = filter === "all" || (c.dataset.cat || "").split(" ").includes(filter); if (matches) matched++; c.classList.toggle("hide", !matches || !!more && matched > limit); });
+      if (moreWrap) moreWrap.hidden = matched <= limit;
       ScrollTrigger.refresh();
-    }));
+    };
+    btns.forEach((b) => scope.on(b, "click", () => { btns.forEach((x) => x.classList.toggle("on", x === b)); filter = b.dataset.f || "all"; limit = 12; render(); }));
+    if (more) scope.on(more, "click", () => { limit += 12; render(); });
   });
 
   /* lead forms: real submission (/api/contact/) with success / error states */

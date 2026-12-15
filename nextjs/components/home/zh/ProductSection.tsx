@@ -17,7 +17,7 @@ export default function ProductSection() {
             {"\n        "}
             <div className="ctas">
               {"\n          "}
-              <a className="btn btn-dark" href="https://willdou.ai/en/overview" target="_blank" rel="noopener noreferrer">
+              <a className="btn btn-dark" href="https://willdou.ai/en" target="_blank" rel="noopener noreferrer">
                 {"了解Willdou AI "}
                 <i>
                   <svg viewBox="0 0 10 10" fill="none" strokeWidth="1.6">

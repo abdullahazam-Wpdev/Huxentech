@@ -2,129 +2,1734 @@
 import type { Metadata } from "next";
 import { robots } from "@/lib/site";
 import JsonLd from "@/components/seo/JsonLd";
-import ZhHeader from "@/components/chrome/ZhHeader";
 
 export const metadata: Metadata = {
   title: { absolute: "从更清晰地了解您的网站开始 | HUXENTECH" },
   description: "请求免费的初始网站审核并告诉我们您想要进入哪些市场。我们的团队将跟进讨论适当的后续步骤。",
-  robots: robots("noindex,nofollow"),
+  robots: robots("noindex, nofollow"),
   alternates: {
     canonical: "/zh/free-website-audit/",
     languages: { "en": "/free-website-audit/", "zh-Hans": "/zh/free-website-audit/", "x-default": "/free-website-audit/" },
   },
-  openGraph: { siteName: "HUXENTECH", type: "website", url: "/zh/free-website-audit/", title: "从更清晰地了解您的网站开始 | HUXENTECH", description: "请求免费的初始网站审核并告诉我们您想要进入哪些市场。我们的团队将跟进讨论适当的后续步骤。" },
-  twitter: { card: "summary" },
+  openGraph: { siteName: "HUXENTECH", type: "website", url: "/zh/free-website-audit/", title: "从更清晰地了解您的网站开始 | HUXENTECH", description: "请求免费的初始网站审核并告诉我们您想要进入哪些市场。我们的团队将跟进讨论适当的后续步骤。", images: ["/media/inner-banner.webp"] },
+  twitter: { card: "summary_large_image", title: "从更清晰地了解您的网站开始 | HUXENTECH", description: "请求免费的初始网站审核并告诉我们您想要进入哪些市场。我们的团队将跟进讨论适当的后续步骤。" },
 };
 
 export default function Page() {
   return (
     <>
-      <JsonLd data={{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"@@SITE@@/#org","name":"HUXENTECH","url":"@@SITE@@/","email":"info@huxentech.com","telephone":"+86 158 6784 9392","description":"Website development, Google SEO, GEO, digital advertising, social media marketing and AI solutions for businesses growing internationally.","areaServed":["United States","Canada","United Kingdom","Germany","France","Australia","Singapore","Malaysia"],"knowsAbout":["Website development","Search engine optimisation","Generative engine optimisation","Digital advertising","Social media marketing","AI automation"]},{"@type":"WebSite","@id":"@@SITE@@/#site","url":"@@SITE@@/","name":"HUXENTECH","publisher":{"@id":"@@SITE@@/#org"}},{"@type":"WebPage","@id":"@@SITE@@/zh/free-website-audit/#page","url":"@@SITE@@/zh/free-website-audit/","name":"从更清晰地了解您的网站开始 | HUXENTECH","description":"请求免费的初始网站审核并告诉我们您想要进入哪些市场。我们的团队将跟进讨论适当的后续步骤。","isPartOf":{"@id":"@@SITE@@/#site"},"inLanguage":"zh-Hans"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"@@SITE@@/zh/"},{"@type":"ListItem","position":2,"name":"免费网站诊断","item":"@@SITE@@/zh/free-website-audit/"}]}]}} />
-      <ZhHeader enHref="/free-website-audit/" zhHref="/zh/free-website-audit/" />
-      <main>
-        <section className="hero">
-          <div className="shell hero-content">
-            <div className="crumb">
-              <a href="/zh/">首页</a>
-              {" / 免费网站诊断"}
+      <JsonLd data={{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"@@SITE@@/#org","name":"HUXENTECH","url":"@@SITE@@/","email":"info@huxentech.com","telephone":"+86 158 6784 9392","description":"Website development, Google SEO, GEO, digital advertising, social media marketing and AI solutions for businesses growing internationally.","areaServed":["United States","Canada","United Kingdom","Germany","France","Australia","Singapore","Malaysia"],"knowsAbout":["Website development","Search engine optimisation","Generative engine optimisation","Digital advertising","Social media marketing","AI automation"]},{"@type":"WebSite","@id":"@@SITE@@/#site","url":"@@SITE@@/","name":"HUXENTECH","publisher":{"@id":"@@SITE@@/#org"},"inLanguage":"zh-Hans"},{"@type":"WebPage","@id":"@@SITE@@/zh/free-website-audit/#page","url":"@@SITE@@/zh/free-website-audit/","name":"Free website audit — a human review of your site | HUXENTECH","description":"Request a free, no-obligation website audit. A HUXENTECH specialist reviews your search visibility, AI readiness, user experience and conversion paths, then walks you through practical next steps.","isPartOf":{"@id":"@@SITE@@/#site"},"inLanguage":"zh-Hans"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"@@SITE@@/"},{"@type":"ListItem","position":2,"name":"Free website audit","item":"@@SITE@@/free-website-audit/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is the audit really free?","acceptedAnswer":{"@type":"Answer","text":"Yes. The initial review and the follow-up conversation are free and come with no obligation to work with us."}},{"@type":"Question","name":"Is this an automated report?","acceptedAnswer":{"@type":"Answer","text":"No. A specialist reviews your website personally, so the findings reflect your market, buyers and goals."}},{"@type":"Question","name":"What do I need to provide?","acceptedAnswer":{"@type":"Answer","text":"Just your website address, target market and main goal. Extra context — competitors or pages you are worried about — helps us focus."}},{"@type":"Question","name":"What happens after the audit?","acceptedAnswer":{"@type":"Answer","text":"We walk you through the findings in a short call. If you want help implementing them, we can discuss scope — the choice is yours."}},{"@type":"Question","name":"Can results or rankings be guaranteed?","acceptedAnswer":{"@type":"Answer","text":"No. Outcomes depend on the market, competition, website and resources. We agree meaningful ways to review progress without promising rankings or business results."}}]}]}} />
+      <div className="progress-top" id="ptop" />
+      <div className="topbar" role="note">
+        {"\n  "}
+        <div className="wrap">
+          {"\n    "}
+          <span>
+            <i className="dot" />
+            {"全球数字营销 · 国际业务增长"}
+          </span>
+          {"\n    "}
+          <nav aria-label="联系捷径">
+            <a href="mailto:info@huxentech.com">info@huxentech.com</a>
+            <a href="tel:+8615867849392">+86 158 6784 9392</a>
+            <a href="/zh/contact/#wechat">微信</a>
+            <a href="/free-website-audit/" lang="en" hrefLang="en">English</a>
+          </nav>
+          {"\n  "}
+        </div>
+        {"\n"}
+      </div>
+      <header className="nav" id="nav">
+        {"\n  "}
+        <a href="/zh/" className="logo" aria-label="HUXENTECH首页">
+          <svg viewBox="0 0 106 128" aria-hidden="true">
+            <use href="#hx" />
+          </svg>
+          <span className="wm">huxentech</span>
+        </a>
+        {"\n  "}
+        <div className="nav-frame">
+          <nav className="navbar" id="navbar" aria-label="小学">
+            <details className="mega-drop">
+              <summary className="mega-trigger">
+                服务
+                <svg className="mega-chevron" viewBox="0 0 16 16" aria-hidden="true">
+                  <path d="m4 6 4 4 4-4" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" />
+                </svg>
+              </summary>
+              <div className="mega-panel">
+                <div className="mega-shell">
+                  <div className="mega-heading">
+                    <p>服务</p>
+                    <h2>策略、可见度与数字体验</h2>
+                    <a href="/zh/services/">
+                      {"查看所有服务 "}
+                      <span aria-hidden="true">↗</span>
+                    </a>
+                  </div>
+                  <div className="mega-list">
+                    <a className="mega-item" href="/zh/services/web-design/">
+                      <span className="mega-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                          <path d="M4 5h16v14H4zM4 9h16M8 7h.01" />
+                        </svg>
+                      </span>
+                      <span>网站建设</span>
+                    </a>
+                    <a className="mega-item" href="/zh/services/seo/">
+                      <span className="mega-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                          <circle cx="10.5" cy="10.5" r="5.5" />
+                          <path d="m15 15 5 5" />
+                        </svg>
+                      </span>
+                      <span>Google SEO</span>
+                    </a>
+                    <a className="mega-item" href="/zh/services/geo/">
+                      <span className="mega-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                          <path d="M12 3v18M3 12h18M4.9 4.9l14.2 14.2M19.1 4.9 4.9 19.1" />
+                        </svg>
+                      </span>
+                      <span>GEO 优化</span>
+                    </a>
+                    <a className="mega-item" href="/zh/services/local-seo/">
+                      <span className="mega-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                          <path d="M4 18V9m5 9V5m5 13v-7m5 7V3" />
+                        </svg>
+                      </span>
+                      <span>本地 SEO 与 Google 地图</span>
+                    </a>
+                    <a className="mega-item" href="/zh/services/advertising/">
+                      <span className="mega-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                          <path d="M4 5h16v14H4zM4 9h16M8 7h.01" />
+                        </svg>
+                      </span>
+                      <span>数字广告</span>
+                    </a>
+                    <a className="mega-item" href="/zh/services/social-media/">
+                      <span className="mega-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                          <circle cx="10.5" cy="10.5" r="5.5" />
+                          <path d="m15 15 5 5" />
+                        </svg>
+                      </span>
+                      <span>社交媒体营销</span>
+                    </a>
+                    <a className="mega-item" href="/zh/services/ecommerce/">
+                      <span className="mega-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                          <path d="M12 3v18M3 12h18M4.9 4.9l14.2 14.2M19.1 4.9 4.9 19.1" />
+                        </svg>
+                      </span>
+                      <span>跨境电商增长</span>
+                    </a>
+                    <a className="mega-item" href="/zh/services/ai-automation/">
+                      <span className="mega-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                          <path d="M4 18V9m5 9V5m5 13v-7m5 7V3" />
+                        </svg>
+                      </span>
+                      <span>AI 与自动化</span>
+                    </a>
+                  </div>
+                  <div className="mega-feature">
+                    <small>HUXENTECH</small>
+                    <strong>更清晰的增长路径。</strong>
+                    <p>结合企业目标，统筹网站、搜索与营销策略。</p>
+                    <a href="/zh/free-website-audit/">
+                      {"获取免费网站诊断 "}
+                      <span aria-hidden="true">↗</span>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </details>
+            <details className="mega-drop">
+              <summary className="mega-trigger">
+                行业
+                <svg className="mega-chevron" viewBox="0 0 16 16" aria-hidden="true">
+                  <path d="m4 6 4 4 4-4" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" />
+                </svg>
+              </summary>
+              <div className="mega-panel">
+                <div className="mega-shell">
+                  <div className="mega-heading">
+                    <p>行业</p>
+                    <h2>围绕客户制定的解决方案</h2>
+                    <a href="/zh/industries/">
+                      {"查看所有行业 "}
+                      <span aria-hidden="true">↗</span>
+                    </a>
+                  </div>
+                  <div className="mega-list">
+                    <a className="mega-item" href="/zh/industries/law-firms/">
+                      <span className="mega-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                          <path d="M4 5h16v14H4zM4 9h16M8 7h.01" />
+                        </svg>
+                      </span>
+                      <span>律师事务所</span>
+                    </a>
+                    <a className="mega-item" href="/zh/industries/manufacturing/">
+                      <span className="mega-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                          <circle cx="10.5" cy="10.5" r="5.5" />
+                          <path d="m15 15 5 5" />
+                        </svg>
+                      </span>
+                      <span>制造业</span>
+                    </a>
+                    <a className="mega-item" href="/zh/industries/construction/">
+                      <span className="mega-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                          <path d="M12 3v18M3 12h18M4.9 4.9l14.2 14.2M19.1 4.9 4.9 19.1" />
+                        </svg>
+                      </span>
+                      <span>建筑与装修</span>
+                    </a>
+                    <a className="mega-item" href="/zh/industries/healthcare/">
+                      <span className="mega-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                          <path d="M4 18V9m5 9V5m5 13v-7m5 7V3" />
+                        </svg>
+                      </span>
+                      <span>医疗保健</span>
+                    </a>
+                    <a className="mega-item" href="/zh/industries/accounting/">
+                      <span className="mega-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                          <path d="M4 5h16v14H4zM4 9h16M8 7h.01" />
+                        </svg>
+                      </span>
+                      <span>会计与税务</span>
+                    </a>
+                    <a className="mega-item" href="/zh/industries/financial-services/">
+                      <span className="mega-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                          <circle cx="10.5" cy="10.5" r="5.5" />
+                          <path d="m15 15 5 5" />
+                        </svg>
+                      </span>
+                      <span>金融服务</span>
+                    </a>
+                    <a className="mega-item" href="/zh/industries/education/">
+                      <span className="mega-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                          <path d="M12 3v18M3 12h18M4.9 4.9l14.2 14.2M19.1 4.9 4.9 19.1" />
+                        </svg>
+                      </span>
+                      <span>国际教育</span>
+                    </a>
+                    <a className="mega-item" href="/zh/industries/immigration/">
+                      <span className="mega-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                          <path d="M4 18V9m5 9V5m5 13v-7m5 7V3" />
+                        </svg>
+                      </span>
+                      <span>移民</span>
+                    </a>
+                    <a className="mega-item" href="/zh/industries/ecommerce/">
+                      <span className="mega-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                          <path d="M4 5h16v14H4zM4 9h16M8 7h.01" />
+                        </svg>
+                      </span>
+                      <span>电子商务</span>
+                    </a>
+                    <a className="mega-item" href="/zh/industries/automotive/">
+                      <span className="mega-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                          <circle cx="10.5" cy="10.5" r="5.5" />
+                          <path d="m15 15 5 5" />
+                        </svg>
+                      </span>
+                      <span>汽车</span>
+                    </a>
+                    <a className="mega-item" href="/zh/industries/real-estate/">
+                      <span className="mega-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                          <path d="M12 3v18M3 12h18M4.9 4.9l14.2 14.2M19.1 4.9 4.9 19.1" />
+                        </svg>
+                      </span>
+                      <span>房地产</span>
+                    </a>
+                    <a className="mega-item" href="/zh/industries/local-business/">
+                      <span className="mega-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                          <path d="M4 18V9m5 9V5m5 13v-7m5 7V3" />
+                        </svg>
+                      </span>
+                      <span>本地企业</span>
+                    </a>
+                  </div>
+                  <div className="mega-feature">
+                    <small>HUXENTECH</small>
+                    <strong>围绕您的受众构建。</strong>
+                    <p>从专业服务到全球商务，从您需要接触的人群开始。</p>
+                    <a href="/zh/free-website-audit/">
+                      {"获取免费网站诊断 "}
+                      <span aria-hidden="true">↗</span>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </details>
+            <details className="mega-drop">
+              <summary className="mega-trigger">
+                市场
+                <svg className="mega-chevron" viewBox="0 0 16 16" aria-hidden="true">
+                  <path d="m4 6 4 4 4-4" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" />
+                </svg>
+              </summary>
+              <div className="mega-panel">
+                <div className="mega-shell">
+                  <div className="mega-heading">
+                    <p>市场</p>
+                    <h2>以本地视角助力全球增长</h2>
+                    <a href="/zh/markets/">
+                      {"查看所有市场 "}
+                      <span aria-hidden="true">↗</span>
+                    </a>
+                  </div>
+                  <div className="mega-list">
+                    <a className="mega-item" href="/zh/markets/usa/">
+                      <span className="mega-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                          <path d="M4 5h16v14H4zM4 9h16M8 7h.01" />
+                        </svg>
+                      </span>
+                      <span>美国</span>
+                    </a>
+                    <a className="mega-item" href="/zh/markets/canada/">
+                      <span className="mega-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                          <circle cx="10.5" cy="10.5" r="5.5" />
+                          <path d="m15 15 5 5" />
+                        </svg>
+                      </span>
+                      <span>加拿大</span>
+                    </a>
+                    <a className="mega-item" href="/zh/markets/uk/">
+                      <span className="mega-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                          <path d="M12 3v18M3 12h18M4.9 4.9l14.2 14.2M19.1 4.9 4.9 19.1" />
+                        </svg>
+                      </span>
+                      <span>英国</span>
+                    </a>
+                    <a className="mega-item" href="/zh/markets/germany/">
+                      <span className="mega-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                          <path d="M4 18V9m5 9V5m5 13v-7m5 7V3" />
+                        </svg>
+                      </span>
+                      <span>德国</span>
+                    </a>
+                    <a className="mega-item" href="/zh/markets/france/">
+                      <span className="mega-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                          <path d="M4 5h16v14H4zM4 9h16M8 7h.01" />
+                        </svg>
+                      </span>
+                      <span>法国</span>
+                    </a>
+                    <a className="mega-item" href="/zh/markets/australia/">
+                      <span className="mega-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                          <circle cx="10.5" cy="10.5" r="5.5" />
+                          <path d="m15 15 5 5" />
+                        </svg>
+                      </span>
+                      <span>澳大利亚</span>
+                    </a>
+                    <a className="mega-item" href="/zh/markets/singapore/">
+                      <span className="mega-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                          <path d="M12 3v18M3 12h18M4.9 4.9l14.2 14.2M19.1 4.9 4.9 19.1" />
+                        </svg>
+                      </span>
+                      <span>新加坡</span>
+                    </a>
+                    <a className="mega-item" href="/zh/markets/malaysia/">
+                      <span className="mega-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                          <path d="M4 18V9m5 9V5m5 13v-7m5 7V3" />
+                        </svg>
+                      </span>
+                      <span>马来西亚</span>
+                    </a>
+                  </div>
+                  <div className="mega-feature">
+                    <small>HUXENTECH</small>
+                    <strong>本地洞察，全球视野。</strong>
+                    <p>探索目标市场并规划与您的业务相伴的数字化形象。</p>
+                    <a href="/zh/free-website-audit/">
+                      {"获取免费网站诊断 "}
+                      <span aria-hidden="true">↗</span>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </details>
+            <a className="nav-direct" href="/zh/work/">精选案例</a>
+            <a className="nav-direct" href="/zh/results/">增长成果</a>
+            <a className="nav-direct" href="/zh/insights/">洞察</a>
+            <a className="nav-direct" href="/zh/about/">关于</a>
+            <div className="language-switch" aria-label="语言">
+              <a href="/free-website-audit/" hrefLang="en" lang="en">EN</a>
+              <span aria-hidden="true">/</span>
+              <a href="/zh/free-website-audit/" hrefLang="zh-Hans" lang="zh-Hans" aria-current="page">中文</a>
             </div>
-            <h1>免费获取网站诊断报告</h1>
-            <p>提交网站地址、目标市场与主营业务，我们的团队会初步评估网站现状，并与您沟通优化方向和下一步安排。</p>
-            <div className="actions">
-              <a className="btn btn-primary" href="#audit-form">填写诊断申请</a>
-              <a className="btn btn-secondary" href="/zh/contact/">预约免费咨询</a>
-            </div>
+            <a className="btn btn-grad" href="/zh/free-website-audit/">免费网站诊断</a>
+          </nav>
+        </div>
+        {"\n  "}
+        <button className="menu-btn" id="menuBtn" aria-label="打开菜单" aria-expanded="false" aria-controls="navbar">
+          <span />
+        </button>
+        {"\n"}
+      </header>
+      <main id="top">
+        {"\n"}
+        <section className="xb is-contact is-audit" data-field="rise" aria-labelledby="h1">
+          {"\n  "}
+          <canvas id="dust" aria-hidden="true" />
+          <div className="xb-floor" aria-hidden="true">
+            <i />
           </div>
-        </section>
-        <section className="section light" id="audit-form">
-          <div className="shell split">
+          <div className="xb-horizon" aria-hidden="true" />
+          {"\n  "}
+          <div className="wrap xb-inner">
+            {"\n    "}
             <div>
-              <h2>免费获取网站诊断报告</h2>
-              <p>提交网站地址及目标市场，我们将初步评估网站技术SEO、搜索可见度、内容结构及潜在优化机会。实际诊断范围以已接入工具和人工审核能力为准。</p>
-              <div className="notice" style={{ color: "#eee" }}>提交后，我们的团队会人工审核您的网站并与您联系。本页面不会自动扫描网站或即时生成结果。</div>
+              <nav className="xcrumb" aria-label="面包屑" data-fade="">
+                <a href="/zh/">首页</a>
+                <span>/</span>
+                <b>免费网站诊断</b>
+              </nav>
+              <span className="eyebrow" data-fade="">免费初次网站审核</span>
+              <h1 id="h1" data-split="">找出是什么阻碍了您的网站。</h1>
+              <p className="xlead" data-fade="">专家会根据国际买家、Google 和 AI 助理的需求来审查您的网站，然后引导您完成最重要的修复。免费、个人且无义务。</p>
+              {"\n\n      "}
+              <ul className="xaudit-get">
+                <li>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                    <circle cx="12" cy="12" r="9" />
+                    <path d="m8 12 3 3 5-6" />
+                  </svg>
+                  <span>搜索、UX 和转换方面的优先问题</span>
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                    <circle cx="12" cy="12" r="9" />
+                    <path d="m8 12 3 3 5-6" />
+                  </svg>
+                  <span>GEO检查：AI助手如何查看您的业务</span>
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                    <circle cx="12" cy="12" r="9" />
+                    <path d="m8 12 3 3 5-6" />
+                  </svg>
+                  <span>针对您的目标的特定市场建议</span>
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                    <circle cx="12" cy="12" r="9" />
+                    <path d="m8 12 3 3 5-6" />
+                  </svg>
+                  <span>通过简短的电话了解调查结果</span>
+                </li>
+              </ul>
+              {"\n      "}
+              <div className="xaudit-proof">
+                <div>
+                  <b>
+                    <span data-count="8">8</span>
+                  </b>
+                  <span>目标市场</span>
+                </div>
+                <div>
+                  <b>
+                    <span data-count="12">12</span>
+                  </b>
+                  <span>支持的产业</span>
+                </div>
+                <div>
+                  <b>
+                    <span data-count="2">2</span>
+                  </b>
+                  <span>工作语言</span>
+                </div>
+              </div>
             </div>
-            <div className="contact-reference-form">
-              <form className="contact-form" data-form="audit" data-subject="免费网站诊断申请">
-                <label className="contact-form-wide">
-                  网站地址（必填）
-                  <input name="website" type="url" required autoComplete="url" placeholder="https://" />
-                </label>
-                <label>
-                  目标市场（必填，可多选）
-                  <select name="market" multiple required size={4}>
-                    <option>美国</option>
-                    <option>加拿大</option>
-                    <option>英国</option>
-                    <option>德国</option>
-                    <option>法国</option>
-                    <option>澳大利亚</option>
-                    <option>新加坡</option>
-                    <option>马来西亚</option>
-                    <option>其他</option>
-                  </select>
-                </label>
-                <label>
-                  主营业务 / 行业（必填）
-                  <input name="industry" required />
-                </label>
-                <label>
-                  联系人姓名（必填）
-                  <input name="name" required autoComplete="name" />
-                </label>
-                <label>
-                  工作邮箱（必填）
-                  <input name="email" type="email" required autoComplete="email" />
-                </label>
-                <label>
-                  WhatsApp / 电话（选填）
-                  <input name="phone" type="tel" autoComplete="tel" />
-                </label>
-                <label className="contact-form-wide">
-                  补充需求（选填）
-                  <textarea name="message" rows={4} placeholder="例如：当前遇到的问题、竞争对手、重点页面" />
-                </label>
-                <label className="contact-form-wide">
-                  <span>
-                    <input name="consent" type="checkbox" required defaultValue="已同意" />
-                    {" 我已阅读并同意"}
-                    <a href="/zh/privacy-policy/">隐私政策</a>
-                    ，同意HUXENTECH为处理本次诊断申请使用以上信息。
+            {"\n    "}
+            <div className="xb-visual">
+              <div className="xcform xaudit-form" id="audit-form">
+                <div className="xcform-h">
+                  <span className="xaudit-badge">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                      <path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z" />
+                      <path d="M19 16l.7 1.8 1.8.7-1.8.7L19 21l-.7-1.8-1.8-.7 1.8-.7z" />
+                    </svg>
+                    {"免费·无义务"}
                   </span>
-                </label>
-                <input type="hidden" name="subject" defaultValue="免费网站诊断申请" />
-                <label aria-hidden="true" style={{ position: "absolute", left: "-9999px", width: "1px", height: "1px", overflow: "hidden" }}>
-                  请留空
-                  <input name="hp" tabIndex={-1} autoComplete="off" />
-                </label>
-                <button className="btn btn-primary" type="submit">提交诊断申请 ↗</button>
-                <p className="contact-form-wide form-status" role="status" aria-live="polite" />
-              </form>
+                  <b>获取免费网站诊断</b>
+                  <span>告诉我们去哪里查看——专家会亲自审核您的网站。</span>
+                </div>
+                {"\n  "}
+                <form className="xform" data-mailto="" data-subject="Free website audit request" data-form="audit">
+                  <label className="wide">
+                    网站 URL
+                    <input name="website" type="url" required placeholder="https://yourwebsite.com" autoComplete="url" />
+                  </label>
+                  {"\n  "}
+                  <label>
+                    全名
+                    <input name="name" required autoComplete="name" placeholder="陈简" />
+                  </label>
+                  <label>
+                    工作邮箱
+                    <input name="email" type="email" required autoComplete="email" placeholder="jane@company.com" />
+                  </label>
+                  {"\n  "}
+                  <label>
+                    目标市场
+                    <select name="market">
+                      <option value="">选择市场</option>
+                      <option>美国</option>
+                      <option>加拿大</option>
+                      <option>英国</option>
+                      <option>德国</option>
+                      <option>法国</option>
+                      <option>澳大利亚</option>
+                      <option>新加坡</option>
+                      <option>马来西亚</option>
+                      <option>几个市场</option>
+                      <option>其他</option>
+                    </select>
+                  </label>
+                  {"\n  "}
+                  <label>
+                    主要目标
+                    <select name="goal">
+                      <option>获取更多优质询盘</option>
+                      <option>更好的 Google 可见度</option>
+                      <option>AI 搜索中的可见性 (GEO)</option>
+                      <option>网站重新设计</option>
+                      <option>进入新市场</option>
+                    </select>
+                  </label>
+                  {"\n  "}
+                  <label className="wide">
+                    有什么我们应该知道的吗？ （可选）
+                    <textarea name="message" rows={3} placeholder="竞争对手、问题页面、最近的变化……" />
+                  </label>
+                  <input type="hidden" name="subject" defaultValue="Free website audit request" />
+                  {"\n  "}
+                  <label aria-hidden="true" style={{ position: "absolute", left: "-9999px", width: "1px", height: "1px", overflow: "hidden" }}>
+                    请留空
+                    <input name="hp" tabIndex={-1} autoComplete="off" />
+                  </label>
+                  <button className="btn btn-grad" type="submit">
+                    {"获取我的免费审核 "}
+                    <i>
+                      <svg viewBox="0 0 10 10" fill="none" strokeWidth="1.6">
+                        <path d="M2 8 8 2M3.5 2H8v4.5" />
+                      </svg>
+                    </i>
+                  </button>
+                  {"\n  "}
+                  <p className="xform-note xform-status" role="status" aria-live="polite" />
+                  <p className="xform-note xaudit-trust">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                      <path d="M12 3 5 6v6c0 4.5 3 7.5 7 9 4-1.5 7-4.5 7-9V6z" />
+                      <path d="m9 12 2 2 4-4" />
+                    </svg>
+                    提交后，团队会查看您的需求并与您联系。不发送垃圾邮件，也不会自动扫描您的网站。
+                  </p>
+                </form>
+              </div>
+            </div>
+            {"\n  "}
+          </div>
+          {"\n  "}
+          <div className="xscroll" aria-hidden="true">
+            <i />
+            向下滚动
+          </div>
+          {"\n"}
+        </section>
+        {"\n"}
+        <section className="xs light">
+          <div className="wrap">
+            <div className="xh">
+              <div>
+                <span className="eyebrow" data-fade="">我们审查什么</span>
+                <h2 data-split="">六个领域。一张清晰的图。</h2>
+              </div>
+              <p data-fade="">每项审核均由专人审核，而不是由工具生成，因此您可以获得上下文、优先级和通俗易懂的建议。</p>
+            </div>
+            <div className="xareas" data-stagger="">
+              <article>
+                <span className="xareas-n">01</span>
+                <span className="xico">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                    <circle cx="10.5" cy="10.5" r="6" />
+                    <path d="m15 15 5 5" />
+                  </svg>
+                </span>
+                <h3>搜索可见度</h3>
+                <p>索引、抓取问题、网站结构以及应该为买家排名的页面。</p>
+              </article>
+              <article>
+                <span className="xareas-n">02</span>
+                <span className="xico">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                    <path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z" />
+                    <path d="M19 16l.7 1.8 1.8.7-1.8.7L19 21l-.7-1.8-1.8-.7 1.8-.7z" />
+                  </svg>
+                </span>
+                <h3>AI 搜索准备状态 (GEO)</h3>
+                <p>AI 助理可以多么清楚地理解和引用您的业务、服务和专业知识。</p>
+              </article>
+              <article>
+                <span className="xareas-n">03</span>
+                <span className="xico">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                    <rect x="3" y="4" width="18" height="16" rx="2" />
+                    <path d="M3 9h18M7 6.5h.01M10 6.5h.01" />
+                  </svg>
+                </span>
+                <h3>网站体验</h3>
+                <p>最重要的页面的速度、移动可用性和可访问性。</p>
+              </article>
+              <article>
+                <span className="xareas-n">04</span>
+                <span className="xico">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                    <path d="M7 3h7l5 5v13H7z" />
+                    <path d="M14 3v5h5M10 13h6M10 17h6" />
+                  </svg>
+                </span>
+                <h3>内容和消息传递</h3>
+                <p>您的页面是否回答了国际买家实际提出的问题。</p>
+              </article>
+              <article>
+                <span className="xareas-n">05</span>
+                <span className="xico">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                    <circle cx="12" cy="12" r="8" />
+                    <circle cx="12" cy="12" r="4" />
+                    <circle cx="12" cy="12" r=".8" />
+                  </svg>
+                </span>
+                <h3>转化路径</h3>
+                <p>号召性用语、表格和联系选项——下一步是否显而易见？</p>
+              </article>
+              <article>
+                <span className="xareas-n">06</span>
+                <span className="xico">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                    <circle cx="12" cy="12" r="9" />
+                    <path d="M3 12h18M12 3c2.6 2.5 3.9 5.5 3.9 9s-1.3 6.5-3.9 9c-2.6-2.5-3.9-5.5-3.9-9S9.4 5.5 12 3z" />
+                  </svg>
+                </span>
+                <h3>市场契合度</h3>
+                <p>您想要进入的每个市场的语言、本地信号和信任详细信息。</p>
+              </article>
             </div>
           </div>
         </section>
-        <section className="section insight-band">
-          <div className="shell insight-layout">
-            <div>
-              <h2>如何准备评估请求</h2>
-              <p>请提供您的网站地址、目标市场以及最希望改善的问题，以便团队在讨论下一步之前了解情况。</p>
+        {"\n"}
+        <section className="xs" data-field="orb">
+          <div className="wrap">
+            <div data-carousel="">
+              <div className="xcar-head">
+                <div>
+                  <span className="eyebrow" data-fade="">项目成果</span>
+                  <h2 data-split="">解决正确的问题会是什么样子。</h2>
+                  <p className="xmute" style={{ marginTop: "14px", maxWidth: "560px" }} data-fade="">来自客户网站的真实、匿名的 Google Search Console 屏幕截图，并显示报告周期。</p>
+                </div>
+                <div className="xcar-nav">
+                  <button type="button" className="xcar-prev" aria-label="上一项">
+                    <svg viewBox="0 0 14 14" aria-hidden="true">
+                      <use href="#arr" />
+                    </svg>
+                  </button>
+                  <button type="button" className="xcar-next" aria-label="下一项">
+                    <svg viewBox="0 0 14 14" aria-hidden="true">
+                      <use href="#arr" />
+                    </svg>
+                  </button>
+                </div>
+              </div>
+              <div className="xcar-track xgsc-track">
+                <article className="xgsc">
+                  {"\n    "}
+                  <header>
+                    <span className="xgsc-src">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                        <path d="M4 20V4M4 20h16" />
+                        <path d="m8 15 4-4 3 3 5-6" />
+                      </svg>
+                      Search Console
+                    </span>
+                    <span className="xgsc-type">网页搜索</span>
+                  </header>
+                  {"\n    "}
+                  <a className="xgsc-shot" href="/media/results/evidence-14.webp" data-lightbox="" aria-label="客户案例  01 — 打开屏幕截图">
+                    <img src="/media/results/evidence-14.webp" alt="客户案例  01 — Web 搜索屏幕截图" loading="lazy" decoding="async" width="1600" height="800" />
+                    <span className="xgsc-zoom">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                        <circle cx="10.5" cy="10.5" r="6" />
+                        <path d="m15 15 5 5" />
+                      </svg>
+                      查看
+                    </span>
+                  </a>
+                  {"\n    "}
+                  <div className="xgsc-body">
+                    <h3>客户案例 01</h3>
+                    <div className="xgsc-m">
+                      <div>
+                        <b>
+                          <span data-count="4265" data-prefix="" data-suffix="" data-dec="0" data-comma="1">4,265</span>
+                        </b>
+                        <span>点击</span>
+                        <em className="up">▲ +154%</em>
+                        <small>1,676 以前</small>
+                      </div>
+                      <div>
+                        <b>
+                          <span data-count="128" data-prefix="~" data-suffix="k" data-dec="0">~128k</span>
+                        </b>
+                        <span>展示</span>
+                        <em className="up">▲ +808%</em>
+                        <small>~14.1k 之前</small>
+                      </div>
+                    </div>
+                    {"\n    "}
+                    <p className="xgsc-period">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                        <circle cx="12" cy="12" r="9" />
+                        <path d="M12 7v5l3 2" />
+                      </svg>
+                      过去 3 个月与前 3 个月对比
+                    </p>
+                  </div>
+                </article>
+                <article className="xgsc">
+                  {"\n    "}
+                  <header>
+                    <span className="xgsc-src">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                        <path d="M4 20V4M4 20h16" />
+                        <path d="m8 15 4-4 3 3 5-6" />
+                      </svg>
+                      Search Console
+                    </span>
+                    <span className="xgsc-type">Google 搜索生成 AI 功能（测试版）</span>
+                  </header>
+                  {"\n    "}
+                  <a className="xgsc-shot" href="/media/results/evidence-12.webp" data-lightbox="" aria-label="客户案例  01 — 打开屏幕截图">
+                    <img src="/media/results/evidence-12.webp" alt="客户案例  01 — Google 搜索生成 AI 功能（测试版）屏幕截图" loading="lazy" decoding="async" width="1600" height="800" />
+                    <span className="xgsc-zoom">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                        <circle cx="10.5" cy="10.5" r="6" />
+                        <path d="m15 15 5 5" />
+                      </svg>
+                      查看
+                    </span>
+                  </a>
+                  {"\n    "}
+                  <div className="xgsc-body">
+                    <h3>客户案例 01</h3>
+                    <div className="xgsc-m">
+                      <div>
+                        <b>
+                          <span data-count="254" data-prefix="" data-suffix="" data-dec="0">254</span>
+                        </b>
+                        <span>点击</span>
+                        <em className="up">▲ +958%</em>
+                        <small>24 以前</small>
+                      </div>
+                      <div>
+                        <b>
+                          <span data-count="13.1" data-prefix="~" data-suffix="k" data-dec="1">~13.1k</span>
+                        </b>
+                        <span>展示</span>
+                        <em className="up">▲ +1,505%</em>
+                        <small>此前 816</small>
+                      </div>
+                    </div>
+                    {"\n    "}
+                    <p className="xgsc-period">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                        <circle cx="12" cy="12" r="9" />
+                        <path d="M12 7v5l3 2" />
+                      </svg>
+                      过去 3 个月与前 3 个月对比
+                    </p>
+                  </div>
+                </article>
+                <article className="xgsc">
+                  {"\n    "}
+                  <header>
+                    <span className="xgsc-src">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                        <path d="M4 20V4M4 20h16" />
+                        <path d="m8 15 4-4 3 3 5-6" />
+                      </svg>
+                      Search Console
+                    </span>
+                    <span className="xgsc-type">Google 搜索生成 AI 功能（测试版）</span>
+                  </header>
+                  {"\n    "}
+                  <a className="xgsc-shot" href="/media/results/evidence-09.webp" data-lightbox="" aria-label="客户案例  02 — 打开屏幕截图">
+                    <img src="/media/results/evidence-09.webp" alt="客户案例  02 — Google 搜索生成 AI 功能（测试版）屏幕截图" loading="lazy" decoding="async" width="1600" height="800" />
+                    <span className="xgsc-zoom">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                        <circle cx="10.5" cy="10.5" r="6" />
+                        <path d="m15 15 5 5" />
+                      </svg>
+                      查看
+                    </span>
+                  </a>
+                  {"\n    "}
+                  <div className="xgsc-body">
+                    <h3>客户案例 02</h3>
+                    <div className="xgsc-m">
+                      <div>
+                        <b>
+                          <span data-count="8738" data-prefix="" data-suffix="" data-dec="0" data-comma="1">8,738</span>
+                        </b>
+                        <span>点击</span>
+                        <em className="up">▲ +976%</em>
+                        <small>此前 812</small>
+                      </div>
+                      <div>
+                        <b>
+                          <span data-count="180" data-prefix="~" data-suffix="k" data-dec="0">~180k</span>
+                        </b>
+                        <span>展示</span>
+                        <em className="up">▲ +1,018%</em>
+                        <small>~16.1k 以前</small>
+                      </div>
+                    </div>
+                    {"\n    "}
+                    <p className="xgsc-period">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                        <circle cx="12" cy="12" r="9" />
+                        <path d="M12 7v5l3 2" />
+                      </svg>
+                      过去 6 个月与前 6 个月对比
+                    </p>
+                  </div>
+                </article>
+                <article className="xgsc">
+                  {"\n    "}
+                  <header>
+                    <span className="xgsc-src">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                        <path d="M4 20V4M4 20h16" />
+                        <path d="m8 15 4-4 3 3 5-6" />
+                      </svg>
+                      Search Console
+                    </span>
+                    <span className="xgsc-type">网页搜索</span>
+                  </header>
+                  {"\n    "}
+                  <a className="xgsc-shot" href="/media/results/evidence-01.webp" data-lightbox="" aria-label="客户案例  03 — 打开屏幕截图">
+                    <img src="/media/results/evidence-01.webp" alt="客户案例  03 — Web 搜索屏幕截图" loading="lazy" decoding="async" width="1600" height="800" />
+                    <span className="xgsc-zoom">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                        <circle cx="10.5" cy="10.5" r="6" />
+                        <path d="m15 15 5 5" />
+                      </svg>
+                      查看
+                    </span>
+                  </a>
+                  {"\n    "}
+                  <div className="xgsc-body">
+                    <h3>客户案例 03</h3>
+                    <div className="xgsc-m">
+                      <div>
+                        <b>
+                          <span data-count="101" data-prefix="" data-suffix="" data-dec="0">101</span>
+                        </b>
+                        <span>点击</span>
+                        <em className="up">▲ +2,425%</em>
+                        <small>4 以前</small>
+                      </div>
+                      <div>
+                        <b>
+                          <span data-count="17" data-prefix="~" data-suffix="k" data-dec="0">~17k</span>
+                        </b>
+                        <span>展示</span>
+                        <em className="up">▲ +2,085%</em>
+                        <small>此前 778</small>
+                      </div>
+                    </div>
+                    {"\n    "}
+                    <p className="xgsc-period">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                        <circle cx="12" cy="12" r="9" />
+                        <path d="M12 7v5l3 2" />
+                      </svg>
+                      过去 3 个月与前 3 个月对比
+                    </p>
+                  </div>
+                </article>
+                <article className="xgsc">
+                  {"\n    "}
+                  <header>
+                    <span className="xgsc-src">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                        <path d="M4 20V4M4 20h16" />
+                        <path d="m8 15 4-4 3 3 5-6" />
+                      </svg>
+                      Search Console
+                    </span>
+                    <span className="xgsc-type">网页搜索</span>
+                  </header>
+                  {"\n    "}
+                  <a className="xgsc-shot" href="/media/results/evidence-02.webp" data-lightbox="" aria-label="客户案例  04 — 打开屏幕截图">
+                    <img src="/media/results/evidence-02.webp" alt="客户案例  04 — Web 搜索屏幕截图" loading="lazy" decoding="async" width="1600" height="800" />
+                    <span className="xgsc-zoom">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                        <circle cx="10.5" cy="10.5" r="6" />
+                        <path d="m15 15 5 5" />
+                      </svg>
+                      查看
+                    </span>
+                  </a>
+                  {"\n    "}
+                  <div className="xgsc-body">
+                    <h3>客户案例 04</h3>
+                    <div className="xgsc-m">
+                      <div>
+                        <b>
+                          <span data-count="859" data-prefix="" data-suffix="" data-dec="0">859</span>
+                        </b>
+                        <span>点击</span>
+                        <em className="up">▲ +161%</em>
+                        <small>329 以前</small>
+                      </div>
+                      <div>
+                        <b>
+                          <span data-count="52.2" data-prefix="~" data-suffix="k" data-dec="1">~52.2k</span>
+                        </b>
+                        <span>展示</span>
+                        <em className="up">▲ +222%</em>
+                        <small>~16.2k 以前</small>
+                      </div>
+                    </div>
+                    {"\n    "}
+                    <p className="xgsc-period">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                        <circle cx="12" cy="12" r="9" />
+                        <path d="M12 7v5l3 2" />
+                      </svg>
+                      过去 3 个月与前 3 个月对比
+                    </p>
+                  </div>
+                </article>
+                <article className="xgsc">
+                  {"\n    "}
+                  <header>
+                    <span className="xgsc-src">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                        <path d="M4 20V4M4 20h16" />
+                        <path d="m8 15 4-4 3 3 5-6" />
+                      </svg>
+                      Search Console
+                    </span>
+                    <span className="xgsc-type">网页搜索</span>
+                  </header>
+                  {"\n    "}
+                  <a className="xgsc-shot" href="/media/results/evidence-04.webp" data-lightbox="" aria-label="客户案例  05 — 打开屏幕截图">
+                    <img src="/media/results/evidence-04.webp" alt="客户案例  05 — Web 搜索屏幕截图" loading="lazy" decoding="async" width="1600" height="800" />
+                    <span className="xgsc-zoom">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                        <circle cx="10.5" cy="10.5" r="6" />
+                        <path d="m15 15 5 5" />
+                      </svg>
+                      查看
+                    </span>
+                  </a>
+                  {"\n    "}
+                  <div className="xgsc-body">
+                    <h3>客户案例 05</h3>
+                    <div className="xgsc-m">
+                      <div>
+                        <b>
+                          <span data-count="657" data-prefix="" data-suffix="" data-dec="0">657</span>
+                        </b>
+                        <span>点击</span>
+                        <em className="up">▲ +164%</em>
+                        <small>249 以前</small>
+                      </div>
+                      <div>
+                        <b>
+                          <span data-count="69.3" data-prefix="~" data-suffix="k" data-dec="1">~69.3k</span>
+                        </b>
+                        <span>展示</span>
+                        <em className="up">▲ +129%</em>
+                        <small>~30.2k 之前</small>
+                      </div>
+                    </div>
+                    {"\n    "}
+                    <p className="xgsc-period">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                        <circle cx="12" cy="12" r="9" />
+                        <path d="M12 7v5l3 2" />
+                      </svg>
+                      过去 3 个月与前 3 个月对比
+                    </p>
+                  </div>
+                </article>
+                <article className="xgsc">
+                  {"\n    "}
+                  <header>
+                    <span className="xgsc-src">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                        <path d="M4 20V4M4 20h16" />
+                        <path d="m8 15 4-4 3 3 5-6" />
+                      </svg>
+                      Search Console
+                    </span>
+                    <span className="xgsc-type">网页搜索</span>
+                  </header>
+                  {"\n    "}
+                  <a className="xgsc-shot" href="/media/results/evidence-06.webp" data-lightbox="" aria-label="客户案例  06 — 打开屏幕截图">
+                    <img src="/media/results/evidence-06.webp" alt="客户案例  06 — Web 搜索屏幕截图" loading="lazy" decoding="async" width="1600" height="800" />
+                    <span className="xgsc-zoom">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                        <circle cx="10.5" cy="10.5" r="6" />
+                        <path d="m15 15 5 5" />
+                      </svg>
+                      查看
+                    </span>
+                  </a>
+                  {"\n    "}
+                  <div className="xgsc-body">
+                    <h3>客户案例 06</h3>
+                    <div className="xgsc-m">
+                      <div>
+                        <b>
+                          <span data-count="4612" data-prefix="" data-suffix="" data-dec="0" data-comma="1">4,612</span>
+                        </b>
+                        <span>点击</span>
+                        <em className="up">▲ +33%</em>
+                        <small>3,468 以前</small>
+                      </div>
+                      <div>
+                        <b>
+                          <span data-count="212" data-prefix="~" data-suffix="k" data-dec="0">~212k</span>
+                        </b>
+                        <span>展示</span>
+                        <em className="down">▼ -4%</em>
+                        <small>~221k 以前</small>
+                      </div>
+                    </div>
+                    {"\n    "}
+                    <p className="xgsc-period">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                        <circle cx="12" cy="12" r="9" />
+                        <path d="M12 7v5l3 2" />
+                      </svg>
+                      过去 3 个月与前 3 个月对比
+                    </p>
+                  </div>
+                </article>
+                <article className="xgsc">
+                  {"\n    "}
+                  <header>
+                    <span className="xgsc-src">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                        <path d="M4 20V4M4 20h16" />
+                        <path d="m8 15 4-4 3 3 5-6" />
+                      </svg>
+                      Search Console
+                    </span>
+                    <span className="xgsc-type">网页搜索</span>
+                  </header>
+                  {"\n    "}
+                  <a className="xgsc-shot" href="/media/results/evidence-08.webp" data-lightbox="" aria-label="客户案例  07 — 打开屏幕截图">
+                    <img src="/media/results/evidence-08.webp" alt="客户案例  07 — Web 搜索屏幕截图" loading="lazy" decoding="async" width="1600" height="800" />
+                    <span className="xgsc-zoom">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                        <circle cx="10.5" cy="10.5" r="6" />
+                        <path d="m15 15 5 5" />
+                      </svg>
+                      查看
+                    </span>
+                  </a>
+                  {"\n    "}
+                  <div className="xgsc-body">
+                    <h3>客户案例 07</h3>
+                    <div className="xgsc-m">
+                      <div>
+                        <b>
+                          <span data-count="21" data-prefix="~" data-suffix="k" data-dec="0">~21k</span>
+                        </b>
+                        <span>点击</span>
+                        <small>0 上一个</small>
+                      </div>
+                      <div>
+                        <b>
+                          <span data-count="45.9" data-prefix="~" data-suffix="k" data-dec="1">~45.9k</span>
+                        </b>
+                        <span>展示</span>
+                        <small>0 上一个</small>
+                      </div>
+                    </div>
+                    {"\n    "}
+                    <p className="xgsc-period">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                        <circle cx="12" cy="12" r="9" />
+                        <path d="M12 7v5l3 2" />
+                      </svg>
+                      过去 3 个月与前 3 个月对比
+                    </p>
+                  </div>
+                </article>
+              </div>
+              <div className="xcar-bar">
+                <i />
+              </div>
+              <p className="xnote-sample" style={{ color: "var(--mute)" }}>来自提供的 Google Search Console 屏幕截图的匿名客户案例 。结果因市场、竞争和资源而异。</p>
             </div>
-            <div className="insight-aside">
-              <p>点击后会打开您的邮件应用并生成草稿。此预览不会自动扫描网站或即时生成评估结果。</p>
-              <a href="/zh/free-website-audit/">
-                {"咨询我们的团队 "}
-                <span aria-hidden="true">↗</span>
+          </div>
+        </section>
+        {"\n"}
+        <section className="xs light">
+          <div className="wrap">
+            <div className="xh center">
+              <div>
+                <span className="eyebrow" data-fade="">它是如何运作的</span>
+                <h2 data-split="">从请求到建议只需三个步骤。</h2>
+              </div>
+            </div>
+            <ol className="xsteps" data-stagger="">
+              <li>
+                <span className="xsteps-n">01</span>
+                <span className="xico">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                    <rect x="3" y="5" width="18" height="14" rx="2" />
+                    <path d="m3 7 9 6 9-6" />
+                  </svg>
+                </span>
+                <h3>发送您的网站</h3>
+                <p>分享您的 URL、目标市场和主要目标 - 大约需要一分钟。</p>
+              </li>
+              <li>
+                <span className="xsteps-n">02</span>
+                <span className="xico">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                    <circle cx="10.5" cy="10.5" r="6" />
+                    <path d="m15 15 5 5" />
+                  </svg>
+                </span>
+                <h3>我们亲自审核</h3>
+                <p>专家会检查与您的目标最相关的六个领域。</p>
+              </li>
+              <li>
+                <span className="xsteps-n">03</span>
+                <span className="xico">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                    <path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a1 1 0 0 1-1 1A16 16 0 0 1 4 5a1 1 0 0 1 1-1z" />
+                  </svg>
+                </span>
+                <h3>浏览调查结果</h3>
+                <p>通过简短沟通了解重点与下一步安排，不强行推销。</p>
+              </li>
+            </ol>
+          </div>
+        </section>
+        {"\n"}
+        <section className="xs light">
+          <div className="wrap">
+            <div className="xh">
+              <div>
+                <span className="eyebrow" data-fade="">为什么要进行人工审核</span>
+                <h2 data-split="">比自动评分更有用。</h2>
+              </div>
+            </div>
+            <div className="xcomp" data-fade="">
+              <div>
+                <span className="xtag">自动审核工具</span>
+                <h3>通用分数</h3>
+                <ul className="xlist">
+                  <li>数百个没有优先顺序的警告</li>
+                  <li>不了解您的市场或买家</li>
+                  <li>忽略消息传递、信任和转化</li>
+                  <li>没有人咨询下一步该做什么</li>
+                </ul>
+              </div>
+              <div>
+                <span className="xtag" style={{ color: "#d8cfff" }}>HUXENTECH审核</span>
+                <h3>明确的计划</h3>
+                <ul className="xlist">
+                  <li>按顺序列出最重要的事情的简短列表</li>
+                  <li>根据您的目标市场和目标进行审查</li>
+                  <li>涵盖搜索、GEO、UX、内容和转换</li>
+                  <li>与专家讨论后续步骤</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </section>
+        {"\n"}
+        <section className="xs" data-field="halo">
+          <div className="wrap">
+            <div data-carousel="">
+              <div className="xcar-head">
+                <div>
+                  <span className="eyebrow" data-fade="">客户信任证明</span>
+                  <h2 data-split="">我们帮助客户实现增长。</h2>
+                  <p className="xmute" style={{ marginTop: "14px", maxWidth: "560px" }} data-fade="">客户页面的真实 Meta Business Suite 屏幕截图 — 过去 30 天与之前 30 天的对比。</p>
+                </div>
+                <div className="xcar-nav">
+                  <button type="button" className="xcar-prev" aria-label="上一项">
+                    <svg viewBox="0 0 14 14" aria-hidden="true">
+                      <use href="#arr" />
+                    </svg>
+                  </button>
+                  <button type="button" className="xcar-next" aria-label="下一项">
+                    <svg viewBox="0 0 14 14" aria-hidden="true">
+                      <use href="#arr" />
+                    </svg>
+                  </button>
+                </div>
+              </div>
+              <div className="xcar-track xfb-track">
+                <article className="xfb">
+                  {"\n    "}
+                  <header>
+                    <span className="xmeta-src">
+                      <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <path fill="currentColor" d="M24 12.07C24 5.41 18.63 0 12 0S0 5.4 0 12.07C0 18.1 4.39 23.1 10.13 24v-8.44H7.08v-3.49h3.04V9.41c0-3.02 1.8-4.7 4.54-4.7 1.31 0 2.68.24 2.68.24v2.97h-1.5c-1.5 0-1.96.93-1.96 1.89v2.26h3.32l-.53 3.5h-2.8V24C19.62 23.1 24 18.1 24 12.07" />
+                      </svg>
+                      Facebook 数据分析
+                    </span>
+                    <span className="xmeta-name">客户案例 A</span>
+                  </header>
+                  {"\n    "}
+                  <a className="xfb-shot" href="/media/social/fb-a-1-overview.webp" data-lightbox="" aria-label="客户案例  A — 性能概述：打开全尺寸屏幕截图">
+                    <img src="/media/social/fb-a-1-overview.webp" alt="客户案例  A — Facebook 性能概览屏幕截图，过去 30 天 · 2026 年 11 月 8 日至 12 月 7 日" loading="lazy" decoding="async" />
+                    <span className="xgsc-zoom">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                        <circle cx="10.5" cy="10.5" r="6" />
+                        <path d="m15 15 5 5" />
+                      </svg>
+                      查看大图
+                    </span>
+                  </a>
+                  {"\n    "}
+                  <div className="xfb-foot">
+                    <div>
+                      <b>表现概览</b>
+                      <small>{"过去 30 天 · 2026 年 11 月 8 日 – 12 月 7 日"}</small>
+                    </div>
+                    <span className="xfb-kpi">
+                      <b>
+                        <span data-count="532.2" data-prefix="" data-suffix="K" data-dec="1">532.2K</span>
+                      </b>
+                      {" 意见 "}
+                      <em className="up">▲ 607.4%</em>
+                    </span>
+                  </div>
+                </article>
+                <article className="xfb">
+                  {"\n    "}
+                  <header>
+                    <span className="xmeta-src">
+                      <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <path fill="currentColor" d="M24 12.07C24 5.41 18.63 0 12 0S0 5.4 0 12.07C0 18.1 4.39 23.1 10.13 24v-8.44H7.08v-3.49h3.04V9.41c0-3.02 1.8-4.7 4.54-4.7 1.31 0 2.68.24 2.68.24v2.97h-1.5c-1.5 0-1.96.93-1.96 1.89v2.26h3.32l-.53 3.5h-2.8V24C19.62 23.1 24 18.1 24 12.07" />
+                      </svg>
+                      Facebook 数据分析
+                    </span>
+                    <span className="xmeta-name">客户案例 B</span>
+                  </header>
+                  {"\n    "}
+                  <a className="xfb-shot" href="/media/social/fb-b-overview.webp" data-lightbox="" aria-label="客户案例  B — 性能概述：打开全尺寸屏幕截图">
+                    <img src="/media/social/fb-b-overview.webp" alt="客户案例  B — Facebook 性能概览屏幕截图，过去 30 天 · 2026 年 11 月 8 日至 12 月 7 日" loading="lazy" decoding="async" />
+                    <span className="xgsc-zoom">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                        <circle cx="10.5" cy="10.5" r="6" />
+                        <path d="m15 15 5 5" />
+                      </svg>
+                      查看大图
+                    </span>
+                  </a>
+                  {"\n    "}
+                  <div className="xfb-foot">
+                    <div>
+                      <b>表现概览</b>
+                      <small>{"过去 30 天 · 2026 年 11 月 8 日 – 12 月 7 日"}</small>
+                    </div>
+                    <span className="xfb-kpi">
+                      <b>
+                        <span data-count="465.4" data-prefix="" data-suffix="K" data-dec="1">465.4K</span>
+                      </b>
+                      {" 意见 "}
+                      <em className="up">▲ 350.8%</em>
+                    </span>
+                  </div>
+                </article>
+                <article className="xfb">
+                  {"\n    "}
+                  <header>
+                    <span className="xmeta-src">
+                      <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <path fill="currentColor" d="M24 12.07C24 5.41 18.63 0 12 0S0 5.4 0 12.07C0 18.1 4.39 23.1 10.13 24v-8.44H7.08v-3.49h3.04V9.41c0-3.02 1.8-4.7 4.54-4.7 1.31 0 2.68.24 2.68.24v2.97h-1.5c-1.5 0-1.96.93-1.96 1.89v2.26h3.32l-.53 3.5h-2.8V24C19.62 23.1 24 18.1 24 12.07" />
+                      </svg>
+                      Facebook 数据分析
+                    </span>
+                    <span className="xmeta-name">客户案例  C</span>
+                  </header>
+                  {"\n    "}
+                  <a className="xfb-shot" href="/media/social/fb-c-overview.webp" data-lightbox="" aria-label="客户案例  C — 性能概述：打开全尺寸屏幕截图">
+                    <img src="/media/social/fb-c-overview.webp" alt="客户案例  C — Facebook 性能概览屏幕截图，过去 30 天 · 2026 年 11 月 8 日至 12 月 7 日" loading="lazy" decoding="async" />
+                    <span className="xgsc-zoom">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                        <circle cx="10.5" cy="10.5" r="6" />
+                        <path d="m15 15 5 5" />
+                      </svg>
+                      查看大图
+                    </span>
+                  </a>
+                  {"\n    "}
+                  <div className="xfb-foot">
+                    <div>
+                      <b>表现概览</b>
+                      <small>{"过去 30 天 · 2026 年 11 月 8 日 – 12 月 7 日"}</small>
+                    </div>
+                    <span className="xfb-kpi">
+                      <b>
+                        <span data-count="292.3" data-prefix="" data-suffix="K" data-dec="1">292.3K</span>
+                      </b>
+                      {" 意见 "}
+                      <em className="up">▲ 719.1%</em>
+                    </span>
+                  </div>
+                </article>
+                <article className="xfb">
+                  {"\n    "}
+                  <header>
+                    <span className="xmeta-src">
+                      <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <path fill="currentColor" d="M24 12.07C24 5.41 18.63 0 12 0S0 5.4 0 12.07C0 18.1 4.39 23.1 10.13 24v-8.44H7.08v-3.49h3.04V9.41c0-3.02 1.8-4.7 4.54-4.7 1.31 0 2.68.24 2.68.24v2.97h-1.5c-1.5 0-1.96.93-1.96 1.89v2.26h3.32l-.53 3.5h-2.8V24C19.62 23.1 24 18.1 24 12.07" />
+                      </svg>
+                      Facebook 数据分析
+                    </span>
+                    <span className="xmeta-name">客户案例 A</span>
+                  </header>
+                  {"\n    "}
+                  <a className="xfb-shot" href="/media/social/fb-a-2-views.webp" data-lightbox="" aria-label="客户案例  A — 视图仪表板：打开全尺寸屏幕截图">
+                    <img src="/media/social/fb-a-2-views.webp" alt="客户案例  A — Facebook 查看仪表板屏幕截图，过去 30 天 · 2026 年 11 月 8 日至 12 月 7 日" loading="lazy" decoding="async" />
+                    <span className="xgsc-zoom">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                        <circle cx="10.5" cy="10.5" r="6" />
+                        <path d="m15 15 5 5" />
+                      </svg>
+                      查看大图
+                    </span>
+                  </a>
+                  {"\n    "}
+                  <div className="xfb-foot">
+                    <div>
+                      <b>视图仪表板</b>
+                      <small>{"过去 30 天 · 2026 年 11 月 8 日 – 12 月 7 日"}</small>
+                    </div>
+                    <span className="xfb-kpi">
+                      <b>
+                        <span data-count="532168" data-prefix="" data-suffix="" data-dec="0" data-comma="1">532,168</span>
+                      </b>
+                      {" 意见 "}
+                      <em className="up">▲ 607%</em>
+                    </span>
+                  </div>
+                </article>
+                <article className="xfb">
+                  {"\n    "}
+                  <header>
+                    <span className="xmeta-src">
+                      <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <path fill="currentColor" d="M24 12.07C24 5.41 18.63 0 12 0S0 5.4 0 12.07C0 18.1 4.39 23.1 10.13 24v-8.44H7.08v-3.49h3.04V9.41c0-3.02 1.8-4.7 4.54-4.7 1.31 0 2.68.24 2.68.24v2.97h-1.5c-1.5 0-1.96.93-1.96 1.89v2.26h3.32l-.53 3.5h-2.8V24C19.62 23.1 24 18.1 24 12.07" />
+                      </svg>
+                      Facebook 数据分析
+                    </span>
+                    <span className="xmeta-name">客户案例  D</span>
+                  </header>
+                  {"\n    "}
+                  <a className="xfb-shot" href="/media/social/fb-d-overview.webp" data-lightbox="" aria-label="客户案例  D — 性能概述：打开全尺寸屏幕截图">
+                    <img src="/media/social/fb-d-overview.webp" alt="客户案例  D — Facebook 性能概览屏幕截图，过去 30 天 · 2026 年 11 月 8 日至 12 月 7 日" loading="lazy" decoding="async" />
+                    <span className="xgsc-zoom">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                        <circle cx="10.5" cy="10.5" r="6" />
+                        <path d="m15 15 5 5" />
+                      </svg>
+                      查看大图
+                    </span>
+                  </a>
+                  {"\n    "}
+                  <div className="xfb-foot">
+                    <div>
+                      <b>表现概览</b>
+                      <small>{"过去 30 天 · 2026 年 11 月 8 日 – 12 月 7 日"}</small>
+                    </div>
+                    <span className="xfb-kpi">
+                      <b>
+                        <span data-count="93.7" data-prefix="" data-suffix="K" data-dec="1">93.7K</span>
+                      </b>
+                      {" 意见 "}
+                      <em className="up">▲ 496.5%</em>
+                    </span>
+                  </div>
+                </article>
+                <article className="xfb">
+                  {"\n    "}
+                  <header>
+                    <span className="xmeta-src">
+                      <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <path fill="currentColor" d="M24 12.07C24 5.41 18.63 0 12 0S0 5.4 0 12.07C0 18.1 4.39 23.1 10.13 24v-8.44H7.08v-3.49h3.04V9.41c0-3.02 1.8-4.7 4.54-4.7 1.31 0 2.68.24 2.68.24v2.97h-1.5c-1.5 0-1.96.93-1.96 1.89v2.26h3.32l-.53 3.5h-2.8V24C19.62 23.1 24 18.1 24 12.07" />
+                      </svg>
+                      Facebook 数据分析
+                    </span>
+                    <span className="xmeta-name">客户案例 A</span>
+                  </header>
+                  {"\n    "}
+                  <a className="xfb-shot" href="/media/social/fb-a-3-home.webp" data-lightbox="" aria-label="客户案例  A — 页面洞察：打开全尺寸屏幕截图">
+                    <img src="/media/social/fb-a-3-home.webp" alt="客户案例  A — Facebook 页面洞察屏幕截图，过去 30 天 · 2026 年 11 月 8 日至 12 月 7 日" loading="lazy" decoding="async" />
+                    <span className="xgsc-zoom">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                        <circle cx="10.5" cy="10.5" r="6" />
+                        <path d="m15 15 5 5" />
+                      </svg>
+                      查看大图
+                    </span>
+                  </a>
+                  {"\n    "}
+                  <div className="xfb-foot">
+                    <div>
+                      <b>页面洞察</b>
+                      <small>{"过去 30 天 · 2026 年 11 月 8 日 – 12 月 7 日"}</small>
+                    </div>
+                    <span className="xfb-kpi">
+                      <b>
+                        <span data-count="532" data-prefix="" data-suffix="K" data-dec="0">532K</span>
+                      </b>
+                      {" 意见 "}
+                      <em className="up">▲ 607%</em>
+                    </span>
+                  </div>
+                </article>
+                <article className="xfb">
+                  {"\n    "}
+                  <header>
+                    <span className="xmeta-src">
+                      <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <path fill="currentColor" d="M24 12.07C24 5.41 18.63 0 12 0S0 5.4 0 12.07C0 18.1 4.39 23.1 10.13 24v-8.44H7.08v-3.49h3.04V9.41c0-3.02 1.8-4.7 4.54-4.7 1.31 0 2.68.24 2.68.24v2.97h-1.5c-1.5 0-1.96.93-1.96 1.89v2.26h3.32l-.53 3.5h-2.8V24C19.62 23.1 24 18.1 24 12.07" />
+                      </svg>
+                      Facebook 数据分析
+                    </span>
+                    <span className="xmeta-name">客户案例 E</span>
+                  </header>
+                  {"\n    "}
+                  <a className="xfb-shot" href="/media/social/fb-e-overview.webp" data-lightbox="" aria-label="客户案例  E — 性能概述：打开全尺寸屏幕截图">
+                    <img src="/media/social/fb-e-overview.webp" alt="客户案例  E — Facebook 性能概览屏幕截图，过去 30 天 · 2026 年 11 月 8 日至 12 月 7 日" loading="lazy" decoding="async" />
+                    <span className="xgsc-zoom">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                        <circle cx="10.5" cy="10.5" r="6" />
+                        <path d="m15 15 5 5" />
+                      </svg>
+                      查看大图
+                    </span>
+                  </a>
+                  {"\n    "}
+                  <div className="xfb-foot">
+                    <div>
+                      <b>表现概览</b>
+                      <small>{"过去 30 天 · 2026 年 11 月 8 日 – 12 月 7 日"}</small>
+                    </div>
+                    <span className="xfb-kpi">
+                      <b>
+                        <span data-count="24.5" data-prefix="" data-suffix="K" data-dec="1">24.5K</span>
+                      </b>
+                      {" 意见 "}
+                      <em className="up">▲ 242.9%</em>
+                    </span>
+                  </div>
+                </article>
+              </div>
+              <div className="xcar-bar">
+                <i />
+              </div>
+              <p className="xnote-sample" style={{ color: "var(--mute)" }}>匿名客户示例。 Meta Business Suite真实截图（2026年11月8日至12月7日，与前30天相比）。选择屏幕截图以查看完整尺寸。结果各不相同。</p>
+            </div>
+          </div>
+        </section>
+        {"\n"}
+        <section className="xs light">
+          <div className="wrap">
+            <div className="xh">
+              <div>
+                <span className="eyebrow" data-fade="">为谁而设</span>
+                <h2 data-split="">专为跨境发展的企业而打造。</h2>
+              </div>
+            </div>
+            <div className="xg c3" data-stagger="">
+              <article className="xcard xspot">
+                <span className="xico">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                    <path d="M3 20V10l6 3V9l6 3V5h6v15z" />
+                    <path d="M7 16h2M12 16h2M17 16h2" />
+                  </svg>
+                </span>
+                <h3 style={{ marginTop: "28px" }}>出口商和制造商</h3>
+                <p>将您的网站变成合格国际咨询的可靠来源。</p>
+              </article>
+              <article className="xcard xspot">
+                <span className="xico">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                    <path d="m3 11 9-7 9 7" />
+                    <path d="M5 10v10h14V10M10 20v-6h4v6" />
+                  </svg>
+                </span>
+                <h3 style={{ marginTop: "28px" }}>海外华人企业</h3>
+                <p>被本地客户用英语、中文或两者搜索找到。</p>
+              </article>
+              <article className="xcard xspot">
+                <span className="xico">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                    <rect x="3" y="7" width="18" height="13" rx="2" />
+                    <path d="M9 7V5h6v2M3 12h18" />
+                  </svg>
+                </span>
+                <h3 style={{ marginTop: "28px" }}>服务公司及品牌</h3>
+                <p>让您的专业知识在每个市场上更容易被找到、理解和信任。</p>
+              </article>
+            </div>
+          </div>
+        </section>
+        {"\n"}
+        <section className="xs light">
+          <div className="wrap">
+            <div className="xfaq">
+              <div className="xfaq-side">
+                <span className="eyebrow" data-fade="">常见问题</span>
+                <h2 data-split="">在你请求之前。</h2>
+                <p className="" style={{ color: "var(--dark-mute)" }} data-fade="">
+                  {"还有疑问？请发送邮件至  "}
+                  <a href="mailto:info@huxentech.com" style={{ textDecoration: "underline" }}>info@huxentech.com</a>
+                  {" ，我们会协助您确定下一步。"}
+                </p>
+              </div>
+              {"\n  "}
+              <div>
+                <details open>
+                  <summary>
+                    审核真的免费吗？
+                    <i aria-hidden="true" />
+                  </summary>
+                  <p>是的。初步审查和后续对话都是免费的，并且没有义务与我们合作。</p>
+                </details>
+                <details>
+                  <summary>
+                    这是自动报告吗？
+                    <i aria-hidden="true" />
+                  </summary>
+                  <p>不会。专家会亲自审核您的网站，因此调查结果反映您的市场、买家和目标。</p>
+                </details>
+                <details>
+                  <summary>
+                    我需要提供什么？
+                    <i aria-hidden="true" />
+                  </summary>
+                  <p>只是您的网站地址、目标市场和主要目标。额外的背景信息（竞争对手或您担心的页面）可以帮助我们集中注意力。</p>
+                </details>
+                <details>
+                  <summary>
+                    审核后会发生什么？
+                    <i aria-hidden="true" />
+                  </summary>
+                  <p>我们将在简短的通话中向您介绍调查结果。如果您需要帮助实施它们，我们可以讨论范围 - 选择权在您。</p>
+                </details>
+                <details>
+                  <summary>
+                    能保证排名或询盘数量吗？
+                    <i aria-hidden="true" />
+                  </summary>
+                  <p>不能。效果取决于市场、竞争、网站基础和投入资源。我们会约定合适的方式复盘进展，但不承诺固定排名或业务结果。</p>
+                </details>
+              </div>
+            </div>
+          </div>
+        </section>
+        {"\n"}
+        <section className="xs tight" data-field="flowerR">
+          <div className="wrap">
+            <div className="xaudit-cta">
+              <div>
+                <span className="eyebrow">{"免费·个人·无义务"}</span>
+                <h2 data-split="">准备好看看是什么阻碍了您的网站吗？</h2>
+                <p className="xmute">立即发送您的网站，并从专家那里获得明确、优先的后续步骤。</p>
+              </div>
+              <a className="btn btn-grad" href="#audit-form">
+                {"获取我的免费审核 "}
+                <i>
+                  <svg viewBox="0 0 10 10" fill="none" strokeWidth="1.6">
+                    <path d="M2 8 8 2M3.5 2H8v4.5" />
+                  </svg>
+                </i>
               </a>
             </div>
           </div>
         </section>
-        <section className="closing">
-          <div className="shell">
-            <h2>准备好开始下一步了吗？</h2>
-            <p>告诉我们您的业务、目标客户与计划进入的市场，我们会与您一起确定下一步。</p>
-            <a className="btn btn-primary" href="/zh/free-website-audit/">开始对话</a>
-          </div>
-        </section>
+        {"\n"}
       </main>
+      <footer className="cta" id="contact" aria-labelledby="ch">
+        {"\n  "}
+        <div className="wrap">
+          {"\n    "}
+          <h2 id="ch" data-split="">
+            准备好拓展
+            <br />
+            海外市场了吗？
+          </h2>
+          {"\n    "}
+          <div className="ctas" data-fade="">
+            {"\n      "}
+            <a className="btn btn-grad" href="/zh/free-website-audit/">
+              {"获取免费网站诊断 "}
+              <i>
+                <svg viewBox="0 0 10 10" fill="none" strokeWidth="1.6">
+                  <path d="M2 8 8 2M3.5 2H8v4.5" />
+                </svg>
+              </i>
+            </a>
+            {"\n      "}
+            <a className="btn btn-ghost" href="/zh/contact/">预约免费咨询</a>
+            {"\n    "}
+          </div>
+          {"\n  "}
+        </div>
+        {"\n  "}
+        <div className="wrap">
+          {"\n    "}
+          <div className="contact-row" id="crow">
+            {"\n      "}
+            <a className="cc" href="mailto:info@huxentech.com">
+              <small>发送邮件</small>
+              <b>info@huxentech.com</b>
+              <span>项目咨询与报价</span>
+            </a>
+            {"\n      "}
+            <a className="cc" href="tel:+8615867849392">
+              <small>致电我们</small>
+              <b>+86 158 6784 9392</b>
+              <span>与我们的团队交谈</span>
+            </a>
+            {"\n      "}
+            <a className="cc" href="/zh/contact/#wechat">
+              <small>微信</small>
+              <b>扫码添加微信</b>
+              <span>二维码见联系页面</span>
+            </a>
+            {"\n      "}
+            <div className="cc">
+              <small>服务方式</small>
+              <b>远程协作</b>
+              <span>服务全球目标市场</span>
+            </div>
+            {"\n    "}
+          </div>
+          {"\n    "}
+          <div className="fmain">
+            {"\n      "}
+            <div className="fbrand">
+              <a href="/zh/" className="logo">
+                <svg aria-hidden="true">
+                  <use href="#hx" />
+                </svg>
+                <span className="wm">huxentech</span>
+              </a>
+              <p>HUXENTECH 专注于海外网站建设、Google SEO、GEO 优化及数字营销服务，帮助企业建立海外品牌影响力并持续获取客户。</p>
+              <a className="wd" href="https://willdou.ai/en" target="_blank" rel="noopener">
+                <img className="wd-ico" src="/media/willdou-icon.webp" alt="" width="36" height="36" loading="lazy" />
+                Willdou AI 技术支持
+              </a>
+            </div>
+            {"\n      "}
+            <div className="fcol">
+              <h3 className="fh">服务</h3>
+              <a href="/zh/services/web-design/">网站建设</a>
+              <a href="/zh/services/seo/">Google SEO</a>
+              <a href="/zh/services/geo/">GEO 优化</a>
+              <a href="/zh/services/advertising/">数字广告</a>
+              <a href="/zh/services/">所有服务</a>
+            </div>
+            {"\n      "}
+            <div className="fcol">
+              <h3 className="fh">公司</h3>
+              <a href="/zh/about/">关于我们</a>
+              <a href="/zh/contact/">联系我们</a>
+              <a href="/zh/industries/">行业</a>
+              <a href="/zh/markets/">市场</a>
+              <a href="/zh/insights/">洞察</a>
+              <a href="/zh/testimonials/">客户评价</a>
+            </div>
+            {"\n      "}
+            <div className="fcol">
+              <h3 className="fh">探索</h3>
+              <a href="/zh/results/">增长成果</a>
+              <a href="/zh/work/">案例</a>
+              <a href="/zh/solutions/overseas-chinese-business/">海外华人企业</a>
+              <a href="/zh/solutions/chinese-business-global-expansion/">全球拓展</a>
+              <a href="/zh/free-website-audit/">申请网站诊断</a>
+            </div>
+            {"\n    "}
+          </div>
+          {"\n  "}
+        </div>
+        {"\n  "}
+        <div className="giant" aria-hidden="true">huxentech</div>
+        {"\n  "}
+        <div className="wrap fbot">
+          <span>{"© 2026 HUXENTECH。版权所有。"}</span>
+          <nav>
+            <a href="https://willdou.ai/en">willdou.ai</a>
+            <a href="/zh/privacy-policy/">隐私政策</a>
+            <a href="/zh/terms-of-service/">服务条款</a>
+            <a href="/zh/cookie-policy/">Cookie 政策</a>
+          </nav>
+          <a href="/zh/" className="totop">
+            {"返回顶部 "}
+            <i>↑</i>
+          </a>
+        </div>
+        {"\n"}
+        <details className="wxfab" style={{ position: "fixed", right: "0", top: "50%", transform: "translateY(-50%)", zIndex: "90" }}>
+          <summary aria-label="微信扫码联系" style={{ listStyle: "none", cursor: "pointer", display: "flex", flexDirection: "column", alignItems: "center", gap: "6px", padding: "12px 9px 11px 11px", background: "#14111fe6", color: "#fff", border: "1px solid #ffffff26", borderRight: "0", borderRadius: "14px 0 0 14px", boxShadow: "0 12px 32px #0000004d", fontSize: "12px", fontWeight: "600", lineHeight: "1", backdropFilter: "blur(10px)" }}>
+            <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" style={{ display: "block" }}>
+              <path fill="url(#hxg)" d="M9.5 4C5.4 4 2 6.8 2 10.3c0 2 1.1 3.7 2.8 4.9L4.2 17.5l2.6-1.4c.8.2 1.7.4 2.7.4h.4a5.6 5.6 0 0 1-.2-1.5c0-3.5 3.3-6.3 7.4-6.3h.3C16.8 6.1 13.5 4 9.5 4Zm-2.4 3.6a.95.95 0 1 1 0 1.9.95.95 0 0 1 0-1.9Zm4.8 0a.95.95 0 1 1 0 1.9.95.95 0 0 1 0-1.9Z" />
+              <path fill="url(#hxg)" d="M17.1 10.1c-3.3 0-5.9 2.2-5.9 5 0 2.7 2.6 5 5.9 5 .7 0 1.4-.1 2-.3l2 1.1-.5-1.8c1.4-.9 2.4-2.4 2.4-4 0-2.8-2.6-5-5.9-5Zm-2 2.9a.8.8 0 1 1 0 1.6.8.8 0 0 1 0-1.6Zm4 0a.8.8 0 1 1 0 1.6.8.8 0 0 1 0-1.6Z" />
+            </svg>
+            微信
+          </summary>
+          <div role="dialog" aria-label="微信扫码联系" style={{ position: "absolute", right: "calc(100% + 12px)", top: "50%", transform: "translateY(-50%)", width: "188px", padding: "14px 14px 12px", background: "#fff", color: "#191522", borderRadius: "16px", boxShadow: "0 20px 50px #00000066", textAlign: "center" }}>
+            <b style={{ display: "block", fontSize: "13px", marginBottom: "10px" }}>微信扫码联系</b>
+            <img src="/media/wechat-qr.webp" alt="HUXENTECH 微信二维码" width="156" height="156" loading="lazy" decoding="async" style={{ display: "block", width: "156px", height: "156px", margin: "0 auto", borderRadius: "8px" }} />
+            <span style={{ display: "block", fontSize: "12px", color: "#6b6478", marginTop: "8px" }}>打开微信扫码添加我们</span>
+          </div>
+        </details>
+      </footer>
     </>
   );
 }

@@ -1,0 +1,669 @@
+[
+  {
+    "id": "178",
+    "name": "LL Global Group",
+    "url": "https://llglobalgroup.com.au/",
+    "image": "/media/showcase/178.webp",
+    "category": "other",
+    "source_slug": "ll-global-group-mortgage-finance-services-website-development"
+  },
+  {
+    "id": "176",
+    "name": "BDC Logistics",
+    "url": "https://bdclog.com/",
+    "image": "/media/showcase/176.webp",
+    "category": "other",
+    "source_slug": "bdc-international-logistics-freight-forwarding-website-development"
+  },
+  {
+    "id": "173",
+    "name": "HF.DENUO",
+    "url": "https://ahyylcn.com/",
+    "image": "/media/showcase/173.webp",
+    "category": "other",
+    "source_slug": "HF.DENUO灭菌包装与指示产品网站开发"
+  },
+  {
+    "id": "171",
+    "name": "SmartSpot",
+    "url": "https://smartspothd.com/",
+    "image": "/media/showcase/171.webp",
+    "category": "manufacturing",
+    "source_slug": "smartspot-industrial-spray-booth-coating-equipment-website-development"
+  },
+  {
+    "id": "170",
+    "name": "Myth Jinn",
+    "url": "https://mythjinn.sg",
+    "image": "/media/showcase/170.webp",
+    "category": "other",
+    "source_slug": "myth-jinn-escape-room-experience-booking-website-development"
+  },
+  {
+    "id": "169",
+    "name": "MOJO Karaoke Bar",
+    "url": "https://mojokaraokebar.com.au/",
+    "image": "/media/showcase/169.webp",
+    "category": "other",
+    "source_slug": "mojo-karaoke-bar-entertainment-booking-website-development"
+  },
+  {
+    "id": "167",
+    "name": "Love Tendu",
+    "url": "https://lovetendu.com",
+    "image": "/media/showcase/167.webp",
+    "category": "ecommerce",
+    "source_slug": "love-tendu-premium-intimate-wellness-ecommerce-website-development"
+  },
+  {
+    "id": "166",
+    "name": "JustePack",
+    "url": "https://justepack.com/",
+    "image": "/media/showcase/166.webp",
+    "category": "other",
+    "source_slug": "justepack-custom-packaging-manufacturing-printing-solutions-website-development"
+  },
+  {
+    "id": "165",
+    "name": "Girder Trailer",
+    "url": "https://girdertrailer.com/",
+    "image": "/media/showcase/165.webp",
+    "category": "manufacturing",
+    "source_slug": "girder-trailer-heavy-transport-equipment-manufacturing-website-development"
+  },
+  {
+    "id": "163",
+    "name": "Detail Lab",
+    "url": "https://detaillab.global/",
+    "image": "/media/showcase/163.webp",
+    "category": "automotive",
+    "source_slug": "detail-lab-premium-car-care-products-website-development"
+  },
+  {
+    "id": "162",
+    "name": "Asian Stir Fries",
+    "url": "https://asianstirfries.com.au/",
+    "image": "/media/showcase/162.webp",
+    "category": "other",
+    "source_slug": "asian-stir-fries-restaurant-website-development"
+  },
+  {
+    "id": "161",
+    "name": "Gogoyi",
+    "url": "https://gogoyi.com/",
+    "image": "/media/showcase/161.webp",
+    "category": "ecommerce",
+    "source_slug": "gogoyi-portable-fans-lifestyle-products-ecommerce-website-development"
+  },
+  {
+    "id": "160",
+    "name": "ALL Chemistry",
+    "url": "https://allchempeptide.com/",
+    "image": "/media/showcase/160.webp",
+    "category": "other",
+    "source_slug": "all-chemistry-research-chemicals-scientific-services-website-development"
+  },
+  {
+    "id": "159",
+    "name": "Gongyuan",
+    "url": "https://global-gongyuan.com/",
+    "image": "/media/showcase/159.webp",
+    "category": "manufacturing",
+    "source_slug": "gongyuan-power-electronics-insulation-monitoring-website-development"
+  },
+  {
+    "id": "157",
+    "name": "YJ Sports",
+    "url": "https://yjsports.cn/",
+    "image": "/media/showcase/157.webp",
+    "category": "ecommerce",
+    "source_slug": "yj-sports-table-tennis-equipment-b2b-ecommerce-website-development"
+  },
+  {
+    "id": "156",
+    "name": "PCBSky",
+    "url": "https://pcbsky.de/",
+    "image": "/media/showcase/156.webp",
+    "category": "manufacturing",
+    "source_slug": "pcbsky-printed-circuit-board-manufacturing-website-development"
+  },
+  {
+    "id": "155",
+    "name": "Yostar Tech",
+    "url": "https://yostartech.com/",
+    "image": "/media/showcase/155.webp",
+    "category": "other",
+    "source_slug": "yostar-tech-energy-storage-telecom-power-website-development"
+  },
+  {
+    "id": "154",
+    "name": "Anbecrown",
+    "url": "https://anbecrown.com/",
+    "image": "/media/showcase/154.webp",
+    "category": "manufacturing",
+    "source_slug": "anbecrown-industrial-shredding-recycling-equipment-website-development"
+  },
+  {
+    "id": "152",
+    "name": "YSUN",
+    "url": "https://aluminiumsunrise.com/",
+    "image": "/media/showcase/152.webp",
+    "category": "construction",
+    "source_slug": "ysun-aluminum-doors-windows-manufacturing-website-development"
+  },
+  {
+    "id": "150",
+    "name": "Danli Intelligent Control",
+    "url": "https://danlicontrol.com/",
+    "image": "/media/showcase/150.webp",
+    "category": "manufacturing",
+    "source_slug": "danli-intelligent-control-industrial-automation-website-development"
+  },
+  {
+    "id": "148",
+    "name": "Silken Sleep",
+    "url": "https://silkensleep.shop/",
+    "image": "/media/showcase/148.webp",
+    "category": "ecommerce",
+    "source_slug": "silken-sleep-premium-sleepwear-ecommerce-website-development"
+  },
+  {
+    "id": "147",
+    "name": "Zskogur",
+    "url": "https://zskogur.com/",
+    "image": "/media/showcase/147.webp",
+    "category": "other",
+    "source_slug": "zskogur-premium-home-textile-wholesale-website-development"
+  },
+  {
+    "id": "146",
+    "name": "U Vertex",
+    "url": "https://dingdianled.com/",
+    "image": "/media/showcase/146.webp",
+    "category": "manufacturing",
+    "source_slug": "u-vertex-led-display-manufacturing-website-development"
+  },
+  {
+    "id": "145",
+    "name": "VeriThread",
+    "url": "https://verithread.org/",
+    "image": "/media/showcase/145.webp",
+    "category": "platform",
+    "source_slug": "verithread-digital-product-passport-platform-website-development"
+  },
+  {
+    "id": "142",
+    "name": "A-Smart Solar Batteries",
+    "url": "https://asmartsolarbatteries.com.au/",
+    "image": "/media/showcase/142.webp",
+    "category": "other",
+    "source_slug": "a-smart-australia-solar-battery-website-development"
+  },
+  {
+    "id": "141",
+    "name": "TFL Energy",
+    "url": "https://cn.tflenergy.com/",
+    "image": "/media/showcase/141.webp",
+    "category": "other",
+    "source_slug": "cn-tflenergy"
+  },
+  {
+    "id": "139",
+    "name": "Xintan Filter",
+    "url": "https://xintanfilter.com",
+    "image": "/media/showcase/139.webp",
+    "category": "manufacturing",
+    "source_slug": "xintan-industrial-filter-system"
+  },
+  {
+    "id": "136",
+    "name": "Whale Cove",
+    "url": "https://whalecove.com.au/",
+    "image": "/media/showcase/136.webp",
+    "category": "other",
+    "source_slug": "whale-cove-home-lifestyle"
+  },
+  {
+    "id": "134",
+    "name": "Wosheng Tech",
+    "url": "https://woshengtech.com/",
+    "image": "/media/showcase/134.webp",
+    "category": "manufacturing",
+    "source_slug": "woshengtech-industrial-mixing-equipment"
+  },
+  {
+    "id": "133",
+    "name": "Material Depot",
+    "url": "http://materialdepot.crazydou.com/",
+    "image": "/media/showcase/133.webp",
+    "category": "construction",
+    "source_slug": "material-depot-construction-platform"
+  },
+  {
+    "id": "132",
+    "name": "Shiyun Trailer",
+    "url": "https://shiyuntrailer.com/",
+    "image": "/media/showcase/132.webp",
+    "category": "manufacturing",
+    "source_slug": "shiyun-heavy-transport-trailer"
+  },
+  {
+    "id": "131",
+    "name": "Shantui CRL",
+    "url": "https://shantui-crl.com/",
+    "image": "/media/showcase/131.webp",
+    "category": "manufacturing",
+    "source_slug": "shantui-crl-heavy-equipment"
+  },
+  {
+    "id": "130",
+    "name": "RCYBM",
+    "url": "https://rcybm.com/",
+    "image": "/media/showcase/130.webp",
+    "category": "construction",
+    "source_slug": "rcybm-building-materials"
+  },
+  {
+    "id": "129",
+    "name": "Zuoyou Industrial Design",
+    "url": "https://zuoyouid.com/",
+    "image": "/media/showcase/129.webp",
+    "category": "other",
+    "source_slug": "zuoyou-industrial-design"
+  },
+  {
+    "id": "128",
+    "name": "Yunware",
+    "url": "https://yunware-teaware.cn/",
+    "image": "/media/showcase/128.webp",
+    "category": "ecommerce",
+    "source_slug": "yunware-zisha-teaware-store"
+  },
+  {
+    "id": "126",
+    "name": "The Menswear",
+    "url": "https://themenswear.top/",
+    "image": "/media/showcase/126.webp",
+    "category": "ecommerce",
+    "source_slug": "themenswear-fashion-store"
+  },
+  {
+    "id": "125",
+    "name": "MistApex",
+    "url": "https://mistapex.com/",
+    "image": "/media/showcase/125.webp",
+    "category": "manufacturing",
+    "source_slug": "mistapex-smart-device-brand"
+  },
+  {
+    "id": "124",
+    "name": "Nybon Machinery",
+    "url": "http://nybonmachinery.com",
+    "image": "/media/showcase/124.webp",
+    "category": "manufacturing",
+    "source_slug": "nybon-industrial-lifting-machinery"
+  },
+  {
+    "id": "121",
+    "name": "Need Cover",
+    "url": "https://needcovergroup.com/",
+    "image": "/media/showcase/121.webp",
+    "category": "platform",
+    "source_slug": "need-cover-insurance-platform"
+  },
+  {
+    "id": "120",
+    "name": "Kirki & Minoxidil",
+    "url": "https://kirkiandminoxidil.com/",
+    "image": "/media/showcase/120.webp",
+    "category": "ecommerce",
+    "source_slug": "kirki-minoxidil-haircare-store"
+  },
+  {
+    "id": "117",
+    "name": "Buddha Stone",
+    "url": "https://buddhastoneshop.com/",
+    "image": "/media/showcase/117.webp",
+    "category": "ecommerce",
+    "source_slug": "buddha-stone-spiritual-jewelry"
+  },
+  {
+    "id": "116",
+    "name": "Kailash Energy",
+    "url": "https://kailashenergy.com/",
+    "image": "/media/showcase/116.webp",
+    "category": "ecommerce",
+    "source_slug": "kailash-energy-spiritual-jewelry"
+  },
+  {
+    "id": "115",
+    "name": "SWITICK",
+    "url": "https://switick.cn/",
+    "image": "/media/showcase/115.webp",
+    "category": "other",
+    "source_slug": "switick-watch-manufacturer"
+  },
+  {
+    "id": "112",
+    "name": "Vaporba",
+    "url": "https://vaporba.com/",
+    "image": "/media/showcase/112.webp",
+    "category": "manufacturing",
+    "source_slug": "vaporba-vape-device-brand"
+  },
+  {
+    "id": "111",
+    "name": "STLEA",
+    "url": "https://starlinkea.com/",
+    "image": "/media/showcase/111.webp",
+    "category": "platform",
+    "source_slug": "stlea-fintech-trading-platform",
+    "preview_only": true
+  },
+  {
+    "id": "110",
+    "name": "Star My Credit HK",
+    "url": "https://starmycredithk.com/",
+    "image": "/media/showcase/110.webp",
+    "category": "platform",
+    "source_slug": "star-my-credit-financial-platform"
+  },
+  {
+    "id": "109",
+    "name": "Sleeping Stream",
+    "url": "https://sleepingstream.com/",
+    "image": "/media/showcase/109.webp",
+    "category": "platform",
+    "source_slug": "sleeping-stream-relaxation-platform",
+    "preview_only": true
+  },
+  {
+    "id": "108",
+    "name": "TBPSEC",
+    "url": "https://tbpsec.com/",
+    "image": "/media/showcase/108.webp",
+    "category": "other",
+    "source_slug": "tbpsec-mobile-solar-security"
+  },
+  {
+    "id": "107",
+    "name": "Skynacy CPV",
+    "url": "https://skynacycpv.com/",
+    "image": "/media/showcase/107.webp",
+    "category": "platform",
+    "source_slug": "skynacy-cpv-corporate-digital-solutions-website"
+  },
+  {
+    "id": "106",
+    "name": "Xiaohui In China",
+    "url": "https://xiaohuiinchina.com/",
+    "image": "/media/showcase/106.webp",
+    "category": "platform",
+    "source_slug": "xiaohui-china-sourcing-platform",
+    "preview_only": true
+  },
+  {
+    "id": "105",
+    "name": "Shengji Food",
+    "url": "https://shengjifood.com/",
+    "image": "/media/showcase/105.webp",
+    "category": "other",
+    "source_slug": "shengji-food-frozen-food-manufacturer"
+  },
+  {
+    "id": "104",
+    "name": "PBG Lubricants",
+    "url": "https://pbgoilfactory.com/",
+    "image": "/media/showcase/104.webp",
+    "category": "automotive",
+    "source_slug": "pbg-lubricants-oil-factory"
+  },
+  {
+    "id": "103",
+    "name": "MF Aceros",
+    "url": "https://mf-aceros.com/",
+    "image": "/media/showcase/103.webp",
+    "category": "manufacturing",
+    "source_slug": "mf-aceros-steel-manufacturing"
+  },
+  {
+    "id": "101",
+    "name": "WJIECO",
+    "url": "https://wjieco-autoparts.com/",
+    "image": "/media/showcase/101.webp",
+    "category": "automotive",
+    "source_slug": "wjieco-auto-parts-manufacturer"
+  },
+  {
+    "id": "100",
+    "name": "KOGO Mold",
+    "url": "https://kogomold.com/",
+    "image": "/media/showcase/100.webp",
+    "category": "manufacturing",
+    "source_slug": "kogo-precision-mold-manufacturer"
+  },
+  {
+    "id": "98",
+    "name": "GrandCam Solutions",
+    "url": "https://grandcamsolutions.com/",
+    "image": "/media/showcase/98.webp",
+    "category": "manufacturing",
+    "source_slug": "grandcam-ai-wearable-solutions"
+  },
+  {
+    "id": "96",
+    "name": "Ningbo Jiawo",
+    "url": "https://ningbojiawo.com/",
+    "image": "/media/showcase/96.webp",
+    "category": "manufacturing",
+    "source_slug": "ningbo-jiawo-kitchen-appliance-manufacturer"
+  },
+  {
+    "id": "94",
+    "name": "U-Light",
+    "url": "http://ulight-cn.com/",
+    "image": "/media/showcase/94.webp",
+    "category": "construction",
+    "source_slug": "ulight-led-lighting-manufacturer"
+  },
+  {
+    "id": "93",
+    "name": "Furgearhub",
+    "url": "https://furgearhub.com/",
+    "image": "/media/showcase/93.webp",
+    "category": "ecommerce",
+    "source_slug": "furgearhub-pet-custom-store"
+  },
+  {
+    "id": "92",
+    "name": "Velvet Muse",
+    "url": "https://velvetmuseshop.com/",
+    "image": "/media/showcase/92.webp",
+    "category": "ecommerce",
+    "source_slug": "velvet-muse-cosplay-fashion-store"
+  },
+  {
+    "id": "89",
+    "name": "Uni Freight",
+    "url": "https://yunwuyun.net/",
+    "image": "/media/showcase/89.webp",
+    "category": "platform",
+    "source_slug": "unifreight-logistics-management-platform"
+  },
+  {
+    "id": "88",
+    "name": "PrimeTech Solution",
+    "url": "https://primetechsolution.us/",
+    "image": "/media/showcase/88.webp",
+    "category": "platform",
+    "source_slug": "primetech-digital-solutions-website"
+  },
+  {
+    "id": "86",
+    "name": "YFTD LED",
+    "url": "https://yftdlight.com/",
+    "image": "/media/showcase/86.webp",
+    "category": "construction",
+    "source_slug": "yftd-led-lighting-manufacturer-website"
+  },
+  {
+    "id": "84",
+    "name": "NovaLink Auto",
+    "url": "https://novalink.hk/",
+    "image": "/media/showcase/84.webp",
+    "category": "automotive",
+    "source_slug": "novalink-auto-sales-platform"
+  },
+  {
+    "id": "83",
+    "name": "Zillion Textiles",
+    "url": "https://texoocean.com/",
+    "image": "/media/showcase/83.webp",
+    "category": "other",
+    "source_slug": "zillion-textiles-knitted-fabric-website"
+  },
+  {
+    "id": "82",
+    "name": "CARtech",
+    "url": "https://dongguancartech.com/",
+    "image": "/media/showcase/82.webp",
+    "category": "automotive",
+    "source_slug": "cartech-luxury-vehicle-export-platform"
+  },
+  {
+    "id": "81",
+    "name": "EV LINK",
+    "url": "https://cnevlink.com/",
+    "image": "/media/showcase/81.webp",
+    "category": "automotive",
+    "source_slug": "evlink-new-energy-vehicle-export-website"
+  },
+  {
+    "id": "80",
+    "name": "SnapShell",
+    "url": "https://snapshell.com.au/",
+    "image": "/media/showcase/80.webp",
+    "category": "manufacturing",
+    "source_slug": "snapshell-custom-phone-case-website"
+  },
+  {
+    "id": "78",
+    "name": "Kelly Sister",
+    "url": "https://redcapalf.com/",
+    "image": "/media/showcase/78.webp",
+    "category": "other",
+    "source_slug": "kelly-sister-luxury-jewelry-website"
+  },
+  {
+    "id": "77",
+    "name": "Chinese Knot Shop",
+    "url": "https://chineseknotshop.com/",
+    "image": "/media/showcase/77.webp",
+    "category": "ecommerce",
+    "source_slug": "chinese-knot-cultural-jewelry-store"
+  },
+  {
+    "id": "73",
+    "name": "Vermith",
+    "url": "https://www.vermith.com/",
+    "image": "/media/showcase/73.webp",
+    "category": "ecommerce",
+    "source_slug": "vermith-oriental-jewelry-ecommerce"
+  },
+  {
+    "id": "72",
+    "name": "Shiyun",
+    "url": "https://sdshiyuntrailer.com/",
+    "image": "/media/showcase/72.webp",
+    "category": "automotive",
+    "source_slug": "shiyun-heavy-transport-vehicle-website"
+  },
+  {
+    "id": "71",
+    "name": "Wirelock",
+    "url": "https://wirelocksys.com/",
+    "image": "/media/showcase/71.webp",
+    "category": "construction",
+    "source_slug": "wirelock-hanging-support-system-website"
+  },
+  {
+    "id": "70",
+    "name": "DEWISS",
+    "url": "https://dewiss.com/",
+    "image": "/media/showcase/70.webp",
+    "category": "construction",
+    "source_slug": "dewiss-door-hardware-website"
+  },
+  {
+    "id": "69",
+    "name": "Guyang Machinery",
+    "url": "https://guyangcn.com/",
+    "image": "/media/showcase/69.webp",
+    "category": "manufacturing",
+    "source_slug": "guyang-machinery-industrial-website"
+  },
+  {
+    "id": "68",
+    "name": "KeepHydro",
+    "url": "https://keephydro.com/",
+    "image": "/media/showcase/68.webp",
+    "category": "ecommerce",
+    "source_slug": "keephydro-hydroponics-agriculture-equipment-ecommerce"
+  },
+  {
+    "id": "64",
+    "name": "Era of Cars",
+    "url": "https://eraofcars.com",
+    "image": "/media/showcase/64.webp",
+    "category": "automotive",
+    "source_slug": "汽车时代-汽车-方向盘-电子商务"
+  },
+  {
+    "id": "51",
+    "name": "HomJoys",
+    "url": "https://homjoys.com",
+    "image": "/media/showcase/51.webp",
+    "category": "ecommerce",
+    "source_slug": "Homjoys现代沙发客厅家具网站"
+  },
+  {
+    "id": "49",
+    "name": "YondMir",
+    "url": "https://www.yondmir.com",
+    "image": "/media/showcase/49.webp",
+    "category": "ecommerce",
+    "source_slug": "yondmir智能香氛现代生活网站"
+  },
+  {
+    "id": "48",
+    "name": "Mingyuan Woods",
+    "url": "https://mingyuanwood.com/",
+    "image": "/media/showcase/48.webp",
+    "category": "construction",
+    "source_slug": "明源木业胶合板家具制造网站"
+  },
+  {
+    "id": "47",
+    "name": "Duffin Outdoor",
+    "url": "https://duffinoutdoor.com",
+    "image": "/media/showcase/47.webp",
+    "category": "other",
+    "source_slug": "达芬户外B2B露营装备网站"
+  },
+  {
+    "id": "43",
+    "name": "EverSolid",
+    "url": "https://eversolidmetal.com/",
+    "image": "/media/showcase/43.webp",
+    "category": "manufacturing",
+    "source_slug": "Eversolid金属精密制造网站"
+  },
+  {
+    "id": "16",
+    "name": "BAXD",
+    "url": "https://szbaxd.com/",
+    "image": "/media/showcase/16.webp",
+    "category": "manufacturing",
+    "source_slug": "baxd精密数控加工网站"
+  }
+]

@@ -27,7 +27,7 @@ export default function Page() {
       </div>
       <ProgressTop />
       <EnTopbar zhHref="/zh/insights/manufacturer-b2b-leads/" />
-      <EnHeader />
+      <EnHeader enHref="/insights/manufacturer-b2b-leads/" zhHref="/zh/insights/manufacturer-b2b-leads/" />
       <main id="top">
         {"\n"}
         <section className="xb is-center is-short" data-field="top" aria-labelledby="h1">

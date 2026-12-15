@@ -31,6 +31,7 @@ const HEADER = fixLinks(cut(HOME, '<header class="nav" id="nav">', '</header>') 
 const FOOTER = fixLinks(cut(HOME, '<footer class="cta" id="contact"', '</footer>') + '</footer>').replace(/<h4>/g, '<h3 class="fh">').replace(/<\/h4>/g, '</h3>');
 const LEG = Object.fromEntries(JSON.parse(rd('build/source/legacy.json')).map(p => [p.path, p]));
 const RESULTS = rd('build/source/results-section.html');
+const LEGACY_WORK = JSON.parse(rd('build/content/showcase-legacy.json'));
 // structured results data parsed from the supplied Search Console screenshots section
 const GSC = [...RESULTS.matchAll(/<article class="result-card">([\s\S]*?)<\/article>/g)].map(m=>{const a=m[1];
   return {title:(a.match(/<h3>([^<]*)<\/h3>/)||[])[1], type:(a.match(/class="result-type">([^<]*)</)||[])[1], img:(a.match(/<img src="([^"]*)"/)||[])[1],
@@ -164,6 +165,7 @@ const rel = list => `<div class="xrel" data-stagger>${list.map(r=>`<a href="${r[
 const check = list => `<div class="xcheck" data-stagger>${list.map(c=>`<div><b>${esc(c[0])}</b><p>${esc(c[1])}</p></div>`).join('')}</div>`;
 const flagTile = (slug, extra='') => { const m = MK[slug]; return `<a class="xflag${extra}" href="/markets/${slug}/"><img src="/media/flags/${m.flag}.svg" alt="" width="64" height="43" loading="lazy"><span>${esc(m.name)}</span><small>${esc(m.cities.slice(0,2).join(' · '))}</small></a>`; };
 const workCard = (w, i) => `<a href="/work/${w.slug}/" data-cat="${w.cat}"><span class="n">${pad2(i+1)}</span><img src="/media/${w.img}.webp" alt="${esc(w.name)} website" loading="lazy" width="880" height="587"><div class="cap"><div><h3>${esc(w.name)}</h3><div class="cat">${esc(w.sector)} · ${esc(w.focus.join(' · '))}</div></div><span class="go">${NE}</span></div></a>`;
+const legacyWorkCard = (w, i) => `<a href="${esc(w.preview_only ? w.image : w.url)}" target="_blank" rel="noopener noreferrer" data-cat="${esc(w.category)}"${i>=6?' class="hide"':''}><span class="n">${pad2(i+7)}</span><img src="${esc(w.image)}" alt="${esc(w.name)} website showcase" loading="lazy" decoding="async" width="1100" height="734" style="filter:hue-rotate(255deg) saturate(.9)"><div class="cap"><div><h3>${esc(w.name)}</h3><div class="cat">${w.preview_only ? 'Website showcase · View image ↗' : 'Website showcase · Visit website ↗'}</div></div><span class="go">${NE}</span></div></a>`;
 
 /* ---------- page shell ---------- */
 // Launch switches: set SITE_URL to the production domain and INDEXABLE=1 when these pages should be indexed.
@@ -185,6 +187,7 @@ function schemaFor(o){
 function page(o){
   const zh = fs.existsSync(path.join(ROOT, 'zh', o.path, 'index.html')) ? `/zh${o.path}` : '/zh/';
   const top = TOPBAR.replace('href="/zh/"', `href="${zh}"`);
+  const header = HEADER.replace('href="/" hreflang="en"', `href="${o.path}" hreflang="en"`).replace('href="/zh/" hreflang="zh-Hans"', `href="${zh}" hreflang="zh-Hans"`);
   const url = SITE + o.path;
   const ogImg = SITE + (o.image || '/media/inner-banner.webp');
   const html = `<!doctype html>
@@ -212,16 +215,16 @@ ${SVGDEFS}
 <canvas id="field" aria-hidden="true"></canvas>
 ${o.read?'<div class="xread" aria-hidden="true"><i></i></div>':''}
 ${top}
-${HEADER}
+${header}
 
 <main id="top">
 ${o.main}
 </main>
 
 ${FOOTER}
-<script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
-<script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
-<script defer src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script defer src="/assets/vendor/gsap.min.js"></script>
+<script defer src="/assets/vendor/ScrollTrigger.min.js"></script>
+<script defer src="/assets/vendor/lenis.min.js"></script>
 ${(o.js||[]).map(j=>`<script defer src="${j}?v=@@JSV@@"></script>`).join('')}
 <script defer src="/assets/v2/pages.js?v=@@JSV@@"></script>
 </body>
@@ -384,7 +387,7 @@ page({path:'/markets/', title:T('Markets'), desc:L('/markets/').desc, main:[
 const cats = [['all','All'],['construction','Construction'],['manufacturing','Manufacturing'],['ecommerce','E-commerce'],['automotive','Automotive'],['platform','Platforms']];
 page({path:'/work/', title:T('Selected work'), desc:L('/work/').desc, main:[
   banner({crumbs:[['Home','/'],['Work']], eyebrow:'Featured work', h1:'Selected work, built for a wider world.', lead:L('/work/').desc, center:true, field:'top', chips:['Construction','Manufacturing','E-commerce','Automotive','Platforms']}),
-  sec({head:{eyebrow:'Projects', h2:'Real businesses. Global websites.', p:'Filter by sector. Each case study shows the priorities behind the work.'}, html:`<div data-filter><div class="xfilter">${cats.map((c,i)=>`<button type="button" data-f="${c[0]}"${i?'':' class="on"'}>${c[1]}</button>`).join('')}</div><div class="xwork">${WORK.map(workCard).join('')}</div></div>`}),
+  sec({head:{eyebrow:'Projects', h2:'Real businesses. Global websites.', p:'Filter by sector. View our case studies and website showcases.'}, html:`<div data-filter><div class="xfilter">${cats.map((c,i)=>`<button type="button" data-f="${c[0]}"${i?'':' class="on"'}>${c[1]}</button>`).join('')}</div><div class="xwork">${WORK.map(workCard).join('')}${LEGACY_WORK.map(legacyWorkCard).join('')}</div><div data-more-wrap style="text-align:center;margin-top:28px"><button class="btn btn-ghost" type="button" data-show-more>Show more websites</button></div><noscript><style>.xwork a.hide{display:block}[data-more-wrap]{display:none}</style></noscript></div>`}),
   sec({light:true, html:gscSection(true, {eyebrow:'Search results', h2:'Search Console results from client websites.', p:'Real, anonymised Google Search Console screenshots with the reporting period shown.'}, GSC.slice(0,8))}),
   sec({field:'orb', html:metaSection(false, {eyebrow:'Social media results', h2:'Facebook insights from client pages.', p:'Real Meta Business Suite screenshots — last 30 days versus the 30 days before.'})}),
   sec({light:true, head:{eyebrow:'What we focus on', h2:'What every project gets right.', center:true}, html:bento([{t:'Clear positioning',p:'Visitors understand what you do and who it is for within seconds.',icon:'compass',cls:'w3 feature'},{t:'Fast, accessible builds',p:'Performance and accessibility treated as requirements.',icon:'clock',cls:'w3'},{t:'Search-ready',p:'Technical SEO foundations are part of every build.',icon:'search'},{t:'Multilingual',p:'Content and URLs planned for each market.',icon:'globe'},{t:'Easy to manage',p:'A CMS and handover that keep you in control.',icon:'layers'}])}),
@@ -430,7 +433,7 @@ page({path:'/about/', title:T('About us'), desc:la.desc, body:'is-about-page', m
 // contact — clean, product-style layout: form first, everything else supports it
 const pick = (name, items) => `<fieldset class="xpick"><legend>${name==='services'?'Services needed (required, choose one or more)':'Which markets?'}</legend>${items.map(i=>`<label><input type="checkbox" name="${name}" value="${esc(i)}"><span>${esc(i)}</span></label>`).join('')}</fieldset>`;
 const contactForm = `<div class="xcform"><div class="xcform-h"><b>Send us a message</b><span>Your email app opens with a draft — nothing is sent until you press send.</span></div>
-  <form class="xform" data-mailto data-subject="Website enquiry" data-form="contact" data-services-required><label>Full name (required)<input name="name" required autocomplete="name" placeholder="Jane Chen"></label><label>Company (optional)<input name="company" autocomplete="organization" placeholder="Company name"></label><label>Work email (required)<input name="email" type="email" required autocomplete="email" placeholder="jane@company.com"></label><label>Target market (optional)<select name="market"><option value="">Select a market</option>${Object.values(MK).map(m=>`<option>${esc(m.name)}</option>`).join('')}<option>Several markets</option><option>Other</option></select></label>
+  <form class="xform" data-mailto data-subject="Website enquiry" data-form="contact" data-services-required><label>Full name (required)<input name="name" required autocomplete="name" placeholder="Jane Chen"></label><label>Company (optional)<input name="company" autocomplete="organization" placeholder="Company name"></label><label>Work email (required)<input name="email" type="email" required autocomplete="email" placeholder="jane@company.com"></label><label>Phone (optional)<input name="phone" type="tel" autocomplete="tel"></label><label>Target market (optional)<select name="market"><option value="">Select a market</option>${Object.values(MK).map(m=>`<option>${esc(m.name)}</option>`).join('')}<option>Several markets</option><option>Other</option></select></label>
   ${pick('services',['Website','SEO','GEO','Advertising','Social media','E-commerce','AI'])}
   <label class="wide">Project details (optional)<textarea name="message" rows="4" placeholder="Tell us about your goals, target markets and timeline."></textarea></label><input type="hidden" name="subject" value="Website enquiry"><label aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden">Leave this field empty<input name="hp" tabindex="-1" autocomplete="off"></label>
   <button class="btn btn-grad" type="submit">Submit enquiry ${BI}</button><p class="xform-note xform-status" role="status" aria-live="polite"></p><p class="xform-note">By submitting, you agree to be contacted about your enquiry. See our <a href="/privacy-policy/" style="text-decoration:underline">privacy policy</a>.</p></form></div>`;
