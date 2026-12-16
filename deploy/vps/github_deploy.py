@@ -125,7 +125,9 @@ def main():
         git('fetch', '--quiet', 'origin', 'main:refs/heads/main')
         old, new = MARKER.read_text().strip(), git('rev-parse', 'refs/heads/main').stdout.decode().strip()
         if old != new:
-            count = deploy(old, new)
+            with (STATE / 'site-publish.lock').open('w') as site_lock:
+                fcntl.flock(site_lock, fcntl.LOCK_EX)
+                count = deploy(old, new)
             print(f'Deployed {new[:12]}: {count} public files')
 
 

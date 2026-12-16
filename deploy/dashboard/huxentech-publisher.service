@@ -1,0 +1,21 @@
+[Unit]
+Description=HuxenTech website publisher
+After=network.target
+
+[Service]
+Type=simple
+User=huxen1453
+Group=apihu1729
+UMask=0007
+RuntimeDirectory=huxentech-editor
+RuntimeDirectoryMode=0750
+Environment=HUXEN_SITE_LOCK=/home/huxentech.com/github-deploy/site-publish.lock
+ExecStart=/usr/bin/php -d memory_limit=256M /home/huxentech.com/dashboard/publisher.php
+Restart=on-failure
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectSystem=strict
+ReadWritePaths=/home/huxentech.com/public_html /home/huxentech.com/dashboard-revisions /home/huxentech.com/github-deploy /run/huxentech-editor
+
+[Install]
+WantedBy=multi-user.target

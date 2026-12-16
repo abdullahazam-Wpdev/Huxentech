@@ -11,11 +11,13 @@ final class PageStore
 {
     private string $root;
     private string $revisions;
+    private string $lockPath;
 
-    public function __construct(string $root, string $revisions)
+    public function __construct(string $root, string $revisions, ?string $lockPath = null)
     {
         $this->root = realpath($root) ?: throw new RuntimeException('Site root does not exist.');
         $this->revisions = realpath($revisions) ?: throw new RuntimeException('Revision directory does not exist.');
+        $this->lockPath = $lockPath ?? $this->revisions . '/publish.lock';
         if (str_starts_with($this->revisions . '/', $this->root . '/')) {
             throw new RuntimeException('Revisions must be outside the public site.');
         }
@@ -56,16 +58,29 @@ final class PageStore
             throw new RuntimeException('A complete HTML document of at most 3 MB is required.');
         }
         $target = $this->resolve($path);
-        $lock = fopen($this->revisions . '/publish.lock', 'c');
-        if (! $lock || ! flock($lock, LOCK_EX)) {
+        $lock = fopen($this->lockPath, 'c');
+        if (! $lock) {
             throw new RuntimeException('Could not acquire publishing lock.');
+        }
+        $acquired = false;
+        for ($attempt = 0; $attempt < 50; $attempt++) {
+            if (flock($lock, LOCK_EX | LOCK_NB)) {
+                $acquired = true;
+                break;
+            }
+            usleep(100_000);
+        }
+        if (! $acquired) {
+            fclose($lock);
+            throw new RuntimeException('Another publication is in progress. Please try again.');
         }
         try {
             $current = file_get_contents($target);
             if ($current === false || ! hash_equals(hash('sha256', $current), $version)) {
                 throw new RuntimeException('This page changed since it was opened. Reload before publishing.');
             }
-            $revision = gmdate('YmdHis') . '-' . bin2hex(random_bytes(12));
+            $now = microtime(true);
+            $revision = gmdate('YmdHis', (int) $now) . sprintf('%06d', (int) (($now - floor($now)) * 1_000_000)) . '-' . bin2hex(random_bytes(12));
             $record = json_encode(['path' => $path, 'html' => $current, 'sha256' => hash('sha256', $current)], JSON_THROW_ON_ERROR | JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE);
             if (file_put_contents($this->revisions . '/' . $revision . '.json', $record, LOCK_EX) === false) {
                 throw new RuntimeException('The revision backup could not be saved.');
@@ -93,14 +108,33 @@ final class PageStore
         }
     }
 
-    public function restore(string $revision, string $version): string
+    /** @return list<string> */
+    public function history(string $path): array
     {
-        if (! preg_match('/^\d{14}-[a-f0-9]{24}$/D', $revision)) {
+        $this->resolve($path);
+        $revisions = [];
+        foreach (glob($this->revisions . '/*.json') ?: [] as $file) {
+            $id = basename($file, '.json');
+            if (! preg_match('/^\d{14}(?:\d{6})?-[a-f0-9]{24}$/D', $id)) {
+                continue;
+            }
+            $data = json_decode((string) file_get_contents($file), true);
+            if (is_array($data) && ($data['path'] ?? null) === $path) {
+                $revisions[] = $id;
+            }
+        }
+        rsort($revisions, SORT_STRING);
+        return array_slice($revisions, 0, 50);
+    }
+
+    public function restore(string $revision, string $version, string $path): string
+    {
+        if (! preg_match('/^\d{14}(?:\d{6})?-[a-f0-9]{24}$/D', $revision)) {
             throw new RuntimeException('Invalid revision.');
         }
         $record = @file_get_contents($this->revisions . '/' . $revision . '.json');
         $data = $record === false ? null : json_decode($record, true);
-        if (! is_array($data) || ! isset($data['path'], $data['html'], $data['sha256']) || ! hash_equals($data['sha256'], hash('sha256', $data['html']))) {
+        if (! is_array($data) || ! isset($data['path'], $data['html'], $data['sha256']) || $data['path'] !== $path || ! hash_equals($data['sha256'], hash('sha256', $data['html']))) {
             throw new RuntimeException('Revision is missing or damaged.');
         }
         return $this->publish($data['path'], $data['html'], $version);

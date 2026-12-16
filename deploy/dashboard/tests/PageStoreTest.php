@@ -41,7 +41,9 @@ fails(fn () => $store->publish('index.html', 'broken', $store->read('index.html'
 fails(fn () => $store->read('../revisions/publish.lock'), 'Path traversal must fail.');
 fails(fn () => $store->read('work/linked/index.html'), 'Symlink paths must fail.');
 fails(fn () => $store->read('media/index.html'), 'Non-page paths must fail.');
-$store->restore($revision, $store->read('index.html')['version']);
+check($store->history('index.html') === [$revision], 'History must list the saved revision.');
+fails(fn () => $store->restore($revision, $store->read('zh/work/index.html')['version'], 'zh/work/index.html'), 'Revisions must not be restored to a different page.');
+$store->restore($revision, $store->read('index.html')['version'], 'index.html');
 check($store->read('index.html')['html'] === $initial['html'], 'Restore should recover the original page.');
-fails(fn () => $store->restore('../bad', $store->read('index.html')['version']), 'Invalid revision IDs must fail.');
+fails(fn () => $store->restore('../bad', $store->read('index.html')['version'], 'index.html'), 'Invalid revision IDs must fail.');
 echo "PageStore checks passed\n";
