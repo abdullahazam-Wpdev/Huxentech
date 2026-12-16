@@ -25,7 +25,7 @@ def transform(path: Path, home: bool) -> None:
         raise ValueError(f'{path}: already transformed')
     selector = r'<a\b[^>]*class="scard"[^>]*>.*?</a>' if home else r'<a\b[^>]*data-cat="[^"]+"[^>]*>.*?</a>'
     cards = list(re.finditer(selector, text, re.S))
-    assert len(cards) == (6 if home else 89), (path, len(cards))
+    assert len(cards) == (6 if home else 86), (path, len(cards))
 
     def card(match):
         value = match.group(0)
