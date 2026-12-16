@@ -7,6 +7,7 @@ export function initNavigation(): () => void {
   const fine = matchMedia("(hover: hover) and (pointer: fine)");
   let timer: ReturnType<typeof setTimeout> | undefined;
   const setPanelTop = () => {
+    if (!drops.some((drop) => drop.open)) return;
     const header = document.querySelector(".inner-header,header.nav");
     if (header) document.documentElement.style.setProperty("--mega-top", `${header.getBoundingClientRect().bottom}px`);
   };

@@ -414,8 +414,8 @@ export default function Page() {
                 <b>律师事务所</b>
               </nav>
               <span className="eyebrow" data-fade="">{"律师事务所 · 行业"}</span>
-              <h1 id="h1" data-split="">帮助潜在客户找到并了解您的专业知识</h1>
-              <p className="xlead" data-fade="">清晰的执业领域介绍、搜索可见度和便捷的咨询渠道，有助于律所联系有法律需求的客户。</p>
+              <h1 id="h1" data-split="">助力律所精准触达高意向客户，建立专业信任资产</h1>
+              <p className="xlead" data-fade="">通过执业领域结构化内容呈现、SEO提升的搜索可见度及便捷咨询渠道，助力律所高效承接有明确法律需求的客户询盘。</p>
               {"\n      "}
               <div className="xb-ctas" data-fade="">
                 <a className="btn btn-grad" href="/zh/free-website-audit/">
@@ -467,29 +467,29 @@ export default function Page() {
                   <li style={{ "--i": "1" } as CSSProperties}>
                     <span className="vp-dot">02</span>
                     <div>
-                      <b>搜索</b>
-                      <span>他们在附近寻找相关的专业知识。</span>
+                      <b>检索</b>
+                      <span>通过Local SEO寻找匹配的专业服务。</span>
                     </div>
                   </li>
                   <li style={{ "--i": "2" } as CSSProperties}>
                     <span className="vp-dot">03</span>
                     <div>
-                      <b>评价</b>
-                      <span>比较经验、语言和方法。</span>
+                      <b>评估</b>
+                      <span>横向比较律所资历、服务语言与执业方法论。</span>
                     </div>
                   </li>
                   <li style={{ "--i": "3" } as CSSProperties}>
                     <span className="vp-dot">04</span>
                     <div>
-                      <b>联系咨询</b>
-                      <span>保密、简单的初次接触。</span>
+                      <b>触达</b>
+                      <span>经由保密、简单咨询入口建立首次接触。</span>
                     </div>
                   </li>
                   <li style={{ "--i": "4" } as CSSProperties}>
                     <span className="vp-dot">05</span>
                     <div>
-                      <b>咨询</b>
-                      <span>初步咨询的明确下一步。</span>
+                      <b>转化</b>
+                      <span>完成初步咨询，进入明确委托意向阶段。</span>
                     </div>
                   </li>
                 </ol>
@@ -579,35 +579,35 @@ export default function Page() {
                 <h2>律师事务所如何在网上赢得更多客户？</h2>
               </div>
               <div className="xans-a">
-                <p>律师事务所可用通俗语言介绍执业领域，展示律师经验与语言能力，并提供简单、保密的咨询表单。网站可配合 Google SEO、本地搜索和 Google 地图，并关注实际咨询。</p>
+                <p>网站以通俗易懂语言展示律所执业领域，呈现律师团队专业经验与多语言服务能力，并配备简洁、严格保密的在线咨询表单。通过 Google SEO、本地搜索与 Google 地图优化，提升线上曝光，助力获取实际咨询与委托。</p>
                 <ul>
                   <li>
                     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                       <circle cx="12" cy="12" r="9" />
                       <path d="m8 12 3 3 5-6" />
                     </svg>
-                    <span>问题：客户有法律疑问或问题。</span>
+                    <span>提问：客户有法律疑问或问题。</span>
                   </li>
                   <li>
                     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                       <circle cx="12" cy="12" r="9" />
                       <path d="m8 12 3 3 5-6" />
                     </svg>
-                    <span>搜索：他们寻找附近的相关专业知识。</span>
+                    <span>检索：通过Local SEO寻找匹配的专业服务。</span>
                   </li>
                   <li>
                     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                       <circle cx="12" cy="12" r="9" />
                       <path d="m8 12 3 3 5-6" />
                     </svg>
-                    <span>评估：比较经验、语言和方法。</span>
+                    <span>评估：横向比较律所资历、服务语言与执业方法论。</span>
                   </li>
                   <li>
                     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                       <circle cx="12" cy="12" r="9" />
                       <path d="m8 12 3 3 5-6" />
                     </svg>
-                    <span>联系咨询：提供便捷且保密的初次沟通方式。</span>
+                    <span>咨询：经由保密、简单咨询入口建立首次接触。</span>
                   </li>
                 </ul>
               </div>
@@ -617,27 +617,27 @@ export default function Page() {
                 <span className="eyebrow" data-fade="">挑战</span>
                 <h2 data-split="">企业在哪些环节错失客户。</h2>
               </div>
-              <p data-fade="">流失询盘的原因可能包括信息不完整、咨询路径不清晰或客户信任不足。</p>
+              <p data-fade="">询盘流失原因通常包括：信息不完整、咨询流程不清晰，或客户信任度不足。</p>
             </div>
             <div className="xcomp" data-fade="">
               <div>
                 <span className="xtag">共同挑战</span>
-                <h3>什么阻碍了</h3>
+                <h3>是什么阻碍了客户委托？</h3>
                 <ul className="xlist">
-                  <li>执业领域用法律术语描述</li>
-                  <li>律师专业知识难以比较</li>
-                  <li>咨询对客户来说有风险</li>
-                  <li>当地法律搜索的可见度较低</li>
+                  <li>执业领域充斥专业术语，客户难以理解</li>
+                  <li>律师专业实力难以横向比较</li>
+                  <li>客户对首次咨询心存顾虑</li>
+                  <li>本地搜索可见度不足</li>
                 </ul>
               </div>
               <div>
                 <span className="xtag" style={{ color: "#d8cfff" }}>我们如何提供帮助</span>
-                <h3>我们所构建的</h3>
+                <h3>解决方案</h3>
                 <ul className="xlist">
-                  <li>通俗易懂的执业领域页面</li>
-                  <li>具有经验和语言的律师简介</li>
-                  <li>保密、简单的咨询表格</li>
-                  <li>本地SEO和Google Business Profile</li>
+                  <li>通俗易懂的执业领域介绍页</li>
+                  <li>突出经验与语言能力的律师简介</li>
+                  <li>简洁、严格保密的在线咨询表单</li>
+                  <li>本地 SEO 与 Google Business Profile 优化</li>
                 </ul>
               </div>
             </div>
@@ -649,9 +649,9 @@ export default function Page() {
             <div className="xh">
               <div>
                 <span className="eyebrow" data-fade="">买家之旅</span>
-                <h2 data-split="">律师事务所的客户如何决定。</h2>
+                <h2 data-split="">律师事务所的客户如何做出决策？</h2>
               </div>
-              <p data-fade="">我们绘制每个阶段的地图，然后确保您的网站和渠道能够回答在此过程中出现的问题。</p>
+              <p data-fade="">我们梳理客户决策的每个阶段，确保您的网站与渠道能够解答客户在此过程中的疑问。</p>
             </div>
             {"\n  "}
             <div className="xh-wrap">
@@ -663,23 +663,23 @@ export default function Page() {
                 </article>
                 <article className="xh-step xglow">
                   <div className="xnum">02</div>
-                  <h3>搜索</h3>
-                  <p>他们在附近寻找相关的专业知识。</p>
+                  <h3>检索</h3>
+                  <p>通过Local SEO寻找匹配的专业服务。</p>
                 </article>
                 <article className="xh-step xglow">
                   <div className="xnum">03</div>
-                  <h3>评价</h3>
-                  <p>比较经验、语言和方法。</p>
+                  <h3>评估</h3>
+                  <p>横向比较律所资历、服务语言与执业方法论。</p>
                 </article>
                 <article className="xh-step xglow">
                   <div className="xnum">04</div>
-                  <h3>联系咨询</h3>
-                  <p>保密、简单的初次接触。</p>
+                  <h3>触达</h3>
+                  <p>经由保密、简单咨询入口建立首次接触。</p>
                 </article>
                 <article className="xh-step xglow">
                   <div className="xnum">05</div>
-                  <h3>咨询</h3>
-                  <p>初步咨询的明确下一步。</p>
+                  <h3>转化</h3>
+                  <p>完成初步咨询，进入明确委托意向阶段。</p>
                 </article>
               </div>
             </div>
@@ -694,25 +694,25 @@ export default function Page() {
             <div className="xh">
               <div>
                 <span className="eyebrow" data-fade="">我们的服务方式</span>
-                <h2 data-split="">围绕客户的决定方式构建。</h2>
+                <h2 data-split="">围绕客户决策路径而构建</h2>
               </div>
-              <p data-fade="">我们从您的业务、受众和市场入手，然后连接支持您目标的数字渠道。</p>
+              <p data-fade="">我们从您的业务、受众和市场出发，搭建支持业务目标的数字渠道。</p>
             </div>
             <div className="xg c3" data-stagger="">
               <article className="xcard xspot">
                 <div className="xnum">01</div>
                 <h3 style={{ marginTop: "28px" }}>执业领域和律师简介</h3>
-                <p>用有用的语言解释您的优惠，并向访客提供做出明智决定所需的详细信息。</p>
+                <p>以通俗易懂的语言介绍您的法律服务，帮助访客获取充分信息、做出明智选择.</p>
               </article>
               <article className="xcard xspot">
                 <div className="xnum">02</div>
-                <h3 style={{ marginTop: "28px" }}>跨境和本地搜索意图</h3>
-                <p>为您想要覆盖的客户和市场制定相关的搜索和内容优先级。</p>
+                <h3 style={{ marginTop: "28px" }}>跨境与本地搜索优化</h3>
+                <p>针对目标客户与市场，确定搜索与内容的优先布局。</p>
               </article>
               <article className="xcard xspot">
                 <div className="xnum">03</div>
-                <h3 style={{ marginTop: "28px" }}>私人、清晰的咨询旅程</h3>
-                <p>让合适的客户可以直接采取下一步或开始对话。</p>
+                <h3 style={{ marginTop: "28px" }}>清晰顺畅的咨询体验</h3>
+                <p>让意向客户轻松迈出下一步，开启沟通。</p>
               </article>
             </div>
           </div>
@@ -723,11 +723,11 @@ export default function Page() {
             <div className="xstate-wrap">
               <div>
                 <span className="eyebrow" data-fade="">我们如何开展工作</span>
-                <p className="xstate" data-split="">律师事务所应该在网上解释什么？</p>
+                <p className="xstate" data-split="">律师事务所应在网站上说清什么？</p>
               </div>
               <div data-fade="">
-                <p style={{ marginBottom: "14px" }}>用清晰的语言描述执业领域、司法管辖区、律师资格和咨询流程。跨境事务可能需要额外的司法管辖区特定信息。</p>
-                <p style={{ marginBottom: "14px" }}>在发布声明或收集敏感详细信息之前，请检查适用的法律广告和隐私规则。</p>
+                <p style={{ marginBottom: "14px" }}>以清晰的语言介绍执业领域、执业辖区、律师资质与咨询流程。跨境业务还需补充相关辖区的特定信息。</p>
+                <p style={{ marginBottom: "14px" }}>在发布声明或收集敏感信息之前，请先确认当地法律广告规范与隐私法规的要求。</p>
               </div>
             </div>
           </div>
@@ -739,8 +739,8 @@ export default function Page() {
               <div className="xcar-head">
                 <div>
                   <span className="eyebrow" data-fade="">推荐服务</span>
-                  <h2 data-split="">适合您所在行业的正确组合。</h2>
-                  <p className="" style={{ marginTop: "14px", maxWidth: "520px", color: "var(--dark-mute)" }} data-fade="">选择适合您的受众的频道，然后将它们连接到一个计划中。</p>
+                  <h2 data-split="">为您的行业量身定制的服务组合</h2>
+                  <p className="" style={{ marginTop: "14px", maxWidth: "520px", color: "var(--dark-mute)" }} data-fade="">选择契合目标受众的营销渠道，并将其整合为统一策略。</p>
                 </div>
                 {"\n  "}
                 <div className="xcar-nav">
@@ -767,7 +767,7 @@ export default function Page() {
                   </span>
                   <span className="xtag" style={{ margin: "22px 0 0" }}>网站和平台</span>
                   <h3 style={{ marginTop: "8px" }}>网站建设</h3>
-                  <p>建立一个可靠、快速且可访问的网站，帮助合适的访问者了解您的产品并采取下一步行动。</p>
+                  <p>打造稳定、快速、易用的网站，帮助目标访客了解您的服务并迈出下一步。</p>
                   <a className="xlink" href="/zh/services/web-design/">
                     了解更多
                     <span className="vh">{" 关于网站开发"}</span>
@@ -786,7 +786,7 @@ export default function Page() {
                   </span>
                   <span className="xtag" style={{ margin: "22px 0 0" }}>搜索与 AI 可见度</span>
                   <h3 style={{ marginTop: "8px" }}>Google SEO</h3>
-                  <p>通过技术 SEO、实用内容和重点机会分析，持续提升搜索可见度。</p>
+                  <p>通过技术SEO、实用内容与重点机会分析，持续提升搜索可见度。</p>
                   <a className="xlink" href="/zh/services/seo/">
                     了解更多
                     <span className="vh">{" 关于Google SEO"}</span>
@@ -805,7 +805,7 @@ export default function Page() {
                   </span>
                   <span className="xtag" style={{ margin: "22px 0 0" }}>搜索与 AI 可见度</span>
                   <h3 style={{ marginTop: "8px" }}>本地 SEO 与 Google 地图</h3>
-                  <p>在符合条件的情况下，通过相关位置内容和一致的 Google Business Profile 加强本地发现。</p>
+                  <p>在符合条件前提下，通过本地化内容与完善的 Google Business Profile，提升本地曝光。</p>
                   <a className="xlink" href="/zh/services/local-seo/">
                     了解更多
                     <span className="vh">{" 关于本地 SEO 和 Google 地图"}</span>

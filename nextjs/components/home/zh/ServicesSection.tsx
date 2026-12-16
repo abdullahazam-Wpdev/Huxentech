@@ -30,7 +30,7 @@ export default function ServicesSection() {
               </h3>
               <p>打造专业、高转化的企业官网</p>
               <p>
-                <a className="home-service-link" href="/zh/services/ecommerce/">了解跨境电商增长</a>
+                <a className="home-service-link" href="/zh/services/ecommerce/">奠定海外增长基础</a>
               </p>
             </div>
             {"\n      "}
@@ -54,7 +54,7 @@ export default function ServicesSection() {
               </h3>
               <p>提升搜索排名，获取持续自然流量</p>
               <p>
-                <a className="home-service-link" href="/zh/services/local-seo/">了解Google地图与本地搜索优化</a>
+                <a className="home-service-link" href="/zh/services/local-seo/">覆盖 Google 地图与本地搜索优化</a>
               </p>
             </div>
             {"\n      "}
@@ -157,7 +157,7 @@ export default function ServicesSection() {
             {"\n        "}
             <div className="row-text">
               <span className="eyebrow">服务06</span>
-              <h3>提升团队效率的AI与营销自动化。</h3>
+              <h3>AI 与营销自动化，提升团队效率</h3>
               <p>利用Willdou AI及自动化工作流，提升营销团队执行效率。</p>
               <a className="btn btn-light" href="/zh/services/ai-automation/">
                 {"了解AI与自动化 "}

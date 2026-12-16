@@ -9,7 +9,7 @@ export default function WhoSection() {
         {"\n    "}
         <h2 id="wh" data-split="">深耕行业需求，助力国际增长。</h2>
         {"\n    "}
-        <p className="sub" data-fade="">我们围绕目标客户如何搜索、比较和决策，为海外华人企业及出海中国企业制定数字化增长策略。</p>
+        <p className="sub" data-fade="">以目标客户搜索行为、比较逻辑与决策路径为出发点，为海外华人企业及出海中国企业构建数字化增长策略。</p>
         {"\n    "}
         <div className="aud-grid" style={{ textAlign: "left" }}>
           {"\n      "}
@@ -17,7 +17,7 @@ export default function WhoSection() {
             <span className="ix">01</span>
             <div>
               <h3>制造业与出口</h3>
-              <p>让海外买家、进口商和经销商更容易找到您：以产品为核心的网站、多语言产品目录与B2B SEO，将搜索流量转化为有效询盘（RFQ）。</p>
+              <p>助力海外买家、进口商与经销商快速发现您：我们以产品为核心，通过官网建设、多语言产品目录与B2B SEO，将搜索流量转化为有效询盘（RFQ）。</p>
               <ul>
                 <li>制造业</li>
                 <li>OEM/ODM与供应商</li>
@@ -31,7 +31,7 @@ export default function WhoSection() {
             <span className="ix">02</span>
             <div>
               <h3>建筑与地产</h3>
-              <p>展示已完成项目、资质与施工能力，让开发商、承包商和业主在首次联系前就建立信任。</p>
+              <p>展示标杆项目、资质与施工实力，让开发商、承包商与业主在首次接触之前即建立信任。</p>
               <ul>
                 <li>建筑与装修</li>
                 <li>房地产开发</li>
@@ -45,7 +45,7 @@ export default function WhoSection() {
             <span className="ix">03</span>
             <div>
               <h3>专业服务</h3>
-              <p>让专业服务更容易被找到、被信任：清晰的服务页面、本地SEO及适配各市场的咨询流程。</p>
+              <p>清晰的服务页面架构、本地 SEO 及适配目标市场的咨询流程，助力专业服务触达更多客户并赢得信任</p>
               <ul>
                 <li>律师事务所</li>
                 <li>会计与税务</li>

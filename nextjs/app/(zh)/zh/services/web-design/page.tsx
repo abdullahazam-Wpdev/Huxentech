@@ -414,8 +414,8 @@ export default function Page() {
                 <b>网站建设</b>
               </nav>
               <span className="eyebrow" data-fade="">网站建设</span>
-              <h1 id="h1" data-split="">旨在将兴趣转化为行动的网站</h1>
-              <p className="xlead" data-fade="">建立一个可靠、快速且可访问的网站，帮助合适的访问者了解您的产品并采取下一步行动。</p>
+              <h1 id="h1" data-split="">旨在将访客兴趣转化为询盘行动的网站</h1>
+              <p className="xlead" data-fade="">打造可靠、快速、易于访问的网站，帮助目标访客了解产品、迈出下一步。</p>
               {"\n      "}
               <div className="xb-ctas" data-fade="">
                 <a className="btn btn-grad" href="/zh/free-website-audit/">
@@ -431,8 +431,8 @@ export default function Page() {
               {"\n      "}
               <div className="xchips" data-fade="">
                 <span className="xchip">{"策略&UX"}</span>
-                <span className="xchip">设计与建造</span>
-                <span className="xchip">启动与发展</span>
+                <span className="xchip">设计与构建</span>
+                <span className="xchip">上线与改进</span>
               </div>
             </div>
             {"\n    "}
@@ -536,10 +536,10 @@ export default function Page() {
         <section className="xs tight" style={{ padding: "24px 0" }} aria-hidden="true">
           <div className="xmq">
             <div className="xmq-t">
-              <span>观众和竞争对手评论</span>
+              <span>受众与竞争对手分析</span>
               <span>站点地图和页面类型规划</span>
-              <span>关键用户旅程和号召性用语</span>
-              <span>内容模型和消息传递层次结构</span>
+              <span>关键用户旅程与 CTA 设计</span>
+              <span>内容模型与信息层级结构</span>
               <span>响应式 UI 设计和原型</span>
               <span>可重用的组件库</span>
               <span>可访问的语义前端构建</span>
@@ -547,11 +547,11 @@ export default function Page() {
               <span>技术SEO和结构化数据</span>
               <span>分析和转化跟踪</span>
               <span>重定向和迁移检查</span>
-              <span>发布后改进积压工作</span>
-              <span>观众和竞争对手评论</span>
+              <span>上线后持续改进</span>
+              <span>受众与竞争对手分析</span>
               <span>站点地图和页面类型规划</span>
-              <span>关键用户旅程和号召性用语</span>
-              <span>内容模型和消息传递层次结构</span>
+              <span>关键用户旅程与 CTA 设计</span>
+              <span>内容模型与信息层级结构</span>
               <span>响应式 UI 设计和原型</span>
               <span>可重用的组件库</span>
               <span>可访问的语义前端构建</span>
@@ -559,7 +559,7 @@ export default function Page() {
               <span>技术SEO和结构化数据</span>
               <span>分析和转化跟踪</span>
               <span>重定向和迁移检查</span>
-              <span>发布后改进积压工作</span>
+              <span>上线后持续改进</span>
             </div>
           </div>
         </section>
@@ -575,31 +575,31 @@ export default function Page() {
                   </svg>
                   简要解答
                 </span>
-                <h2>网站建设包括哪些内容？</h2>
+                <h2>网站开发包括哪些内容？</h2>
               </div>
               <div className="xans-a">
-                <p>建立一个可靠、快速且可访问的网站，帮助合适的访问者了解您的产品并采取下一步行动。在 HUXENTECH，它通常涵盖以转换为中心的结构、多语言就绪、快速且易于访问且易于管理，分四个阶段交付：发现、结构、设计和构建以及启动和改进。范围和报告在工作开始之前就已达成一致，并且结果永远无法保证。</p>
+                <p>打造可靠、快速、易于访问的网站，帮助目标访客了解产品、迈出下一步。在 HUXENTECH，网站建设以转化为核心，兼顾多语言支持与易维护性，分四个阶段交付：规划与需求分析、设计与架构、设计与构建、开发与测试、部署与运维。工作范围与报告机制在开工前即已明确约定，搜索排名等结果不作绝对承诺。</p>
                 <ul>
                   <li>
                     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                       <circle cx="12" cy="12" r="9" />
                       <path d="m8 12 3 3 5-6" />
                     </svg>
-                    <span>围绕决策而不是页面来规划网站。</span>
+                    <span>围绕客户决策，而非页面，规划网站</span>
                   </li>
                   <li>
                     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                       <circle cx="12" cy="12" r="9" />
                       <path d="m8 12 3 3 5-6" />
                     </svg>
-                    <span>一个独特的设计系统，构建得当。</span>
+                    <span>设计体系独特，构建整洁规范。</span>
                   </li>
                   <li>
                     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                       <circle cx="12" cy="12" r="9" />
                       <path d="m8 12 3 3 5-6" />
                     </svg>
-                    <span>干净地生活，然后不断改进。</span>
+                    <span>上线干净利落，迭代持续</span>
                   </li>
                 </ul>
               </div>
@@ -609,23 +609,23 @@ export default function Page() {
                 <span className="eyebrow" data-fade="">我们的服务方式</span>
                 <h2 data-split="">从策略规划到落地执行，流程清晰有序。</h2>
               </div>
-              <p data-fade="">每次参与都始于您的受众、业务目标和可用资源。在工作开始之前就范围、可交付成果和报告达成一致。</p>
+              <p data-fade="">每次合作都从您的受众、业务目标与可用资源出发。开工前，即就工作范围、交付成果与报告机制达成一致。</p>
             </div>
             <div className="xg c3" data-stagger="">
               <article className="xcard xspot">
                 <div className="xnum">01</div>
                 <h3 style={{ marginTop: "28px" }}>战略与架构</h3>
-                <p>在设计开始之前明确受众、旅程、内容优先级和转化路径。</p>
+                <p>在设计启动前，明确目标受众、内容优先级与转化路径。</p>
               </article>
               <article className="xcard xspot">
                 <div className="xnum">02</div>
                 <h3 style={{ marginTop: "28px" }}>设计与开发</h3>
-                <p>创建响应式页面、清晰的号召性用语以及跨设备的体验。</p>
+                <p>构建响应式页面，搭配清晰行动引导（CTA），确保跨设备一致体验。</p>
               </article>
               <article className="xcard xspot">
                 <div className="xnum">03</div>
-                <h3 style={{ marginTop: "28px" }}>启动和改进</h3>
-                <p>审查性能、搜索基础和可访问性，然后计划持续维护。</p>
+                <h3 style={{ marginTop: "28px" }}>上线与改进</h3>
+                <p>审查性能、SEO 基础与无障碍合规，并制定持续维护计划。</p>
               </article>
             </div>
           </div>
@@ -636,23 +636,23 @@ export default function Page() {
             <div className="xh">
               <div>
                 <span className="eyebrow" data-fade="">包含什么</span>
-                <h2 data-split="">工作所需的一切都在一个计划中。</h2>
+                <h2 data-split="">所需的一切，尽在一个方案中。</h2>
               </div>
-              <p data-fade="">选择适合您目标的工作流。在我们开始之前就可交付成果、责任和报告达成一致。</p>
+              <p data-fade="">选择契合目标的工作流。开工前即就交付成果、责任分工与报告机制达成一致。</p>
             </div>
             <div data-tabs="">
               <div className="xt-list" role="tablist">
                 <span className="xt-ink" aria-hidden="true" />
                 <button type="button" role="tab" data-tab="0" className="on" aria-selected="true">{"策略&UX"}</button>
-                <button type="button" role="tab" data-tab="1" aria-selected="false">设计与建造</button>
-                <button type="button" role="tab" data-tab="2" aria-selected="false">启动与发展</button>
+                <button type="button" role="tab" data-tab="1" aria-selected="false">设计与构建</button>
+                <button type="button" role="tab" data-tab="2" aria-selected="false">上线与改进</button>
               </div>
               {"\n  "}
               <div className="xt-panel" role="tabpanel" data-panel="0">
                 <div>
                   <span className="xtag">01 / 03</span>
-                  <h3>围绕决策而不是页面来规划网站。</h3>
-                  <p className="xmute" style={{ marginTop: "14px", lineHeight: "1.75", maxWidth: "460px" }}>此项服务的四项交付内容将在开始前与您确认，并按约定节点进行复盘。</p>
+                  <h3>围绕客户决策，而非页面，规划网站</h3>
+                  <p className="xmute" style={{ marginTop: "14px", lineHeight: "1.75", maxWidth: "460px" }}>本服务四项交付内容将在启动前与您确认，并按约定节点定期复盘。</p>
                   <a className="xlink" href="/zh/contact/">
                     {"咨询此项服务 "}
                     <svg viewBox="0 0 14 14" aria-hidden="true">
@@ -671,7 +671,7 @@ export default function Page() {
                           <circle cx="12" cy="12" r="9" />
                           <path d="m8 12 3 3 5-6" />
                         </svg>
-                        <span>观众和竞争对手评论</span>
+                        <span>受众与竞争对手分析</span>
                       </li>
                       <li style={{ "--k": "1" } as CSSProperties}>
                         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
@@ -685,14 +685,14 @@ export default function Page() {
                           <circle cx="12" cy="12" r="9" />
                           <path d="m8 12 3 3 5-6" />
                         </svg>
-                        <span>关键用户旅程和号召性用语</span>
+                        <span>关键用户旅程与 CTA 设计</span>
                       </li>
                       <li style={{ "--k": "3" } as CSSProperties}>
                         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                           <circle cx="12" cy="12" r="9" />
                           <path d="m8 12 3 3 5-6" />
                         </svg>
-                        <span>内容模型和消息传递层次结构</span>
+                        <span>内容模型与信息层级结构</span>
                       </li>
                     </ul>
                   </div>
@@ -701,8 +701,8 @@ export default function Page() {
               <div className="xt-panel" role="tabpanel" data-panel="1" hidden>
                 <div>
                   <span className="xtag">02 / 03</span>
-                  <h3>一个独特的设计系统，构建得当。</h3>
-                  <p className="xmute" style={{ marginTop: "14px", lineHeight: "1.75", maxWidth: "460px" }}>此项服务的四项交付内容将在开始前与您确认，并按约定节点进行复盘。</p>
+                  <h3>设计体系独特，构建整洁规范。</h3>
+                  <p className="xmute" style={{ marginTop: "14px", lineHeight: "1.75", maxWidth: "460px" }}>本服务四项交付内容将在启动前与您确认，并按约定节点定期复盘。</p>
                   <a className="xlink" href="/zh/contact/">
                     {"咨询此项服务 "}
                     <svg viewBox="0 0 14 14" aria-hidden="true">
@@ -714,7 +714,7 @@ export default function Page() {
                 <div className="xt-art" aria-hidden="true">
                   <div className="xmock">
                     <small>网站建设</small>
-                    <b>设计与建造</b>
+                    <b>设计与构建</b>
                     <ul className="xmock-l">
                       <li style={{ "--k": "0" } as CSSProperties}>
                         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
@@ -751,8 +751,8 @@ export default function Page() {
               <div className="xt-panel" role="tabpanel" data-panel="2" hidden>
                 <div>
                   <span className="xtag">03 / 03</span>
-                  <h3>干净地生活，然后不断改进。</h3>
-                  <p className="xmute" style={{ marginTop: "14px", lineHeight: "1.75", maxWidth: "460px" }}>此项服务的四项交付内容将在开始前与您确认，并按约定节点进行复盘。</p>
+                  <h3>上线干净利落，迭代持续</h3>
+                  <p className="xmute" style={{ marginTop: "14px", lineHeight: "1.75", maxWidth: "460px" }}>本服务四项交付内容将在启动前与您确认，并按约定节点定期复盘。</p>
                   <a className="xlink" href="/zh/contact/">
                     {"咨询此项服务 "}
                     <svg viewBox="0 0 14 14" aria-hidden="true">
@@ -764,7 +764,7 @@ export default function Page() {
                 <div className="xt-art" aria-hidden="true">
                   <div className="xmock">
                     <small>网站建设</small>
-                    <b>启动与发展</b>
+                    <b>上线与改进</b>
                     <ul className="xmock-l">
                       <li style={{ "--k": "0" } as CSSProperties}>
                         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
@@ -792,7 +792,7 @@ export default function Page() {
                           <circle cx="12" cy="12" r="9" />
                           <path d="m8 12 3 3 5-6" />
                         </svg>
-                        <span>发布后改进积压工作</span>
+                        <span>上线后持续改进</span>
                       </li>
                     </ul>
                   </div>
@@ -807,16 +807,16 @@ export default function Page() {
             <div className="xh">
               <div>
                 <span className="eyebrow" data-fade="">我们如何工作</span>
-                <h2 data-split="">四个清晰的阶段。没有什么惊喜。</h2>
+                <h2 data-split="">四个清晰阶段，全程透明可控。</h2>
               </div>
-              <p data-fade="">通过清晰的流程，让各阶段的范围、职责和进度一目了然。</p>
+              <p data-fade="">流程清晰，各阶段范围、职责与进度一目了然。</p>
             </div>
             <div className="xstack" data-stack="">
               <article className="xstack-card" style={{ "--i": "0" } as CSSProperties}>
                 <div className="xnum">01</div>
                 <div>
                   <h3>发现</h3>
-                  <p>目标、受众、市场和已有的内容都会一起审查，因此在设计开始之前就范围达成一致。</p>
+                  <p>共同审查目标、受众、市场与现有内容，在设计启动前就工作范围达成一致。</p>
                 </div>
                 <div className="xstage">
                   <small>第 01 阶段 / 共 04 阶段</small>
@@ -849,8 +849,8 @@ export default function Page() {
               <article className="xstack-card" style={{ "--i": "2" } as CSSProperties}>
                 <div className="xnum">03</div>
                 <div>
-                  <h3>设计与建造</h3>
-                  <p>响应式设计、可访问的组件和快速、可维护的构建 - 在商定的检查点与您一起审查。</p>
+                  <h3>设计与构建</h3>
+                  <p>响应式设计、无障碍组件与高性能、易维护代码，并在约定检查点与您共同审查。</p>
                 </div>
                 <div className="xstage">
                   <small>第 03 阶段 / 共 04 阶段</small>
@@ -866,8 +866,8 @@ export default function Page() {
               <article className="xstack-card" style={{ "--i": "3" } as CSSProperties}>
                 <div className="xnum">04</div>
                 <div>
-                  <h3>启动和改进</h3>
-                  <p>启动前的质量检查、分析、重定向和移交，然后根据实际使用情况进行改进。</p>
+                  <h3>上线与改进</h3>
+                  <p>上线前完成质量检查、数据部署、重定向与迁移；上线后依据实际使用数据持续改进。</p>
                 </div>
                 <div className="xstage">
                   <small>第 04 阶段 / 共 04 阶段</small>
@@ -891,7 +891,7 @@ export default function Page() {
                 <span className="eyebrow" data-fade="">为什么选择HUXENTECH</span>
                 <h2 data-split="">具有全球视野的网站和平台。</h2>
               </div>
-              <p data-fade="">从为每个受众编写清晰的报价、易于访问的导航和页面开始。考虑语言、移动可用性、转化路径以及每个市场的搜索方式。</p>
+              <p data-fade="">为每个受众提供清晰的报价与易用的导航页面；同时兼顾语言本地化、移动端体验、转化路径及各市场搜索习惯。</p>
             </div>
             <div className="xbento" data-stagger="">
               <article className="xcard xspot xglow w4 feature">
@@ -911,8 +911,8 @@ export default function Page() {
                     <path d="M12 7v5l3 2" />
                   </svg>
                 </span>
-                <h3>快速且方便</h3>
-                <p>性能和可访问性被视为要求，而不是额外的东西。</p>
+                <h3>快速易用</h3>
+                <p>性能与无障碍是基础要求，而非附加优化。</p>
               </article>
               <article className="xcard xspot xglow ">
                 <span className="xico">
@@ -922,7 +922,7 @@ export default function Page() {
                   </svg>
                 </span>
                 <h3>准备好搜索</h3>
-                <p>技术 SEO 基础、干净的 URL 和结构化数据是构建的一部分。</p>
+                <p>技术 SEO 基础、规范URL与结构化数据，是每次构建标配。</p>
               </article>
               <article className="xcard xspot xglow ">
                 <span className="xico">
@@ -931,8 +931,8 @@ export default function Page() {
                     <path d="m9 12 2 2 4-4" />
                   </svg>
                 </span>
-                <h3>由您来管理</h3>
-                <p>整洁的 CMS、文档和适当的移交让您掌控一切。</p>
+                <h3>由您掌控</h3>
+                <p>简洁易用的CMS、完善文档与规范交接，让您掌控一切。</p>
               </article>
               <article className="xcard xspot xglow ">
                 <span className="xico">
@@ -941,8 +941,8 @@ export default function Page() {
                     <path d="M2.5 20a6.5 6.5 0 0 1 13 0M16 4.5a3.5 3.5 0 0 1 0 7M18 14a6 6 0 0 1 4 6" />
                   </svg>
                 </span>
-                <h3>由一支互联团队打造</h3>
-                <p>战略、设计、开发和营销遵循同一个计划，因此渠道相互支持。</p>
+                <h3>一体化团队打造</h3>
+                <p>战略、设计、开发与营销围绕同一计划协同推进，各渠道相互支撑</p>
               </article>
             </div>
           </div>
@@ -1416,8 +1416,8 @@ export default function Page() {
               <div className="xcar-head">
                 <div>
                   <span className="eyebrow" data-fade="">适合的地方</span>
-                  <h2 data-split="">我们经常支持的行业。</h2>
-                  <p className="" style={{ marginTop: "14px", maxWidth: "520px", color: "var(--dark-mute)" }} data-fade="">每个行业都有自己的买家旅程。探索这项服务如何适应。</p>
+                  <h2 data-split="">我们服务的行业</h2>
+                  <p className="" style={{ marginTop: "14px", maxWidth: "520px", color: "var(--dark-mute)" }} data-fade="">每个行业都有独特用户决策路径，探索本服务如何匹配不同场景。</p>
                 </div>
                 {"\n  "}
                 <div className="xcar-nav">
@@ -1444,7 +1444,7 @@ export default function Page() {
                   </span>
                   <span className="xtag" style={{ margin: "22px 0 0" }}>行业</span>
                   <h3 style={{ marginTop: "8px" }}>制造业</h3>
-                  <p>以支持知情 B2B 对话的方式展示产品、生产能力和询价信息。</p>
+                  <p>清晰呈现产品、产能与询价信息，助力 B2B高效沟通</p>
                   <a className="xlink" href="/zh/industries/manufacturing/">
                     了解更多
                     <span className="vh">{" 关于制造"}</span>
@@ -1463,7 +1463,7 @@ export default function Page() {
                   </span>
                   <span className="xtag" style={{ margin: "22px 0 0" }}>行业</span>
                   <h3 style={{ marginTop: "8px" }}>建筑工程</h3>
-                  <p>向房主、开发商和商业买家提供有关您的服务、项目和流程的清晰信息。</p>
+                  <p>面向业主、开发商与商业客户，清晰呈现服务、项目与流程。</p>
                   <a className="xlink" href="/zh/industries/construction/">
                     了解更多
                     <span className="vh">{" 关于建筑"}</span>
@@ -1481,7 +1481,7 @@ export default function Page() {
                   </span>
                   <span className="xtag" style={{ margin: "22px 0 0" }}>行业</span>
                   <h3 style={{ marginTop: "8px" }}>律师事务所</h3>
-                  <p>清晰的执业领域介绍、搜索可见度和便捷的咨询渠道，有助于律所联系有法律需求的客户。</p>
+                  <p>清晰的执业领域介绍、更高搜索曝光与便捷咨询入口，助力律所触达有法律需求的客户。</p>
                   <a className="xlink" href="/zh/industries/law-firms/">
                     了解更多
                     <span className="vh">{" 关于律师事务所"}</span>
@@ -1523,9 +1523,9 @@ export default function Page() {
             <div className="xh">
               <div>
                 <span className="eyebrow" data-fade="">互联服务</span>
-                <h2 data-split="">一起工作效果更好。</h2>
+                <h2 data-split="">协同整合，效果更佳。</h2>
               </div>
-              <p data-fade="">更强大的数字化存在将正确的渠道聚集在一起。</p>
+              <p data-fade="">将合适渠道协同整合，构建更强线上数字影响力。</p>
             </div>
             <div className="xrel" data-stagger="">
               <a href="/zh/services/wordpress/">
