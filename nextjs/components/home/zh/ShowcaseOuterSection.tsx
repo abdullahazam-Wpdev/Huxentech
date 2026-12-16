@@ -21,113 +21,131 @@ export default function ShowcaseOuterSection() {
         {"\n  "}
         <div className="track" id="track">
           {"\n    "}
-          <a className="scard" href="/zh/work/kk-global-constructions/" target="_blank" rel="noopener">
-            <span className="ix">01</span>
-            <div className="shot">
-              <img src="/media/p1.webp" srcSet="/media/p1-480.webp 480w, /media/p1-720.webp 720w, /media/p1.webp 880w" sizes="(max-width: 700px) calc(100vw - 40px), 50vw" alt="KK Global Constructions 网站" width="880" height="587" loading="lazy" decoding="async" />
-            </div>
-            <div className="cap">
-              <div>
-                <h3>KK Global Constructions</h3>
-                <p className="cat">{"房地产开发·网站·SEO"}</p>
+          <div className="project-card showcase-project-card">
+            <a target="_blank" rel="noopener noreferrer" className="scard" href="https://kkglobalconstructions.com/">
+              <span className="ix">01</span>
+              <div className="shot">
+                <img src="/media/p1.webp" srcSet="/media/p1-480.webp 480w, /media/p1-720.webp 720w, /media/p1.webp 880w" sizes="(max-width: 700px) calc(100vw - 40px), 50vw" alt="KK Global Constructions 网站" width="880" height="587" loading="lazy" decoding="async" />
               </div>
-              <span className="go">
-                <svg>
-                  <use href="#ne" />
-                </svg>
-              </span>
-            </div>
-          </a>
+              <div className="cap">
+                <div>
+                  <h3>KK Global Constructions</h3>
+                  <span className="preview-label">预览网站 ↗</span>
+                  <p className="cat">{"房地产开发·网站·SEO"}</p>
+                </div>
+              </div>
+            </a>
+            <a className="project-detail" href="/zh/work/kk-global-constructions/" aria-label="查看案例详情：KK Global Constructions">
+              <svg viewBox="0 0 14 14" aria-hidden="true">
+                <path d="M3 11 11 3M4 3h7v7" strokeWidth="1.6" />
+              </svg>
+            </a>
+          </div>
           {"\n    "}
-          <a className="scard" href="/zh/work/kk-timbermax/" target="_blank" rel="noopener">
-            <span className="ix">02</span>
-            <div className="shot">
-              <img src="/media/p3.webp" srcSet="/media/p3-480.webp 480w, /media/p3-720.webp 720w, /media/p3.webp 880w" sizes="(max-width: 700px) calc(100vw - 40px), 50vw" alt="KK TimberMax 网站" width="880" height="587" loading="lazy" decoding="async" />
-            </div>
-            <div className="cap">
-              <div>
-                <h3>KK TimberMax</h3>
-                <p className="cat">{"木地板·网站·SEO"}</p>
+          <div className="project-card showcase-project-card">
+            <a target="_blank" rel="noopener noreferrer" className="scard" href="https://kktimbermax.com.au/">
+              <span className="ix">02</span>
+              <div className="shot">
+                <img src="/media/p3.webp" srcSet="/media/p3-480.webp 480w, /media/p3-720.webp 720w, /media/p3.webp 880w" sizes="(max-width: 700px) calc(100vw - 40px), 50vw" alt="KK TimberMax 网站" width="880" height="587" loading="lazy" decoding="async" />
               </div>
-              <span className="go">
-                <svg>
-                  <use href="#ne" />
-                </svg>
-              </span>
-            </div>
-          </a>
+              <div className="cap">
+                <div>
+                  <h3>KK TimberMax</h3>
+                  <span className="preview-label">预览网站 ↗</span>
+                  <p className="cat">{"木地板·网站·SEO"}</p>
+                </div>
+              </div>
+            </a>
+            <a className="project-detail" href="/zh/work/kk-timbermax/" aria-label="查看案例详情：KK TimberMax">
+              <svg viewBox="0 0 14 14" aria-hidden="true">
+                <path d="M3 11 11 3M4 3h7v7" strokeWidth="1.6" />
+              </svg>
+            </a>
+          </div>
           {"\n    "}
-          <a className="scard" href="/zh/work/fujian-jinkaili/" target="_blank" rel="noopener">
-            <span className="ix">03</span>
-            <div className="shot">
-              <img src="/media/p5.webp" srcSet="/media/p5-480.webp 480w, /media/p5-720.webp 720w, /media/p5.webp 880w" sizes="(max-width: 700px) calc(100vw - 40px), 50vw" alt="Fujian Jinkaili 网站" width="880" height="587" loading="lazy" decoding="async" />
-            </div>
-            <div className="cap">
-              <div>
-                <h3>Fujian Jinkaili</h3>
-                <p className="cat">{"卫生用品制造·网站"}</p>
+          <div className="project-card showcase-project-card">
+            <a target="_blank" rel="noopener noreferrer" className="scard" href="https://fjjinkaili.com/">
+              <span className="ix">03</span>
+              <div className="shot">
+                <img src="/media/p5.webp" srcSet="/media/p5-480.webp 480w, /media/p5-720.webp 720w, /media/p5.webp 880w" sizes="(max-width: 700px) calc(100vw - 40px), 50vw" alt="Fujian Jinkaili 网站" width="880" height="587" loading="lazy" decoding="async" />
               </div>
-              <span className="go">
-                <svg>
-                  <use href="#ne" />
-                </svg>
-              </span>
-            </div>
-          </a>
+              <div className="cap">
+                <div>
+                  <h3>Fujian Jinkaili</h3>
+                  <span className="preview-label">预览网站 ↗</span>
+                  <p className="cat">{"卫生用品制造·网站"}</p>
+                </div>
+              </div>
+            </a>
+            <a className="project-detail" href="/zh/work/fujian-jinkaili/" aria-label="查看案例详情：Fujian Jinkaili">
+              <svg viewBox="0 0 14 14" aria-hidden="true">
+                <path d="M3 11 11 3M4 3h7v7" strokeWidth="1.6" />
+              </svg>
+            </a>
+          </div>
           {"\n    "}
-          <a className="scard" href="/zh/work/statehive/" target="_blank" rel="noopener">
-            <span className="ix">04</span>
-            <div className="shot">
-              <img src="/media/p7.webp" srcSet="/media/p7-480.webp 480w, /media/p7-720.webp 720w, /media/p7.webp 880w" sizes="(max-width: 700px) calc(100vw - 40px), 50vw" alt="StateHive平台" width="880" height="587" loading="lazy" decoding="async" />
-            </div>
-            <div className="cap">
-              <div>
-                <h3>StateHive</h3>
-                <p className="cat">{"数字平台·网站开发"}</p>
+          <div className="project-card showcase-project-card">
+            <a target="_blank" rel="noopener noreferrer" className="scard" href="https://statehive.com/">
+              <span className="ix">04</span>
+              <div className="shot">
+                <img src="/media/p7.webp" srcSet="/media/p7-480.webp 480w, /media/p7-720.webp 720w, /media/p7.webp 880w" sizes="(max-width: 700px) calc(100vw - 40px), 50vw" alt="StateHive平台" width="880" height="587" loading="lazy" decoding="async" />
               </div>
-              <span className="go">
-                <svg>
-                  <use href="#ne" />
-                </svg>
-              </span>
-            </div>
-          </a>
+              <div className="cap">
+                <div>
+                  <h3>StateHive</h3>
+                  <span className="preview-label">预览网站 ↗</span>
+                  <p className="cat">{"数字平台·网站开发"}</p>
+                </div>
+              </div>
+            </a>
+            <a className="project-detail" href="/zh/work/statehive/" aria-label="查看案例详情：StateHive">
+              <svg viewBox="0 0 14 14" aria-hidden="true">
+                <path d="M3 11 11 3M4 3h7v7" strokeWidth="1.6" />
+              </svg>
+            </a>
+          </div>
           {"\n    "}
-          <a className="scard" href="/zh/work/lumina-blooms/" target="_blank" rel="noopener">
-            <span className="ix">05</span>
-            <div className="shot">
-              <img src="/media/p11.webp" srcSet="/media/p11-480.webp 480w, /media/p11-720.webp 720w, /media/p11.webp 880w" sizes="(max-width: 700px) calc(100vw - 40px), 50vw" alt="Lumina Blooms 电子商务网站" width="880" height="587" loading="lazy" decoding="async" />
-            </div>
-            <div className="cap">
-              <div>
-                <h3>Lumina Blooms</h3>
-                <p className="cat">{"鲜花礼品·电商"}</p>
+          <div className="project-card showcase-project-card">
+            <a target="_blank" rel="noopener noreferrer" className="scard" href="https://luminabloomsyp.com/">
+              <span className="ix">05</span>
+              <div className="shot">
+                <img src="/media/p11.webp" srcSet="/media/p11-480.webp 480w, /media/p11-720.webp 720w, /media/p11.webp 880w" sizes="(max-width: 700px) calc(100vw - 40px), 50vw" alt="Lumina Blooms 电子商务网站" width="880" height="587" loading="lazy" decoding="async" />
               </div>
-              <span className="go">
-                <svg>
-                  <use href="#ne" />
-                </svg>
-              </span>
-            </div>
-          </a>
+              <div className="cap">
+                <div>
+                  <h3>Lumina Blooms</h3>
+                  <span className="preview-label">预览网站 ↗</span>
+                  <p className="cat">{"鲜花礼品·电商"}</p>
+                </div>
+              </div>
+            </a>
+            <a className="project-detail" href="/zh/work/lumina-blooms/" aria-label="查看案例详情：Lumina Blooms">
+              <svg viewBox="0 0 14 14" aria-hidden="true">
+                <path d="M3 11 11 3M4 3h7v7" strokeWidth="1.6" />
+              </svg>
+            </a>
+          </div>
           {"\n    "}
-          <a className="scard" href="/zh/work/voltbridge-auto/" target="_blank" rel="noopener">
-            <span className="ix">06</span>
-            <div className="shot">
-              <img src="/media/p18.webp" srcSet="/media/p18-480.webp 480w, /media/p18-720.webp 720w, /media/p18.webp 880w" sizes="(max-width: 700px) calc(100vw - 40px), 50vw" alt="VoltBridge 汽车网站" width="880" height="587" loading="lazy" decoding="async" />
-            </div>
-            <div className="cap">
-              <div>
-                <h3>VoltBridge Auto</h3>
-                <p className="cat">{"电动汽车出口·网站·SEO"}</p>
+          <div className="project-card showcase-project-card">
+            <a target="_blank" rel="noopener noreferrer" className="scard" href="https://vbgauto.com/">
+              <span className="ix">06</span>
+              <div className="shot">
+                <img src="/media/p18.webp" srcSet="/media/p18-480.webp 480w, /media/p18-720.webp 720w, /media/p18.webp 880w" sizes="(max-width: 700px) calc(100vw - 40px), 50vw" alt="VoltBridge 汽车网站" width="880" height="587" loading="lazy" decoding="async" />
               </div>
-              <span className="go">
-                <svg>
-                  <use href="#ne" />
-                </svg>
-              </span>
-            </div>
-          </a>
+              <div className="cap">
+                <div>
+                  <h3>VoltBridge Auto</h3>
+                  <span className="preview-label">预览网站 ↗</span>
+                  <p className="cat">{"电动汽车出口·网站·SEO"}</p>
+                </div>
+              </div>
+            </a>
+            <a className="project-detail" href="/zh/work/voltbridge-auto/" aria-label="查看案例详情：VoltBridge Auto">
+              <svg viewBox="0 0 14 14" aria-hidden="true">
+                <path d="M3 11 11 3M4 3h7v7" strokeWidth="1.6" />
+              </svg>
+            </a>
+          </div>
           {"\n    "}
           <a className="scard sc-cta" href="/zh/work/">
             {"\n      "}

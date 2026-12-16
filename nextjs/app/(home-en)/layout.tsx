@@ -3,6 +3,7 @@ import type { Metadata, Viewport } from "next";
 import "@/styles/home/base.css";
 import "@/styles/home/shared-nav.css";
 import "@/styles/home/mobile-v2.css";
+import "@/styles/home/project-actions.css";
 import RootShell from "@/components/shell/RootShell";
 import SvgDefs from "@/components/chrome/SvgDefs";
 import FieldCanvas from "@/components/chrome/FieldCanvas";

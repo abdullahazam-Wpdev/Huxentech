@@ -430,7 +430,7 @@ for (const [loc, list] of [['En', HOME_EN], ['Zh', HOME_ZH]]) {
 const H0 = pages.find((p) => p.file === 'index.html').h;
 const HZ = pages.find((p) => p.file === 'zh/index.html').h;
 if (JSON.stringify(H0.styles) !== JSON.stringify(HZ.styles)) throw new Error('homepage style blocks differ between locales');
-const styleNames = ['base.css', 'shared-nav.css', 'mobile-v2.css'];
+const styleNames = ['base.css', 'shared-nav.css', 'mobile-v2.css', 'project-actions.css'];
 H0.styles.forEach((s, i) => out(`styles/home/${styleNames[i]}`, `/* Copied verbatim from the original index.html <style${s.id ? ` id="${s.id}"` : ''}> block. */\n${s.css}`));
 const enCss = pages.find((p) => p.group === 'en').h.css;
 if (enCss.length !== 1) throw new Error('expected one English stylesheet');
@@ -443,7 +443,7 @@ const fontPreload = `<link rel="preload" href="/assets/fonts/dmsans-latin.woff2"
 for (const [g, d] of Object.entries(GROUPS)) {
   const imports = [];
   if (d.kind === 'home') imports.push(...styleNames.map((s) => `@/styles/home/${s}`));
-  if (d.kind === 'en' || d.kind === 'zh-xp') imports.push('@/styles/en/site.css');
+  if (d.kind === 'en' || d.kind === 'zh-xp') imports.push('@/styles/en/site.css', '@/styles/home/project-actions.css');
   if (d.kind === 'zh') imports.push(...(d.order || [...ZH_BASE, ...(d.extra || [])]).map((s) => `@/styles/zh/${s}`));
   const L = (d.locale === 'zh' ? 'Zh' : 'En');
   let head, before, after, runtime, chromeImports;
