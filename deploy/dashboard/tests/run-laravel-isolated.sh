@@ -10,7 +10,9 @@ cleanup() {
 }
 trap cleanup EXIT
 mkdir "$task_dir/app" "$task_dir/site" "$task_dir/revisions"
-mkdir "$task_dir/site/media"
+mkdir -p "$task_dir/site/media" "$task_dir/site/work" "$task_dir/site/services"
+printf "<html><body>Work</body></html>" > "$task_dir/site/work/index.html"
+printf "<html><body>Service</body></html>" > "$task_dir/site/services/index.html"
 cp -a "$source_app"/artisan "$source_app"/app "$source_app"/bootstrap "$source_app"/config "$source_app"/database "$source_app"/resources "$source_app"/routes "$source_app"/vendor "$source_app"/composer.json "$task_dir/app/"
 cd "$task_dir/app"
 mkdir -p storage/framework/cache/data storage/framework/sessions storage/framework/views storage/logs app/Support/HuxenDashboard resources/views/admin/website tests
@@ -18,6 +20,7 @@ cp "$package_dir/src/PageText.php" "$package_dir/src/PageSeo.php" "$package_dir/
 cp "$package_dir/src/WebsiteController.php" app/Http/Controllers/Admin/
 cp "$package_dir/views/"*.blade.php resources/views/admin/website/
 cp "$package_dir/routes.php" routes/website.php
+python3 -c 'from pathlib import Path; p=Path("resources/views/admin/layout.blade.php"); s=p.read_text(); marker="    @stack(\x27styles\x27)\n</head>"; assert marker in s; s=s.replace(marker,"    @stack(\x27styles\x27)\n    @include(\x27admin.website.admin-theme\x27)\n</head>",1); marker="            @yield(\x27content\x27)"; assert marker in s; p.write_text(s.replace(marker,"            @include(\x27admin.website.legacy-notice\x27)\n"+marker,1))'
 cp "$package_dir/tests/LaravelIntegrationTest.php" tests/
 python3 -c 'from pathlib import Path; p=Path("routes/web.php"); s=p.read_text(); marker="Route::get(\047/{path?}\047"; assert marker in s; p.write_text(s.replace(marker,"require __DIR__ . \047/website.php\047;\n"+marker,1))'
 touch database/test.sqlite

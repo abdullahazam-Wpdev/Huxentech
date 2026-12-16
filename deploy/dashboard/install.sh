@@ -65,9 +65,12 @@ nav='''@if ($isAdmin || $authRole === 'Admin')
                     </div>
                     @endif
                     '''
-layout.write_text(s.replace(marker,nav+marker,1))
+s=s.replace(marker,nav+marker,1)
+s=s.replace("    @stack('styles')\n</head>","    @stack('styles')\n    @include('admin.website.admin-theme')\n</head>",1)
+s=s.replace("            @yield('content')","            @include('admin.website.legacy-notice')\n            @yield('content')",1)
+layout.write_text(s)
 PY
-(cd "$app_dir" && php artisan route:clear >/dev/null && php artisan view:clear >/dev/null && php artisan route:list --path=admin/website --json | php -r '$r=json_decode(stream_get_contents(STDIN),true); if(count($r)!==5)exit(1);')
+(cd "$app_dir" && php artisan route:clear >/dev/null && php artisan view:clear >/dev/null && php artisan route:list --path=admin/website --json | php -r '$r=json_decode(stream_get_contents(STDIN),true); if(count($r)!==7)exit(1);')
 systemctl daemon-reload
 systemctl enable --now huxentech-publisher.service >/dev/null
 systemctl is-active --quiet huxentech-publisher.service

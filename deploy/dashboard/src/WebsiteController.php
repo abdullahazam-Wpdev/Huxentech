@@ -30,7 +30,17 @@ final class WebsiteController extends Controller
     {
         $this->authorizeAdmin($request);
         $pages = $publisher->request(['action' => 'list']);
-        return view('admin.website.index', ['pages' => $pages]);
+        $section = $request->query('section', 'all');
+        if (! in_array($section, ['all', 'works', 'services'], true)) {
+            $section = 'all';
+        }
+        if ($section !== 'all') {
+            $prefix = $section === 'works' ? 'work/' : 'services/';
+            $pages = array_values(array_filter($pages, function ($path) use ($prefix) {
+                return str_starts_with($path, $prefix) || str_starts_with($path, 'zh/' . $prefix);
+            }));
+        }
+        return view('admin.website.index', compact('pages', 'section'));
     }
 
     public function overview(Request $request, PublisherClient $publisher)

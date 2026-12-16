@@ -84,6 +84,14 @@ try {
     if (! str_contains($error->getMessage(), 'valid JPEG')) { throw $error; }
 }
 unlink($imagePath);
+$worksList = $call('GET', '/admin/website?section=works');
+$servicesList = $call('GET', '/admin/website?section=services');
+if ($worksList->getStatusCode() !== 200 || ! str_contains($worksList->getContent(), 'Live works') || ! str_contains($worksList->getContent(), '/work/') || str_contains($worksList->getContent(), '/services/</strong>')) {
+    throw new RuntimeException('Live works filter did not select work pages.');
+}
+if ($servicesList->getStatusCode() !== 200 || ! str_contains($servicesList->getContent(), 'Live services') || ! str_contains($servicesList->getContent(), '/services/') || str_contains($servicesList->getContent(), '/work/</strong>')) {
+    throw new RuntimeException('Live services filter did not select service pages.');
+}
 $overview = $call('GET', '/admin/website/overview');
 if ($overview->getStatusCode() !== 200 || ! str_contains($overview->getContent(), 'inquiry@example.invalid') || str_contains($overview->getContent(), 'other@example.invalid') || ! str_contains($overview->getContent(), 'Published pages') || ! str_contains($overview->getContent(), 'Chinese pages')) {
     throw new RuntimeException('Inquiry overview did not filter the CRM records correctly.');
