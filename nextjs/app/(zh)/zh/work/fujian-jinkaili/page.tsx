@@ -438,7 +438,7 @@ export default function Page() {
             {"\n    "}
             <div className="xb-visual">
               <div className="xshot">
-                <img src="/media/p5.webp" srcSet="/media/p5-480.webp 480w, /media/p5-720.webp 720w, /media/p5.webp 880w" sizes="(max-width: 700px) 100vw, 50vw" alt="Fujian Jinkaili 网站预览" width="880" height="587" data-parallax="" />
+                <img src="/media/p5.webp" srcSet="/media/p5-480.webp 480w, /media/p5-720.webp 720w, /media/p5.webp 880w" sizes="(max-width: 700px) calc(100vw - 40px), 50vw" alt="Fujian Jinkaili 网站预览" width="880" height="587" data-parallax="" />
               </div>
               <div className="xfloat f1">
                 <i>✦</i>
@@ -508,7 +508,7 @@ export default function Page() {
             </div>
             <div className="xsplit">
               <figure className="xframe xclip" style={{ margin: "0" }}>
-                <img src="/media/p5.webp" srcSet="/media/p5-480.webp 480w, /media/p5-720.webp 720w, /media/p5.webp 880w" sizes="(max-width: 700px) 100vw, 50vw" alt="Fujian Jinkaili网站" loading="lazy" data-parallax="" />
+                <img src="/media/p5.webp" srcSet="/media/p5-480.webp 480w, /media/p5-720.webp 720w, /media/p5.webp 880w" sizes="(max-width: 700px) calc(100vw - 40px), 50vw" alt="Fujian Jinkaili网站" loading="lazy" data-parallax="" />
                 <figcaption>Fujian Jinkaili</figcaption>
               </figure>
               {"\n      "}
@@ -606,15 +606,15 @@ export default function Page() {
               </div>
             </div>
             <figure className="xframe xclip" style={{ aspectRatio: "16/8", margin: "0" }}>
-              <img src="/media/p5.webp" srcSet="/media/p5-480.webp 480w, /media/p5-720.webp 720w, /media/p5.webp 880w" sizes="(max-width: 700px) 100vw, 50vw" alt="Fujian Jinkaili网站" loading="lazy" data-parallax="" />
+              <img src="/media/p5.webp" srcSet="/media/p5-480.webp 480w, /media/p5-720.webp 720w, /media/p5.webp 880w" sizes="(max-width: 700px) calc(100vw - 40px), 50vw" alt="Fujian Jinkaili网站" loading="lazy" data-parallax="" />
             </figure>
             {"\n      "}
             <div className="xg c2" style={{ marginTop: "16px" }}>
               <figure className="xframe" style={{ margin: "0" }}>
-                <img src="/media/p5.webp" srcSet="/media/p5-480.webp 480w, /media/p5-720.webp 720w, /media/p5.webp 880w" sizes="(max-width: 700px) 100vw, 50vw" alt="" loading="lazy" style={{ transform: "scale(1.6)", transformOrigin: "20% 30%" }} />
+                <img src="/media/p5.webp" srcSet="/media/p5-480.webp 480w, /media/p5-720.webp 720w, /media/p5.webp 880w" sizes="(max-width: 700px) calc(100vw - 40px), 50vw" alt="" loading="lazy" style={{ transform: "scale(1.6)", transformOrigin: "20% 30%" }} />
               </figure>
               <figure className="xframe" style={{ margin: "0" }}>
-                <img src="/media/p5.webp" srcSet="/media/p5-480.webp 480w, /media/p5-720.webp 720w, /media/p5.webp 880w" sizes="(max-width: 700px) 100vw, 50vw" alt="" loading="lazy" style={{ transform: "scale(1.6)", transformOrigin: "80% 60%" }} />
+                <img src="/media/p5.webp" srcSet="/media/p5-480.webp 480w, /media/p5-720.webp 720w, /media/p5.webp 880w" sizes="(max-width: 700px) calc(100vw - 40px), 50vw" alt="" loading="lazy" style={{ transform: "scale(1.6)", transformOrigin: "80% 60%" }} />
               </figure>
             </div>
           </div>
@@ -714,7 +714,7 @@ export default function Page() {
               <div className="xcar-track">
                 <a className="xcard xspot" href="/zh/work/kk-global-constructions/" style={{ padding: "0", display: "block" }}>
                   <div className="xframe" style={{ borderRadius: "0", aspectRatio: "16/10", boxShadow: "none" }}>
-                    <img src="/media/p1.webp" srcSet="/media/p1-480.webp 480w, /media/p1-720.webp 720w, /media/p1.webp 880w" sizes="(max-width: 700px) 100vw, 50vw" alt="" loading="lazy" />
+                    <img src="/media/p1.webp" srcSet="/media/p1-480.webp 480w, /media/p1-720.webp 720w, /media/p1.webp 880w" sizes="(max-width: 700px) calc(100vw - 40px), 50vw" alt="" loading="lazy" />
                   </div>
                   <div style={{ padding: "22px" }}>
                     <span className="xtag">建筑和房地产开发</span>
@@ -723,7 +723,7 @@ export default function Page() {
                 </a>
                 <a className="xcard xspot" href="/zh/work/kk-timbermax/" style={{ padding: "0", display: "block" }}>
                   <div className="xframe" style={{ borderRadius: "0", aspectRatio: "16/10", boxShadow: "none" }}>
-                    <img src="/media/p3.webp" srcSet="/media/p3-480.webp 480w, /media/p3-720.webp 720w, /media/p3.webp 880w" sizes="(max-width: 700px) 100vw, 50vw" alt="" loading="lazy" />
+                    <img src="/media/p3.webp" srcSet="/media/p3-480.webp 480w, /media/p3-720.webp 720w, /media/p3.webp 880w" sizes="(max-width: 700px) calc(100vw - 40px), 50vw" alt="" loading="lazy" />
                   </div>
                   <div style={{ padding: "22px" }}>
                     <span className="xtag">木地板</span>
@@ -732,7 +732,7 @@ export default function Page() {
                 </a>
                 <a className="xcard xspot" href="/zh/work/statehive/" style={{ padding: "0", display: "block" }}>
                   <div className="xframe" style={{ borderRadius: "0", aspectRatio: "16/10", boxShadow: "none" }}>
-                    <img src="/media/p7.webp" srcSet="/media/p7-480.webp 480w, /media/p7-720.webp 720w, /media/p7.webp 880w" sizes="(max-width: 700px) 100vw, 50vw" alt="" loading="lazy" />
+                    <img src="/media/p7.webp" srcSet="/media/p7-480.webp 480w, /media/p7-720.webp 720w, /media/p7.webp 880w" sizes="(max-width: 700px) calc(100vw - 40px), 50vw" alt="" loading="lazy" />
                   </div>
                   <div style={{ padding: "22px" }}>
                     <span className="xtag">数字平台</span>
@@ -741,7 +741,7 @@ export default function Page() {
                 </a>
                 <a className="xcard xspot" href="/zh/work/lumina-blooms/" style={{ padding: "0", display: "block" }}>
                   <div className="xframe" style={{ borderRadius: "0", aspectRatio: "16/10", boxShadow: "none" }}>
-                    <img src="/media/p11.webp" srcSet="/media/p11-480.webp 480w, /media/p11-720.webp 720w, /media/p11.webp 880w" sizes="(max-width: 700px) 100vw, 50vw" alt="" loading="lazy" />
+                    <img src="/media/p11.webp" srcSet="/media/p11-480.webp 480w, /media/p11-720.webp 720w, /media/p11.webp 880w" sizes="(max-width: 700px) calc(100vw - 40px), 50vw" alt="" loading="lazy" />
                   </div>
                   <div style={{ padding: "22px" }}>
                     <span className="xtag">永生花和鲜花礼品</span>
@@ -750,7 +750,7 @@ export default function Page() {
                 </a>
                 <a className="xcard xspot" href="/zh/work/voltbridge-auto/" style={{ padding: "0", display: "block" }}>
                   <div className="xframe" style={{ borderRadius: "0", aspectRatio: "16/10", boxShadow: "none" }}>
-                    <img src="/media/p18.webp" srcSet="/media/p18-480.webp 480w, /media/p18-720.webp 720w, /media/p18.webp 880w" sizes="(max-width: 700px) 100vw, 50vw" alt="" loading="lazy" />
+                    <img src="/media/p18.webp" srcSet="/media/p18-480.webp 480w, /media/p18-720.webp 720w, /media/p18.webp 880w" sizes="(max-width: 700px) calc(100vw - 40px), 50vw" alt="" loading="lazy" />
                   </div>
                   <div style={{ padding: "22px" }}>
                     <span className="xtag">汽车和电动汽车出口</span>
