@@ -1,8 +1,7 @@
-@extends('admin.layout')
+@extends('admin.website.layout')
 @section('title', 'Website pages')
 @section('heading', 'Website pages')
 @section('content')
-@include('admin.website.mobile')
 <style>
 .site-pages{max-width:1200px}.site-pages-head{display:flex;align-items:start;justify-content:space-between;gap:1.5rem;margin:0 0 1.5rem}.site-pages-head p,.site-pages-muted{color:#475569;line-height:1.55;margin:.4rem 0 0}.site-pages-head a,.site-pages-actions a{color:#14558a;font-weight:600;text-decoration:none}.site-pages-head a:hover,.site-pages-actions a:hover{text-decoration:underline}.site-pages-tools{display:flex;align-items:end;gap:1rem;flex-wrap:wrap;padding-bottom:1.3rem;border-bottom:1px solid #e2e8f0}.site-pages-control{display:grid;gap:.4rem;font-size:.85rem;font-weight:600;color:#334155}.site-pages-control.search{flex:1;min-width:15rem}.site-pages-control input,.site-pages-control select{width:100%;padding:.7rem .8rem;border:1px solid #cbd5e1;border-radius:.4rem;background:white;font:inherit;font-weight:400;color:#0f172a}.site-pages-control input:focus-visible,.site-pages-control select:focus-visible{outline:2px solid #0284c7;outline-offset:2px}.site-page{display:flex;gap:1rem;align-items:center;justify-content:space-between;padding:1rem 0;border-bottom:1px solid #e2e8f0}.site-page[hidden]{display:none}.site-page:last-child{border:0}.site-page small{display:block;color:#64748b;margin-top:.3rem}.site-pages-actions{display:flex;gap:1.5rem;white-space:nowrap;font-size:.9rem}.site-pages-count{color:#475569;font-size:.85rem;margin:1rem 0 .25rem}.site-pages-empty{padding:2rem 0;color:#475569}@media(max-width:600px){.site-pages-head,.site-page{align-items:flex-start;flex-direction:column}.site-pages-actions{gap:1rem}}
 </style>

@@ -1,35 +1,30 @@
-@extends('admin.layout')
+@extends('admin.website.layout')
 @section('title', 'Website overview')
 @section('heading', 'Website overview')
 @section('content')
-@include('admin.website.mobile')
 <style>
-.site-overview{max-width:1300px}.site-overview-intro{display:flex;justify-content:space-between;align-items:flex-start;gap:1rem;margin-bottom:1.4rem}.site-overview-intro p,.site-overview-copy{color:#475569;line-height:1.55;margin:.35rem 0}.site-overview-button{display:inline-flex;align-items:center;background:#0f172a;color:#fff;text-decoration:none;padding:.7rem 1rem;border-radius:.4rem;font-size:.875rem;font-weight:600}.site-overview-button:hover{background:#1e293b}.site-overview-grid{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(17rem,1fr);gap:1rem}.site-overview-number{font-size:2.6rem;font-weight:700;letter-spacing:-.03em;margin:.7rem 0 0}.site-chart{display:flex;align-items:end;gap:.4rem;height:9rem;border-bottom:1px solid #cbd5e1;margin-top:1.4rem}.site-chart-col{display:flex;align-items:end;flex:1;min-width:0;height:100%}.site-chart-bar{background:#256a8c;width:100%;min-height:0;border-radius:.2rem .2rem 0 0}.site-chart-caption{display:flex;justify-content:space-between;color:#475569;font-size:.8rem;margin-top:.5rem}.site-overview-table{width:100%;border-collapse:collapse;text-align:left}.site-overview-table td,.site-overview-table th{border-bottom:1px solid #e2e8f0;padding:.85rem .5rem}.site-overview-table td{color:#334155}.site-overview-table th{font-size:.8rem;color:#475569}.site-overview-link{display:block;text-decoration:none;color:#0f172a;border-bottom:1px solid #e2e8f0;padding:1rem 0;font-weight:600}.site-overview-link span{display:block;color:#475569;font-weight:400;font-size:.85rem;margin-top:.3rem}.site-overview-link:hover{color:#0369a1}.site-overview-section-head{display:flex;align-items:baseline;justify-content:space-between;gap:1rem}.site-overview-tag{font-size:.8rem;color:#475569}.site-overview a:focus-visible{outline:2px solid #0284c7;outline-offset:3px}@media(max-width:800px){.site-overview-grid{grid-template-columns:1fr}.site-overview-scroll{overflow-x:auto}.site-overview-intro{flex-direction:column}}
+.overview-welcome{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:20px}.overview-welcome h2{font-size:20px;letter-spacing:-.035em;margin:0 0 5px}.overview-welcome p,.overview-muted{color:#71716b;margin:0;line-height:1.5}.overview-action{background:#252523;color:#fff;text-decoration:none;border-radius:8px;font-size:13px;font-weight:600;padding:11px 16px;white-space:nowrap}.overview-action:hover{background:#494940}.overview-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:13px;margin-bottom:16px}.overview-stat{background:#fff;border:1px solid #e8e8e4;border-radius:12px;padding:18px 20px;min-width:0}.overview-stat-label{font-size:12px;font-weight:600;color:#62625d}.overview-stat-value{font-size:30px;letter-spacing:-.04em;line-height:1.1;font-weight:700;margin:12px 0 5px;font-variant-numeric:tabular-nums}.overview-stat-detail{font-size:12px;color:#7b7b74}.overview-grid{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(255px,1fr);gap:16px}.overview-panel{background:#fff;border:1px solid #e8e8e4;border-radius:13px;padding:22px;margin-bottom:16px;min-width:0}.overview-panel-header{display:flex;align-items:start;justify-content:space-between;gap:15px}.overview-panel h2{font-size:15px;letter-spacing:-.02em;margin:0 0 5px}.overview-tag{color:#777770;font-size:12px;white-space:nowrap}.overview-chart{display:flex;align-items:end;gap:clamp(4px,1vw,15px);height:190px;margin:24px 0 8px;border-bottom:1px solid #deded9;background:repeating-linear-gradient(to top,transparent 0,transparent calc(25% - 1px),#f1f1ee calc(25% - 1px),#f1f1ee 25%)}.overview-chart-col{flex:1;min-width:0;height:100%;display:flex;align-items:end}.overview-chart-bar{width:100%;background:#ed843b;border-radius:4px 4px 0 0}.overview-chart-dates{display:flex;justify-content:space-between;color:#777770;font-size:11px}.overview-empty{padding:24px 0;color:#74746e;font-size:13px}.overview-links{margin-top:7px}.overview-link{display:flex;align-items:center;justify-content:space-between;gap:15px;padding:15px 0;border-bottom:1px solid #ededeb;text-decoration:none;font-weight:650}.overview-link:hover{color:#c55a18}.overview-link small{display:block;margin-top:4px;font-size:12px;color:#777770;font-weight:400}.overview-link b{font-size:16px;font-weight:400}.overview-analytics{margin-top:20px;padding:14px;border-radius:9px;background:#f7f7f4;font-size:12px;line-height:1.55;color:#666660}.overview-analytics strong{display:block;color:#343430;font-size:13px;margin-bottom:4px}.overview-table-wrap{overflow-x:auto}.overview-table{border-collapse:collapse;width:100%;text-align:left;font-size:13px;min-width:580px}.overview-table th{background:#f6f6f4;color:#70706a;font-size:11px;font-weight:600}.overview-table th,.overview-table td{padding:13px 12px;border-bottom:1px solid #ededeb}.overview-table td{color:#4b4b46}.overview-table td:first-child{font-weight:650;color:#2c2c29}.overview-status{display:inline-block;background:#f7eee7;color:#9f4e19;border-radius:5px;padding:4px 7px;font-size:11px}.overview-table time{font-variant-numeric:tabular-nums}@media(max-width:1100px){.overview-stats{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:800px){.overview-grid{grid-template-columns:1fr}.overview-welcome{align-items:start;flex-direction:column}}@media(max-width:450px){.overview-stat{padding:14px}.overview-stat-value{font-size:24px}}
 </style>
-<div class="site-overview">
-    <div class="site-overview-intro"><div><p>Manage your website content and see recent contact inquiries in one place.</p></div><a class="site-overview-button" href="https://www.huxentech.com/" target="_blank" rel="noopener noreferrer">View live website ↗</a></div>
-    <div class="site-overview-grid">
-        <section class="card">
-            <div class="site-overview-section-head"><h2>Website inquiries</h2><span class="site-overview-tag">Last 14 days</span></div>
-            <p class="site-overview-copy">Contact form records in your CRM, including any test submissions.</p>
-            <div class="site-overview-number">{{ number_format($total) }}</div><p class="site-overview-copy">Total inquiries</p>
-            @php($maximum = max(1, max($days)))
-            <div class="site-chart" role="img" aria-label="Contact form inquiries over the last 14 days">
-                @foreach ($days as $date => $count)<div class="site-chart-col" title="{{ $date }}: {{ $count }}"><div class="site-chart-bar" style="height:{{ $count ? max(2, round($count / $maximum * 100)) : 0 }}%"></div></div>@endforeach
-            </div>
-            <div class="site-chart-caption"><span>{{ array_key_first($days) }}</span><span>{{ array_key_last($days) }}</span></div>
-        </section>
-        <section class="card">
-            <h2>Manage your website</h2>
-            <a class="site-overview-link" href="{{ route('admin.website.index') }}">Pages and SEO →<span>Edit English and Chinese page content</span></a>
-            <a class="site-overview-link" href="{{ route('admin.website.media') }}">Media library →<span>Upload and find website images</span></a>
-            <h2 style="margin-top:1.5rem">Visits and clicks</h2><p class="site-overview-copy">Analytics is not connected yet.</p>
-        </section>
-    </div>
-    <section class="card site-overview-scroll">
-        <div class="site-overview-section-head"><h2>Recent inquiries</h2><span class="site-overview-tag">Latest 8</span></div>
-        @if ($recent->isEmpty()) <p class="site-overview-copy">No contact form inquiries found.</p>
-        @else <table class="site-overview-table"><thead><tr><th>Name</th><th>Email</th><th>Status</th><th>Received</th></tr></thead><tbody>@foreach ($recent as $inquiry)<tr><td>{{ $inquiry->name }}</td><td>{{ $inquiry->email }}</td><td>{{ $inquiry->getRawOriginal('status') }}</td><td>{{ $inquiry->created_at?->format('Y-m-d H:i') }}</td></tr>@endforeach</tbody></table> @endif
-    </section>
+<div class="overview-welcome"><div><h2>Welcome back, {{ auth()->user()->name ?: 'Administrator' }}</h2><p>Here’s what’s happening across your website.</p></div><a class="overview-action" href="{{ route('admin.website.index') }}">Manage pages →</a></div>
+<div class="overview-stats" aria-label="Website summary">
+ <div class="overview-stat"><div class="overview-stat-label">Published pages</div><div class="overview-stat-value">{{ number_format(count($pages)) }}</div><div class="overview-stat-detail">English and Chinese</div></div>
+ <div class="overview-stat"><div class="overview-stat-label">English pages</div><div class="overview-stat-value">{{ number_format(count($pages) - $chinesePages) }}</div><div class="overview-stat-detail">Available to edit</div></div>
+ <div class="overview-stat"><div class="overview-stat-label">Chinese pages</div><div class="overview-stat-value">{{ number_format($chinesePages) }}</div><div class="overview-stat-detail">Available to edit</div></div>
+ <div class="overview-stat"><div class="overview-stat-label">Website inquiries</div><div class="overview-stat-value">{{ number_format($total) }}</div><div class="overview-stat-detail">All time · includes tests</div></div>
 </div>
+<div class="overview-grid">
+ <section class="overview-panel"><div class="overview-panel-header"><div><h2>Inquiry activity</h2><p class="overview-muted">Contact form submissions over the last 14 days.</p></div><span class="overview-tag">{{ array_sum($days) }} received</span></div>
+  @php($maximum = max(1, max($days)))
+  <div class="overview-chart" role="img" aria-label="Contact form inquiries over the last 14 days">@foreach($days as $date => $count)<div class="overview-chart-col" title="{{ $date }}: {{ $count }}"><div class="overview-chart-bar" style="height:{{ $count ? max(2, round($count / $maximum * 100)) : 0 }}%"></div></div>@endforeach</div>
+  <div class="overview-chart-dates"><span>{{ array_key_first($days) }}</span><span>{{ array_key_last($days) }}</span></div>
+ </section>
+ <section class="overview-panel"><h2>Quick access</h2><p class="overview-muted">Keep your website up to date.</p><div class="overview-links">
+  <a class="overview-link" href="{{ route('admin.website.index') }}"><span>Pages &amp; SEO<small>Edit content in both languages</small></span><b>↗</b></a>
+  <a class="overview-link" href="{{ route('admin.website.media') }}"><span>Media library<small>Upload and find website images</small></span><b>↗</b></a>
+ </div><div class="overview-analytics"><strong>Visits and clicks</strong>Analytics is not connected yet.</div></section>
+</div>
+<section class="overview-panel overview-table-wrap"><div class="overview-panel-header"><div><h2>Recent inquiries</h2><p class="overview-muted">Latest contact form records from your CRM.</p></div><span class="overview-tag">Latest 8</span></div>
+ @if($recent->isEmpty())<p class="overview-empty">No contact form inquiries found yet.</p>
+ @else <table class="overview-table"><thead><tr><th>Name</th><th>Email</th><th>Status</th><th>Received</th></tr></thead><tbody>@foreach($recent as $inquiry)<tr><td>{{ $inquiry->name }}</td><td>{{ $inquiry->email }}</td><td><span class="overview-status">{{ $inquiry->getRawOriginal('status') }}</span></td><td><time>{{ $inquiry->created_at?->format('Y-m-d H:i') }}</time></td></tr>@endforeach</tbody></table>@endif
+</section>
 @endsection

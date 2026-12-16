@@ -12,3 +12,5 @@ The repository is now connected to the VPS by the `huxentech-github-deploy.timer
 
 
 On 2026-12-16 the website dashboard received a desktop-focused usability update: page search and language filters, direct live-page links, editor section navigation and unsaved-change warnings. The isolated publisher and access tests passed, desktop interactions were checked in a rendered test page, and the administrator account was used to verify the live overview, page list and editor. The larger CMS and analytics limitations above remain open.
+
+On 2026-12-16 the website dashboard received a light desktop workspace redesign, with real page and inquiry counts, activity chart, quick links, and a shared navigation shell for the website editor and media library. The existing separate CRM/admin tools retain their own layout. The isolated access, upload, publishing and restore checks passed, and the live website dashboard pages were checked using the administrator account.

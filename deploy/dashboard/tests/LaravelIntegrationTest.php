@@ -85,7 +85,7 @@ try {
 }
 unlink($imagePath);
 $overview = $call('GET', '/admin/website/overview');
-if ($overview->getStatusCode() !== 200 || ! str_contains($overview->getContent(), 'inquiry@example.invalid') || str_contains($overview->getContent(), 'other@example.invalid')) {
+if ($overview->getStatusCode() !== 200 || ! str_contains($overview->getContent(), 'inquiry@example.invalid') || str_contains($overview->getContent(), 'other@example.invalid') || ! str_contains($overview->getContent(), 'Published pages') || ! str_contains($overview->getContent(), 'Chinese pages')) {
     throw new RuntimeException('Inquiry overview did not filter the CRM records correctly.');
 }
 if (getenv('HUXEN_TEST_RENDER')) {

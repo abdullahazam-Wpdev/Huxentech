@@ -1,8 +1,7 @@
-@extends('admin.layout')
+@extends('admin.website.layout')
 @section('title', 'Edit website page')
 @section('heading', 'Edit website page')
 @section('content')
-@include('admin.website.mobile')
 <style>
 .site-editor-field[hidden]{display:none}.site-editor-nav{display:flex;gap:.5rem;flex-wrap:wrap;margin:0 0 1rem}.site-editor-nav a{padding:.55rem .8rem;border:1px solid #cbd5e1;border-radius:.4rem;color:#164e75;text-decoration:none;font-weight:600;font-size:.85rem}.site-editor-nav a:hover{background:#f1f5f9}.site-editor-status{color:#475569;font-size:.85rem}.site-editor-intro{color:#475569;line-height:1.55}.site-editor-bar{display:flex;gap:1rem;flex-wrap:wrap;align-items:center;margin-bottom:1rem}.site-editor-search,.site-editor-text,.site-editor-source,.site-editor-password{width:100%;padding:.7rem;border:1px solid #cbd5e1;border-radius:.45rem;font:inherit}.site-editor-search{margin-bottom:1rem;max-width:40rem}.site-editor-field{padding:.8rem 0;border-top:1px solid #e2e8f0}.site-editor-field label{display:block;font-size:.8rem;font-weight:600;color:#475569;margin-bottom:.35rem}.site-editor-text{min-height:4.5rem;resize:vertical}.site-editor-source{font:13px/1.5 ui-monospace,monospace;min-height:32rem;resize:vertical}.site-editor-password{max-width:25rem}.site-editor-actions{display:flex;align-items:center;gap:1rem;margin:1.2rem 0}.site-editor-actions a{color:#174ea6}.site-editor-details{margin-top:1.5rem}.site-editor-details summary{cursor:pointer;font-weight:600;color:#174ea6}
 </style>

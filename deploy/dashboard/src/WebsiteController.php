@@ -33,7 +33,7 @@ final class WebsiteController extends Controller
         return view('admin.website.index', ['pages' => $pages]);
     }
 
-    public function overview(Request $request)
+    public function overview(Request $request, PublisherClient $publisher)
     {
         $this->authorizeAdmin($request);
         $query = Client::query()->where('notes', 'like', '%[Source: contact_form]%');
@@ -51,7 +51,9 @@ final class WebsiteController extends Controller
                 $days[$day]++;
             }
         }
-        return view('admin.website.overview', compact('total', 'recent', 'days'));
+        $pages = $publisher->request(['action' => 'list']);
+        $chinesePages = count(array_filter($pages, fn ($path) => str_starts_with($path, 'zh/')));
+        return view('admin.website.overview', compact('total', 'recent', 'days', 'pages', 'chinesePages'));
     }
 
     public function media(Request $request, PublisherClient $publisher)
