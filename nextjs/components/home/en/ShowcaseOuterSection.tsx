@@ -24,7 +24,7 @@ export default function ShowcaseOuterSection() {
           <a className="scard" href="/work/kk-global-constructions/" target="_blank" rel="noopener">
             <span className="ix">01</span>
             <div className="shot">
-              <img src="media/p1.webp" alt="KK Global Constructions website" width="880" height="587" loading="lazy" decoding="async" />
+              <img src="media/p1.webp" srcSet="media/p1-480.webp 480w, media/p1-720.webp 720w, media/p1.webp 880w" sizes="(max-width: 700px) 100vw, 50vw" alt="KK Global Constructions website" width="880" height="587" loading="lazy" decoding="async" />
             </div>
             <div className="cap">
               <div>
@@ -42,7 +42,7 @@ export default function ShowcaseOuterSection() {
           <a className="scard" href="/work/kk-timbermax/" target="_blank" rel="noopener">
             <span className="ix">02</span>
             <div className="shot">
-              <img src="media/p3.webp" alt="KK TimberMax website" width="880" height="587" loading="lazy" decoding="async" />
+              <img src="media/p3.webp" srcSet="media/p3-480.webp 480w, media/p3-720.webp 720w, media/p3.webp 880w" sizes="(max-width: 700px) 100vw, 50vw" alt="KK TimberMax website" width="880" height="587" loading="lazy" decoding="async" />
             </div>
             <div className="cap">
               <div>
@@ -60,7 +60,7 @@ export default function ShowcaseOuterSection() {
           <a className="scard" href="/work/fujian-jinkaili/" target="_blank" rel="noopener">
             <span className="ix">03</span>
             <div className="shot">
-              <img src="media/p5.webp" alt="Fujian Jinkaili website" width="880" height="587" loading="lazy" decoding="async" />
+              <img src="media/p5.webp" srcSet="media/p5-480.webp 480w, media/p5-720.webp 720w, media/p5.webp 880w" sizes="(max-width: 700px) 100vw, 50vw" alt="Fujian Jinkaili website" width="880" height="587" loading="lazy" decoding="async" />
             </div>
             <div className="cap">
               <div>
@@ -78,7 +78,7 @@ export default function ShowcaseOuterSection() {
           <a className="scard" href="/work/statehive/" target="_blank" rel="noopener">
             <span className="ix">04</span>
             <div className="shot">
-              <img src="media/p7.webp" alt="StateHive platform" width="880" height="587" loading="lazy" decoding="async" />
+              <img src="media/p7.webp" srcSet="media/p7-480.webp 480w, media/p7-720.webp 720w, media/p7.webp 880w" sizes="(max-width: 700px) 100vw, 50vw" alt="StateHive platform" width="880" height="587" loading="lazy" decoding="async" />
             </div>
             <div className="cap">
               <div>
@@ -96,7 +96,7 @@ export default function ShowcaseOuterSection() {
           <a className="scard" href="/work/lumina-blooms/" target="_blank" rel="noopener">
             <span className="ix">05</span>
             <div className="shot">
-              <img src="media/p11.webp" alt="Lumina Blooms e-commerce website" width="880" height="587" loading="lazy" decoding="async" />
+              <img src="media/p11.webp" srcSet="media/p11-480.webp 480w, media/p11-720.webp 720w, media/p11.webp 880w" sizes="(max-width: 700px) 100vw, 50vw" alt="Lumina Blooms e-commerce website" width="880" height="587" loading="lazy" decoding="async" />
             </div>
             <div className="cap">
               <div>
@@ -114,7 +114,7 @@ export default function ShowcaseOuterSection() {
           <a className="scard" href="/work/voltbridge-auto/" target="_blank" rel="noopener">
             <span className="ix">06</span>
             <div className="shot">
-              <img src="media/p18.webp" alt="VoltBridge Auto website" width="880" height="587" loading="lazy" decoding="async" />
+              <img src="media/p18.webp" srcSet="media/p18-480.webp 480w, media/p18-720.webp 720w, media/p18.webp 880w" sizes="(max-width: 700px) 100vw, 50vw" alt="VoltBridge Auto website" width="880" height="587" loading="lazy" decoding="async" />
             </div>
             <div className="cap">
               <div>
@@ -132,8 +132,8 @@ export default function ShowcaseOuterSection() {
           <a className="scard sc-cta" href="/work/">
             {"\n      "}
             <div className="fw-stack" aria-hidden="true">
-              <img src="media/p5.webp" alt="" loading="lazy" width="880" height="587" />
-              <img src="media/p7.webp" alt="" loading="lazy" width="880" height="587" />
+              <img src="media/p5.webp" srcSet="media/p5-480.webp 480w, media/p5-720.webp 720w, media/p5.webp 880w" sizes="(max-width: 700px) 100vw, 50vw" alt="" loading="lazy" width="880" height="587" />
+              <img src="media/p7.webp" srcSet="media/p7-480.webp 480w, media/p7-720.webp 720w, media/p7.webp 880w" sizes="(max-width: 700px) 100vw, 50vw" alt="" loading="lazy" width="880" height="587" />
               <img src="media/p15.webp" alt="" loading="lazy" width="880" height="587" />
             </div>
             {"\n      "}

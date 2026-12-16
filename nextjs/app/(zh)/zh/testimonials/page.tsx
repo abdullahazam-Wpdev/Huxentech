@@ -492,7 +492,7 @@ export default function Page() {
             <div className="xwork">
               <a href="/zh/work/kk-global-constructions/" data-cat="construction">
                 <span className="n">01</span>
-                <img src="/media/p1.webp" alt="KK Global Constructions网站" loading="lazy" width="880" height="587" />
+                <img src="/media/p1.webp" srcSet="/media/p1-480.webp 480w, /media/p1-720.webp 720w, /media/p1.webp 880w" sizes="(max-width: 700px) 100vw, 50vw" alt="KK Global Constructions网站" loading="lazy" width="880" height="587" />
                 <div className="cap">
                   <div>
                     <h3>KK Global Constructions</h3>
@@ -507,7 +507,7 @@ export default function Page() {
               </a>
               <a href="/zh/work/kk-timbermax/" data-cat="manufacturing">
                 <span className="n">02</span>
-                <img src="/media/p3.webp" alt="KK TimberMax网站" loading="lazy" width="880" height="587" />
+                <img src="/media/p3.webp" srcSet="/media/p3-480.webp 480w, /media/p3-720.webp 720w, /media/p3.webp 880w" sizes="(max-width: 700px) 100vw, 50vw" alt="KK TimberMax网站" loading="lazy" width="880" height="587" />
                 <div className="cap">
                   <div>
                     <h3>KK TimberMax</h3>
@@ -522,7 +522,7 @@ export default function Page() {
               </a>
               <a href="/zh/work/fujian-jinkaili/" data-cat="manufacturing">
                 <span className="n">03</span>
-                <img src="/media/p5.webp" alt="Fujian Jinkaili网站" loading="lazy" width="880" height="587" />
+                <img src="/media/p5.webp" srcSet="/media/p5-480.webp 480w, /media/p5-720.webp 720w, /media/p5.webp 880w" sizes="(max-width: 700px) 100vw, 50vw" alt="Fujian Jinkaili网站" loading="lazy" width="880" height="587" />
                 <div className="cap">
                   <div>
                     <h3>Fujian Jinkaili</h3>
@@ -537,7 +537,7 @@ export default function Page() {
               </a>
               <a href="/zh/work/statehive/" data-cat="platform">
                 <span className="n">04</span>
-                <img src="/media/p7.webp" alt="StateHive网站" loading="lazy" width="880" height="587" />
+                <img src="/media/p7.webp" srcSet="/media/p7-480.webp 480w, /media/p7-720.webp 720w, /media/p7.webp 880w" sizes="(max-width: 700px) 100vw, 50vw" alt="StateHive网站" loading="lazy" width="880" height="587" />
                 <div className="cap">
                   <div>
                     <h3>StateHive</h3>
