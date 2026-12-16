@@ -90,6 +90,8 @@ if ($overview->getStatusCode() !== 200 || ! str_contains($overview->getContent()
 }
 if (getenv('HUXEN_TEST_RENDER')) {
     file_put_contents(getenv('HUXEN_TEST_RENDER'), $edit->getContent());
+    file_put_contents(getenv('HUXEN_TEST_RENDER') . '.pages.html', $list->getContent());
+    file_put_contents(getenv('HUXEN_TEST_RENDER') . '.overview.html', $overview->getContent());
 }
 $before = $client->request(['action' => 'read', 'path' => 'index.html']);
 $response = $call('POST', '/admin/website/publish', ['path' => 'index.html', 'version' => $before['version'], 'mode' => 'text', 'fields' => ['0' => 'Changed <script>']]);
