@@ -366,7 +366,8 @@
     "url": "https://starmycredithk.com/",
     "image": "/media/showcase/110.webp",
     "category": "platform",
-    "source_slug": "star-my-credit-financial-platform"
+    "source_slug": "star-my-credit-financial-platform",
+    "hidden": true
   },
   {
     "id": "109",

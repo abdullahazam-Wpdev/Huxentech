@@ -31,7 +31,7 @@ const HEADER = fixLinks(cut(HOME, '<header class="nav" id="nav">', '</header>') 
 const FOOTER = fixLinks(cut(HOME, '<footer class="cta" id="contact"', '</footer>') + '</footer>').replace(/<h4>/g, '<h3 class="fh">').replace(/<\/h4>/g, '</h3>');
 const LEG = Object.fromEntries(JSON.parse(rd('build/source/legacy.json')).map(p => [p.path, p]));
 const RESULTS = rd('build/source/results-section.html');
-const LEGACY_WORK = JSON.parse(rd('build/content/showcase-legacy.json')).filter(work => !work.preview_only);
+const LEGACY_WORK = JSON.parse(rd('build/content/showcase-legacy.json')).filter(work => !work.preview_only && !work.hidden);
 // structured results data parsed from the supplied Search Console screenshots section
 const GSC = [...RESULTS.matchAll(/<article class="result-card">([\s\S]*?)<\/article>/g)].map(m=>{const a=m[1];
   return {title:(a.match(/<h3>([^<]*)<\/h3>/)||[])[1], type:(a.match(/class="result-type">([^<]*)</)||[])[1], img:(a.match(/<img src="([^"]*)"/)||[])[1],
