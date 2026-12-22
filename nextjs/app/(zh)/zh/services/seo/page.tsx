@@ -414,8 +414,8 @@ export default function Page() {
                 <b>Google SEO</b>
               </nav>
               <span className="eyebrow" data-fade="">Google SEO</span>
-              <h1 id="h1" data-split="">当客户搜索时更容易找到</h1>
-              <p className="xlead" data-fade="">通过技术 SEO、实用内容和重点机会分析，持续提升搜索可见度。</p>
+              <h1 id="h1" data-split="">客户搜索时，您更容易被找到</h1>
+              <p className="xlead" data-fade="">以技术 SEO、内容优化与关键词机会分析，持续提升搜索曝光。</p>
               {"\n      "}
               <div className="xb-ctas" data-fade="">
                 <a className="btn btn-grad" href="/zh/free-website-audit/">
@@ -431,8 +431,8 @@ export default function Page() {
               {"\n      "}
               <div className="xchips" data-fade="">
                 <span className="xchip">技术 SEO</span>
-                <span className="xchip">内容和页面</span>
-                <span className="xchip">国际与报告</span>
+                <span className="xchip">内容与页面优化</span>
+                <span className="xchip">国际 SEO 与报告</span>
               </div>
             </div>
             {"\n    "}
@@ -555,7 +555,7 @@ export default function Page() {
                 <h2>Google SEO 包括什么？</h2>
               </div>
               <div className="xans-a">
-                <p>通过技术 SEO、实用内容和重点机会分析，持续提升搜索可见度。在 HUXENTECH，它通常涵盖技术健康、意图映射、国际 SEO 和清晰的报告，分四个阶段交付：审核、优先级排序、实施和衡量。范围和报告在工作开始之前就已达成一致，并且结果永远无法保证。</p>
+                <p>通过技术 SEO、内容优化与关键词机会分析，持续提升搜索曝光。在 HUXENTECH，我们的 SEO 服务通常涵盖技术健康度、搜索意图映射、国际 SEO 与清晰报告，并分四个阶段交付：审计、优先级排序、实施与衡量。工作范围与报告机制在启动前即达成一致；我们不承诺固定排名，但承诺过程透明、方法可靠。</p>
                 <ul>
                   <li>
                     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
@@ -569,7 +569,7 @@ export default function Page() {
                       <circle cx="12" cy="12" r="9" />
                       <path d="m8 12 3 3 5-6" />
                     </svg>
-                    <span>在正确的页面上回答真正的问题。</span>
+                    <span>在合适页面，回答用户真实问题</span>
                   </li>
                   <li>
                     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
@@ -601,7 +601,7 @@ export default function Page() {
               </article>
               <article className="xcard xspot">
                 <div className="xnum">03</div>
-                <h3 style={{ marginTop: "28px" }}>测量和迭代</h3>
+                <h3 style={{ marginTop: "28px" }}>数据跟踪与迭代</h3>
                 <p>通过约定的报告持续评估搜索可见度、网站互动和询盘情况。</p>
               </article>
             </div>
@@ -621,8 +621,8 @@ export default function Page() {
               <div className="xt-list" role="tablist">
                 <span className="xt-ink" aria-hidden="true" />
                 <button type="button" role="tab" data-tab="0" className="on" aria-selected="true">技术 SEO</button>
-                <button type="button" role="tab" data-tab="1" aria-selected="false">内容和页面</button>
-                <button type="button" role="tab" data-tab="2" aria-selected="false">国际与报告</button>
+                <button type="button" role="tab" data-tab="1" aria-selected="false">内容与页面优化</button>
+                <button type="button" role="tab" data-tab="2" aria-selected="false">国际 SEO 与报告</button>
               </div>
               {"\n  "}
               <div className="xt-panel" role="tabpanel" data-panel="0">
@@ -678,7 +678,7 @@ export default function Page() {
               <div className="xt-panel" role="tabpanel" data-panel="1" hidden>
                 <div>
                   <span className="xtag">02 / 03</span>
-                  <h3>在正确的页面上回答真正的问题。</h3>
+                  <h3>在合适页面，回答用户真实问题</h3>
                   <p className="xmute" style={{ marginTop: "14px", lineHeight: "1.75", maxWidth: "460px" }}>此项服务的四项交付内容将在开始前与您确认，并按约定节点进行复盘。</p>
                   <a className="xlink" href="/zh/contact/">
                     {"咨询此项服务 "}
@@ -691,7 +691,7 @@ export default function Page() {
                 <div className="xt-art" aria-hidden="true">
                   <div className="xmock">
                     <small>Google SEO</small>
-                    <b>内容和页面</b>
+                    <b>内容与页面优化</b>
                     <ul className="xmock-l">
                       <li style={{ "--k": "0" } as CSSProperties}>
                         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
@@ -741,7 +741,7 @@ export default function Page() {
                 <div className="xt-art" aria-hidden="true">
                   <div className="xmock">
                     <small>Google SEO</small>
-                    <b>国际与报告</b>
+                    <b>国际 SEO 与报告</b>
                     <ul className="xmock-l">
                       <li style={{ "--k": "0" } as CSSProperties}>
                         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
@@ -843,7 +843,7 @@ export default function Page() {
               <article className="xstack-card" style={{ "--i": "3" } as CSSProperties}>
                 <div className="xnum">04</div>
                 <div>
-                  <h3>测量</h3>
+                  <h3>数据追踪</h3>
                   <p>通过约定的报告持续追踪可见度、互动和询盘，并确定下一阶段的重点。</p>
                 </div>
                 <div className="xstage">

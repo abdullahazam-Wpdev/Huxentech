@@ -414,8 +414,8 @@ export default function Page() {
                 <b>AI 与自动化</b>
               </nav>
               <span className="eyebrow" data-fade="">AI 与自动化</span>
-              <h1 id="h1" data-split="">为您的团队提供更多空间来开展有意义的工作</h1>
-              <p className="xlead" data-fade="">探索实用的 AI 和自动化机会，用于研究、内容和可重复的数字工作流程。</p>
+              <h1 id="h1" data-split="">把重复工作交给 AI，让团队聚焦高价值任务</h1>
+              <p className="xlead" data-fade="">挖掘可落地的 AI 与自动化场景，覆盖研究、内容生产与可重复的数字化工作流。</p>
               {"\n      "}
               <div className="xb-ctas" data-fade="">
                 <a className="btn btn-grad" href="/zh/free-website-audit/">
@@ -431,7 +431,7 @@ export default function Page() {
               {"\n      "}
               <div className="xchips" data-fade="">
                 <span className="xchip">内容与研究</span>
-                <span className="xchip">运营</span>
+                <span className="xchip">运营提效</span>
                 <span className="xchip">客户体验</span>
               </div>
             </div>
@@ -462,7 +462,7 @@ export default function Page() {
                     <path d="M12 3 5 6v6c0 4.5 3 7.5 7 9 4-1.5 7-4.5 7-9V6z" />
                     <path d="m9 12 2 2 4-4" />
                   </svg>
-                  人类在循环中
+                  人工审核
                 </div>
               </div>
             </div>
@@ -505,26 +505,26 @@ export default function Page() {
         <section className="xs tight" style={{ padding: "24px 0" }} aria-hidden="true">
           <div className="xmq">
             <div className="xmq-t">
-              <span>关键词和市场研究工作流程</span>
-              <span>包含审核步骤的内容起草</span>
-              <span>多语言适配支持</span>
-              <span>护栏品牌及款式</span>
-              <span>引线路由和 CRM 更新</span>
-              <span>报告生成和摘要</span>
-              <span>文档和数据提取</span>
-              <span>通知和批准</span>
+              <span>关键词与竞品研究工作流</span>
+              <span>内容初稿生成与审核流程</span>
+              <span>多语言查询支持</span>
+              <span>格式规范与品控标准</span>
+              <span>智能路由与 CRM 自动更新</span>
+              <span>报告自动生成与摘要</span>
+              <span>文档与数据抽取（Data Extraction）</span>
+              <span>通知推送与审批流</span>
               <span>具有明确限制的网站助手</span>
               <span>咨询分类与线索筛选</span>
               <span>知识库准备</span>
               <span>升级到您的团队</span>
-              <span>关键词和市场研究工作流程</span>
-              <span>包含审核步骤的内容起草</span>
-              <span>多语言适配支持</span>
-              <span>护栏品牌及款式</span>
-              <span>引线路由和 CRM 更新</span>
-              <span>报告生成和摘要</span>
-              <span>文档和数据提取</span>
-              <span>通知和批准</span>
+              <span>关键词与竞品研究工作流</span>
+              <span>内容初稿生成与审核流程</span>
+              <span>多语言查询支持</span>
+              <span>格式规范与品控标准</span>
+              <span>智能路由与 CRM 自动更新</span>
+              <span>报告自动生成与摘要</span>
+              <span>文档与数据抽取（Data Extraction）</span>
+              <span>通知推送与审批流</span>
               <span>具有明确限制的网站助手</span>
               <span>咨询分类与线索筛选</span>
               <span>知识库准备</span>
@@ -547,14 +547,14 @@ export default function Page() {
                 <h2>{"AI&自动化包括什么？"}</h2>
               </div>
               <div className="xans-a">
-                <p>探索实用的 AI 和自动化机会，用于研究、内容和可重复的数字工作流程。在 HUXENTECH，它通常涵盖工作流程映射、AI 助手、集成和人工审核，分四个阶段交付：映射、设计、试点和规模。范围和报告在工作开始之前就已达成一致，并且结果永远无法保证。</p>
+                <p>服务聚焦研究、内容生产与可重复的数字化工作流。服务涵盖：工作流梳理、AI 助手搭建、系统集成与人工审核机制，按四个阶段交付：映射 → 设计 → 试点 → 推广。交付范围与报告机制在启动前双方确认，效果不作绝对承诺。</p>
                 <ul>
                   <li>
                     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                       <circle cx="12" cy="12" r="9" />
                       <path d="m8 12 3 3 5-6" />
                     </svg>
-                    <span>更快地做好基础工作。</span>
+                    <span>更快完成基础性工作</span>
                   </li>
                   <li>
                     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
@@ -568,7 +568,7 @@ export default function Page() {
                       <circle cx="12" cy="12" r="9" />
                       <path d="m8 12 3 3 5-6" />
                     </svg>
-                    <span>响应更快、一致。</span>
+                    <span>响应更迅速、输出更一致</span>
                   </li>
                 </ul>
               </div>
@@ -576,25 +576,25 @@ export default function Page() {
             <div className="xh">
               <div>
                 <span className="eyebrow" data-fade="">我们的服务方式</span>
-                <h2 data-split="">从策略规划到落地执行，流程清晰有序。</h2>
+                <h2 data-split="">从策略规划到落地执行，流程清晰可控。</h2>
               </div>
-              <p data-fade="">每次参与都始于您的受众、业务目标和可用资源。在工作开始之前就范围、可交付成果和报告达成一致。</p>
+              <p data-fade="">每个项目均基于目标受众、业务目标与可用资源展开；范围、交付物与报告机制在启动前即达成一致。</p>
             </div>
             <div className="xg c3" data-stagger="">
               <article className="xcard xspot">
                 <div className="xnum">01</div>
-                <h3 style={{ marginTop: "28px" }}>工作流程发现</h3>
-                <p>识别手动任务、审查交接并选择具有明确业务价值的机会。</p>
+                <h3 style={{ marginTop: "28px" }}>工作流诊断</h3>
+                <p>识别手动环节，梳理交接断点，筛选具备明确业务价值的自动化机会</p>
               </article>
               <article className="xcard xspot">
                 <div className="xnum">02</div>
                 <h3 style={{ marginTop: "28px" }}>负责任的执行</h3>
-                <p>在引入自动化之前定义人工审查、数据处理和所需的工具。</p>
+                <p>引入自动化前，明确人工审核节点与数据处理规范及所需工具</p>
               </article>
               <article className="xcard xspot">
                 <div className="xnum">03</div>
                 <h3 style={{ marginTop: "28px" }}>持续改进</h3>
-                <p>与您的团队一起评估实用性并完善工作流程。</p>
+                <p>与团队共同评估实际效果，持续优化工作流</p>
               </article>
             </div>
           </div>
@@ -605,9 +605,9 @@ export default function Page() {
             <div className="xh">
               <div>
                 <span className="eyebrow" data-fade="">包含什么</span>
-                <h2 data-split="">工作所需的一切都在一个计划中。</h2>
+                <h2 data-split="">一站式服务，涵盖全流程所需。</h2>
               </div>
-              <p data-fade="">选择适合您目标的工作流。在我们开始之前就可交付成果、责任和报告达成一致。</p>
+              <p data-fade="">根据目标选择适配的工作流；交付成果、职责分工与报告机制均在启动前确认。</p>
             </div>
             <div data-tabs="">
               <div className="xt-list" role="tablist">
@@ -620,8 +620,8 @@ export default function Page() {
               <div className="xt-panel" role="tabpanel" data-panel="0">
                 <div>
                   <span className="xtag">01 / 03</span>
-                  <h3>更快地做好基础工作。</h3>
-                  <p className="xmute" style={{ marginTop: "14px", lineHeight: "1.75", maxWidth: "460px" }}>此项服务的四项交付内容将在开始前与您确认，并按约定节点进行复盘。</p>
+                  <h3>加速基础性工作交付。</h3>
+                  <p className="xmute" style={{ marginTop: "14px", lineHeight: "1.75", maxWidth: "460px" }}>本服务包含四项交付物，启动前与您确认内容，并按约定节点进行阶段复盘。</p>
                   <a className="xlink" href="/zh/contact/">
                     {"咨询此项服务 "}
                     <svg viewBox="0 0 14 14" aria-hidden="true">
@@ -640,28 +640,28 @@ export default function Page() {
                           <circle cx="12" cy="12" r="9" />
                           <path d="m8 12 3 3 5-6" />
                         </svg>
-                        <span>关键词和市场研究工作流程</span>
+                        <span>关键词与竞品研究工作流</span>
                       </li>
                       <li style={{ "--k": "1" } as CSSProperties}>
                         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                           <circle cx="12" cy="12" r="9" />
                           <path d="m8 12 3 3 5-6" />
                         </svg>
-                        <span>包含审核步骤的内容起草</span>
+                        <span>内容初稿生成与审核流程</span>
                       </li>
                       <li style={{ "--k": "2" } as CSSProperties}>
                         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                           <circle cx="12" cy="12" r="9" />
                           <path d="m8 12 3 3 5-6" />
                         </svg>
-                        <span>多语言适配支持</span>
+                        <span>多语言查询支持</span>
                       </li>
                       <li style={{ "--k": "3" } as CSSProperties}>
                         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                           <circle cx="12" cy="12" r="9" />
                           <path d="m8 12 3 3 5-6" />
                         </svg>
-                        <span>护栏品牌及款式</span>
+                        <span>格式规范与品控标准</span>
                       </li>
                     </ul>
                   </div>
@@ -690,28 +690,28 @@ export default function Page() {
                           <circle cx="12" cy="12" r="9" />
                           <path d="m8 12 3 3 5-6" />
                         </svg>
-                        <span>引线路由和 CRM 更新</span>
+                        <span>智能路由与 CRM 自动更新</span>
                       </li>
                       <li style={{ "--k": "1" } as CSSProperties}>
                         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                           <circle cx="12" cy="12" r="9" />
                           <path d="m8 12 3 3 5-6" />
                         </svg>
-                        <span>报告生成和摘要</span>
+                        <span>报告自动生成与摘要</span>
                       </li>
                       <li style={{ "--k": "2" } as CSSProperties}>
                         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                           <circle cx="12" cy="12" r="9" />
                           <path d="m8 12 3 3 5-6" />
                         </svg>
-                        <span>文档和数据提取</span>
+                        <span>文档与数据抽取（Data Extraction）</span>
                       </li>
                       <li style={{ "--k": "3" } as CSSProperties}>
                         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                           <circle cx="12" cy="12" r="9" />
                           <path d="m8 12 3 3 5-6" />
                         </svg>
-                        <span>通知和批准</span>
+                        <span>通知推送与审批流</span>
                       </li>
                     </ul>
                   </div>
@@ -720,7 +720,7 @@ export default function Page() {
               <div className="xt-panel" role="tabpanel" data-panel="2" hidden>
                 <div>
                   <span className="xtag">03 / 03</span>
-                  <h3>响应更快、一致。</h3>
+                  <h3>响应更迅速、输出更一致</h3>
                   <p className="xmute" style={{ marginTop: "14px", lineHeight: "1.75", maxWidth: "460px" }}>此项服务的四项交付内容将在开始前与您确认，并按约定节点进行复盘。</p>
                   <a className="xlink" href="/zh/contact/">
                     {"咨询此项服务 "}
@@ -776,16 +776,16 @@ export default function Page() {
             <div className="xh">
               <div>
                 <span className="eyebrow" data-fade="">我们如何工作</span>
-                <h2 data-split="">四个清晰的阶段。没有什么惊喜。</h2>
+                <h2 data-split="">四个清晰阶段，全程透明可控。</h2>
               </div>
-              <p data-fade="">通过清晰的流程，让各阶段的范围、职责和进度一目了然。</p>
+              <p data-fade="">流程明确，各阶段范围、职责与进度一目了然。</p>
             </div>
             <div className="xstack" data-stack="">
               <article className="xstack-card" style={{ "--i": "0" } as CSSProperties}>
                 <div className="xnum">01</div>
                 <div>
-                  <h3>地图</h3>
-                  <p>重复性任务、数据源和决策点均由今天从事这项工作的人员记录下来。</p>
+                  <h3>映射</h3>
+                  <p>由一线执行者梳理重复任务、数据来源与决策节点，形成完整流程图（Process Mapping）。</p>
                 </div>
                 <div className="xstage">
                   <small>第 01 阶段 / 共 04 阶段</small>
@@ -802,7 +802,7 @@ export default function Page() {
                 <div className="xnum">02</div>
                 <div>
                   <h3>设计</h3>
-                  <p>AI、自动化和人工审核的正确组合是在设计时考虑到隐私和准确性的。</p>
+                  <p>在兼顾隐私与准确性的前提下，设计 AI、自动化与人工审核的最优组合。</p>
                 </div>
                 <div className="xstage">
                   <small>第 02 阶段 / 共 04 阶段</small>
@@ -818,8 +818,8 @@ export default function Page() {
               <article className="xstack-card" style={{ "--i": "2" } as CSSProperties}>
                 <div className="xnum">03</div>
                 <div>
-                  <h3>飞行员</h3>
-                  <p>在更广泛地推广之前，先构建一个重点工作流程，并通过实际示例进行测试。</p>
+                  <h3>试点</h3>
+                  <p>试点验证：优先搭建单一关键工作流，以真实案例完成测试后再推广（Pilot Run）。</p>
                 </div>
                 <div className="xstage">
                   <small>第 03 阶段 / 共 04 阶段</small>
@@ -835,8 +835,8 @@ export default function Page() {
               <article className="xstack-card" style={{ "--i": "3" } as CSSProperties}>
                 <div className="xnum">04</div>
                 <div>
-                  <h3>规模</h3>
-                  <p>文档、培训和监控可帮助您的团队采用工作流程并随着时间的推移进行改进。</p>
+                  <h3>推广</h3>
+                  <p>规模化推广：配套文档、培训与监控机制，帮助团队落地采用并持续迭代。</p>
                 </div>
                 <div className="xstage">
                   <small>第 04 阶段 / 共 04 阶段</small>
@@ -858,9 +858,9 @@ export default function Page() {
             <div className="xh">
               <div>
                 <span className="eyebrow" data-fade="">为什么选择HUXENTECH</span>
-                <h2 data-split="">{"AI & 具有全球视野的自动化。"}</h2>
+                <h2 data-split="">具备全球视野的 AI 自动化方案。</h2>
               </div>
-              <p data-fade="">当有明确的所有者和可衡量的需求时，可以评估研究准备、内容工作流程和经常性交接的自动化。</p>
+              <p data-fade="">在需求明确、责任人清晰且可度量的前提下，评估研究准备、内容工作流与交接环节的自动化空间。</p>
             </div>
             <div className="xbento" data-stagger="">
               <article className="xcard xspot xglow w4 feature">
@@ -870,8 +870,8 @@ export default function Page() {
                     <path d="M3 12h18M12 3c2.6 2.5 3.9 5.5 3.9 9s-1.3 6.5-3.9 9c-2.6-2.5-3.9-5.5-3.9-9S9.4 5.5 12 3z" />
                   </svg>
                 </span>
-                <h3>人类在循环中</h3>
-                <p>人们按照设计审查重要的输出。</p>
+                <h3>人工审核</h3>
+                <p>关键节点由人工把控，确保输出质量</p>
               </article>
               <article className="xcard xspot xglow ">
                 <span className="xico">
@@ -880,8 +880,8 @@ export default function Page() {
                     <path d="M12 7v5l3 2" />
                   </svg>
                 </span>
-                <h3>隐私意识</h3>
-                <p>数据处理是根据您的策略和工具来规划的。</p>
+                <h3>隐私合规</h3>
+                <p>数据处理严格遵循贵司的安全策略与工具规范</p>
               </article>
               <article className="xcard xspot xglow ">
                 <span className="xico">
@@ -890,8 +890,8 @@ export default function Page() {
                     <path d="m15 15 5 5" />
                   </svg>
                 </span>
-                <h3>实用第一</h3>
-                <p>我们从一个有价值的工作流程开始，而不是一个大型平台项目。</p>
+                <h3>实用优先</h3>
+                <p>从单一高价值工作流切入，而非一步到位的大型平台工程</p>
               </article>
               <article className="xcard xspot xglow ">
                 <span className="xico">
@@ -901,7 +901,7 @@ export default function Page() {
                   </svg>
                 </span>
                 <h3>基于 Willdou AI 构建</h3>
-                <p>我们自己的工作空间，用于提供合适的研究、内容和帮助。</p>
+                <p>自有工作空间，保障研究、内容与支持的交付质量</p>
               </article>
               <article className="xcard xspot xglow ">
                 <span className="xico">
@@ -910,8 +910,8 @@ export default function Page() {
                     <path d="M2.5 20a6.5 6.5 0 0 1 13 0M16 4.5a3.5 3.5 0 0 1 0 7M18 14a6 6 0 0 1 4 6" />
                   </svg>
                 </span>
-                <h3>由一支互联团队打造</h3>
-                <p>战略、设计、开发和营销遵循同一个计划，因此渠道相互支持。</p>
+                <h3>一体化团队交付</h3>
+                <p>策略、设计、开发与营销统一协作，各渠道相互支撑</p>
               </article>
             </div>
           </div>

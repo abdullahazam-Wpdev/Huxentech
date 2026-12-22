@@ -414,8 +414,8 @@ export default function Page() {
                 <b>数字广告</b>
               </nav>
               <span className="eyebrow" data-fade="">数字广告</span>
-              <h1 id="h1" data-split="">通过更清晰的计划吸引合适的受众</h1>
-              <p className="xlead" data-fade="">围绕客户意图、可衡量的行动和业务优先事项规划和改进 Google 和元活动。</p>
+              <h1 id="h1" data-split="">以清晰投放计划，精准触达目标受众</h1>
+              <p className="xlead" data-fade="">围绕用户搜索意图、可衡量的转化行为与业务优先级，规划并持续优化 Google 与 Meta 广告投放。</p>
               {"\n      "}
               <div className="xb-ctas" data-fade="">
                 <a className="btn btn-grad" href="/zh/free-website-audit/">
@@ -519,27 +519,27 @@ export default function Page() {
         <section className="xs tight" style={{ padding: "24px 0" }} aria-hidden="true">
           <div className="xmq">
             <div className="xmq-t">
-              <span>关键词和竞争对手研究</span>
-              <span>搜索广告系列和效果最大化广告系列</span>
-              <span>Merchant Center 的购物动态</span>
-              <span>否定关键词和查询评论</span>
+              <span>关键词与竞品意图分析</span>
+              <span>搜索广告系列与效果最大化（PMax）系列</span>
+              <span>Merchant Center 购物 Feed 管理</span>
+              <span>落地页关键词与内容优化</span>
               <span>Meta 和 LinkedIn 活动策划</span>
-              <span>受众和相似策略</span>
-              <span>短视频和静态创意</span>
-              <span>重定位序列</span>
-              <span>转化和事件跟踪设置</span>
+              <span>受众定向与相似受众扩展</span>
+              <span>短视频与静态素材创意</span>
+              <span>再营销序列（Remarketing）</span>
+              <span>转化与事件跟踪配置</span>
               <span>GA4 和平台报告</span>
               <span>着陆页测试想法</span>
               <span>每月效果复盘</span>
-              <span>关键词和竞争对手研究</span>
-              <span>搜索广告系列和效果最大化广告系列</span>
-              <span>Merchant Center 的购物动态</span>
-              <span>否定关键词和查询评论</span>
+              <span>关键词与竞品意图分析</span>
+              <span>搜索广告系列与效果最大化（PMax）系列</span>
+              <span>Merchant Center 购物 Feed 管理</span>
+              <span>落地页关键词与内容优化</span>
               <span>Meta 和 LinkedIn 活动策划</span>
-              <span>受众和相似策略</span>
-              <span>短视频和静态创意</span>
-              <span>重定位序列</span>
-              <span>转化和事件跟踪设置</span>
+              <span>受众定向与相似受众扩展</span>
+              <span>短视频与静态素材创意</span>
+              <span>再营销序列（Remarketing）</span>
+              <span>转化与事件跟踪配置</span>
               <span>GA4 和平台报告</span>
               <span>着陆页测试想法</span>
               <span>每月效果复盘</span>
@@ -561,28 +561,28 @@ export default function Page() {
                 <h2>数字广告包括什么？</h2>
               </div>
               <div className="xans-a">
-                <p>{"围绕客户意图、可衡量的行动和业务优先事项规划和改进 Google 和元活动。在 HUXENTECH，它通常涵盖 Google 和元、验证跟踪、受众策​​略和登陆页面，分四个阶段交付：计划、设置、启动和优化。范围和报告在工作开始之前就已达成一致，并且结果永远无法保证。"}</p>
+                <p>数字广告服务围绕用户意图、可衡量的转化行为与业务优先级，规划并持续优化 Google 与 Meta 广告。服务涵盖：双平台投放、转化跟踪验证、受众策略与落地页优化，按四个阶段交付：计划 → 设置 → 上线 → 优化。交付范围与报告机制在启动前双方确认，投放效果不作绝对承诺。</p>
                 <ul>
                   <li>
                     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                       <circle cx="12" cy="12" r="9" />
                       <path d="m8 12 3 3 5-6" />
                     </svg>
-                    <span>捕捉已经存在的需求。</span>
+                    <span>承接已有的搜索需求。</span>
                   </li>
                   <li>
                     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                       <circle cx="12" cy="12" r="9" />
                       <path d="m8 12 3 3 5-6" />
                     </svg>
-                    <span>与合适的受众创造需求。</span>
+                    <span>面向精准受众激发新需求。</span>
                   </li>
                   <li>
                     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                       <circle cx="12" cy="12" r="9" />
                       <path d="m8 12 3 3 5-6" />
                     </svg>
-                    <span>了解支出的用途。</span>
+                    <span>理解各渠道的发现价值。</span>
                   </li>
                 </ul>
               </div>
@@ -590,25 +590,25 @@ export default function Page() {
             <div className="xh">
               <div>
                 <span className="eyebrow" data-fade="">我们的服务方式</span>
-                <h2 data-split="">从策略规划到落地执行，流程清晰有序。</h2>
+                <h2 data-split="">从策略规划到落地执行，流程清晰可控。</h2>
               </div>
-              <p data-fade="">每次参与都始于您的受众、业务目标和可用资源。在工作开始之前就范围、可交付成果和报告达成一致。</p>
+              <p data-fade="">每个项目均基于目标受众、业务目标与可用预算展开；范围、交付物与报告机制在启动前即达成一致。</p>
             </div>
             <div className="xg c3" data-stagger="">
               <article className="xcard xspot">
                 <div className="xnum">01</div>
-                <h3 style={{ marginTop: "28px" }}>活动策略</h3>
-                <p>与您的团队一起定义受众群体、地理位置、预算和转化目标。</p>
+                <h3 style={{ marginTop: "28px" }}>投放策略</h3>
+                <p>与团队共同明确受众定向、投放地域、预算与转化目标</p>
               </article>
               <article className="xcard xspot">
                 <div className="xnum">02</div>
-                <h3 style={{ marginTop: "28px" }}>创意和登陆页面</h3>
-                <p>将相关消息连接到重点页面，使下一步更加清晰。</p>
+                <h3 style={{ marginTop: "28px" }}>创意与落地页</h3>
+                <p>将广告信息与核心页面有效衔接，让转化路径清晰顺畅</p>
               </article>
               <article className="xcard xspot">
                 <div className="xnum">03</div>
-                <h3 style={{ marginTop: "28px" }}>优化</h3>
-                <p>审查活动信号和潜在客户质量，以指导持续改进。</p>
+                <h3 style={{ marginTop: "28px" }}>持续优化</h3>
+                <p>分析投放信号与线索质量，驱动迭代改进</p>
               </article>
             </div>
           </div>
@@ -619,9 +619,9 @@ export default function Page() {
             <div className="xh">
               <div>
                 <span className="eyebrow" data-fade="">包含什么</span>
-                <h2 data-split="">工作所需的一切都在一个计划中。</h2>
+                <h2 data-split="">一站式服务，涵盖全流程所需。</h2>
               </div>
-              <p data-fade="">选择适合您目标的工作流。在我们开始之前就可交付成果、责任和报告达成一致。</p>
+              <p data-fade="">根据目标选择适配的工作流；交付成果、职责分工与报告机制均在启动前确认。</p>
             </div>
             <div data-tabs="">
               <div className="xt-list" role="tablist">
@@ -634,8 +634,8 @@ export default function Page() {
               <div className="xt-panel" role="tabpanel" data-panel="0">
                 <div>
                   <span className="xtag">01 / 03</span>
-                  <h3>捕捉已经存在的需求。</h3>
-                  <p className="xmute" style={{ marginTop: "14px", lineHeight: "1.75", maxWidth: "460px" }}>此项服务的四项交付内容将在开始前与您确认，并按约定节点进行复盘。</p>
+                  <h3>承接已有的搜索需求。</h3>
+                  <p className="xmute" style={{ marginTop: "14px", lineHeight: "1.75", maxWidth: "460px" }}>本服务包含四项交付物，启动前与您确认内容，并按约定节点进行阶段复盘。</p>
                   <a className="xlink" href="/zh/contact/">
                     {"咨询此项服务 "}
                     <svg viewBox="0 0 14 14" aria-hidden="true">
@@ -654,28 +654,28 @@ export default function Page() {
                           <circle cx="12" cy="12" r="9" />
                           <path d="m8 12 3 3 5-6" />
                         </svg>
-                        <span>关键词和竞争对手研究</span>
+                        <span>关键词与竞品意图分析</span>
                       </li>
                       <li style={{ "--k": "1" } as CSSProperties}>
                         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                           <circle cx="12" cy="12" r="9" />
                           <path d="m8 12 3 3 5-6" />
                         </svg>
-                        <span>搜索广告系列和效果最大化广告系列</span>
+                        <span>搜索广告系列与效果最大化（PMax）系列</span>
                       </li>
                       <li style={{ "--k": "2" } as CSSProperties}>
                         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                           <circle cx="12" cy="12" r="9" />
                           <path d="m8 12 3 3 5-6" />
                         </svg>
-                        <span>Merchant Center 的购物动态</span>
+                        <span>Merchant Center 购物 Feed 管理</span>
                       </li>
                       <li style={{ "--k": "3" } as CSSProperties}>
                         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                           <circle cx="12" cy="12" r="9" />
                           <path d="m8 12 3 3 5-6" />
                         </svg>
-                        <span>否定关键词和查询评论</span>
+                        <span>落地页关键词与内容优化</span>
                       </li>
                     </ul>
                   </div>
@@ -684,7 +684,7 @@ export default function Page() {
               <div className="xt-panel" role="tabpanel" data-panel="1" hidden>
                 <div>
                   <span className="xtag">02 / 03</span>
-                  <h3>与合适的受众创造需求。</h3>
+                  <h3>面向精准受众激发新需求。</h3>
                   <p className="xmute" style={{ marginTop: "14px", lineHeight: "1.75", maxWidth: "460px" }}>此项服务的四项交付内容将在开始前与您确认，并按约定节点进行复盘。</p>
                   <a className="xlink" href="/zh/contact/">
                     {"咨询此项服务 "}
@@ -711,21 +711,21 @@ export default function Page() {
                           <circle cx="12" cy="12" r="9" />
                           <path d="m8 12 3 3 5-6" />
                         </svg>
-                        <span>受众和相似策略</span>
+                        <span>受众定向与相似受众扩展</span>
                       </li>
                       <li style={{ "--k": "2" } as CSSProperties}>
                         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                           <circle cx="12" cy="12" r="9" />
                           <path d="m8 12 3 3 5-6" />
                         </svg>
-                        <span>短视频和静态创意</span>
+                        <span>短视频与静态素材创意</span>
                       </li>
                       <li style={{ "--k": "3" } as CSSProperties}>
                         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                           <circle cx="12" cy="12" r="9" />
                           <path d="m8 12 3 3 5-6" />
                         </svg>
-                        <span>重定位序列</span>
+                        <span>再营销序列（Remarketing）</span>
                       </li>
                     </ul>
                   </div>
@@ -734,7 +734,7 @@ export default function Page() {
               <div className="xt-panel" role="tabpanel" data-panel="2" hidden>
                 <div>
                   <span className="xtag">03 / 03</span>
-                  <h3>了解支出的用途。</h3>
+                  <h3>理解各渠道的发现价值。</h3>
                   <p className="xmute" style={{ marginTop: "14px", lineHeight: "1.75", maxWidth: "460px" }}>此项服务的四项交付内容将在开始前与您确认，并按约定节点进行复盘。</p>
                   <a className="xlink" href="/zh/contact/">
                     {"咨询此项服务 "}
@@ -754,7 +754,7 @@ export default function Page() {
                           <circle cx="12" cy="12" r="9" />
                           <path d="m8 12 3 3 5-6" />
                         </svg>
-                        <span>转化和事件跟踪设置</span>
+                        <span>转化与事件跟踪配置</span>
                       </li>
                       <li style={{ "--k": "1" } as CSSProperties}>
                         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
@@ -790,16 +790,16 @@ export default function Page() {
             <div className="xh">
               <div>
                 <span className="eyebrow" data-fade="">我们如何工作</span>
-                <h2 data-split="">四个清晰的阶段。没有什么惊喜。</h2>
+                <h2 data-split="">四个清晰阶段，全程透明可控。</h2>
               </div>
-              <p data-fade="">通过清晰的流程，让各阶段的范围、职责和进度一目了然。</p>
+              <p data-fade="">流程明确，各阶段范围、职责与进度一目了然。</p>
             </div>
             <div className="xstack" data-stack="">
               <article className="xstack-card" style={{ "--i": "0" } as CSSProperties}>
                 <div className="xnum">01</div>
                 <div>
                   <h3>计划</h3>
-                  <p>在任何营销活动上线之前，目标、受众、预算和转化操作均已达成一致。</p>
+                  <p>投放启动前，即明确目标、受众、预算与转化事件定义。</p>
                 </div>
                 <div className="xstage">
                   <small>第 01 阶段 / 共 04 阶段</small>
@@ -816,7 +816,7 @@ export default function Page() {
                 <div className="xnum">02</div>
                 <div>
                   <h3>设置</h3>
-                  <p>跟踪、帐户结构、受众和登陆页面检查已完成并验证。</p>
+                  <p>完成账户结构、受众配置与落地页核查，并逐项验证。</p>
                 </div>
                 <div className="xstage">
                   <small>第 02 阶段 / 共 04 阶段</small>
@@ -833,7 +833,7 @@ export default function Page() {
                 <div className="xnum">03</div>
                 <div>
                   <h3>上线</h3>
-                  <p>活动以清晰的命名、受控的预算以及对搜索词和展示位置的早期监控为特色。</p>
+                  <p>以规范的命名体系、受众与预算设置上线，并对搜索词与展示位置进行早期监控。</p>
                 </div>
                 <div className="xstage">
                   <small>第 03 阶段 / 共 04 阶段</small>
@@ -850,7 +850,7 @@ export default function Page() {
                 <div className="xnum">04</div>
                 <div>
                   <h3>优化</h3>
-                  <p>根据商定的措施定期完善出价、创意、关键词和受众。</p>
+                  <p>按既定节奏定期优化出价、素材、关键词与受众定向。</p>
                 </div>
                 <div className="xstage">
                   <small>第 04 阶段 / 共 04 阶段</small>
@@ -874,7 +874,7 @@ export default function Page() {
                 <span className="eyebrow" data-fade="">为什么选择HUXENTECH</span>
                 <h2 data-split="">具有全球视野的付费媒体。</h2>
               </div>
-              <p data-fade="">就目标受众、地点、预算和期望的行动达成一致。检查转化跟踪和着陆页是否支持这些目标。</p>
+              <p data-fade="">就目标受众、投放地域、预算与期望转化行为达成一致；并核查转化跟踪与落地页是否有效支撑目标。</p>
             </div>
             <div className="xbento" data-stagger="">
               <article className="xcard xspot xglow w4 feature">
@@ -884,8 +884,8 @@ export default function Page() {
                     <path d="M3 12h18M12 3c2.6 2.5 3.9 5.5 3.9 9s-1.3 6.5-3.9 9c-2.6-2.5-3.9-5.5-3.9-9S9.4 5.5 12 3z" />
                   </svg>
                 </span>
-                <h3>支出前测量</h3>
-                <p>在预算规模之前验证转化跟踪。</p>
+                <h3>投放前验证</h3>
+                <p>正式消耗预算前，先完成事件埋点与数据验证</p>
               </article>
               <article className="xcard xspot xglow ">
                 <span className="xico">
@@ -894,8 +894,8 @@ export default function Page() {
                     <path d="M12 7v5l3 2" />
                   </svg>
                 </span>
-                <h3>结构清晰</h3>
-                <p>帐户经过组织，因此绩效易于阅读和采取行动。</p>
+                <h3>账户结构清晰</h3>
+                <p>合理的账户层级划分，便于阅读报表与快速决策</p>
               </article>
               <article className="xcard xspot xglow ">
                 <span className="xico">
@@ -904,8 +904,8 @@ export default function Page() {
                     <path d="m15 15 5 5" />
                   </svg>
                 </span>
-                <h3>适合的创意</h3>
-                <p>广告和登陆页面与每个受众背后的意图保持一致。</p>
+                <h3>匹配意图的创意</h3>
+                <p>广告素材与落地页紧扣各受众的实际意图</p>
               </article>
               <article className="xcard xspot xglow ">
                 <span className="xico">
@@ -914,8 +914,8 @@ export default function Page() {
                     <path d="m9 12 2 2 4-4" />
                   </svg>
                 </span>
-                <h3>预算纪律</h3>
-                <p>我们会根据您关心的结果定期审查支出。</p>
+                <h3>预算消耗</h3>
+                <p>围绕核心业务目标，定期审查预算消耗</p>
               </article>
               <article className="xcard xspot xglow ">
                 <span className="xico">
@@ -924,8 +924,8 @@ export default function Page() {
                     <path d="M2.5 20a6.5 6.5 0 0 1 13 0M16 4.5a3.5 3.5 0 0 1 0 7M18 14a6 6 0 0 1 4 6" />
                   </svg>
                 </span>
-                <h3>由一支互联团队打造</h3>
-                <p>战略、设计、开发和营销遵循同一个计划，因此渠道相互支持。</p>
+                <h3>一体化团队交付</h3>
+                <p>策略、设计、开发与数据分析统一协作，各渠道相互支撑</p>
               </article>
             </div>
           </div>
@@ -1256,7 +1256,7 @@ export default function Page() {
                   </span>
                   <span className="xtag" style={{ margin: "22px 0 0" }}>行业</span>
                   <h3 style={{ marginTop: "8px" }}>电子商务</h3>
-                  <p>改善从产品发现到跨设备和渠道自信购买的旅程。</p>
+                  <p>覆盖从商品种草到跨设备完成下单的全链路投放。</p>
                   <a className="xlink" href="/zh/industries/ecommerce/">
                     了解更多
                     <span className="vh">{" 关于电子商务"}</span>
@@ -1276,7 +1276,7 @@ export default function Page() {
                   </span>
                   <span className="xtag" style={{ margin: "22px 0 0" }}>行业</span>
                   <h3 style={{ marginTop: "8px" }}>汽车</h3>
-                  <p>展示车辆、服务和出口能力，提供有用的信息和明确的后续步骤。</p>
+                  <p>面向看车、询价与到店场景，提供有价值的信息与清晰的后续动作引导。</p>
                   <a className="xlink" href="/zh/industries/automotive/">
                     了解更多
                     <span className="vh">{" 关于汽车"}</span>
@@ -1295,7 +1295,7 @@ export default function Page() {
                   </span>
                   <span className="xtag" style={{ margin: "22px 0 0" }}>行业</span>
                   <h3 style={{ marginTop: "8px" }}>教育</h3>
-                  <p>围绕国际学生提出的问题组织计划、指导和后续步骤。</p>
+                  <p>面向国际学生招生场景，规划咨询路径与报名转化流程。</p>
                   <a className="xlink" href="/zh/industries/education/">
                     了解更多
                     <span className="vh">{" 关于教育"}</span>

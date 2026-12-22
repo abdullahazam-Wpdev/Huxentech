@@ -414,8 +414,8 @@ export default function Page() {
                 <b>本地 SEO 与 Google 地图</b>
               </nav>
               <span className="eyebrow" data-fade="">本地 SEO 与 Google 地图</span>
-              <h1 id="h1" data-split="">在有意向的时刻结识附近的客户</h1>
-              <p className="xlead" data-fade="">在符合条件的情况下，通过相关位置内容和一致的 Google Business Profile 加强本地发现。</p>
+              <h1 id="h1" data-split="">在客户产生需求时刻，触达周边潜在客户</h1>
+              <p className="xlead" data-fade="">通过与业务相关位置信息及一致规范的 Google Business Profile，提升本地搜索可见度。</p>
               {"\n      "}
               <div className="xb-ctas" data-fade="">
                 <a className="btn btn-grad" href="/zh/free-website-audit/">
@@ -431,8 +431,8 @@ export default function Page() {
               {"\n      "}
               <div className="xchips" data-fade="">
                 <span className="xchip">Google Business Profile</span>
-                <span className="xchip">本地内容</span>
-                <span className="xchip">声誉和引用</span>
+                <span className="xchip">本地内容优化</span>
+                <span className="xchip">口碑管理</span>
               </div>
             </div>
             {"\n    "}
@@ -513,10 +513,10 @@ export default function Page() {
         <section className="xs tight" style={{ padding: "24px 0" }} aria-hidden="true">
           <div className="xmq">
             <div className="xmq-t">
-              <span>类别、服务和属性</span>
-              <span>照片、帖子和问答</span>
-              <span>开放时间及服务区域</span>
-              <span>商家资料效果复盘</span>
+              <span>类目与服务属性配置</span>
+              <span>照片、帖子与问答管理</span>
+              <span>营业时间与服务区域</span>
+              <span>效果管理与定期复盘</span>
               <span>位置和服务区页面</span>
               <span>本地架构标记</span>
               <span>方向和联系方式</span>
@@ -525,10 +525,10 @@ export default function Page() {
               <span>查看请求流程指南</span>
               <span>评论回复模板</span>
               <span>本地链接机会</span>
-              <span>类别、服务和属性</span>
-              <span>照片、帖子和问答</span>
-              <span>开放时间及服务区域</span>
-              <span>商家资料效果复盘</span>
+              <span>类目与服务属性配置</span>
+              <span>照片、帖子与问答管理</span>
+              <span>营业时间与服务区域</span>
+              <span>效果管理与定期复盘</span>
               <span>位置和服务区页面</span>
               <span>本地架构标记</span>
               <span>方向和联系方式</span>
@@ -555,14 +555,14 @@ export default function Page() {
                 <h2>本地 SEO 和 Google 地图包括什么？</h2>
               </div>
               <div className="xans-a">
-                <p>在符合条件的情况下，通过相关位置内容和一致的 Google Business Profile 加强本地发现。在 HUXENTECH，它通常涵盖配置文件优化、位置页面、一致的引用和审核策略，分四个阶段交付：审核、优先级排序、实施和衡量。范围和报告在工作开始之前就已达成一致，并且结果永远无法保证。</p>
+                <p>本地 SEO 与 Google地图优化通过规范的位置信息、统一的Google Business Profile 配置，提升品牌在本地搜索中可见度。服务涵盖：商家资料优化、位置页面建设、引用信息（NAP）一致性管理与口碑策略，按四个阶段交付：审计 → 优先级排序 → 实施 → 测量。交付范围与报告机制在启动前双方确认，排名结果不作绝对承诺。</p>
                 <ul>
                   <li>
                     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                       <circle cx="12" cy="12" r="9" />
                       <path d="m8 12 3 3 5-6" />
                     </svg>
-                    <span>有意向时即可在地图上找到。</span>
+                    <span>在用户产生搜索意图时出现在地图结果中。</span>
                   </li>
                   <li>
                     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
@@ -584,25 +584,25 @@ export default function Page() {
             <div className="xh">
               <div>
                 <span className="eyebrow" data-fade="">我们的服务方式</span>
-                <h2 data-split="">从策略规划到落地执行，流程清晰有序。</h2>
+                <h2 data-split="">从策略规划到落地执行，流程清晰可控。</h2>
               </div>
-              <p data-fade="">每次参与都始于您的受众、业务目标和可用资源。在工作开始之前就范围、可交付成果和报告达成一致。</p>
+              <p data-fade="">每个项目均基于目标受众、业务目标与可用资源展开；范围、交付物与报告机制在启动前即达成一致。</p>
             </div>
             <div className="xg c3" data-stagger="">
               <article className="xcard xspot">
                 <div className="xnum">01</div>
                 <h3 style={{ marginTop: "28px" }}>本地存在</h3>
-                <p>查看业务详细信息、服务范围和 Google Business Profile 资格。</p>
+                <p>核查商家信息、服务范围与 Google Business Profile 资质</p>
               </article>
               <article className="xcard xspot">
                 <div className="xnum">02</div>
                 <h3 style={{ marginTop: "28px" }}>位置相关性</h3>
-                <p>创建有用的本地服务信息并加强网站到个人资料的连接。</p>
+                <p>构建本地化服务内容，强化网站与目标客群的关联</p>
               </article>
               <article className="xcard xspot">
                 <div className="xnum">03</div>
                 <h3 style={{ marginTop: "28px" }}>测量</h3>
-                <p>使用您的企业可用的数据查看本地搜索操作和咨询。</p>
+                <p>基于可用数据追踪本地搜索曝光与咨询转化。</p>
               </article>
             </div>
           </div>
@@ -613,23 +613,23 @@ export default function Page() {
             <div className="xh">
               <div>
                 <span className="eyebrow" data-fade="">包含什么</span>
-                <h2 data-split="">工作所需的一切都在一个计划中。</h2>
+                <h2 data-split="">一站式服务，涵盖全流程所需。</h2>
               </div>
-              <p data-fade="">选择适合您目标的工作流。在我们开始之前就可交付成果、责任和报告达成一致。</p>
+              <p data-fade="">根据目标选择适配的工作流；交付成果、职责分工与报告机制均在启动前确认。</p>
             </div>
             <div data-tabs="">
               <div className="xt-list" role="tablist">
                 <span className="xt-ink" aria-hidden="true" />
                 <button type="button" role="tab" data-tab="0" className="on" aria-selected="true">Google Business Profile</button>
-                <button type="button" role="tab" data-tab="1" aria-selected="false">本地内容</button>
-                <button type="button" role="tab" data-tab="2" aria-selected="false">声誉和引用</button>
+                <button type="button" role="tab" data-tab="1" aria-selected="false">本地内容优化</button>
+                <button type="button" role="tab" data-tab="2" aria-selected="false">口碑管理</button>
               </div>
               {"\n  "}
               <div className="xt-panel" role="tabpanel" data-panel="0">
                 <div>
                   <span className="xtag">01 / 03</span>
-                  <h3>有意向时即可在地图上找到。</h3>
-                  <p className="xmute" style={{ marginTop: "14px", lineHeight: "1.75", maxWidth: "460px" }}>此项服务的四项交付内容将在开始前与您确认，并按约定节点进行复盘。</p>
+                  <h3>在用户产生搜索意图时出现在地图结果中。</h3>
+                  <p className="xmute" style={{ marginTop: "14px", lineHeight: "1.75", maxWidth: "460px" }}>本服务包含四项交付物，启动前与您确认内容，并按约定节点进行阶段复盘。</p>
                   <a className="xlink" href="/zh/contact/">
                     {"咨询此项服务 "}
                     <svg viewBox="0 0 14 14" aria-hidden="true">
@@ -648,28 +648,28 @@ export default function Page() {
                           <circle cx="12" cy="12" r="9" />
                           <path d="m8 12 3 3 5-6" />
                         </svg>
-                        <span>类别、服务和属性</span>
+                        <span>类目与服务属性配置</span>
                       </li>
                       <li style={{ "--k": "1" } as CSSProperties}>
                         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                           <circle cx="12" cy="12" r="9" />
                           <path d="m8 12 3 3 5-6" />
                         </svg>
-                        <span>照片、帖子和问答</span>
+                        <span>照片、帖子与问答管理</span>
                       </li>
                       <li style={{ "--k": "2" } as CSSProperties}>
                         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                           <circle cx="12" cy="12" r="9" />
                           <path d="m8 12 3 3 5-6" />
                         </svg>
-                        <span>开放时间及服务区域</span>
+                        <span>营业时间与服务区域</span>
                       </li>
                       <li style={{ "--k": "3" } as CSSProperties}>
                         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                           <circle cx="12" cy="12" r="9" />
                           <path d="m8 12 3 3 5-6" />
                         </svg>
-                        <span>商家资料效果复盘</span>
+                        <span>效果管理与定期复盘</span>
                       </li>
                     </ul>
                   </div>
@@ -691,7 +691,7 @@ export default function Page() {
                 <div className="xt-art" aria-hidden="true">
                   <div className="xmock">
                     <small>本地 SEO 与 Google 地图</small>
-                    <b>本地内容</b>
+                    <b>本地内容优化</b>
                     <ul className="xmock-l">
                       <li style={{ "--k": "0" } as CSSProperties}>
                         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
@@ -741,7 +741,7 @@ export default function Page() {
                 <div className="xt-art" aria-hidden="true">
                   <div className="xmock">
                     <small>本地 SEO 与 Google 地图</small>
-                    <b>声誉和引用</b>
+                    <b>口碑管理</b>
                     <ul className="xmock-l">
                       <li style={{ "--k": "0" } as CSSProperties}>
                         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
@@ -784,16 +784,16 @@ export default function Page() {
             <div className="xh">
               <div>
                 <span className="eyebrow" data-fade="">我们如何工作</span>
-                <h2 data-split="">四个清晰的阶段。没有什么惊喜。</h2>
+                <h2 data-split="">四个清晰阶段，全程透明可控。</h2>
               </div>
-              <p data-fade="">通过清晰的流程，让各阶段的范围、职责和进度一目了然。</p>
+              <p data-fade="">流程明确，各阶段范围、职责与进度一目了然。</p>
             </div>
             <div className="xstack" data-stack="">
               <article className="xstack-card" style={{ "--i": "0" } as CSSProperties}>
                 <div className="xnum">01</div>
                 <div>
                   <h3>审计</h3>
-                  <p>审查可抓取性、索引、网站结构、页面体验和现有可见性，以找出最重要的内容。</p>
+                  <p>审查商家信息的可访问性、收录状态、资料完整性与现有可见性，识别优先改进项。</p>
                 </div>
                 <div className="xstage">
                   <small>第 01 阶段 / 共 04 阶段</small>
@@ -810,7 +810,7 @@ export default function Page() {
                 <div className="xnum">02</div>
                 <div>
                   <h3>确定优先顺序</h3>
-                  <p>搜索意图映射到页面，并围绕您的资源和市场商定实用的路线图。</p>
+                  <p>将搜索意图映射至对应页面，结合资源与市场情况制定可执行的优先级路线图。</p>
                 </div>
                 <div className="xstage">
                   <small>第 02 阶段 / 共 04 阶段</small>
@@ -827,7 +827,7 @@ export default function Page() {
                 <div className="xnum">03</div>
                 <div>
                   <h3>实施</h3>
-                  <p>按照约定的阶段推进技术修复、页面优化和内容工作，并明确各方职责。</p>
+                  <p>按约定阶段推进资料配置、页面优化与内容建设，明确各方职责。</p>
                 </div>
                 <div className="xstage">
                   <small>第 03 阶段 / 共 04 阶段</small>
@@ -844,7 +844,7 @@ export default function Page() {
                 <div className="xnum">04</div>
                 <div>
                   <h3>测量</h3>
-                  <p>通过约定的报告持续追踪可见度、互动和询盘，并确定下一阶段的重点。</p>
+                  <p>通过约定报告持续追踪曝光量、互动与引用数据，并确定下一阶段重点。</p>
                 </div>
                 <div className="xstage">
                   <small>第 04 阶段 / 共 04 阶段</small>

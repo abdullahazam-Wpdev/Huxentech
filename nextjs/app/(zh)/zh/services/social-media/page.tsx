@@ -414,8 +414,8 @@ export default function Page() {
                 <b>社交媒体营销</b>
               </nav>
               <span className="eyebrow" data-fade="">社交媒体营销</span>
-              <h1 id="h1" data-split="">将您的专业知识转化为引人入胜的存在</h1>
-              <p className="xlead" data-fade="">通过围绕您想要接触的人塑造的社交内容建立意识并建立更牢固的关系。</p>
+              <h1 id="h1" data-split="">将专业内容转化为高吸引力的社交媒体影响力</h1>
+              <p className="xlead" data-fade="">通过围绕目标受众打造社交内容，提升品牌认知并深化客户关系。</p>
               {"\n      "}
               <div className="xb-ctas" data-fade="">
                 <a className="btn btn-grad" href="/zh/free-website-audit/">
@@ -432,7 +432,7 @@ export default function Page() {
               <div className="xchips" data-fade="">
                 <span className="xchip">策略</span>
                 <span className="xchip">内容</span>
-                <span className="xchip">成长</span>
+                <span className="xchip">增长</span>
               </div>
             </div>
             {"\n    "}
@@ -568,10 +568,10 @@ export default function Page() {
         <section className="xs tight" style={{ padding: "24px 0" }} aria-hidden="true">
           <div className="xmq">
             <div className="xmq-t">
-              <span>受众和平台研究</span>
-              <span>渠道审核和基准</span>
-              <span>内容支柱和语气</span>
-              <span>配置文件设置和优化</span>
+              <span>受众与平台研究</span>
+              <span>发布节奏与选题规划</span>
+              <span>内容支柱与品牌语调</span>
+              <span>主页资料设置与优化</span>
               <span>每月内容日历</span>
               <span>用市场语言撰写文案</span>
               <span>设计模板和视觉效果</span>
@@ -580,10 +580,10 @@ export default function Page() {
               <span>付费社交范围</span>
               <span>影响者和合作伙伴的想法</span>
               <span>效果报告</span>
-              <span>受众和平台研究</span>
-              <span>渠道审核和基准</span>
-              <span>内容支柱和语气</span>
-              <span>配置文件设置和优化</span>
+              <span>受众与平台研究</span>
+              <span>发布节奏与选题规划</span>
+              <span>内容支柱与品牌语调</span>
+              <span>主页资料设置与优化</span>
               <span>每月内容日历</span>
               <span>用市场语言撰写文案</span>
               <span>设计模板和视觉效果</span>
@@ -610,28 +610,28 @@ export default function Page() {
                 <h2>社交媒体营销包括哪些内容？</h2>
               </div>
               <div className="xans-a">
-                <p>通过围绕您想要接触的人塑造的社交内容建立意识并建立更牢固的关系。在 HUXENTECH，它通常涵盖渠道策略、内容日历、短视频和社区关怀，分四个阶段交付：研究、定位、创建和发布以及参与和报告。范围和报告在工作开始之前就已达成一致，并且结果永远无法保证。</p>
+                <p>通过围绕目标受众打造的内容，提升品牌认知并深化客户关系。服务涵盖：策略规划、内容日历、短视频与社区关系管理，按四个阶段交付：研究 → 定位 → 创建发布 → 互动报告。交付范围与报告机制在启动前双方确认，效果不作绝对承诺。</p>
                 <ul>
                   <li>
                     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                       <circle cx="12" cy="12" r="9" />
                       <path d="m8 12 3 3 5-6" />
                     </svg>
-                    <span>选择适合您的买家的渠道。</span>
+                    <span>匹配目标买家的平台选择</span>
                   </li>
                   <li>
                     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                       <circle cx="12" cy="12" r="9" />
                       <path d="m8 12 3 3 5-6" />
                     </svg>
-                    <span>有目的地发布，而不仅仅是频率。</span>
+                    <span>以转化为导向发布，而非单纯追求频次</span>
                   </li>
                   <li>
                     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                       <circle cx="12" cy="12" r="9" />
                       <path d="m8 12 3 3 5-6" />
                     </svg>
-                    <span>将注意力转化为对话。</span>
+                    <span>将曝光转化为互动对话</span>
                   </li>
                 </ul>
               </div>
@@ -639,25 +639,25 @@ export default function Page() {
             <div className="xh">
               <div>
                 <span className="eyebrow" data-fade="">我们的服务方式</span>
-                <h2 data-split="">从策略规划到落地执行，流程清晰有序。</h2>
+                <h2 data-split="">从策略规划到落地执行，流程清晰可控。</h2>
               </div>
-              <p data-fade="">每次参与都始于您的受众、业务目标和可用资源。在工作开始之前就范围、可交付成果和报告达成一致。</p>
+              <p data-fade="">每个项目均基于目标受众、业务目标与可用资源展开；范围、交付物与报告机制在启动前即达成一致。</p>
             </div>
             <div className="xg c3" data-stagger="">
               <article className="xcard xspot">
                 <div className="xnum">01</div>
-                <h3 style={{ marginTop: "28px" }}>频道及观众</h3>
-                <p>根据受众花时间的地方选择平台和主题。</p>
+                <h3 style={{ marginTop: "28px" }}>平台与受众</h3>
+                <p>依据目标受众的活跃平台确定渠道与选题</p>
               </article>
               <article className="xcard xspot">
                 <div className="xnum">02</div>
                 <h3 style={{ marginTop: "28px" }}>内容策划</h3>
-                <p>制定实用的编辑计划、创意方向和审核流程。</p>
+                <p>制定可执行的编辑排期、创意方向与审核流程</p>
               </article>
               <article className="xcard xspot">
                 <div className="xnum">03</div>
-                <h3 style={{ marginTop: "28px" }}>学习和报告</h3>
-                <p>随着时间的推移，使用参与和咨询信号来改进内容。</p>
+                <h3 style={{ marginTop: "28px" }}>复盘与报告</h3>
+                <p>基于互动与咨询数据，持续迭代内容策略</p>
               </article>
             </div>
           </div>
@@ -668,23 +668,23 @@ export default function Page() {
             <div className="xh">
               <div>
                 <span className="eyebrow" data-fade="">包含什么</span>
-                <h2 data-split="">您的频道所需的一切尽在一个计划中。</h2>
+                <h2 data-split="">一站式服务，涵盖全渠道所需。</h2>
               </div>
-              <p data-fade="">选择适合您目标的工作流。在我们开始之前就可交付成果、责任和报告达成一致。</p>
+              <p data-fade="">根据目标选择适配的工作流；交付成果、职责分工与报告机制均在启动前确认。</p>
             </div>
             <div data-tabs="">
               <div className="xt-list" role="tablist">
                 <span className="xt-ink" aria-hidden="true" />
                 <button type="button" role="tab" data-tab="0" className="on" aria-selected="true">策略</button>
                 <button type="button" role="tab" data-tab="1" aria-selected="false">内容</button>
-                <button type="button" role="tab" data-tab="2" aria-selected="false">成长</button>
+                <button type="button" role="tab" data-tab="2" aria-selected="false">增长</button>
               </div>
               {"\n  "}
               <div className="xt-panel" role="tabpanel" data-panel="0">
                 <div>
                   <span className="xtag">01 / 03</span>
-                  <h3>选择适合您的买家的渠道。</h3>
-                  <p className="xmute" style={{ marginTop: "14px", lineHeight: "1.75", maxWidth: "460px" }}>此项服务的四项交付内容将在开始前与您确认，并按约定节点进行复盘。</p>
+                  <h3>为买家匹配最优渠道组合。</h3>
+                  <p className="xmute" style={{ marginTop: "14px", lineHeight: "1.75", maxWidth: "460px" }}>本服务包含四项交付物，启动前与您确认内容，并按约定节点进行阶段复盘。</p>
                   <a className="xlink" href="/zh/contact/">
                     {"咨询此项服务 "}
                     <svg viewBox="0 0 14 14" aria-hidden="true">
@@ -703,28 +703,28 @@ export default function Page() {
                           <circle cx="12" cy="12" r="9" />
                           <path d="m8 12 3 3 5-6" />
                         </svg>
-                        <span>受众和平台研究</span>
+                        <span>受众与平台研究</span>
                       </li>
                       <li style={{ "--k": "1" } as CSSProperties}>
                         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                           <circle cx="12" cy="12" r="9" />
                           <path d="m8 12 3 3 5-6" />
                         </svg>
-                        <span>渠道审核和基准</span>
+                        <span>发布节奏与选题规划</span>
                       </li>
                       <li style={{ "--k": "2" } as CSSProperties}>
                         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                           <circle cx="12" cy="12" r="9" />
                           <path d="m8 12 3 3 5-6" />
                         </svg>
-                        <span>内容支柱和语气</span>
+                        <span>内容支柱与品牌语调</span>
                       </li>
                       <li style={{ "--k": "3" } as CSSProperties}>
                         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                           <circle cx="12" cy="12" r="9" />
                           <path d="m8 12 3 3 5-6" />
                         </svg>
-                        <span>配置文件设置和优化</span>
+                        <span>主页资料设置与优化</span>
                       </li>
                     </ul>
                   </div>
@@ -733,7 +733,7 @@ export default function Page() {
               <div className="xt-panel" role="tabpanel" data-panel="1" hidden>
                 <div>
                   <span className="xtag">02 / 03</span>
-                  <h3>有目的地发布，而不仅仅是频率。</h3>
+                  <h3>以转化为导向发布，而非单纯追求频次</h3>
                   <p className="xmute" style={{ marginTop: "14px", lineHeight: "1.75", maxWidth: "460px" }}>此项服务的四项交付内容将在开始前与您确认，并按约定节点进行复盘。</p>
                   <a className="xlink" href="/zh/contact/">
                     {"咨询此项服务 "}
@@ -783,7 +783,7 @@ export default function Page() {
               <div className="xt-panel" role="tabpanel" data-panel="2" hidden>
                 <div>
                   <span className="xtag">03 / 03</span>
-                  <h3>将注意力转化为对话。</h3>
+                  <h3>将曝光转化为互动对话</h3>
                   <p className="xmute" style={{ marginTop: "14px", lineHeight: "1.75", maxWidth: "460px" }}>此项服务的四项交付内容将在开始前与您确认，并按约定节点进行复盘。</p>
                   <a className="xlink" href="/zh/contact/">
                     {"咨询此项服务 "}
@@ -796,7 +796,7 @@ export default function Page() {
                 <div className="xt-art" aria-hidden="true">
                   <div className="xmock">
                     <small>社交媒体营销</small>
-                    <b>成长</b>
+                    <b>增长</b>
                     <ul className="xmock-l">
                       <li style={{ "--k": "0" } as CSSProperties}>
                         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
@@ -839,16 +839,16 @@ export default function Page() {
             <div className="xh">
               <div>
                 <span className="eyebrow" data-fade="">我们如何工作</span>
-                <h2 data-split="">四个清晰的阶段。没有什么惊喜。</h2>
+                <h2 data-split="">四个清晰阶段，全程透明可控。</h2>
               </div>
-              <p data-fade="">通过清晰的流程，让各阶段的范围、职责和进度一目了然。</p>
+              <p data-fade="">流程明确，各阶段范围、职责与进度一目了然。</p>
             </div>
             <div className="xstack" data-stack="">
               <article className="xstack-card" style={{ "--i": "0" } as CSSProperties}>
                 <div className="xnum">01</div>
                 <div>
                   <h3>研究</h3>
-                  <p>针对每个市场对受众、竞争对手和客户实际使用的平台进行审查。</p>
+                  <p>分市场审查目标受众、竞争格局与用户实际活跃平台。</p>
                 </div>
                 <div className="xstage">
                   <small>第 01 阶段 / 共 04 阶段</small>
@@ -865,7 +865,7 @@ export default function Page() {
                 <div className="xnum">02</div>
                 <div>
                   <h3>定位</h3>
-                  <p>个人资料、语气、内容支柱和视觉方向都一致，因此每个帖子都感觉一致。</p>
+                  <p>统一个人主页、语言风格、内容支柱与视觉方向，确保每条内容风格一致。</p>
                 </div>
                 <div className="xstage">
                   <small>第 02 阶段 / 共 04 阶段</small>
@@ -882,7 +882,7 @@ export default function Page() {
                 <div className="xnum">03</div>
                 <div>
                   <h3>创建并发布</h3>
-                  <p>日历、文案、设计和短视频均按照商定的时间表制作和发布。</p>
+                  <p>依约定排期完成内容日历、文案、设计与短视频的制作与发布。</p>
                 </div>
                 <div className="xstage">
                   <small>第 03 阶段 / 共 04 阶段</small>
@@ -899,7 +899,7 @@ export default function Page() {
                 <div className="xnum">04</div>
                 <div>
                   <h3>参与并报告</h3>
-                  <p>社区活动受到管理，报告涵盖覆盖范围、参与度、流量和咨询。</p>
+                  <p>托管社区互动运营，报告覆盖触达量、互动率、流量与咨询数据。</p>
                 </div>
                 <div className="xstage">
                   <small>第 04 阶段 / 共 04 阶段</small>
@@ -923,7 +923,7 @@ export default function Page() {
                 <span className="eyebrow" data-fade="">为什么选择HUXENTECH</span>
                 <h2 data-split="">具有全球视野的社交媒体。</h2>
               </div>
-              <p data-fade="">从您的受众、他们关心的主题以及可用于创建和审查内容的资源开始。选择适合这些优先事项的平台。</p>
+              <p data-fade="">从目标受众、其关注议题及内容制作与审校的可用资源出发，选择与之匹配的优先平台。</p>
             </div>
             <div className="xbento" data-stagger="">
               <article className="xcard xspot xglow w4 feature">
@@ -933,8 +933,8 @@ export default function Page() {
                     <path d="M3 12h18M12 3c2.6 2.5 3.9 5.5 3.9 9s-1.3 6.5-3.9 9c-2.6-2.5-3.9-5.5-3.9-9S9.4 5.5 12 3z" />
                   </svg>
                 </span>
-                <h3>市场意识内容</h3>
-                <p>语言、时间安排和参考文献都会针对每个受众进行调整。</p>
+                <h3>市场感知内容</h3>
+                <p>语调、发布时机与参考素材均按受众特征本地化调整</p>
               </article>
               <article className="xcard xspot xglow ">
                 <span className="xico">
@@ -943,8 +943,8 @@ export default function Page() {
                     <path d="M12 7v5l3 2" />
                   </svg>
                 </span>
-                <h3>一致的身份</h3>
-                <p>每个渠道都有一个可识别的视觉和语言系统。</p>
+                <h3>品牌形象一致性</h3>
+                <p>各渠道统一可识别的视觉与语言体系</p>
               </article>
               <article className="xcard xspot xglow ">
                 <span className="xico">
@@ -953,8 +953,8 @@ export default function Page() {
                     <path d="m15 15 5 5" />
                   </svg>
                 </span>
-                <h3>视频就绪</h3>
-                <p>简短格式从一开始就计划在日历中。</p>
+                <h3>短视频就绪</h3>
+                <p>短视频内容从排期规划阶段即纳入内容日历</p>
               </article>
               <article className="xcard xspot xglow ">
                 <span className="xico">
@@ -963,8 +963,8 @@ export default function Page() {
                     <path d="m9 12 2 2 4-4" />
                   </svg>
                 </span>
-                <h3>清晰的报告</h3>
-                <p>以通俗易懂的语言审查覆盖范围、参与度和咨询。</p>
+                <h3>报告清晰易读</h3>
+                <p>以直白语言呈现触达、互动与咨询数据</p>
               </article>
               <article className="xcard xspot xglow ">
                 <span className="xico">
@@ -973,8 +973,8 @@ export default function Page() {
                     <path d="M2.5 20a6.5 6.5 0 0 1 13 0M16 4.5a3.5 3.5 0 0 1 0 7M18 14a6 6 0 0 1 4 6" />
                   </svg>
                 </span>
-                <h3>由一支互联团队打造</h3>
-                <p>战略、设计、开发和营销遵循同一个计划，因此渠道相互支持。</p>
+                <h3>一体化团队交付</h3>
+                <p>策略、设计、开发与营销统一协作，各渠道相互支撑</p>
               </article>
             </div>
           </div>

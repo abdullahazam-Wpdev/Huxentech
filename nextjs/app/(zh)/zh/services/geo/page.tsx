@@ -413,9 +413,9 @@ export default function Page() {
                 <span>/</span>
                 <b>GEO 优化</b>
               </nav>
-              <span className="eyebrow" data-fade="">GEO 优化</span>
-              <h1 id="h1" data-split="">让您的专业知识更清晰地AI搜索</h1>
-              <p className="xlead" data-fade="">提高内容的清晰度、可访问性和证据，以实现 AI 辅助发现以及传统搜索。</p>
+              <span className="eyebrow" data-fade="">GEO优化</span>
+              <h1 id="h1" data-split="">让专业内容被 AI 搜索准确引用</h1>
+              <p className="xlead" data-fade="">提升内容清晰度、可访问性与证据质量，使品牌在 AI 助手与传统搜索中均易于被发现和引用。</p>
               {"\n      "}
               <div className="xb-ctas" data-fade="">
                 <a className="btn btn-grad" href="/zh/free-website-audit/">
@@ -430,9 +430,9 @@ export default function Page() {
               </div>
               {"\n      "}
               <div className="xchips" data-fade="">
-                <span className="xchip">实体与身份</span>
-                <span className="xchip">已准备好答案的内容</span>
-                <span className="xchip">访问和监控</span>
+                <span className="xchip">实体与品牌一致性</span>
+                <span className="xchip">答案就绪内容</span>
+                <span className="xchip">引用监测与报告</span>
               </div>
             </div>
             {"\n    "}
@@ -506,13 +506,13 @@ export default function Page() {
               <b>
                 <span data-count="6" data-suffix="">6</span>
               </b>
-              <span>已发布案例</span>
+              <span>个公开案例</span>
             </div>
             <div>
               <b>
                 <span data-count="12" data-suffix="">12</span>
               </b>
-              <span>支持的行业</span>
+              <span>覆盖的行业</span>
             </div>
           </div>
           {"\n  "}
@@ -526,10 +526,10 @@ export default function Page() {
         <section className="xs tight" style={{ padding: "24px 0" }} aria-hidden="true">
           <div className="xmq">
             <div className="xmq-t">
-              <span>组织和品牌事实审计</span>
-              <span>全网络一致的命名</span>
-              <span>组织和服务的结构化数据</span>
-              <span>关于、团队和证书页面</span>
+              <span>品牌事实梳理与定义</span>
+              <span>多语言命名与术语规范</span>
+              <span>服务与产品结构化数据</span>
+              <span>关于页、团队页与资质页优化</span>
               <span>跨买家阶段的问题研究</span>
               <span>简洁的定义和比较</span>
               <span>FAQ及引导内容规划</span>
@@ -538,10 +538,10 @@ export default function Page() {
               <span>llms.txt 和内容可访问性</span>
               <span>基于提示的可见性抽查</span>
               <span>SEO 优先事项的建议</span>
-              <span>组织和品牌事实审计</span>
-              <span>全网络一致的命名</span>
-              <span>组织和服务的结构化数据</span>
-              <span>关于、团队和证书页面</span>
+              <span>品牌事实梳理与定义</span>
+              <span>多语言命名与术语规范</span>
+              <span>服务与产品结构化数据</span>
+              <span>关于页、团队页与资质页优化</span>
               <span>跨买家阶段的问题研究</span>
               <span>简洁的定义和比较</span>
               <span>FAQ及引导内容规划</span>
@@ -568,14 +568,14 @@ export default function Page() {
                 <h2>GEO优化包括什么？</h2>
               </div>
               <div className="xans-a">
-                <p>提高内容的清晰度、可访问性和证据，以实现 AI 辅助发现以及传统搜索。在 HUXENTECH，它通常涵盖实体清晰度、答案就绪内容、证据和来源以及爬行访问，分四个阶段交付：审核、优先级排序、实施和衡量。范围和报告在工作开始之前就已达成一致，并且结果永远无法保证。</p>
+                <p>通过提升实体清晰度、答案就绪内容、证据与来源质量及可访问性，助力品牌获得 AI 助手与传统搜索的引用。服务按四阶段交付：审计 → 优先级排序 → 实施 → 测量。交付范围在启动前双方确认，效果不作绝对承诺。</p>
                 <ul>
                   <li>
                     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                       <circle cx="12" cy="12" r="9" />
                       <path d="m8 12 3 3 5-6" />
                     </svg>
-                    <span>让您的业务明确无误。</span>
+                    <span>确保实体信息准确一致。</span>
                   </li>
                   <li>
                     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
@@ -597,25 +597,25 @@ export default function Page() {
             <div className="xh">
               <div>
                 <span className="eyebrow" data-fade="">我们的服务方式</span>
-                <h2 data-split="">从策略规划到落地执行，流程清晰有序。</h2>
+                <h2 data-split="">从策略规划到落地执行，流程清晰可控。</h2>
               </div>
-              <p data-fade="">每次参与都始于您的受众、业务目标和可用资源。在工作开始之前就范围、可交付成果和报告达成一致。</p>
+              <p data-fade="">每个项目均基于目标受众、业务目标与可用资源展开；范围、交付物与服务内容在项目启动前即达成一致。</p>
             </div>
             <div className="xg c3" data-stagger="">
               <article className="xcard xspot">
                 <div className="xnum">01</div>
-                <h3 style={{ marginTop: "28px" }}>实体和内容审查</h3>
-                <p>让您的业务、服务和专业知识在相关页面上清晰一致。</p>
+                <h3 style={{ marginTop: "28px" }}>实体与内容审计</h3>
+                <p>确保品牌、业务与专业信息在各页面口径一致</p>
               </article>
               <article className="xcard xspot">
                 <div className="xnum">02</div>
-                <h3 style={{ marginTop: "28px" }}>有用的答案和证据</h3>
-                <p>在真实来源和专业知识的支持下，制定准确、结构良好的解释。</p>
+                <h3 style={{ marginTop: "28px" }}>答案与证据构建</h3>
+                <p>基于可靠来源与专业验证，产出准确、结构化回答内容</p>
               </article>
               <article className="xcard xspot">
                 <div className="xnum">03</div>
-                <h3 style={{ marginTop: "28px" }}>监控</h3>
-                <p>同意采用可重复的方法来审查品牌提及和引用，但不保证排名。</p>
+                <h3 style={{ marginTop: "28px" }}>效果监测</h3>
+                <p>以可复用的方法跟踪品牌提及与引用情况，但排名不作保证</p>
               </article>
             </div>
           </div>
@@ -626,23 +626,23 @@ export default function Page() {
             <div className="xh">
               <div>
                 <span className="eyebrow" data-fade="">包含什么</span>
-                <h2 data-split="">工作所需的一切都在一个计划中。</h2>
+                <h2 data-split="">一站式服务，涵盖全流程所需。</h2>
               </div>
-              <p data-fade="">选择适合您目标的工作流。在我们开始之前就可交付成果、责任和报告达成一致。</p>
+              <p data-fade="">根据目标选择适配的工作流；交付成果、职责分工与报告机制均在启动前确认。</p>
             </div>
             <div data-tabs="">
               <div className="xt-list" role="tablist">
                 <span className="xt-ink" aria-hidden="true" />
-                <button type="button" role="tab" data-tab="0" className="on" aria-selected="true">实体与身份</button>
-                <button type="button" role="tab" data-tab="1" aria-selected="false">已准备好答案的内容</button>
-                <button type="button" role="tab" data-tab="2" aria-selected="false">访问和监控</button>
+                <button type="button" role="tab" data-tab="0" className="on" aria-selected="true">实体与品牌</button>
+                <button type="button" role="tab" data-tab="1" aria-selected="false">答案就绪内容</button>
+                <button type="button" role="tab" data-tab="2" aria-selected="false">引用监测</button>
               </div>
               {"\n  "}
               <div className="xt-panel" role="tabpanel" data-panel="0">
                 <div>
                   <span className="xtag">01 / 03</span>
-                  <h3>让您的业务明确无误。</h3>
-                  <p className="xmute" style={{ marginTop: "14px", lineHeight: "1.75", maxWidth: "460px" }}>此项服务的四项交付内容将在开始前与您确认，并按约定节点进行复盘。</p>
+                  <h3>确保实体信息准确一致。</h3>
+                  <p className="xmute" style={{ marginTop: "14px", lineHeight: "1.75", maxWidth: "460px" }}>本服务包含四项交付物，启动前与您确认内容，并按约定节点进行阶段复盘。</p>
                   <a className="xlink" href="/zh/contact/">
                     {"咨询此项服务 "}
                     <svg viewBox="0 0 14 14" aria-hidden="true">
@@ -654,35 +654,35 @@ export default function Page() {
                 <div className="xt-art" aria-hidden="true">
                   <div className="xmock">
                     <small>GEO 优化</small>
-                    <b>实体与身份</b>
+                    <b>实体与品牌</b>
                     <ul className="xmock-l">
                       <li style={{ "--k": "0" } as CSSProperties}>
                         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                           <circle cx="12" cy="12" r="9" />
                           <path d="m8 12 3 3 5-6" />
                         </svg>
-                        <span>组织和品牌事实审计</span>
+                        <span>品牌事实梳理与定义</span>
                       </li>
                       <li style={{ "--k": "1" } as CSSProperties}>
                         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                           <circle cx="12" cy="12" r="9" />
                           <path d="m8 12 3 3 5-6" />
                         </svg>
-                        <span>全网络一致的命名</span>
+                        <span>多语言命名与术语规范</span>
                       </li>
                       <li style={{ "--k": "2" } as CSSProperties}>
                         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                           <circle cx="12" cy="12" r="9" />
                           <path d="m8 12 3 3 5-6" />
                         </svg>
-                        <span>组织和服务的结构化数据</span>
+                        <span>服务与产品结构化数据</span>
                       </li>
                       <li style={{ "--k": "3" } as CSSProperties}>
                         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                           <circle cx="12" cy="12" r="9" />
                           <path d="m8 12 3 3 5-6" />
                         </svg>
-                        <span>关于、团队和证书页面</span>
+                        <span>关于页、团队页与资质页优化</span>
                       </li>
                     </ul>
                   </div>
@@ -797,16 +797,16 @@ export default function Page() {
             <div className="xh">
               <div>
                 <span className="eyebrow" data-fade="">我们如何工作</span>
-                <h2 data-split="">四个清晰的阶段。没有什么惊喜。</h2>
+                <h2 data-split="">四个清晰阶段，全程透明可控。</h2>
               </div>
-              <p data-fade="">通过清晰的流程，让各阶段的范围、职责和进度一目了然。</p>
+              <p data-fade="">流程明确，各阶段范围、职责与进度一目了然。</p>
             </div>
             <div className="xstack" data-stack="">
               <article className="xstack-card" style={{ "--i": "0" } as CSSProperties}>
                 <div className="xnum">01</div>
                 <div>
                   <h3>审计</h3>
-                  <p>审查可抓取性、索引、网站结构、页面体验和现有可见性，以找出最重要的内容。</p>
+                  <p>审查可抓取性、收录状态、站点结构、页面体验与现有可见性，识别优先改进项。</p>
                 </div>
                 <div className="xstage">
                   <small>第 01 阶段 / 共 04 阶段</small>
@@ -823,7 +823,7 @@ export default function Page() {
                 <div className="xnum">02</div>
                 <div>
                   <h3>确定优先顺序</h3>
-                  <p>搜索意图映射到页面，并围绕您的资源和市场商定实用的路线图。</p>
+                  <p>将提示词意图映射至对应页面，结合资源与市场情况制定可执行的优先级路线图。</p>
                 </div>
                 <div className="xstage">
                   <small>第 02 阶段 / 共 04 阶段</small>
@@ -840,7 +840,7 @@ export default function Page() {
                 <div className="xnum">03</div>
                 <div>
                   <h3>实施</h3>
-                  <p>按照约定的阶段推进技术修复、页面优化和内容工作，并明确各方职责。</p>
+                  <p>按约定阶段推进技术修复、页面优化与内容建设，明确各方职责。</p>
                 </div>
                 <div className="xstage">
                   <small>第 03 阶段 / 共 04 阶段</small>
@@ -857,7 +857,7 @@ export default function Page() {
                 <div className="xnum">04</div>
                 <div>
                   <h3>测量</h3>
-                  <p>通过约定的报告持续追踪可见度、互动和询盘，并确定下一阶段的重点。</p>
+                  <p>通过约定报告持续追踪页面表现、互动与引用数据，并确定下一阶段重点。</p>
                 </div>
                 <div className="xstage">
                   <small>第 04 阶段 / 共 04 阶段</small>
@@ -879,9 +879,9 @@ export default function Page() {
             <div className="xh">
               <div>
                 <span className="eyebrow" data-fade="">为什么选择HUXENTECH</span>
-                <h2 data-split="">以全球视角提升搜索和 AI 可见度。</h2>
+                <h2 data-split="">以全球化视角提升搜索与 AI 可见度。</h2>
               </div>
-              <p data-fade="">GEO 考虑生成搜索体验如何发现和引用信息。可靠的技术SEO、清晰的公司信息和有用的证据都支持这两种方法。</p>
+              <p data-fade="">GEO 关注实体如何被发现与引用，依托扎实的技术 SEO、清晰的公司信息与高质量证据支撑实现。</p>
             </div>
             <div className="xbento" data-stagger="">
               <article className="xcard xspot xglow w4 feature">
@@ -892,7 +892,7 @@ export default function Page() {
                   </svg>
                 </span>
                 <h3>技术第一</h3>
-                <p>在扩展内容之前，先解决抓取和索引问题。</p>
+                <p>在内容优化前，先解决底层技术问题</p>
               </article>
               <article className="xcard xspot xglow ">
                 <span className="xico">
@@ -901,8 +901,8 @@ export default function Page() {
                     <path d="M12 7v5l3 2" />
                   </svg>
                 </span>
-                <h3>意图主导的内容</h3>
-                <p>页面是围绕买家在每个市场中搜索的内容进行规划的。</p>
+                <h3>以搜索意图为核心</h3>
+                <p>页面内容直接回应各市场买家的真实提问</p>
               </article>
               <article className="xcard xspot xglow ">
                 <span className="xico">
@@ -911,8 +911,8 @@ export default function Page() {
                     <path d="m15 15 5 5" />
                   </svg>
                 </span>
-                <h3>SEO 和 GEO 一起</h3>
-                <p>清晰、可验证的内容支持搜索引擎和 AI 助手。</p>
+                <h3>SEO + GEO一起</h3>
+                <p>清晰、可验证的内容同时服务于搜索引擎与 AI 助手</p>
               </article>
               <article className="xcard xspot xglow ">
                 <span className="xico">
@@ -922,7 +922,7 @@ export default function Page() {
                   </svg>
                 </span>
                 <h3>如实报告</h3>
-                <p>我们追踪有意义的信号，但从不承诺具体排名。</p>
+                <p>追踪有效信号，绝不承诺具体排名</p>
               </article>
               <article className="xcard xspot xglow ">
                 <span className="xico">
@@ -931,8 +931,8 @@ export default function Page() {
                     <path d="M2.5 20a6.5 6.5 0 0 1 13 0M16 4.5a3.5 3.5 0 0 1 0 7M18 14a6 6 0 0 1 4 6" />
                   </svg>
                 </span>
-                <h3>由一支互联团队打造</h3>
-                <p>战略、设计、开发和营销遵循同一个计划，因此渠道相互支持。</p>
+                <h3>一体化团队交付</h3>
+                <p>策略、设计、开发与数据分析统一协作，各渠道相互支撑</p>
               </article>
             </div>
           </div>
@@ -1406,8 +1406,8 @@ export default function Page() {
               <div className="xcar-head">
                 <div>
                   <span className="eyebrow" data-fade="">适合的地方</span>
-                  <h2 data-split="">我们经常支持的行业。</h2>
-                  <p className="" style={{ marginTop: "14px", maxWidth: "520px", color: "var(--dark-mute)" }} data-fade="">每个行业都有自己的买家旅程。探索这项服务如何适应。</p>
+                  <h2 data-split="">重点服务行业。</h2>
+                  <p className="" style={{ marginTop: "14px", maxWidth: "520px", color: "var(--dark-mute)" }} data-fade="">每个行业都有自己的买家数据，探索这项服务如何适配。</p>
                 </div>
                 {"\n  "}
                 <div className="xcar-nav">
@@ -1434,7 +1434,7 @@ export default function Page() {
                   </span>
                   <span className="xtag" style={{ margin: "22px 0 0" }}>行业</span>
                   <h3 style={{ marginTop: "8px" }}>制造业</h3>
-                  <p>以支持知情 B2B 对话的方式展示产品、生产能力和询价信息。</p>
+                  <p>以契合 B2B 采购决策的方式呈现产品、产能与询价信息。</p>
                   <a className="xlink" href="/zh/industries/manufacturing/">
                     了解更多
                     <span className="vh">{" 关于制造"}</span>
@@ -1453,7 +1453,7 @@ export default function Page() {
                   </span>
                   <span className="xtag" style={{ margin: "22px 0 0" }}>行业</span>
                   <h3 style={{ marginTop: "8px" }}>金融服务</h3>
-                  <p>打造可信的数字体验，解释您的产品并支持合规通信。</p>
+                  <p>构建可信赖的数字体验，清晰解释产品，并支持合规要求。</p>
                   <a className="xlink" href="/zh/industries/financial-services/">
                     了解更多
                     <span className="vh">{" 关于金融服务"}</span>
@@ -1471,7 +1471,7 @@ export default function Page() {
                   </span>
                   <span className="xtag" style={{ margin: "22px 0 0" }}>行业</span>
                   <h3 style={{ marginTop: "8px" }}>医疗保健</h3>
-                  <p>帮助人们找到有关您的服务的清晰、可访问的信息，同时遵守适用的医疗保健规则。</p>
+                  <p>提供准确、易得的诊断与服务信息，并符合医疗行业合规规范。</p>
                   <a className="xlink" href="/zh/industries/healthcare/">
                     了解更多
                     <span className="vh">{" 关于医疗保健"}</span>
@@ -1489,7 +1489,7 @@ export default function Page() {
                   </span>
                   <span className="xtag" style={{ margin: "22px 0 0" }}>行业</span>
                   <h3 style={{ marginTop: "8px" }}>律师事务所</h3>
-                  <p>清晰的执业领域介绍、搜索可见度和便捷的咨询渠道，有助于律所联系有法律需求的客户。</p>
+                  <p>清晰呈现执业领域与专业资质，增强信任度。</p>
                   <a className="xlink" href="/zh/industries/law-firms/">
                     了解更多
                     <span className="vh">{" 关于律师事务所"}</span>
