@@ -17,3 +17,6 @@ On 2026-12-16 the website dashboard received a light desktop workspace redesign,
 
 
 The shared admin screens now use the light dashboard theme. The website workspace links to existing admin sections and has filtered lists of live work and service pages. Older CMS records remain separate; notices in those screens direct administrators to the live page editor. The live work and service lists edit existing HTML pages, not individual showcase records or new pages. Isolated publication and access tests passed, and live admin lists and create forms were checked.
+
+
+2026-12-22: Chinese service copy updates were deployed (commit 6ace258). The Nybon Machinery showcase (whose URL redirects to nyboncrane.com) and DEWISS were hidden in both public work pages (commit fe1333f), leaving 83 cards. A conflicting live Chinese-page edit to the DEWISS card was reconciled and backed up before deployment. The old Works database remains separate from the live showcase; dashboard-based management of individual live showcase cards is still not implemented. Basic access controls and publisher socket permissions were checked; a full security audit and security-header configuration remain outstanding.
