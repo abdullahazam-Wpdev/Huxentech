@@ -20,3 +20,11 @@ The shared admin screens now use the light dashboard theme. The website workspac
 
 
 2026-12-22: Chinese service copy updates were deployed (commit 6ace258). The Nybon Machinery showcase (whose URL redirects to nyboncrane.com) and DEWISS were hidden in both public work pages (commit fe1333f), leaving 83 cards. A conflicting live Chinese-page edit to the DEWISS card was reconciled and backed up before deployment. The old Works database remains separate from the live showcase; dashboard-based management of individual live showcase cards is still not implemented. Basic access controls and publisher socket permissions were checked; a full security audit and security-header configuration remain outstanding.
+
+### Live showcase manager — 22 December 2026
+
+The website workspace now includes **Showcase projects**, a searchable list of the live English work-page cards with matching Chinese-page status. An administrator can hide a matching project from both work pages after entering their password. Both pages are checked for concurrent changes and backed up to page revision history before publication. The case-study detail page and external website are not deleted.
+
+This is a focused card-hiding tool, not a complete project CMS: adding projects, editing their images and URLs, managing homepage cards, and publishing legacy Works records to the static website are not yet supported by this interface. Dashboard-published changes are made directly to the production pages; future GitHub changes to those pages must be reconciled with them. The deployment conflict guard prevents silently overwriting independently edited pages.
+
+Validation: disposable-copy tests covered matching, stale versions, hiding both languages and revision restoration; isolated Laravel tests covered authentication, password checks, rendering and publication. Production routes and the live publisher were smoke-tested for reading only; no real project was hidden during verification.

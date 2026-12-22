@@ -84,6 +84,21 @@ try {
     if (! str_contains($error->getMessage(), 'valid JPEG')) { throw $error; }
 }
 unlink($imagePath);
+$showcase = $call('GET', '/admin/website/showcase');
+if ($showcase->getStatusCode() !== 200 || ! str_contains($showcase->getContent(), 'Example project')) {
+    throw new RuntimeException('Showcase manager did not render the live project.');
+}
+$cards = $client->request(['action' => 'showcase']);
+$form = ['url' => 'https://example.com/', 'enVersion' => $cards['enVersion'], 'zhVersion' => $cards['zhVersion'], 'password' => 'wrong-password'];
+$call('POST', '/admin/website/showcase/hide', $form);
+if (count($client->request(['action' => 'showcase'])['cards']) !== 1) {
+    throw new RuntimeException('Wrong password removed a showcase project.');
+}
+$form['password'] = 'test-password';
+$call('POST', '/admin/website/showcase/hide', $form);
+if (count($client->request(['action' => 'showcase'])['cards']) !== 0) {
+    throw new RuntimeException('Correct password failed to hide the showcase project.');
+}
 $worksList = $call('GET', '/admin/website?section=works');
 $servicesList = $call('GET', '/admin/website?section=services');
 if ($worksList->getStatusCode() !== 200 || ! str_contains($worksList->getContent(), 'Live works') || ! str_contains($worksList->getContent(), '/work/') || str_contains($worksList->getContent(), '/services/</strong>')) {

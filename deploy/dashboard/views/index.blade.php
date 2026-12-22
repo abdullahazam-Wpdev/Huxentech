@@ -8,7 +8,7 @@
 <div class="site-pages">
     <div class="site-pages-head"><div><a href="{{ route('admin.website.overview') }}">← Website overview</a><p>@if ($section === 'works') Browse live showcase and case study pages. Edit their text, SEO or source; each publication saves a previous version. @elseif ($section === 'services') Browse live service pages in English and Chinese. Edit their text, SEO or source; each publication saves a previous version. @else Find a page, then update its text, SEO or source. Each publication saves a previous version. @endif</p></div><a href="{{ route('admin.website.media') }}">Open media library →</a></div>
     @if ($section === 'works' || $section === 'services')
-    <div class="site-section-note">{{ $section === 'works' ? 'Individual showcase cards are part of the work page.' : 'These are the pages currently served on the website.' }} The older {{ $section }} records are separate and do not publish to the live site. <a href="{{ $section === 'works' ? route('admin.works.index') : route('admin.services.index') }}">Open older records →</a></div>
+    <div class="site-section-note">{{ $section === 'works' ? 'Manage individual projects from Showcase projects in the sidebar.' : 'These are the pages currently served on the website.' }} The older {{ $section }} records are separate and do not publish to the live site. <a href="{{ $section === 'works' ? route('admin.works.index') : route('admin.services.index') }}">Open older records →</a></div>
     @endif
     <div class="card">
         <div class="site-pages-tools">

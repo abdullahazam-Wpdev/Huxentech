@@ -65,6 +65,8 @@ while ($client = stream_socket_accept($server, -1)) {
         }
         $result = match ($request['action']) {
             'list' => $store->pages(),
+            'showcase' => $store->showcase(),
+            'showcase_remove' => $store->removeShowcase(is_string($request['url'] ?? null) ? $request['url'] : '', is_string($request['enVersion'] ?? null) ? $request['enVersion'] : '', is_string($request['zhVersion'] ?? null) ? $request['zhVersion'] : ''),
             'read' => $store->read($path),
             'history' => $store->history($path),
             'media_list' => $media->list(),

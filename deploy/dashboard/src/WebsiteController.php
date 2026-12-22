@@ -43,6 +43,28 @@ final class WebsiteController extends Controller
         return view('admin.website.index', compact('pages', 'section'));
     }
 
+    public function showcase(Request $request, PublisherClient $publisher)
+    {
+        $this->authorizeAdmin($request);
+        return view('admin.website.showcase', $publisher->request(['action' => 'showcase']));
+    }
+
+    public function hideShowcase(Request $request, PublisherClient $publisher)
+    {
+        $this->authorizeAdmin($request);
+        $data = $request->validate(['url' => 'required|url|max:2048', 'enVersion' => 'required|string|size:64', 'zhVersion' => 'required|string|size:64', 'password' => 'required|string|max:1024']);
+        if (! Hash::check($data['password'], $request->user()->password)) {
+            return back()->withErrors(['password' => 'Your password was incorrect.']);
+        }
+        try {
+            $publisher->request(['action' => 'showcase_remove', 'url' => $data['url'], 'enVersion' => $data['enVersion'], 'zhVersion' => $data['zhVersion']]);
+            Log::notice('Showcase project hidden', ['user_id' => $request->user()->getAuthIdentifier(), 'url' => $data['url']]);
+            return redirect()->route('admin.website.showcase')->with('success', 'Project hidden from both work pages. Previous page versions were saved.');
+        } catch (RuntimeException $error) {
+            return back()->withErrors(['showcase' => $error->getMessage()]);
+        }
+    }
+
     public function overview(Request $request, PublisherClient $publisher)
     {
         $this->authorizeAdmin($request);
