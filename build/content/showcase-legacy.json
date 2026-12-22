@@ -301,7 +301,8 @@
     "url": "http://nybonmachinery.com",
     "image": "/media/showcase/124.webp",
     "category": "manufacturing",
-    "source_slug": "nybon-industrial-lifting-machinery"
+    "source_slug": "nybon-industrial-lifting-machinery",
+    "hidden": true
   },
   {
     "id": "121",
@@ -593,7 +594,8 @@
     "url": "https://dewiss.com/",
     "image": "/media/showcase/70.webp",
     "category": "construction",
-    "source_slug": "dewiss-door-hardware-website"
+    "source_slug": "dewiss-door-hardware-website",
+    "hidden": true
   },
   {
     "id": "69",

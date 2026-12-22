@@ -674,21 +674,9 @@ export default function Page() {
                     </div>
                   </a>
                 </div>
-                <div className="project-card hide" data-cat="manufacturing">
-                  <a target="_blank" rel="noopener noreferrer" href="http://nybonmachinery.com">
-                    <span className="n">44</span>
-                    <img src="/media/showcase/124.webp" srcSet="/media/showcase/124-560.webp 560w, /media/showcase/124-800.webp 800w, /media/showcase/124.webp 1100w" sizes="(max-width: 700px) calc(100vw - 40px), 50vw" alt="Nybon Machinery website showcase" loading="lazy" decoding="async" width="1100" height="734" style={{ filter: "hue-rotate(255deg) saturate(.9)" }} />
-                    <div className="cap">
-                      <div>
-                        <h3>Nybon Machinery</h3>
-                        <span className="preview-label">Preview website ↗</span>
-                      </div>
-                    </div>
-                  </a>
-                </div>
                 <div className="project-card hide" data-cat="platform">
                   <a target="_blank" rel="noopener noreferrer" href="https://needcovergroup.com/">
-                    <span className="n">45</span>
+                    <span className="n">44</span>
                     <img src="/media/showcase/121.webp" srcSet="/media/showcase/121-560.webp 560w, /media/showcase/121-800.webp 800w, /media/showcase/121.webp 1100w" sizes="(max-width: 700px) calc(100vw - 40px), 50vw" alt="Need Cover website showcase" loading="lazy" decoding="async" width="1100" height="734" style={{ filter: "hue-rotate(255deg) saturate(.9)" }} />
                     <div className="cap">
                       <div>
@@ -700,7 +688,7 @@ export default function Page() {
                 </div>
                 <div className="project-card hide" data-cat="ecommerce">
                   <a target="_blank" rel="noopener noreferrer" href="https://kirkiandminoxidil.com/">
-                    <span className="n">46</span>
+                    <span className="n">45</span>
                     <img src="/media/showcase/120.webp" srcSet="/media/showcase/120-560.webp 560w, /media/showcase/120-800.webp 800w, /media/showcase/120.webp 1100w" sizes="(max-width: 700px) calc(100vw - 40px), 50vw" alt={"Kirki & Minoxidil website showcase"} loading="lazy" decoding="async" width="1100" height="734" style={{ filter: "hue-rotate(255deg) saturate(.9)" }} />
                     <div className="cap">
                       <div>
@@ -712,7 +700,7 @@ export default function Page() {
                 </div>
                 <div className="project-card hide" data-cat="ecommerce">
                   <a target="_blank" rel="noopener noreferrer" href="https://buddhastoneshop.com/">
-                    <span className="n">47</span>
+                    <span className="n">46</span>
                     <img src="/media/showcase/117.webp" srcSet="/media/showcase/117-560.webp 560w, /media/showcase/117-800.webp 800w, /media/showcase/117.webp 1100w" sizes="(max-width: 700px) calc(100vw - 40px), 50vw" alt="Buddha Stone website showcase" loading="lazy" decoding="async" width="1100" height="734" style={{ filter: "hue-rotate(255deg) saturate(.9)" }} />
                     <div className="cap">
                       <div>
@@ -724,7 +712,7 @@ export default function Page() {
                 </div>
                 <div className="project-card hide" data-cat="ecommerce">
                   <a target="_blank" rel="noopener noreferrer" href="https://kailashenergy.com/">
-                    <span className="n">48</span>
+                    <span className="n">47</span>
                     <img src="/media/showcase/116.webp" srcSet="/media/showcase/116-560.webp 560w, /media/showcase/116-800.webp 800w, /media/showcase/116.webp 1100w" sizes="(max-width: 700px) calc(100vw - 40px), 50vw" alt="Kailash Energy website showcase" loading="lazy" decoding="async" width="1100" height="734" style={{ filter: "hue-rotate(255deg) saturate(.9)" }} />
                     <div className="cap">
                       <div>
@@ -736,7 +724,7 @@ export default function Page() {
                 </div>
                 <div className="project-card hide" data-cat="other">
                   <a target="_blank" rel="noopener noreferrer" href="https://switick.cn/">
-                    <span className="n">49</span>
+                    <span className="n">48</span>
                     <img src="/media/showcase/115.webp" srcSet="/media/showcase/115-560.webp 560w, /media/showcase/115-800.webp 800w, /media/showcase/115.webp 1100w" sizes="(max-width: 700px) calc(100vw - 40px), 50vw" alt="SWITICK website showcase" loading="lazy" decoding="async" width="1100" height="734" style={{ filter: "hue-rotate(255deg) saturate(.9)" }} />
                     <div className="cap">
                       <div>
@@ -748,7 +736,7 @@ export default function Page() {
                 </div>
                 <div className="project-card hide" data-cat="manufacturing">
                   <a target="_blank" rel="noopener noreferrer" href="https://vaporba.com/">
-                    <span className="n">50</span>
+                    <span className="n">49</span>
                     <img src="/media/showcase/112.webp" srcSet="/media/showcase/112-560.webp 560w, /media/showcase/112-800.webp 800w, /media/showcase/112.webp 1100w" sizes="(max-width: 700px) calc(100vw - 40px), 50vw" alt="Vaporba website showcase" loading="lazy" decoding="async" width="1100" height="734" style={{ filter: "hue-rotate(255deg) saturate(.9)" }} />
                     <div className="cap">
                       <div>
@@ -760,7 +748,7 @@ export default function Page() {
                 </div>
                 <div className="project-card hide" data-cat="other">
                   <a target="_blank" rel="noopener noreferrer" href="https://tbpsec.com/">
-                    <span className="n">51</span>
+                    <span className="n">50</span>
                     <img src="/media/showcase/108.webp" srcSet="/media/showcase/108-560.webp 560w, /media/showcase/108-800.webp 800w, /media/showcase/108.webp 1100w" sizes="(max-width: 700px) calc(100vw - 40px), 50vw" alt="TBPSEC website showcase" loading="lazy" decoding="async" width="1100" height="734" style={{ filter: "hue-rotate(255deg) saturate(.9)" }} />
                     <div className="cap">
                       <div>
@@ -772,7 +760,7 @@ export default function Page() {
                 </div>
                 <div className="project-card hide" data-cat="platform">
                   <a target="_blank" rel="noopener noreferrer" href="https://skynacycpv.com/">
-                    <span className="n">52</span>
+                    <span className="n">51</span>
                     <img src="/media/showcase/107.webp" srcSet="/media/showcase/107-560.webp 560w, /media/showcase/107-800.webp 800w, /media/showcase/107.webp 1100w" sizes="(max-width: 700px) calc(100vw - 40px), 50vw" alt="Skynacy CPV website showcase" loading="lazy" decoding="async" width="1100" height="734" style={{ filter: "hue-rotate(255deg) saturate(.9)" }} />
                     <div className="cap">
                       <div>
@@ -784,7 +772,7 @@ export default function Page() {
                 </div>
                 <div className="project-card hide" data-cat="other">
                   <a target="_blank" rel="noopener noreferrer" href="https://shengjifood.com/">
-                    <span className="n">53</span>
+                    <span className="n">52</span>
                     <img src="/media/showcase/105.webp" srcSet="/media/showcase/105-560.webp 560w, /media/showcase/105-800.webp 800w, /media/showcase/105.webp 1100w" sizes="(max-width: 700px) calc(100vw - 40px), 50vw" alt="Shengji Food website showcase" loading="lazy" decoding="async" width="1100" height="734" style={{ filter: "hue-rotate(255deg) saturate(.9)" }} />
                     <div className="cap">
                       <div>
@@ -796,7 +784,7 @@ export default function Page() {
                 </div>
                 <div className="project-card hide" data-cat="automotive">
                   <a target="_blank" rel="noopener noreferrer" href="https://pbgoilfactory.com/">
-                    <span className="n">54</span>
+                    <span className="n">53</span>
                     <img src="/media/showcase/104.webp" srcSet="/media/showcase/104-560.webp 560w, /media/showcase/104-800.webp 800w, /media/showcase/104.webp 1100w" sizes="(max-width: 700px) calc(100vw - 40px), 50vw" alt="PBG Lubricants website showcase" loading="lazy" decoding="async" width="1100" height="734" style={{ filter: "hue-rotate(255deg) saturate(.9)" }} />
                     <div className="cap">
                       <div>
@@ -808,7 +796,7 @@ export default function Page() {
                 </div>
                 <div className="project-card hide" data-cat="manufacturing">
                   <a target="_blank" rel="noopener noreferrer" href="https://mf-aceros.com/">
-                    <span className="n">55</span>
+                    <span className="n">54</span>
                     <img src="/media/showcase/103.webp" srcSet="/media/showcase/103-560.webp 560w, /media/showcase/103-800.webp 800w, /media/showcase/103.webp 1100w" sizes="(max-width: 700px) calc(100vw - 40px), 50vw" alt="MF Aceros website showcase" loading="lazy" decoding="async" width="1100" height="734" style={{ filter: "hue-rotate(255deg) saturate(.9)" }} />
                     <div className="cap">
                       <div>
@@ -820,7 +808,7 @@ export default function Page() {
                 </div>
                 <div className="project-card hide" data-cat="automotive">
                   <a target="_blank" rel="noopener noreferrer" href="https://wjieco-autoparts.com/">
-                    <span className="n">56</span>
+                    <span className="n">55</span>
                     <img src="/media/showcase/101.webp" srcSet="/media/showcase/101-560.webp 560w, /media/showcase/101-800.webp 800w, /media/showcase/101.webp 1100w" sizes="(max-width: 700px) calc(100vw - 40px), 50vw" alt="WJIECO website showcase" loading="lazy" decoding="async" width="1100" height="734" style={{ filter: "hue-rotate(255deg) saturate(.9)" }} />
                     <div className="cap">
                       <div>
@@ -832,7 +820,7 @@ export default function Page() {
                 </div>
                 <div className="project-card hide" data-cat="manufacturing">
                   <a target="_blank" rel="noopener noreferrer" href="https://kogomold.com/">
-                    <span className="n">57</span>
+                    <span className="n">56</span>
                     <img src="/media/showcase/100.webp" srcSet="/media/showcase/100-560.webp 560w, /media/showcase/100-800.webp 800w, /media/showcase/100.webp 1100w" sizes="(max-width: 700px) calc(100vw - 40px), 50vw" alt="KOGO Mold website showcase" loading="lazy" decoding="async" width="1100" height="734" style={{ filter: "hue-rotate(255deg) saturate(.9)" }} />
                     <div className="cap">
                       <div>
@@ -844,7 +832,7 @@ export default function Page() {
                 </div>
                 <div className="project-card hide" data-cat="manufacturing">
                   <a target="_blank" rel="noopener noreferrer" href="https://grandcamsolutions.com/">
-                    <span className="n">58</span>
+                    <span className="n">57</span>
                     <img src="/media/showcase/98.webp" srcSet="/media/showcase/98-560.webp 560w, /media/showcase/98-800.webp 800w, /media/showcase/98.webp 1100w" sizes="(max-width: 700px) calc(100vw - 40px), 50vw" alt="GrandCam Solutions website showcase" loading="lazy" decoding="async" width="1100" height="734" style={{ filter: "hue-rotate(255deg) saturate(.9)" }} />
                     <div className="cap">
                       <div>
@@ -856,7 +844,7 @@ export default function Page() {
                 </div>
                 <div className="project-card hide" data-cat="manufacturing">
                   <a target="_blank" rel="noopener noreferrer" href="https://ningbojiawo.com/">
-                    <span className="n">59</span>
+                    <span className="n">58</span>
                     <img src="/media/showcase/96.webp" srcSet="/media/showcase/96-560.webp 560w, /media/showcase/96-800.webp 800w, /media/showcase/96.webp 1100w" sizes="(max-width: 700px) calc(100vw - 40px), 50vw" alt="Ningbo Jiawo website showcase" loading="lazy" decoding="async" width="1100" height="734" style={{ filter: "hue-rotate(255deg) saturate(.9)" }} />
                     <div className="cap">
                       <div>
@@ -868,7 +856,7 @@ export default function Page() {
                 </div>
                 <div className="project-card hide" data-cat="construction">
                   <a target="_blank" rel="noopener noreferrer" href="http://ulight-cn.com/">
-                    <span className="n">60</span>
+                    <span className="n">59</span>
                     <img src="/media/showcase/94.webp" srcSet="/media/showcase/94-560.webp 560w, /media/showcase/94-800.webp 800w, /media/showcase/94.webp 1100w" sizes="(max-width: 700px) calc(100vw - 40px), 50vw" alt="U-Light website showcase" loading="lazy" decoding="async" width="1100" height="734" style={{ filter: "hue-rotate(255deg) saturate(.9)" }} />
                     <div className="cap">
                       <div>
@@ -880,7 +868,7 @@ export default function Page() {
                 </div>
                 <div className="project-card hide" data-cat="ecommerce">
                   <a target="_blank" rel="noopener noreferrer" href="https://furgearhub.com/">
-                    <span className="n">61</span>
+                    <span className="n">60</span>
                     <img src="/media/showcase/93.webp" srcSet="/media/showcase/93-560.webp 560w, /media/showcase/93-800.webp 800w, /media/showcase/93.webp 1100w" sizes="(max-width: 700px) calc(100vw - 40px), 50vw" alt="Furgearhub website showcase" loading="lazy" decoding="async" width="1100" height="734" style={{ filter: "hue-rotate(255deg) saturate(.9)" }} />
                     <div className="cap">
                       <div>
@@ -892,7 +880,7 @@ export default function Page() {
                 </div>
                 <div className="project-card hide" data-cat="ecommerce">
                   <a target="_blank" rel="noopener noreferrer" href="https://velvetmuseshop.com/">
-                    <span className="n">62</span>
+                    <span className="n">61</span>
                     <img src="/media/showcase/92.webp" srcSet="/media/showcase/92-560.webp 560w, /media/showcase/92-800.webp 800w, /media/showcase/92.webp 1100w" sizes="(max-width: 700px) calc(100vw - 40px), 50vw" alt="Velvet Muse website showcase" loading="lazy" decoding="async" width="1100" height="734" style={{ filter: "hue-rotate(255deg) saturate(.9)" }} />
                     <div className="cap">
                       <div>
@@ -904,7 +892,7 @@ export default function Page() {
                 </div>
                 <div className="project-card hide" data-cat="platform">
                   <a target="_blank" rel="noopener noreferrer" href="https://yunwuyun.net/">
-                    <span className="n">63</span>
+                    <span className="n">62</span>
                     <img src="/media/showcase/89.webp" srcSet="/media/showcase/89-560.webp 560w, /media/showcase/89-800.webp 800w, /media/showcase/89.webp 1100w" sizes="(max-width: 700px) calc(100vw - 40px), 50vw" alt="Uni Freight website showcase" loading="lazy" decoding="async" width="1100" height="734" style={{ filter: "hue-rotate(255deg) saturate(.9)" }} />
                     <div className="cap">
                       <div>
@@ -916,7 +904,7 @@ export default function Page() {
                 </div>
                 <div className="project-card hide" data-cat="platform">
                   <a target="_blank" rel="noopener noreferrer" href="https://primetechsolution.us/">
-                    <span className="n">64</span>
+                    <span className="n">63</span>
                     <img src="/media/showcase/88.webp" srcSet="/media/showcase/88-560.webp 560w, /media/showcase/88-800.webp 800w, /media/showcase/88.webp 1100w" sizes="(max-width: 700px) calc(100vw - 40px), 50vw" alt="PrimeTech Solution website showcase" loading="lazy" decoding="async" width="1100" height="734" style={{ filter: "hue-rotate(255deg) saturate(.9)" }} />
                     <div className="cap">
                       <div>
@@ -928,7 +916,7 @@ export default function Page() {
                 </div>
                 <div className="project-card hide" data-cat="construction">
                   <a target="_blank" rel="noopener noreferrer" href="https://yftdlight.com/">
-                    <span className="n">65</span>
+                    <span className="n">64</span>
                     <img src="/media/showcase/86.webp" srcSet="/media/showcase/86-560.webp 560w, /media/showcase/86-800.webp 800w, /media/showcase/86.webp 1100w" sizes="(max-width: 700px) calc(100vw - 40px), 50vw" alt="YFTD LED website showcase" loading="lazy" decoding="async" width="1100" height="734" style={{ filter: "hue-rotate(255deg) saturate(.9)" }} />
                     <div className="cap">
                       <div>
@@ -940,7 +928,7 @@ export default function Page() {
                 </div>
                 <div className="project-card hide" data-cat="automotive">
                   <a target="_blank" rel="noopener noreferrer" href="https://novalink.hk/">
-                    <span className="n">66</span>
+                    <span className="n">65</span>
                     <img src="/media/showcase/84.webp" srcSet="/media/showcase/84-560.webp 560w, /media/showcase/84-800.webp 800w, /media/showcase/84.webp 1100w" sizes="(max-width: 700px) calc(100vw - 40px), 50vw" alt="NovaLink Auto website showcase" loading="lazy" decoding="async" width="1100" height="734" style={{ filter: "hue-rotate(255deg) saturate(.9)" }} />
                     <div className="cap">
                       <div>
@@ -952,7 +940,7 @@ export default function Page() {
                 </div>
                 <div className="project-card hide" data-cat="other">
                   <a target="_blank" rel="noopener noreferrer" href="https://texoocean.com/">
-                    <span className="n">67</span>
+                    <span className="n">66</span>
                     <img src="/media/showcase/83.webp" srcSet="/media/showcase/83-560.webp 560w, /media/showcase/83-800.webp 800w, /media/showcase/83.webp 1100w" sizes="(max-width: 700px) calc(100vw - 40px), 50vw" alt="Zillion Textiles website showcase" loading="lazy" decoding="async" width="1100" height="734" style={{ filter: "hue-rotate(255deg) saturate(.9)" }} />
                     <div className="cap">
                       <div>
@@ -964,7 +952,7 @@ export default function Page() {
                 </div>
                 <div className="project-card hide" data-cat="automotive">
                   <a target="_blank" rel="noopener noreferrer" href="https://dongguancartech.com/">
-                    <span className="n">68</span>
+                    <span className="n">67</span>
                     <img src="/media/showcase/82.webp" srcSet="/media/showcase/82-560.webp 560w, /media/showcase/82-800.webp 800w, /media/showcase/82.webp 1100w" sizes="(max-width: 700px) calc(100vw - 40px), 50vw" alt="CARtech website showcase" loading="lazy" decoding="async" width="1100" height="734" style={{ filter: "hue-rotate(255deg) saturate(.9)" }} />
                     <div className="cap">
                       <div>
@@ -976,7 +964,7 @@ export default function Page() {
                 </div>
                 <div className="project-card hide" data-cat="automotive">
                   <a target="_blank" rel="noopener noreferrer" href="https://cnevlink.com/">
-                    <span className="n">69</span>
+                    <span className="n">68</span>
                     <img src="/media/showcase/81.webp" srcSet="/media/showcase/81-560.webp 560w, /media/showcase/81-800.webp 800w, /media/showcase/81.webp 1100w" sizes="(max-width: 700px) calc(100vw - 40px), 50vw" alt="EV LINK website showcase" loading="lazy" decoding="async" width="1100" height="734" style={{ filter: "hue-rotate(255deg) saturate(.9)" }} />
                     <div className="cap">
                       <div>
@@ -988,7 +976,7 @@ export default function Page() {
                 </div>
                 <div className="project-card hide" data-cat="manufacturing">
                   <a target="_blank" rel="noopener noreferrer" href="https://snapshell.com.au/">
-                    <span className="n">70</span>
+                    <span className="n">69</span>
                     <img src="/media/showcase/80.webp" srcSet="/media/showcase/80-560.webp 560w, /media/showcase/80-800.webp 800w, /media/showcase/80.webp 1100w" sizes="(max-width: 700px) calc(100vw - 40px), 50vw" alt="SnapShell website showcase" loading="lazy" decoding="async" width="1100" height="734" style={{ filter: "hue-rotate(255deg) saturate(.9)" }} />
                     <div className="cap">
                       <div>
@@ -1000,7 +988,7 @@ export default function Page() {
                 </div>
                 <div className="project-card hide" data-cat="other">
                   <a target="_blank" rel="noopener noreferrer" href="https://redcapalf.com/">
-                    <span className="n">71</span>
+                    <span className="n">70</span>
                     <img src="/media/showcase/78.webp" srcSet="/media/showcase/78-560.webp 560w, /media/showcase/78-800.webp 800w, /media/showcase/78.webp 1100w" sizes="(max-width: 700px) calc(100vw - 40px), 50vw" alt="Kelly Sister website showcase" loading="lazy" decoding="async" width="1100" height="734" style={{ filter: "hue-rotate(255deg) saturate(.9)" }} />
                     <div className="cap">
                       <div>
@@ -1012,7 +1000,7 @@ export default function Page() {
                 </div>
                 <div className="project-card hide" data-cat="ecommerce">
                   <a target="_blank" rel="noopener noreferrer" href="https://chineseknotshop.com/">
-                    <span className="n">72</span>
+                    <span className="n">71</span>
                     <img src="/media/showcase/77.webp" srcSet="/media/showcase/77-560.webp 560w, /media/showcase/77-800.webp 800w, /media/showcase/77.webp 1100w" sizes="(max-width: 700px) calc(100vw - 40px), 50vw" alt="Chinese Knot Shop website showcase" loading="lazy" decoding="async" width="1100" height="734" style={{ filter: "hue-rotate(255deg) saturate(.9)" }} />
                     <div className="cap">
                       <div>
@@ -1024,7 +1012,7 @@ export default function Page() {
                 </div>
                 <div className="project-card hide" data-cat="ecommerce">
                   <a target="_blank" rel="noopener noreferrer" href="https://www.vermith.com/">
-                    <span className="n">73</span>
+                    <span className="n">72</span>
                     <img src="/media/showcase/73.webp" srcSet="/media/showcase/73-560.webp 560w, /media/showcase/73-800.webp 800w, /media/showcase/73.webp 1100w" sizes="(max-width: 700px) calc(100vw - 40px), 50vw" alt="Vermith website showcase" loading="lazy" decoding="async" width="1100" height="734" style={{ filter: "hue-rotate(255deg) saturate(.9)" }} />
                     <div className="cap">
                       <div>
@@ -1036,7 +1024,7 @@ export default function Page() {
                 </div>
                 <div className="project-card hide" data-cat="automotive">
                   <a target="_blank" rel="noopener noreferrer" href="https://sdshiyuntrailer.com/">
-                    <span className="n">74</span>
+                    <span className="n">73</span>
                     <img src="/media/showcase/72.webp" srcSet="/media/showcase/72-560.webp 560w, /media/showcase/72-800.webp 800w, /media/showcase/72.webp 1100w" sizes="(max-width: 700px) calc(100vw - 40px), 50vw" alt="Shiyun website showcase" loading="lazy" decoding="async" width="1100" height="734" style={{ filter: "hue-rotate(255deg) saturate(.9)" }} />
                     <div className="cap">
                       <div>
@@ -1048,7 +1036,7 @@ export default function Page() {
                 </div>
                 <div className="project-card hide" data-cat="construction">
                   <a target="_blank" rel="noopener noreferrer" href="https://wirelocksys.com/">
-                    <span className="n">75</span>
+                    <span className="n">74</span>
                     <img src="/media/showcase/71.webp" srcSet="/media/showcase/71-560.webp 560w, /media/showcase/71-800.webp 800w, /media/showcase/71.webp 1100w" sizes="(max-width: 700px) calc(100vw - 40px), 50vw" alt="Wirelock website showcase" loading="lazy" decoding="async" width="1100" height="734" style={{ filter: "hue-rotate(255deg) saturate(.9)" }} />
                     <div className="cap">
                       <div>
@@ -1058,21 +1046,9 @@ export default function Page() {
                     </div>
                   </a>
                 </div>
-                <div className="project-card hide" data-cat="construction">
-                  <a target="_blank" rel="noopener noreferrer" href="https://dewiss.com/">
-                    <span className="n">76</span>
-                    <img src="/media/showcase/70.webp" srcSet="/media/showcase/70-560.webp 560w, /media/showcase/70-800.webp 800w, /media/showcase/70.webp 1100w" sizes="(max-width: 700px) calc(100vw - 40px), 50vw" alt="DEWISS website showcase" loading="lazy" decoding="async" width="1100" height="734" style={{ filter: "hue-rotate(255deg) saturate(.9)" }} />
-                    <div className="cap">
-                      <div>
-                        <h3>DEWISS</h3>
-                        <span className="preview-label">Preview website ↗</span>
-                      </div>
-                    </div>
-                  </a>
-                </div>
                 <div className="project-card hide" data-cat="manufacturing">
                   <a target="_blank" rel="noopener noreferrer" href="https://guyangcn.com/">
-                    <span className="n">77</span>
+                    <span className="n">75</span>
                     <img src="/media/showcase/69.webp" srcSet="/media/showcase/69-560.webp 560w, /media/showcase/69-800.webp 800w, /media/showcase/69.webp 1100w" sizes="(max-width: 700px) calc(100vw - 40px), 50vw" alt="Guyang Machinery website showcase" loading="lazy" decoding="async" width="1100" height="734" style={{ filter: "hue-rotate(255deg) saturate(.9)" }} />
                     <div className="cap">
                       <div>
@@ -1084,7 +1060,7 @@ export default function Page() {
                 </div>
                 <div className="project-card hide" data-cat="ecommerce">
                   <a target="_blank" rel="noopener noreferrer" href="https://keephydro.com/">
-                    <span className="n">78</span>
+                    <span className="n">76</span>
                     <img src="/media/showcase/68.webp" srcSet="/media/showcase/68-560.webp 560w, /media/showcase/68-800.webp 800w, /media/showcase/68.webp 1100w" sizes="(max-width: 700px) calc(100vw - 40px), 50vw" alt="KeepHydro website showcase" loading="lazy" decoding="async" width="1100" height="734" style={{ filter: "hue-rotate(255deg) saturate(.9)" }} />
                     <div className="cap">
                       <div>
@@ -1096,7 +1072,7 @@ export default function Page() {
                 </div>
                 <div className="project-card hide" data-cat="automotive">
                   <a target="_blank" rel="noopener noreferrer" href="https://eraofcars.com">
-                    <span className="n">79</span>
+                    <span className="n">77</span>
                     <img src="/media/showcase/64.webp" srcSet="/media/showcase/64-560.webp 560w, /media/showcase/64-800.webp 800w, /media/showcase/64.webp 1100w" sizes="(max-width: 700px) calc(100vw - 40px), 50vw" alt="Era of Cars website showcase" loading="lazy" decoding="async" width="1100" height="734" style={{ filter: "hue-rotate(255deg) saturate(.9)" }} />
                     <div className="cap">
                       <div>
@@ -1108,7 +1084,7 @@ export default function Page() {
                 </div>
                 <div className="project-card hide" data-cat="ecommerce">
                   <a target="_blank" rel="noopener noreferrer" href="https://homjoys.com">
-                    <span className="n">80</span>
+                    <span className="n">78</span>
                     <img src="/media/showcase/51.webp" srcSet="/media/showcase/51-560.webp 560w, /media/showcase/51-800.webp 800w, /media/showcase/51.webp 1100w" sizes="(max-width: 700px) calc(100vw - 40px), 50vw" alt="HomJoys website showcase" loading="lazy" decoding="async" width="1100" height="734" style={{ filter: "hue-rotate(255deg) saturate(.9)" }} />
                     <div className="cap">
                       <div>
@@ -1120,7 +1096,7 @@ export default function Page() {
                 </div>
                 <div className="project-card hide" data-cat="ecommerce">
                   <a target="_blank" rel="noopener noreferrer" href="https://www.yondmir.com">
-                    <span className="n">81</span>
+                    <span className="n">79</span>
                     <img src="/media/showcase/49.webp" srcSet="/media/showcase/49-560.webp 560w, /media/showcase/49-800.webp 800w, /media/showcase/49.webp 1100w" sizes="(max-width: 700px) calc(100vw - 40px), 50vw" alt="YondMir website showcase" loading="lazy" decoding="async" width="1100" height="734" style={{ filter: "hue-rotate(255deg) saturate(.9)" }} />
                     <div className="cap">
                       <div>
@@ -1132,7 +1108,7 @@ export default function Page() {
                 </div>
                 <div className="project-card hide" data-cat="construction">
                   <a target="_blank" rel="noopener noreferrer" href="https://mingyuanwood.com/">
-                    <span className="n">82</span>
+                    <span className="n">80</span>
                     <img src="/media/showcase/48.webp" srcSet="/media/showcase/48-560.webp 560w, /media/showcase/48-800.webp 800w, /media/showcase/48.webp 1100w" sizes="(max-width: 700px) calc(100vw - 40px), 50vw" alt="Mingyuan Woods website showcase" loading="lazy" decoding="async" width="1100" height="734" style={{ filter: "hue-rotate(255deg) saturate(.9)" }} />
                     <div className="cap">
                       <div>
@@ -1144,7 +1120,7 @@ export default function Page() {
                 </div>
                 <div className="project-card hide" data-cat="other">
                   <a target="_blank" rel="noopener noreferrer" href="https://duffinoutdoor.com">
-                    <span className="n">83</span>
+                    <span className="n">81</span>
                     <img src="/media/showcase/47.webp" srcSet="/media/showcase/47-560.webp 560w, /media/showcase/47-800.webp 800w, /media/showcase/47.webp 1100w" sizes="(max-width: 700px) calc(100vw - 40px), 50vw" alt="Duffin Outdoor website showcase" loading="lazy" decoding="async" width="1100" height="734" style={{ filter: "hue-rotate(255deg) saturate(.9)" }} />
                     <div className="cap">
                       <div>
@@ -1156,7 +1132,7 @@ export default function Page() {
                 </div>
                 <div className="project-card hide" data-cat="manufacturing">
                   <a target="_blank" rel="noopener noreferrer" href="https://eversolidmetal.com/">
-                    <span className="n">84</span>
+                    <span className="n">82</span>
                     <img src="/media/showcase/43.webp" srcSet="/media/showcase/43-560.webp 560w, /media/showcase/43-800.webp 800w, /media/showcase/43.webp 1100w" sizes="(max-width: 700px) calc(100vw - 40px), 50vw" alt="EverSolid website showcase" loading="lazy" decoding="async" width="1100" height="734" style={{ filter: "hue-rotate(255deg) saturate(.9)" }} />
                     <div className="cap">
                       <div>
@@ -1168,7 +1144,7 @@ export default function Page() {
                 </div>
                 <div className="project-card hide" data-cat="manufacturing">
                   <a target="_blank" rel="noopener noreferrer" href="https://szbaxd.com/">
-                    <span className="n">85</span>
+                    <span className="n">83</span>
                     <img src="/media/showcase/16.webp" srcSet="/media/showcase/16-560.webp 560w, /media/showcase/16-800.webp 800w, /media/showcase/16.webp 1100w" sizes="(max-width: 700px) calc(100vw - 40px), 50vw" alt="BAXD website showcase" loading="lazy" decoding="async" width="1100" height="734" style={{ filter: "hue-rotate(255deg) saturate(.9)" }} />
                     <div className="cap">
                       <div>
