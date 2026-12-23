@@ -1,0 +1,8 @@
+[Unit]
+Description=Keep HUXENTECH Chinese website synchronized
+[Timer]
+OnBootSec=45s
+OnUnitActiveSec=90s
+Unit=huxen-cn-sync.service
+[Install]
+WantedBy=timers.target
